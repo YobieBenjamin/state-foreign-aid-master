@@ -4,7 +4,9 @@ import * as duckdb from "@duckdb/duckdb-wasm";
 // The engine is served from this site (site/duckdb), not a third-party CDN.
 const CDN = new URL("site/duckdb/", location.href).href;
 const params = new URLSearchParams(location.search);
-const DATA = new URL(params.get("data") || "./results/", location.href).href;
+// Data always comes from this site's own results/ folder. (An earlier "?data=" link option was
+// removed: it let anyone craft a link on this domain that displayed someone else's files.)
+const DATA = new URL("./results/", location.href).href;
 const USAID_SITE = "https://yobiebenjamin.github.io/usaid-project-master/";
 const PAGE = 50;
 

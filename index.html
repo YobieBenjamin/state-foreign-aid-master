@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' https://extensions.duckdb.org; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>State Foreign Aid Explorer — U.S. aid after USAID</title>
 <meta name="description" content="Free, open, searchable database of the foreign-aid awards the U.S. Department of State funds and administers since USAID's 2025 shutdown, linked back to the USAID projects they continue or replace.">
@@ -159,6 +160,6 @@ LIMIT 50</textarea>
 </dialog>
 
 <footer class="wrap muted small">Open data · runs entirely in your browser with <a href="https://duckdb.org/docs/api/wasm/overview">DuckDB-WASM</a> · <a href="https://github.com/YobieBenjamin/state-foreign-aid-master">source &amp; methodology</a> · <a href="https://yobiebenjamin.github.io/usaid-project-master/">USAID Project Explorer</a></footer>
-<script src="site/app.js?v=80f23973a0"></script>
+<script src="site/app.js?v=c71d1b8511"></script>
 </body>
 </html>
