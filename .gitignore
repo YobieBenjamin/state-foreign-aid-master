@@ -1,0 +1,8 @@
+.venv/
+data/
+output/
+__pycache__/
+*.part
+.DS_Store
+node_modules/
+results_selftest/

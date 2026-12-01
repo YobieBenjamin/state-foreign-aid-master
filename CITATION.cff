@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below, and also cite the underlying sources listed in the README."
+type: dataset
+title: "State Department Foreign-Aid Master Database"
+abstract: >-
+  An open database of the foreign-aid awards funded or administered by the U.S. Department of State
+  since FY2025, including the former USAID awards State took over on 1 July 2025, built from the
+  USAspending.gov award archive and linked to the USAID Project Master Database; with the America First
+  bilateral global-health agreements (KFF tracker) and State Department funding notices (Grants.gov).
+authors:
+  - family-names: Benjamin
+    given-names: Yobie
+repository-code: "https://github.com/YobieBenjamin/state-foreign-aid-master"
+url: "https://yobiebenjamin.github.io/state-foreign-aid-master/"
+license: MIT
+keywords:
+  - Department of State
+  - USAID
+  - foreign aid
+  - USAspending
+  - open data

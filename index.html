@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State Foreign Aid Explorer — U.S. aid after USAID</title>
+<meta name="description" content="Free, open, searchable database of the foreign-aid awards the U.S. Department of State funds and administers since USAID's 2025 shutdown, linked back to the USAID projects they continue or replace.">
+<meta property="og:title" content="State Foreign Aid Explorer — U.S. aid after USAID">
+<meta property="og:description" content="Every State Department foreign-aid award since FY2025, including the former USAID awards State inherited, linked to USAID project history. Search and download as CSV.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yobiebenjamin.github.io/state-foreign-aid-master/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://yobiebenjamin.github.io/state-foreign-aid-master/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"State Department Foreign-Aid Master Database",
+"description":"Open database of U.S. Department of State foreign-aid awards since FY2025, including former USAID awards administered by State, linked to the USAID Project Master Database.",
+"url":"https://yobiebenjamin.github.io/state-foreign-aid-master/","sameAs":"https://github.com/YobieBenjamin/state-foreign-aid-master",
+"creator":{"@type":"Person","name":"Yobie Benjamin"},"license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,
+"temporalCoverage":"2024-10-01/..","keywords":["State Department","USAID","foreign aid","open data"],
+"isBasedOn":"https://github.com/YobieBenjamin/usaid-project-master",
+"distribution":[{"@type":"DataDownload","encodingFormat":"application/vnd.apache.parquet","contentUrl":"https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.parquet"},
+{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.csv.gz"}]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d2238'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/style.css?v=ef663f30d4">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>State Foreign Aid Explorer</h1>
+    <p class="byline">Yobie Benjamin <span aria-hidden="true">|</span> yobie AT ieee DOT org <span aria-hidden="true">|</span> <a href="https://www.linkedin.com/in/yobie" target="_blank" rel="noopener">linkedin.com/in/yobie</a></p>
+    <p class="lede">Since July 2025 the U.S. Department of State runs what is left of USAID’s foreign aid. This is an open, searchable record of every foreign-aid award State funds or administers, the former USAID awards it inherited, and the USAID projects they continue or replace. Companion to the <a href="https://yobiebenjamin.github.io/usaid-project-master/">USAID Project Explorer</a>.</p>
+    <div id="stats" class="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="app" class="wrap loading">
+  <p id="status" class="status">Starting…</p>
+
+  <nav role="tablist" aria-label="Views">
+    <button role="tab" data-tab="awards" aria-selected="true">Awards</button>
+    <button role="tab" data-tab="compacts">Health agreements</button>
+    <button role="tab" data-tab="notices">Funding notices</button>
+    <button role="tab" data-tab="countries">Countries</button>
+    <button role="tab" data-tab="sql">SQL</button>
+    <button role="tab" data-tab="about">About &amp; download</button>
+  </nav>
+
+  <section data-tab="awards">
+    <div class="filters">
+      <input class="grow" type="search" data-f="a.q" placeholder="Search titles, recipients, award numbers, USAID projects… (e.g. malaria Nigeria)" aria-label="Search awards">
+      <select data-f="a.country" id="a-country" aria-label="Country"></select>
+      <select data-f="a.status" data-default="funded" aria-label="Status">
+        <option value="funded" selected>Currently funded</option><option value="active">Active (end date ahead)</option>
+        <option value="ended">Ended</option><option value="">All awards since FY2025</option>
+      </select>
+      <select data-f="a.origin" aria-label="Origin">
+        <option value="">State + former USAID</option><option value="State award">New State awards</option>
+        <option value="Former USAID award">Former USAID awards</option>
+      </select>
+      <select data-f="a.link" aria-label="Link to USAID">
+        <option value="">Any USAID link</option><option value="direct">Same award as a USAID project</option>
+        <option value="inferred">Possible USAID predecessor (inferred)</option><option value="any">Either</option>
+        <option value="none">No USAID link</option>
+      </select>
+      <select data-f="a.instr" aria-label="Instrument">
+        <option value="">Grants + contracts</option><option value="Assistance">Grants &amp; cooperative agreements</option>
+        <option value="Contract">Contracts</option>
+      </select>
+      <select data-f="a.sector" id="a-sector" aria-label="Sector"></select>
+      <label class="amt">Min $ <input type="number" data-f="a.min" min="0" step="1000" placeholder="0"></label>
+      <select data-f="a.sort" data-default="amount" aria-label="Sort">
+        <option value="amount">Most obligated since FY2025</option><option value="total">Largest lifetime value</option>
+        <option value="ending">Ending soonest</option><option value="newest">Newest first</option><option value="title">Title A–Z</option>
+      </select>
+      <button id="a-reset" class="link">Reset</button>
+    </div>
+    <div class="bar"><span id="a-summary" class="summary"></span>
+      <span><button id="a-csv">Download results (CSV)</button> <button id="a-csv-full" title="All columns, including descriptions, offices, accounts and fiscal-year amounts">All columns</button></span></div>
+    <div id="a-results" class="results"></div>
+    <div id="a-pager" class="pager"></div>
+  </section>
+
+  <section data-tab="compacts" hidden>
+    <p class="muted">The <b>America First</b> bilateral global-health agreements (MOUs) State has signed with partner governments to replace USAID-era health programs, as tracked by <a href="https://www.kff.org/global-health-policy/kff-tracker-america-first-mou-bilateral-global-health-agreements/" target="_blank" rel="noopener">KFF</a>. These are government-to-government commitments, not individual awards.</p>
+    <div id="h-results" class="results"></div>
+  </section>
+
+  <section data-tab="notices" hidden>
+    <div class="filters">
+      <input class="grow" type="search" id="o-q" placeholder="Search State Department funding notices…" aria-label="Search notices">
+      <select id="o-status" aria-label="Status"><option value="">Any status</option><option value="posted">Open</option>
+        <option value="forecasted">Forecasted</option><option value="closed">Closed</option><option value="archived">Archived</option></select>
+    </div>
+    <div class="bar"><span id="o-summary" class="summary"></span></div>
+    <div id="o-results" class="results"></div>
+    <p class="note">Funding notices from Grants.gov issued by Department of State bureaus since January 2025. A notice announces money State plans to award; the resulting awards appear on the Awards tab once they are reported to USAspending.gov.</p>
+  </section>
+
+  <section data-tab="countries" hidden>
+    <p class="muted">Click a country to see its awards. Dollar totals for a country count only single-country awards; multi-country awards are shown at full value in their own column, so no dollar is assigned to two countries.</p>
+    <div id="c-results" class="results"></div>
+  </section>
+
+  <section data-tab="sql" hidden>
+    <p class="muted">Run any read-only SQL (DuckDB dialect) in your browser. Tables: <code>awards</code> (search index),
+      <code>awards_full</code> (every column), <code>countries</code>, <code>compacts</code>, <code>opportunities</code>,
+      <code>federal_accounts</code> (which accounts count as foreign aid). Ctrl/⌘+Enter runs the query.</p>
+    <p class="examples">Examples:
+      <a href="#" class="example" data-sql="SELECT origin, status, count(*) AS awards, round(sum(obligated_since_fy_from_usd)/1e9, 2) AS billions_usd FROM awards GROUP BY ALL ORDER BY 1, 2">awards by origin and status</a> ·
+      <a href="#" class="example" data-sql="SELECT recipient, count(*) AS awards, round(sum(obligated_since_fy_from_usd)/1e6, 1) AS millions_usd FROM awards WHERE currently_funded GROUP BY 1 ORDER BY 3 DESC LIMIT 50">top recipients now</a> ·
+      <a href="#" class="example" data-sql="SELECT usaid_project_title, title, recipient, countries, obligated_since_fy_from_usd FROM awards WHERE usaid_project_uid <> '' AND currently_funded ORDER BY obligated_since_fy_from_usd DESC LIMIT 100">USAID projects still funded</a> ·
+      <a href="#" class="example" data-sql="SELECT title, recipient, countries, end_date, deobligated_usd FROM awards_full WHERE ended_early_signal ORDER BY deobligated_usd LIMIT 100">ended early, money pulled back</a> ·
+      <a href="#" class="example" data-sql="SELECT federal_account, title, counted_as_foreign_aid FROM federal_accounts ORDER BY 3 DESC, 1">which accounts count as aid</a>
+    </p>
+    <textarea id="sql" rows="6" spellcheck="false" aria-label="SQL query">SELECT title, recipient, origin, obligated_since_fy_from_usd, end_date
+FROM awards
+WHERE currently_funded AND iso3 LIKE '%PHL%'
+ORDER BY obligated_since_fy_from_usd DESC
+LIMIT 50</textarea>
+    <button id="sql-run">Run query</button>
+    <div id="sql-out" class="results"></div>
+  </section>
+
+  <section data-tab="about" hidden class="prose">
+    <h2>What this is</h2>
+    <p>On 1 July 2025 the Department of State took over the foreign-assistance awards USAID used to administer. GAO found that USAID terminated about 6,780 of its 7,510 awards (worth $79.1 billion over their lives) and that roughly $52.1 billion in remaining awards moved under State’s management. No government site lists, in one place, which aid programs State now pays for and how they relate to what USAID ran. This database builds that list from public award records and links it to the <a href="https://yobiebenjamin.github.io/usaid-project-master/">USAID Project Master Database</a>.</p>
+    <h2>Sources</h2>
+    <ul>
+      <li><b>USAspending.gov</b> award data archive — every contract, grant and cooperative agreement awarded by the Department of State and by USAID, for transactions from FY2025 on (<span id="window"></span>).</li>
+      <li><b>USAspending federal-account list</b> — used to separate foreign-aid money (e.g. Global Health Programs, Migration and Refugee Assistance, International Narcotics Control) from embassy operations, consular work and exchanges.</li>
+      <li><b>USAID Project Master Database</b> — to link awards back to USAID project history.</li>
+      <li><b>KFF tracker</b> of the America First bilateral global-health agreements.</li>
+      <li><b>Grants.gov</b> — Department of State funding notices since January 2025.</li>
+    </ul>
+    <h2>Read before using the numbers</h2>
+    <ul>
+      <li><b>Currently funded</b> means the award’s current end date is in the future and it received net new obligations since 1 October 2024 (FY2025). <b>Active</b> means only that the end date is ahead.</li>
+      <li><b>Former USAID award</b> means the award was made by USAID (USAID award number format or a USAID record) and is now administered by State. <b>State award</b> means State made it.</li>
+      <li><b>USAID project linked</b> means the award number appears in the USAID database. <b>Possible USAID predecessor</b> is inferred: a new State award to the same organization in the same country as a USAID project active since 2023. It is a lead to check, not an official designation.</li>
+      <li><b>Obligated</b> is net obligations (new money minus de-obligations) in the window, nominal US dollars. Lifetime totals from USAspending are shown separately.</li>
+      <li><b>Ended early</b> flags awards that ended since 20 January 2025 with money de-obligated (and, for contracts, before their planned end). It is a signal, not a confirmed termination.</li>
+      <li><b>Not included:</b> State’s embassy operations, consular and security contracts, and educational and cultural exchanges; aid run by other agencies (MCC, DFC, HHS/CDC, Treasury, Defense); sub-awards; and money not yet reported to USAspending (reporting can lag by weeks or months).</li>
+    </ul>
+    <h2>Download everything</h2>
+    <ul>
+      <li><a class="dl" data-file="state_awards.parquet">state_awards.parquet</a> · <a class="dl" data-file="state_awards.csv.gz">state_awards.csv.gz</a></li>
+      <li><a class="dl" data-file="state_by_country.csv">state_by_country.csv</a> · <a class="dl" data-file="health_compacts.csv">health_compacts.csv</a> · <a class="dl" data-file="funding_opportunities.csv">funding_opportunities.csv</a> · <a class="dl" data-file="federal_accounts.csv">federal_accounts.csv</a> · <a class="dl" data-file="REPORT.md">build report</a></li>
+      <li>Every build, including a ready-to-query DuckDB file: <a href="https://github.com/YobieBenjamin/state-foreign-aid-master/releases">GitHub Releases</a></li>
+    </ul>
+    <h2>Reproduce it</h2>
+    <p>Everything here is produced by one open-source command, <code>./run.sh</code>, and rebuilt weekly: <a href="https://github.com/YobieBenjamin/state-foreign-aid-master">github.com/YobieBenjamin/state-foreign-aid-master</a>. Code under the MIT license; the underlying records are U.S. Government works.</p>
+    <h2>Cite</h2>
+    <p class="cite">Benjamin, Y. (2026). <i>State Department Foreign-Aid Master Database</i> [Data set]. https://github.com/YobieBenjamin/state-foreign-aid-master. Built <span id="built"></span>.</p>
+  </section>
+</main>
+
+<dialog id="detail" aria-label="Award details">
+  <button id="detail-close" class="close" aria-label="Close">×</button>
+  <div id="detail-body"></div>
+</dialog>
+
+<footer class="wrap muted small">Open data · runs entirely in your browser with <a href="https://duckdb.org/docs/api/wasm/overview">DuckDB-WASM</a> · <a href="https://github.com/YobieBenjamin/state-foreign-aid-master">source &amp; methodology</a> · <a href="https://yobiebenjamin.github.io/usaid-project-master/">USAID Project Explorer</a></footer>
+<script src="site/app.js?v=8ceda68c1a"></script>
+</body>
+</html>

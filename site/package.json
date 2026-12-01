@@ -1,0 +1,8 @@
+{
+  "name": "state-foreign-aid-explorer",
+  "private": true,
+  "description": "Static search UI for the State Department foreign-aid master database (DuckDB-WASM over Parquet).",
+  "scripts": { "build": "./build.sh" },
+  "dependencies": { "@duckdb/duckdb-wasm": "1.32.0" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}

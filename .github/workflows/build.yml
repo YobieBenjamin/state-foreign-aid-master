@@ -1,0 +1,70 @@
+# Full build of the State Department foreign-aid master database on a GitHub-hosted runner.
+# Runs weekly (USAspending refreshes its award archive monthly; Grants.gov daily) and on demand.
+name: Build State foreign-aid master
+on:
+  schedule: [{ cron: "17 9 * * 1" }]
+  push:
+    branches: [main]
+    paths: ["state_pipeline.py", "requirements.txt", ".github/workflows/build.yml"]
+  workflow_dispatch:
+    inputs:
+      args:
+        description: "Extra pipeline flags, e.g. --fy-from 2025 or --skip-grants"
+        default: ""
+      publish:
+        description: "Publish results/ and a Release if validation passes"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: { group: build, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      STATE_DATA_DIR: /mnt/state-data
+      STATE_OUTPUT_DIR: ${{ github.workspace }}/output
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Prepare data disk
+        run: sudo mkdir -p /mnt/state-data && sudo chown -R "$USER" /mnt/state-data && df -h / /mnt
+      - name: Self-test (offline)
+        run: ./run.sh --selftest
+      - name: Restore downloaded sources
+        uses: actions/cache/restore@v4
+        with:
+          path: /mnt/state-data/raw
+          key: state-raw-v1-${{ github.run_id }}
+          restore-keys: state-raw-v1-
+      - name: Build (self-validating)
+        run: |
+          set -o pipefail
+          ./run.sh ${{ inputs.args }} 2>&1 | tee build.log
+      - name: Save downloaded sources
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: /mnt/state-data/raw
+          key: state-raw-v1-${{ github.run_id }}
+      - name: Push run log to ci-logs branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/logs && cp build.log /tmp/logs/build.log 2>/dev/null || echo "no log" > /tmp/logs/build.log
+          cp output/REPORT.md /tmp/logs/ 2>/dev/null || true
+          echo "run ${{ github.run_id }} ${{ job.status }} $(date -u)" > /tmp/logs/RUN.txt
+          git switch --orphan ci-logs-tmp
+          git rm -rq --cached . || true
+          cp /tmp/logs/* .
+          git add build.log RUN.txt REPORT.md 2>/dev/null || git add build.log RUN.txt
+          git commit -qm "log for run ${{ github.run_id }}"
+          git push -f origin ci-logs-tmp:ci-logs
+          git switch -f ${{ github.ref_name }}
+      - name: Publish
+        if: success() && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: ./publish.sh
