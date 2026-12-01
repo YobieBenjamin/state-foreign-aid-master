@@ -34,7 +34,20 @@ let db, conn;
 const state = { tab: "awards", a: {}, apage: 0 };
 
 // ------------------------------------------------------------------ boot
+const BUILD_STATUS = "https://github.com/YobieBenjamin/state-foreign-aid-master/actions";
+
+// Thrown when the data files have not been published yet (first build still running).
+class NotPublished extends Error {}
+
 async function boot() {
+  // Check that the data exists before loading the engine, so a fresh deployment whose first
+  // build has not published results/ yet shows a friendly notice instead of a raw HTTP 404.
+  setStatus("Checking for published data…");
+  let probe;
+  try { probe = await fetch(DATA + "state_awards_search.parquet", { method: "HEAD", cache: "no-store" }); }
+  catch { probe = null; /* network hiccup: let the normal load report it */ }
+  if (probe && probe.status === 404) throw new NotPublished();
+
   setStatus("Loading the database engine…");
   const bundles = {
     mvp: { mainModule: CDN + "duckdb-mvp.wasm", mainWorker: CDN + "duckdb-browser-mvp.worker.js" },
@@ -81,6 +94,7 @@ async function boot() {
 
 async function loadFile(name, progress = {}, tick = () => {}) {
   const r = await fetch(DATA + name + ".parquet");
+  if (r.status === 404 && name === "state_awards_search") throw new NotPublished();
   if (!r.ok) throw new Error(`${name}.parquet: HTTP ${r.status}`);
   const total = +r.headers.get("content-length") || 0;
   progress[name] = { got: 0, total };
@@ -433,7 +447,16 @@ function wire() {
 }
 
 wire();
+function showNotPublished() {
+  const el = $("#status");
+  el.className = "status";
+  el.hidden = false;
+  el.innerHTML = `The first data build is still running — check back soon (build status: ` +
+    `<a href="${BUILD_STATUS}" target="_blank" rel="noopener">${BUILD_STATUS}</a>).`;
+}
+
 boot().catch((e) => {
+  if (e instanceof NotPublished) return showNotPublished();
   console.error(e);
   setStatus("Could not load the database: " + e.message, true);
 });
