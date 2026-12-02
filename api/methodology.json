@@ -1,5 +1,11 @@
 {
  "data_date": "2026-12-02",
+ "locations_without_a_page": {
+  "no_obligations": [
+   "Palau"
+  ],
+  "unrecognized": []
+ },
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/",
  "stats": {
   "active_awards": 2187,

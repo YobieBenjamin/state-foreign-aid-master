@@ -8,7 +8,7 @@
 
 - Awards: 14,844; currently funded: 1,779; former USAID awards: 6,028
 - Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
-- Pages: 165 countries, 2 agencies, 265 awarding offices, 265 program areas
+- Pages: 164 countries, 2 agencies, 265 awarding offices, 265 program areas
 
 ## How to cite
 
@@ -151,7 +151,6 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - State Department foreign aid in Norway: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/norway/
 - State Department foreign aid in Oman: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/oman/
 - State Department foreign aid in Pakistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/pakistan/
-- State Department foreign aid in Palau: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palau/
 - State Department foreign aid in Palestine: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palestine/
 - State Department foreign aid in Panama: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/panama/
 - State Department foreign aid in Papua New Guinea: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/papua-new-guinea/
