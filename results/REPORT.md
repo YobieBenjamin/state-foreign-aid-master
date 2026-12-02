@@ -1,5 +1,5 @@
 # State Department foreign-aid master database — build report
-Generated 2026-12-02 00:47 UTC
+Generated 2026-12-02 03:11 UTC
 
 ## Totals
 | metric | value |

@@ -1,8 +1,8 @@
 {
- "awards": 12,
- "currently_funded": 3,
+ "awards": 9,
+ "currently_funded": 2,
  "data_date": "2026-12-02",
- "former_usaid": 12,
+ "former_usaid": 9,
  "largest_awards": [
   {
    "award_id": "7200AA24F00008",
@@ -13,52 +13,20 @@
    "title": "TO ESTABLISH A NEW CONTRACT FOR FEWS NET'S NEW DECISION SUPPORT TEAM"
   },
   {
-   "award_id": "7200AA24N00001",
-   "obligated_usd": 43928778.38,
+   "award_id": "7200AA24C00095",
+   "obligated_usd": 9456610.0,
    "origin": "Former USAID award",
-   "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
    "status": "active",
-   "title": "THE TASK ORDER IS AWARDED FOR THE IMPLEMENTATION OF THE USAID/BHA PROGRAM ENTITLED BUREAU FOR HUMANITARIAN ASSISTANCE SUPPORT CONTRACT (BHASC)"
+   "title": "QUALIFYING, TESTING, ISSUING PROJECT (QTI)"
   },
   {
-   "award_id": "7200AA25C00002",
-   "obligated_usd": 1350000.0,
+   "award_id": "7200AA22C00045",
+   "obligated_usd": 491500.0,
    "origin": "Former USAID award",
-   "recipient": "VENTURE LOGISTICS LLC",
+   "recipient": "CEVA AIR & OCEAN USA INC",
    "status": "ended",
-   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN MIAMI USA"
-  },
-  {
-   "award_id": "7200AA25F00004",
-   "obligated_usd": 500000.0,
-   "origin": "Former USAID award",
-   "recipient": "BLUMONT GLOBAL DEVELOPMENT, INC.",
-   "status": "active",
-   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE SERVICES FOR USAID/OTI TO SUPPORT U"
-  },
-  {
-   "award_id": "7200AA19D00028",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "RESEARCH TRIANGLE INSTITUTE",
-   "status": "unknown",
-   "title": "ENERGY IDIQ"
-  },
-  {
-   "award_id": "7200AA21D00008",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
-   "status": "unknown",
-   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
-  },
-  {
-   "award_id": "7200AA23A00001",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "NRS RELIEF FZCO",
-   "status": "unknown",
-   "title": "NRS- BLANKET PURCHASE AGREEMENT FOR BUCKETS"
+   "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
   },
   {
    "award_id": "7200AA23A00002",
@@ -67,6 +35,14 @@
    "recipient": "PRIYANKA INDIA PVT LTD",
    "status": "unknown",
    "title": "PRIYANKA- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
+  },
+  {
+   "award_id": "7200AA23A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
+   "status": "unknown",
+   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
   },
   {
    "award_id": "7200AA23A00005",
@@ -83,14 +59,30 @@
    "recipient": "RICHT INTERNATIONAL INC",
    "status": "unknown",
    "title": "RICHT- BLANKET PURCHASE AGREEMENT FOR AQUATABS"
+  },
+  {
+   "award_id": "7200AA23A00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "RELIEF SUPPLIER",
+   "status": "unknown",
+   "title": "RELIEF SUPPLIER- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
+  },
+  {
+   "award_id": "7200AA24F00011",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO SUPPORT THE USAID LAC BUREAUS OFFICE OF SA AFFAIRS VENEZUELA OPERATING UNIT AND OFFICE OF CUBAN AFFAIRS AND WILL PROVIDE THE VZOU OCA OUS CONTI"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 66989248.38,
-  "2026": 23222729.0,
+  "2025": 43978580.0,
+  "2026": 10402729.0,
   "2027": 0.0
  },
- "obligated_usd": 90211977.38,
+ "obligated_usd": 54381309.0,
  "office": "ACQUISITIONS - AQM MOMENTUM|USAID M/OAA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-m-oaa/",
  "window": "FY2025-FY2027"

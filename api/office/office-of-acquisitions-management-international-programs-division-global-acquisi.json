@@ -1,6 +1,6 @@
 {
- "awards": 4,
- "currently_funded": 4,
+ "awards": 3,
+ "currently_funded": 3,
  "data_date": "2026-12-02",
  "former_usaid": 0,
  "largest_awards": [
@@ -21,14 +21,6 @@
    "title": "TO SUSTAIN THE ANNUAL OPERATIONS AND PROGRAMS OF THE ASIA FOUNDATION"
   },
   {
-   "award_id": "SAQMMA26CA0035",
-   "obligated_usd": 4933399.0,
-   "origin": "State award",
-   "recipient": "BANCROFT GLOBAL DEVELOPMENT",
-   "status": "active",
-   "title": "THIS ONE-YEAR, TIME-BOUND INITIATIVE WILL EQUIP HOST NATION FINANCIAL INTELLIGENCE UNITS, LAW ENFORCEMENT AGENCIES, JUDICIAL AUTHORITIES, AND OTHER RELEVANT STAKEHOLDERS WITH THE A"
-  },
-  {
    "award_id": "SAQMMA26GR0060",
    "obligated_usd": 1800000.0,
    "origin": "State award",
@@ -39,11 +31,11 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 0.0,
-  "2026": 499448769.0,
+  "2026": 494515370.0,
   "2027": 0.0
  },
- "obligated_usd": 499448769.0,
- "office": "GLOBAL ACQUISITIONS FA MGMT FA OPS|OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION",
- "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops-office-of-acquisitions-management-internation/",
+ "obligated_usd": 494515370.0,
+ "office": "OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION|GLOBAL ACQUISITIONS FA MGMT FA OPS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division-global-acquisi/",
  "window": "FY2025-FY2027"
 }

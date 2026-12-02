@@ -8,7 +8,7 @@
 
 - Awards: 14,844; currently funded: 1,779; former USAID awards: 6,028
 - Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
-- Pages: 165 countries, 2 agencies, 267 awarding offices, 265 program areas
+- Pages: 165 countries, 2 agencies, 265 awarding offices, 265 program areas
 
 ## How to cite
 
@@ -208,7 +208,7 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Offices: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/
 - Foreign-aid awards of the office ACQUISITIONS - AQM ARIBA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-ariba/
 - Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|ACQUISITIONS – AQM MOMENTUM RFMS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-acquisitions-aqm-momentum-rfms/
-- Foreign-aid awards of the office ACQUISITIONS – AQM MOMENTUM RFMS|ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms-acquisitions-aqm-momentum/
+- Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|ACQUISITIONS - INL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-acquisitions-inl/
 - Foreign-aid awards of the office ACQUISITIONS – AQM MOMENTUM RFMS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms/
 - Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-m-oaa/
 - Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|USAID/SOUTH SUDAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-south-sudan/
@@ -249,8 +249,8 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office CPS OFFICE OF TRANSITION INITIATIVES: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/cps-office-of-transition-initiatives/
 - Foreign-aid awards of the office DEPT OF STATE, GSO OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/dept-of-state-gso-office/
 - Foreign-aid awards of the office F EXECUTIVE OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/f-executive-office/
-- Foreign-aid awards of the office GLOBAL ACQUISITIONS FA MGMT FA OPS|OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops-office-of-acquisitions-management-internation/
 - Foreign-aid awards of the office GLOBAL ACQUISITIONS FA MGMT FA OPS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops/
+- Foreign-aid awards of the office OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION|GLOBAL ACQUISITIONS FA MGMT FA OPS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division-global-acquisi/
 - Foreign-aid awards of the office OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division/
 - Foreign-aid awards of the office Office of the Nonproliferation and Disarmament Fund: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-the-nonproliferation-and-disarmament-fund/
 - Foreign-aid awards of the office OFFICE TO MONITOR TRAFKG IN PERSONS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-to-monitor-trafkg-in-persons/
@@ -271,7 +271,6 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office U.S. EMBASSY BEIRUT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-beirut/
 - Foreign-aid awards of the office U.S.  EMBASSY BELGRADE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belgrade/
 - Foreign-aid awards of the office U.S.EMBASSY BELMOPAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belmopan/
-- Foreign-aid awards of the office U.S. EMBASSY BERLIN|U.S. EMBASSY ACCRA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin-u-s-embassy-accra/
 - Foreign-aid awards of the office U.S. EMBASSY BERLIN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin/
 - Foreign-aid awards of the office U.S. EMBASSY BISHKEK: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bishkek/
 - Foreign-aid awards of the office U.S. EMBASSY BOGOTA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bogota/
@@ -426,9 +425,8 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office USAID M/CIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-cio/
 - Foreign-aid awards of the office USAID M/OAA|ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/
 - Foreign-aid awards of the office USAID M/OAA|BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-bureau-for-inclusive-growth-partnership-and-innovation/
+- Foreign-aid awards of the office USAID M/OAA|USAID M: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-usaid-m/
 - Foreign-aid awards of the office USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa/
-- Foreign-aid awards of the office USAID M|USAID M/CIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-cio/
-- Foreign-aid awards of the office USAID M|USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-oaa/
 - Foreign-aid awards of the office USAID M: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m/
 - Foreign-aid awards of the office USAID/MACEDONIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-macedonia/
 - Foreign-aid awards of the office USAID/MADAGASCAR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-madagascar/
