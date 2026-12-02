@@ -6,3 +6,5 @@ __pycache__/
 .DS_Store
 node_modules/
 results_selftest/
+findability-manifest.prev
+indexnow-urls.txt
