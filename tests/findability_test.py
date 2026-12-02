@@ -33,7 +33,7 @@ def FIXTURE(res):
     res.mkdir(parents=True)
     rows = []
     for i in range(40):
-        c = ["Kenya", "Ethiopia", "Ukraine", "Kenya|Uganda", "Uganda"][i % 5]
+        c = ["Kenya", "Ethiopia", "Ukraine", "Kenya|Uganda", "Uganda", "1000", "Uganda"][i % 7]   # "1000": a junk value
         rows.append((f"K{i}", f"AWD{i:03d}", f"Award {i} for health and governance", f"Recipient {i % 7}", c, c.count("|") + 1,
                      ["Former USAID award", "State award"][i % 2], ["active", "ended"][i % 3 == 0], i % 3 != 0,
                      ["Department of State", "Agency for International Development"][i % 4 == 0],
@@ -178,6 +178,22 @@ idx_now = (ROOT / "index.html").read_text()
 stale = [f for f in ("site/app.js", "site/style.css")
          if f'{f}?v={hashlib.sha1((ROOT / f).read_bytes()).hexdigest()[:10]}"' not in idx_now]
 ok("index.html carries the current hash of site/app.js and site/style.css (run site/build.sh)", not stale, stale)
+
+# the app's home title and description give computed counts, not "every"/"all" claims
+_t = re.search(r"<title>([^<]*)</title>", idx1).group(1)
+_d = re.search(r'<meta name="description" content="([^"]*)"', idx1).group(1)
+ok("home title and description: no 'every'/'all', a computed count in the title",
+   not re.search(r"\b(every|all)\b", _t + " " + _d, re.I) and re.search(r"\b\d[\d,]*\b", _t), f"{_t} | {_d}")
+
+# country pages only for recognized locations with obligations; skipped values are counted on the methodology page
+import places  # noqa: E402
+cj = [json.loads(f.read_text()) for f in sorted((tmp / "api" / "country").glob("*.json"))]
+ok(f"country pages only for countries, former countries and named regions ({len(cj)} pages)",
+   cj and all(places.classify(j["country"]) for j in cj), [j["country"] for j in cj if not places.classify(j["country"])][:10])
+ok("no country page whose own total is $0", all(j["obligated_usd"] for j in cj), [j["country"] for j in cj if not j["obligated_usd"]])
+mj = json.loads((tmp / "api" / "methodology.json").read_text())
+ok("skipped location values are counted on the methodology page", "locations_without_a_page" in mj
+   and "Location values without a page" in (tmp / "aid" / "methodology" / "index.html").read_text())
 
 if not keep:
     shutil.rmtree(tmp)

@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import findability as F  # noqa: E402
+import places  # noqa: E402
 
 DEFAULTS = {
     "base_url": "https://yobiebenjamin.github.io/state-foreign-aid-master/",
@@ -40,6 +41,7 @@ TEMPLATES = {
     "office": "The awarding office {name} made {awards} of the foreign-aid awards in the database ({window}), with {obl} obligated in the period; {funded} {funded?is:are} currently funded.",
     "sector": "{awards} State Department foreign-aid {awards?award is:awards are} classified under {name}, a USAspending product/service category or assistance listing ({window}), with {obl} obligated in the period; {funded} {funded?is:are} currently funded.",
     "method": "How the database is built: awards are taken from the USAspending.gov award archive, kept when they are funded from foreign-aid accounts, merged across agencies and linked to the USAID project database.",
+    "loc_skip": "Location values without a page: {u} unrecognized or unassigned {u?value:values} ({ex}) are counted in the totals and in the app but get no country page; {z} {z?location has:locations have} no obligations in the period from awards for that location alone.",
     "country_index": "{n} {n?country:countries} with three or more State Department foreign-aid awards in the database; awards cover {all} countries and territories in all.",
     "agency_index": "{n} {n?agency administers:agencies administer} the foreign-aid awards in the database.",
     "office_index": "{n} awarding {n?office:offices} with three or more foreign-aid awards in the database.",
@@ -91,6 +93,7 @@ def build(root: Path):
 
     pages = []
     counts = {}
+    loc_skip = {"unrecognized": [], "no_obligations": []}
     if have:
         import duckdb
         c = duckdb.connect()
@@ -131,6 +134,12 @@ def build(root: Path):
             rows = dim(kind, key, 1 if kind == "agency" else MIN_AWARDS, kind)
             if kind == "sector":
                 rows = [r for r in rows if (r[4] or 0) > 0]      # categories with no obligations are left out
+            if kind == "country":
+                # pages only for countries, territories, former countries and named regions (places.py) with obligations
+                unrec = [r for r in dim(kind, key, 1, kind) if not places.classify(r[0])]
+                zero = [r for r in rows if places.classify(r[0]) and not (r[4] or 0)]     # the page's own total is $0
+                rows = [r for r in rows if r not in unrec and r not in zero]
+                loc_skip = {"unrecognized": [r[0] for r in unrec], "no_obligations": [r[0] for r in zero]}
             rows_by[kind] = rows
             used = set()
             for r in rows:
@@ -202,18 +211,20 @@ def build(root: Path):
                        "Transactions of one award reported by several agencies are merged into one row; the latest administering agency is shown.",
                        "Former USAID awards are linked to the USAID Project Master Database by award number; new State awards can carry an inferred USAID predecessor, marked as inferred.",
                        "Amounts are obligations in nominal U.S. dollars from USAspending.gov, net of deobligations in the period. Country totals add only awards for that country alone; awards that cover several countries are listed and counted on each country page but are not in its total.",
-                       "Every build is checked before publishing; REPORT.md lists the checks."],
+                       "Every build is checked before publishing; REPORT.md lists the checks."]
+                      + ([T("loc_skip", u=F.count(len(loc_skip["unrecognized"])), z=F.count(len(loc_skip["no_obligations"])),
+                            ex=", ".join(f"“{x}”" for x in loc_skip["unrecognized"][:5]) or "none")] if have else []),
         "updated": updated, "breadcrumbs": [("State aid data", "aid/")],
         "tables": [{"title": "Current build", "columns": ["Measure", "Value"], "numeric": False,
                     "rows": [[k.replace("_", " "), F.money(v) if k.endswith("_usd") else (F.count(v) if isinstance(v, (int, float)) else v)] for k, v in st.items()]}] if st else [],
         "sources": src, "citation": cite("Methodology", "aid/methodology/"), "app": "index.html",
-        "api": "api/methodology.json", "api_data": {"stats": st, "page": site["base_url"] + "aid/methodology/", "data_date": updated},
+        "api": "api/methodology.json", "api_data": {"stats": st, "locations_without_a_page": loc_skip, "page": site["base_url"] + "aid/methodology/", "data_date": updated},
     })
     browse = [("Countries with pages (three or more awards)", "aid/country/", str(counts.get("country", ""))), ("Agencies", "aid/agency/", str(counts.get("agency", ""))),
               ("Awarding offices", "aid/office/", str(counts.get("office", ""))), ("Program areas", "aid/sector/", str(counts.get("sector", "")))] if have else []
     pages.append({
         "path": "aid/", "title": (f"State Department database: {F.count(st.get('awards', 0))} foreign-aid awards since FY{fy[0]}" if have and fy
-                                  else "State Department foreign-aid database: every award after USAID, by country"),
+                                  else "State Department foreign-aid database: awards after USAID, by country"),
         "h1": "U.S. foreign aid after USAID, award by award",
         "description": "Free, open database of the foreign-aid awards the U.S. Department of State funds and administers, including former USAID awards, by country, agency and program area.",
         "summary": T("hub", name=site["name"], awards=F.count(st.get("awards", 0)), window=window, usaid=F.count(st.get("former_usaid_awards", 0)),
@@ -292,7 +303,9 @@ def main():
     head, full = llms_texts(site, st, updated, counts, have, pages)
     hub = next(p for p in pages if p["path"] == "aid/")
     F.update_marked(root / "index.html", "<!-- GENERATED: head (findability_pages.py) -->", "<!-- END GENERATED: head -->",
-                    F.home_head(site, "State Foreign Aid Explorer: U.S. foreign aid after USAID, every State Department award",
+                    # the award count comes from the data, as on the hub (no "every award" claim)
+                    F.home_head(site, "State Foreign Aid Explorer: " + (f"{F.count(st.get('awards', 0))} State Department foreign-aid awards since "
+                                f"{st.get('window', 'FY2025').split('-')[0].split(' ')[0]}" if have else "State Department foreign-aid awards after USAID"),
                                 "Free, open, searchable database of the foreign-aid awards the U.S. Department of State funds and administers, "
                                 "including the former USAID awards, linked to the USAID project database.",
                                 {**hub, "path": "", "dataset": hub.get("dataset") or {"temporalCoverage": "2025/..", "keywords": ["Department of State", "foreign aid"]}}))
