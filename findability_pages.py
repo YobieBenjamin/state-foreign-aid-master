@@ -36,12 +36,12 @@ TEMPLATES = {
     "country": "{awards} State Department foreign-aid awards cover {name} ({window}); {funded} are currently funded and {usaid} are former USAID awards. Awards for {name} alone add to {obl} obligated in the period.",
     "agency": "{awards} foreign-aid awards in the database are administered by {name} ({window}), with {obl} obligated in the period; {funded} are currently funded.",
     "office": "The awarding office {name} made {awards} of the foreign-aid awards in the database ({window}), with {obl} obligated in the period; {funded} are currently funded.",
-    "sector": "{awards} State Department foreign-aid awards are classified under {name} ({window}), with {obl} obligated in the period; {funded} are currently funded.",
+    "sector": "{awards} State Department foreign-aid awards are classified under {name}, a USAspending product/service category or assistance listing ({window}), with {obl} obligated in the period; {funded} are currently funded.",
     "method": "How the database is built: awards are taken from the USAspending.gov award archive, kept when they are funded from foreign-aid accounts, merged across agencies and linked to the USAID project database.",
     "country_index": "{n} countries with three or more State Department foreign-aid awards in the database.",
     "agency_index": "{n} agencies administering the foreign-aid awards in the database.",
     "office_index": "{n} awarding offices with three or more foreign-aid awards in the database.",
-    "sector_index": "{n} program areas with three or more foreign-aid awards in the database.",
+    "sector_index": "{n} program areas (USAspending product/service categories and assistance listings) with three or more foreign-aid awards and obligations in the database.",
 }
 
 
@@ -110,7 +110,8 @@ def build(root: Path):
                          round(sum(obl), 2) FROM a WHERE coalesce({sql_key}, '') <> '' GROUP BY 1 HAVING count(*) >= ? ORDER BY 1""", min_n)
 
         def detail(kind, sql_key, key):
-            w = "award_key IN (SELECT award_key FROM ac WHERE k = ?)" if kind == "country" else f"{sql_key} = ?"
+            # country pages: single-country awards, so the yearly rows add up to the page's own amount
+            w = "award_key IN (SELECT award_key FROM ac WHERE k = ?) AND n_countries = 1" if kind == "country" else f"{sql_key} = ?"
             top = q(f"""SELECT title, recipient, obl, status, origin, award_id FROM a WHERE {w} ORDER BY obl DESC, award_id LIMIT 10""", key)
             by = q(f"SELECT {fysum} FROM a WHERE {w}", key)[0] if fy else []
             return top, by
@@ -121,6 +122,8 @@ def build(root: Path):
         rows_by = {}
         for kind, key, base, _ in specs:
             rows = dim(kind, key, 1 if kind == "agency" else MIN_AWARDS, kind)
+            if kind == "sector":
+                rows = [r for r in rows if (r[4] or 0) > 0]      # categories with no obligations are left out
             rows_by[kind] = rows
             used = set()
             for r in rows:
@@ -130,7 +133,7 @@ def build(root: Path):
                 used.add(s)
                 paths[(kind, r[0])] = base + s + "/"
         labels = {"country": ("State Department foreign aid in {}", "Countries", "country"), "agency": ("Foreign-aid awards administered by {}", "Agencies", "agency"),
-                  "office": ("Foreign-aid awards of the office {}", "Offices", "office"), "sector": ("State Department foreign aid: {}", "Program areas", "sector")}
+                  "office": ("Foreign-aid awards of the office {}", "Offices", "office"), "sector": ("State Department foreign aid: {} (USAspending category)", "Program areas", "sector")}
         for kind, key, base, plural in specs:
             h1f, crumb, tmpl = labels[kind]
             for name, n, funded, usaid, obl in rows_by[kind]:
@@ -143,7 +146,8 @@ def build(root: Path):
                     tables.append({"title": "Largest awards by obligations in the period", "columns": ["Award", "Recipient", "Obligated (USD)", "Status", "Origin"],
                                    "numeric": False, "rows": [[f"{t or ''} ({aid})"[:150], rc or "", F.money(o), s_ or "", og or ""] for t, rc, o, s_, og, aid in top]})
                 if fy:
-                    tables.append({"title": "Obligations by fiscal year", "columns": ["Fiscal year", "Obligated (USD)"], "rows": [[f"FY{y}", F.money(v)] for y, v in zip(fy, by)]})
+                    tables.append({"title": "Obligations by fiscal year" + (" (awards for this country only)" if kind == "country" else ""),
+                                   "columns": ["Fiscal year", "Obligated (USD)"], "rows": [[f"FY{y}", F.money(v)] for y, v in zip(fy, by)]})
                 rel = []
                 if kind == "country":
                     secs = q("SELECT a.sector, count(*) FROM ac x JOIN a USING (award_key) WHERE x.k = ? AND a.sector <> '' GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 8", name)

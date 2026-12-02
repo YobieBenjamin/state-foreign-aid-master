@@ -5,7 +5,7 @@ script, no style attribute, no broken links, no orphan pages, no duplicate title
 sitemap and every sitemap URL a page, robots.txt allows every listed crawler), that the sentence templates carry no
 judgment words, that a second run is byte-identical, and that a stale page is removed.
 
-  python3 tests/findability_test.py [--keep DIR]"""
+  python3 tests/findability_test.py [--keep DIR] [--results DIR]"""
 import hashlib
 import json
 import re
@@ -69,7 +69,9 @@ if tmp.exists():
 tmp.mkdir(parents=True)
 for f in ("index.html", "site.config.json"):
     shutil.copy(ROOT / f, tmp / f)
-if FIXTURE:
+if "--results" in sys.argv:     # published results from elsewhere (e.g. a copy of the live site's results/)
+    shutil.copytree(sys.argv[sys.argv.index("--results") + 1], tmp / "results")
+elif FIXTURE:
     FIXTURE(tmp / "results")       # synthetic results in the real layout (no data published yet)
 else:
     shutil.copytree(ROOT / "results", tmp / "results")
@@ -133,6 +135,13 @@ ok("IndexNow: changed pages are listed", len(F.changed_urls(old, new, base)) <= 
 size = sum((tmp / f).stat().st_size for f in man)
 print(f"  generated: {len(pages)} pages, {len(api)} JSON files, {len(man)} files, {size / 1e6:.1f} MB")
 ok("generated files well under GitHub Pages' 1 GB", size < 300e6)
+# a country's amount equals the sum of its yearly rows (awards for that country only)
+bad = []
+for f in sorted((tmp / "api" / "country").glob("*.json")):
+    cd_ = json.loads(f.read_text())
+    if abs(sum(cd_["obligated_by_fy_usd"].values()) - (cd_["obligated_usd"] or 0)) > 1:
+        bad.append(f"{f.name}: {cd_['obligated_usd']} vs {sum(cd_['obligated_by_fy_usd'].values())}")
+ok("country pages: amount = sum of its yearly rows", not bad, bad[:5])
 # before the first data build is published: hub and methodology only, and the checks still pass
 empty = Path(tempfile.mkdtemp(prefix="findability_empty_"))
 for f in ("index.html", "site.config.json"):
