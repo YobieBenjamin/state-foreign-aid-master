@@ -148,7 +148,7 @@ for f in sorted((tmp / "api" / "country").glob("*.json")):
     cd_ = json.loads(f.read_text())
     html = (tmp / cd_["page"][len(base):] / "index.html").read_text()
     d = cd_["deobligated_single_country_usd"]
-    if d and f"net of {F.money(-d)} in deobligations" not in html:
+    if d and f"net of {F.money(abs(d))} in deobligations" not in html:
         bad.append(f"{f.name}: deobligations not stated")
     if cd_["awards_covering_other_countries"]:
         seen += 1
@@ -173,6 +173,12 @@ ep = [f for f in F.read_manifest(empty) if f.endswith("index.html")]
 ok("no data yet: hub and methodology only, structural checks pass",
    r.returncode == 0 and sorted(ep) == ["aid/index.html", "aid/methodology/index.html"] and not F.check_site(empty, base), r.stderr[-300:] + str(ep))
 shutil.rmtree(empty)
+# cache-busting: index.html loads site/app.js and site/style.css with the hash site/build.sh stamps (sha1, 10 hex)
+idx_now = (ROOT / "index.html").read_text()
+stale = [f for f in ("site/app.js", "site/style.css")
+         if f'{f}?v={hashlib.sha1((ROOT / f).read_bytes()).hexdigest()[:10]}"' not in idx_now]
+ok("index.html carries the current hash of site/app.js and site/style.css (run site/build.sh)", not stale, stale)
+
 if not keep:
     shutil.rmtree(tmp)
 print(f"\nFINDABILITY TESTS {'FAILED (' + str(fails) + ')' if fails else 'PASSED'}")

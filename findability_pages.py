@@ -149,7 +149,7 @@ def build(root: Path):
                 tables = [{"title": "Summary", "columns": ["Measure", "Value"], "numeric": False, "rows": [
                     ["Awards", F.count(n)], ["Currently funded", F.count(funded)], ["Former USAID awards", F.count(usaid)],
                     [("Obligated, awards for this country only" if kind == "country" else "Obligated") + f" ({window})", F.money(obl)]]
-                    + ([["Deobligated in the period, awards for this country only (included above)", F.money(-deob)]] if kind == "country" and deob else [])
+                    + ([["Deobligated in the period, awards for this country only (included above)", F.money(abs(deob))]] if kind == "country" and deob else [])
                     + ([["Awards that also cover other countries (listed, not in the total)", F.count(n_multi)]] if kind == "country" else [])}]
                 if top:
                     tables.append({"title": "Largest awards by obligations in the period", "columns": ["Award", "Recipient", "Obligated (USD)", "Status", "Origin"],
@@ -173,7 +173,7 @@ def build(root: Path):
                     "path": path, "title": f"{h1}: awards, obligations, status", "h1": h1,
                     "description": f"{h1}: {F.count(n)} awards, {F.count(funded)} currently funded, {F.money(obl)} obligated ({window}); largest awards and obligations by year.",
                     "summary": T(tmpl, awards=F.count(n), name=name, window=window, funded=F.count(funded), usaid=F.count(usaid), obl=F.money(obl),
-                                 deob=T("country_deob", d=F.money(-deob)) if deob else "")
+                                 deob=T("country_deob", d=F.money(abs(deob))) if deob else "")
                                + (" " + T("country_multi", m=F.count(n_multi), name=name) if kind == "country" and n_multi else ""),
                     "updated": updated, "breadcrumbs": [("State aid data", "aid/"), (crumb, base)],
                     "tables": tables, "chart": F.svg_chart([{"label": "Obligated", "points": list(zip(fy, by))}], f"{h1}: obligations by fiscal year") if len(fy) > 1 else "",
