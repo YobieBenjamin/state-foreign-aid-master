@@ -1,0 +1,97 @@
+{
+ "awards": 1194,
+ "currently_funded": 252,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SINLEC25CA0189",
+   "obligated_usd": 16540105.35,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE TRAVEL-RELATED LOGISTICS FOR INL/RCD-FUNDED TRAINING, STUDY VISITS, AND OTHER EVENTS TO IMPROVE PARTNER NATION CAPABILITIES TO COUNTER-TRANSNATIONAL ORGANIZED CRIME"
+  },
+  {
+   "award_id": "SINLEC22CA0122",
+   "obligated_usd": 15160000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "COOPERATIVE AGREEMENT TO THE NATIONAL CENTER FOR STATE COURTS FOR THE PROJECT ENTITLED MEXICO TRAVEL AND LOGISTICS TRAINING FOR TRAVEL SUPPORT"
+  },
+  {
+   "award_id": "SINLEC24CA5007",
+   "obligated_usd": 9912179.43,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS FOR THE RECIPIENT TO PROVIDE OVERALL SUPPORT FOR PROGRAMMATIC, LOGISTICAL, AND ADMINISTRATIVE ASSISTANCE WITH THE INL SECTION COLOMBIA'S OPERATIONAL AN"
+  },
+  {
+   "award_id": "SINLEC26LA0123",
+   "obligated_usd": 8999081.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO CONSTRUCT AN EXPANDED MARITIME PIER FOR THE PHILIPPINE COAST GUARD (PCG) IN BULILUYAN, PALAWAN, STRATEGICALLY LOCATED NEAR THE SOUTH CHINA SEA"
+  },
+  {
+   "award_id": "SINLEC26LA0146",
+   "obligated_usd": 8279118.82,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "IO LOA FOR THE MODULAR PRISON - STRENGTHENING HAITI'S CORRECTIONAL CAPACITY THROUGH MODULAR DETENTION INFRASTRUCTURE"
+  },
+  {
+   "award_id": "SINLEC26CA0110",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "SUPPORT LOGISTICAL NEEDS OF RULE OF LAW AND LAW ENFORCEMENT DEVELOPMENT ACTIVITIES, TRAININGS, EVENTS AND OPERATIONS IN HONDURAS"
+  },
+  {
+   "award_id": "SINLEC26LA0160",
+   "obligated_usd": 6600000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DISRUPT THE ILLICIT MANUFACTURE AND TRAFFICKING OF SYNTHETIC DRUGS AND CHEMICALS THROUGH SECURE INFORMATION EXCHANGE AND INTELLIGENCE-LED INVESTIGATIONS; INCLUDES PRE4 AND GRIDS7 "
+  },
+  {
+   "award_id": "191NLE25F7007",
+   "obligated_usd": 6498487.04,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE LLP",
+   "status": "active",
+   "title": "FOLLOW ON FOR IMAC CONTINUITY OF SERVICES"
+  },
+  {
+   "award_id": "191NLE26C0004",
+   "obligated_usd": 6493570.0,
+   "origin": "State award",
+   "recipient": "HERO CLIENT RESCUE S.A.",
+   "status": "active",
+   "title": "HAITI EMERGENCY MEDICAL SERVICES"
+  },
+  {
+   "award_id": "191NLE26P0001",
+   "obligated_usd": 6486375.0,
+   "origin": "State award",
+   "recipient": "TEYA DIVERSIFIED SERVICES LLC",
+   "status": "ended",
+   "title": "ROBOTIC ANTI DRONE SYSTEMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 210862887.11,
+  "2026": 159019767.33,
+  "2027": 7041050.55
+ },
+ "obligated_usd": 376923704.99,
+ "office": "ACQUISITIONS - INL",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-inl/",
+ "window": "FY2025-FY2027"
+}

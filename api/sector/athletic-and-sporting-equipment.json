@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0015",
+   "obligated_usd": 26782.63,
+   "origin": "State award",
+   "recipient": "VERTEX BUILDWORKS LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $26,782"
+  },
+  {
+   "award_id": "19MX9026P0068",
+   "obligated_usd": 15999.05,
+   "origin": "State award",
+   "recipient": "A2B LINK INC",
+   "status": "ended",
+   "title": "INL/WHP"
+  },
+  {
+   "award_id": "191NLE21P0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NEXTLEVEL TRAINING, LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER FOR THE PURCHASE OF NON-LETHAL TRAINING WEAPONS IN THE AMOUNT OF $4,654"
+  },
+  {
+   "award_id": "191NLE21P0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $65,846"
+  },
+  {
+   "award_id": "191NLE22F0025",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "PURCHASE OF HANGER TENTS AND RIGID BOXES"
+  },
+  {
+   "award_id": "191NLE23P0004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $1,450,975"
+  },
+  {
+   "award_id": "191NLE23P0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $79,427"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26782.63,
+  "2026": 15999.05,
+  "2027": 0.0
+ },
+ "obligated_usd": 42781.68,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/athletic-and-sporting-equipment/",
+ "sector": "ATHLETIC AND SPORTING EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

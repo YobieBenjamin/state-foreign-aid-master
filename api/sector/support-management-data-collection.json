@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26C0009",
+   "obligated_usd": 384696.0,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $384,696"
+  },
+  {
+   "award_id": "19PE5025C0007",
+   "obligated_usd": 79190.0,
+   "origin": "State award",
+   "recipient": "SITA INFORMATION NETWORKING COMPUTING USA INC",
+   "status": "ended",
+   "title": "INLPORTS SITA PASSENGER INFO EXCHANGE SERVICE API AND PNR-SUNAT"
+  },
+  {
+   "award_id": "19PE5023C0002",
+   "obligated_usd": 6360.0,
+   "origin": "State award",
+   "recipient": "SITA INFORMATION NETWORKING COMPUTING USA INC",
+   "status": "ended",
+   "title": "INL PORTS-PASSENGER INFORMATION EXCHANGE SERVICE"
+  },
+  {
+   "award_id": "191NLE22A0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INSIGHT MARKETING, S.A. DE C.V.",
+   "status": "unknown",
+   "title": "PUBLIC POLICE PERCEPTION POLLING SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 85550.0,
+  "2026": 384696.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 470246.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-data-collection/",
+ "sector": "SUPPORT- MANAGEMENT: DATA COLLECTION",
+ "window": "FY2025-FY2027"
+}

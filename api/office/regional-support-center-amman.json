@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RC1125F0009",
+   "obligated_usd": 1482752.44,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE FOR IRAQ LES STAFF"
+  },
+  {
+   "award_id": "19RC1126F0004",
+   "obligated_usd": 244249.51,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (2 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19RC1126F0015",
+   "obligated_usd": 242758.92,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (2 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19RC1126P0059",
+   "obligated_usd": 147054.65,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES MAY 22,2026 - JUNE 21,2026"
+  },
+  {
+   "award_id": "19RC1126F0003",
+   "obligated_usd": 123562.04,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (1 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19RC1126F0017",
+   "obligated_usd": 121014.18,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (1 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19RC1124F0018",
+   "obligated_usd": 5094.96,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE FOR IRAQ LES STAFF"
+  },
+  {
+   "award_id": "19RC1125D0211",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "DAMASCUS GARDENING SERVICES AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1487847.4,
+  "2026": 878639.3,
+  "2027": 0.0
+ },
+ "obligated_usd": 2366486.7,
+ "office": "REGIONAL SUPPORT CENTER – AMMAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/regional-support-center-amman/",
+ "window": "FY2025-FY2027"
+}

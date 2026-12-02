@@ -1,0 +1,97 @@
+{
+ "awards": 37,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TH2026P2141",
+   "obligated_usd": 328959.95,
+   "origin": "State award",
+   "recipient": "CHAIYAGARN CONSULTING COMPANY LIMITED",
+   "status": "ended",
+   "title": "03161209142, 03161309174 ILEA - LAPTOP AND WORKSTATION REPLACEMENT (26Q0062)"
+  },
+  {
+   "award_id": "19TH2026P2042",
+   "obligated_usd": 267283.5,
+   "origin": "State award",
+   "recipient": "WORLD ACCESS COMPANY LIMITED",
+   "status": "ended",
+   "title": "ILEA: 03161309173 INTERPRETING EQUIP REPLACEMENT (26Q0061)"
+  },
+  {
+   "award_id": "19TH2026P1512",
+   "obligated_usd": 249967.0,
+   "origin": "State award",
+   "recipient": "GUARDIAN CENTERS OF GEORGIA, LLC",
+   "status": "ended",
+   "title": "03162425423_DHS/ICE-HSI: ADVANCED AGENT TRAINING 2026"
+  },
+  {
+   "award_id": "19TH2026P0840",
+   "obligated_usd": 241767.49,
+   "origin": "State award",
+   "recipient": "SETCAN CORP",
+   "status": "ended",
+   "title": "03161409412 ILEA-TACTICAL TRAINING EQUIPMENT AND ACCESSORIES"
+  },
+  {
+   "award_id": "19TH2026P0412",
+   "obligated_usd": 234376.01,
+   "origin": "State award",
+   "recipient": "DATA EXPERT (THAILAND) COMPANY LIMITED",
+   "status": "ended",
+   "title": "INL 031623P2403 GRAYKEY MOBILE PREMIER AND MAGNET AXIOM FOR COMPUTER FORENSIC"
+  },
+  {
+   "award_id": "19TH2025P0201",
+   "obligated_usd": 199355.0,
+   "origin": "State award",
+   "recipient": "DATA EXPERT (THAILAND) COMPANY LIMITED",
+   "status": "ended",
+   "title": "URGENT USSS: 03160125464 INVESTIGATIVE TOOL - INTRO TO MAGNET FORENSICS"
+  },
+  {
+   "award_id": "19TH2025P0124",
+   "obligated_usd": 135041.8,
+   "origin": "State award",
+   "recipient": "TRM LABS, INC.",
+   "status": "ended",
+   "title": "USSS:03160125459 TRM PACKAGE - TRM FORENSICS LICENSE AND TRAINING"
+  },
+  {
+   "award_id": "19TH2025P0281",
+   "obligated_usd": 113455.92,
+   "origin": "State award",
+   "recipient": "SAMYAK SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "03161225001-PRECURSOR CHEMICAL TESTING_DEA/INL"
+  },
+  {
+   "award_id": "19TH2025P0123",
+   "obligated_usd": 98496.02,
+   "origin": "State award",
+   "recipient": "DATA EXPERT (THAILAND) COMPANY LIMITED",
+   "status": "ended",
+   "title": "03160125454 INL-40 LAPTOPS FOR COMPLEX INVESTIGATION TRAINING"
+  },
+  {
+   "award_id": "19TH2027P0149",
+   "obligated_usd": 95300.81,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "03162526015&03162226021_RENEWAL OF CELLEBRITE_SIU/DEA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 767109.85,
+  "2026": 1674675.95,
+  "2027": -65699.19
+ },
+ "obligated_usd": 2376086.61,
+ "office": "US EMBASSY BANGKOK",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/us-embassy-bangkok/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19UG5025P0336",
+   "obligated_usd": 26461.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DIESEL FUEL FOR RESIDENTIAL GENERATORS"
+  },
+  {
+   "award_id": "19ES6023P0815",
+   "obligated_usd": -2400.0,
+   "origin": "State award",
+   "recipient": "TRADER, S.A. DE C.V.",
+   "status": "ended",
+   "title": "INL - (2) BOAT OUTBOARD ENGINE F/ FNES- 19ES6023P0815"
+  },
+  {
+   "award_id": "19AQMM22P0876",
+   "obligated_usd": -6872.8,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "COLOMBIAN MARINES 175HP-90HP NEW OUTBOARD ENGINE"
+  },
+  {
+   "award_id": "19AQMM22P0277",
+   "obligated_usd": -10723.68,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "INL BOGOTA - MERCURY VERADO 350 HP OUTBOARDS (54 EA), RIGGING KITS (18 EA), MANUALS (21 EA), SPARE PARTS, SPECIAL TOOLING, TRAINING, AND INSTALLATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -34168.67,
+  "2026": 40633.85,
+  "2027": 0.0
+ },
+ "obligated_usd": 6465.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/diesel-engines-and-components/",
+ "sector": "DIESEL ENGINES AND COMPONENTS",
+ "window": "FY2025-FY2027"
+}

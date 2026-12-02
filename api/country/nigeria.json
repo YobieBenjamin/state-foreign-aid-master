@@ -1,0 +1,99 @@
+{
+ "awards": 174,
+ "awards_covering_other_countries": 1,
+ "country": "Nigeria",
+ "currently_funded": 23,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -9347784.36,
+ "former_usaid": 110,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0345",
+   "obligated_usd": 24920000.0,
+   "origin": "State award",
+   "recipient": "EXCELLENCE COMMUNITY EDUCATION WELFARE SCHEME (ECEWS)",
+   "status": "active",
+   "title": "THE OVERARCHING GOAL OF THIS PROGRAM IS TO SUPPORT NIGERIA IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT INTEGRATED HEALTH PROGRAMS THAT ADDRESS THE COUNTRY'S BURDEN OF HIV/AIDS, TB, "
+  },
+  {
+   "award_id": "72067425C00001",
+   "obligated_usd": 23533469.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "active",
+   "title": "THE EMPOWER NIGERIA PROGRAM IS POWER AFRICAS FLAGSHIP PROGRAM IN NIGERIA, FURTHERING POWER AFRICAS WORK OF INCREASING AVAILABLE ON- AND OFF-GRID GENERATION CAPACITY, ACCESS TO ELEC"
+  },
+  {
+   "award_id": "SAQMMA26CA0381",
+   "obligated_usd": 18512200.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR CLINICAL CARE AND CLINICAL RESEARCH LTD GTE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS 12-MONTH PROGRAM IS TO ACCELERATE EPIDEMIC CONTROL AND IMPROVE HEALTH OUTCOMES ACROSS HIV/AIDS, TUBERCULOSIS (TB), MALARIA, AND MATERNAL, NEWBORN, AND CHILD HEA"
+  },
+  {
+   "award_id": "SAQMMA26CA0332",
+   "obligated_usd": 17568550.0,
+   "origin": "State award",
+   "recipient": "ACHIEVING HEALTH NIGERIA INITIATIVE",
+   "status": "active",
+   "title": "SUPPORT NIGERIA IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT INTEGRATED HEALTH PROGRAMS THAT ADDRESS THE COUNTRY'S BURDEN OF HIV/AIDS, TB, MALARIA, MATERNAL AND CHILD HEALTH, AND OTH"
+  },
+  {
+   "award_id": "72062022CA00007",
+   "obligated_usd": 8933423.0,
+   "origin": "Former USAID award",
+   "recipient": "EXCELLENCE COMMUNITY EDUCATION WELFARE SCHEME (ECEWS)",
+   "status": "active",
+   "title": "THE PRIMARY FOCUS OF ACE ACTIVITY IS TO SUPPORT RELEVANT HIV/AIDS/TB SERVICE DELIVERY, THROUGH A COMBINATION OF DIRECT SERVICE DELIVERY SUPPORT AND TECHNICAL ASSISTANCE IN NIGERIA,"
+  },
+  {
+   "award_id": "72062022CA00004",
+   "obligated_usd": 7276616.0,
+   "origin": "Former USAID award",
+   "recipient": "ACHIEVING HEALTH NIGERIA INITIATIVE",
+   "status": "active",
+   "title": "THE PRIMARY FOCUS OF ACE ACTIVITY IS TO SUPPORT RELEVANT HIV/AIDS/TB SERVICE DELIVERY, THROUGH A COMBINATION OF DIRECT SERVICE DELIVERY  SUPPORT AND TECHNICAL ASSISTANCE IN NIGERIA"
+  },
+  {
+   "award_id": "720BHA23GR00216",
+   "obligated_usd": 6250000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "AWARD TO PROVIDE IMMEDIATE HUMANITARIAN ASSISTANCE TO DISPLACED AND HOST POPULATIONS IN NW NIGERIA"
+  },
+  {
+   "award_id": "72062019CA00009",
+   "obligated_usd": 5767002.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIETY FOR FAMILY HEALTH",
+   "status": "ended",
+   "title": "KEY POPULATION COMMUNITY HIV SERVICES ACTION AND RESPONSE (KP-CARE 2)ACTIVITY TO REDUCE HIV INCIDENCE AND MITIGATE THE IMPACT OF HIV FOR KEY POPULATIONS (KPS) IN NIGERIA"
+  },
+  {
+   "award_id": "72062021CA00006",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "THE PROPOSED ACTIVITY WILL DIRECTLY CONTRIBUTE TO USAID/NIGERIA’S DEVELOPMENT OBJECTIVE 2—A HEALTHIER, BETTER EDUCATED POPULATION—VIA INTERMEDIATE RESULT 2"
+  },
+  {
+   "award_id": "720BHA23IO00239",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO PROVIDE MULTI-SECTORAL SERVICES TO CRISIS-AFFECTED POPULATIONS IN NORTHWEST NIGERIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 77673424.11,
+  "2026": 78676128.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 156349552.93,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nigeria/",
+ "window": "FY2025-FY2027"
+}

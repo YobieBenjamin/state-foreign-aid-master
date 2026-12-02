@@ -1,0 +1,97 @@
+{
+ "awards": 42,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0053",
+   "obligated_usd": 9914660.45,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "MOTOROLA EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE25F0021",
+   "obligated_usd": 2722836.22,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "MSS TACTICAL GEAR"
+  },
+  {
+   "award_id": "191NLE25P0035",
+   "obligated_usd": 1609381.57,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "VARIOUS MISC ITEMS"
+  },
+  {
+   "award_id": "19GE5026F0084",
+   "obligated_usd": 286863.66,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "TRAINING EQUIPMENT"
+  },
+  {
+   "award_id": "19GE5026F0130",
+   "obligated_usd": 150688.75,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "TRAINING EQUIPMENT"
+  },
+  {
+   "award_id": "19RP3825F1540",
+   "obligated_usd": 118727.7,
+   "origin": "State award",
+   "recipient": "OWYHEE GROUP COMPANIES",
+   "status": "ended",
+   "title": "INL - VESSEL BOARDING EQUIPMENT FOR PERSONNEL"
+  },
+  {
+   "award_id": "19DR8626P1859",
+   "obligated_usd": 113244.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA - BALLISTIC VESTS"
+  },
+  {
+   "award_id": "19CS8025P0856",
+   "obligated_usd": 75300.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL SERVICES LIBERTY ACE MANAGEMENT, INC.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19CS8026P0732",
+   "obligated_usd": 70609.68,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01525P0053",
+   "obligated_usd": 63964.0,
+   "origin": "State award",
+   "recipient": "GLOBAL INTEGRATION SYSTEMS CORP",
+   "status": "ended",
+   "title": "37/ESUPC/BREATHING APPARATUSES FOR NAVY TRAINING/0225"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4715956.62,
+  "2026": 10533395.89,
+  "2027": 0.0
+ },
+ "obligated_usd": 15249352.51,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/tactical-sets-kits-and-outfits/",
+ "sector": "TACTICAL SETS, KITS, AND OUTFITS",
+ "window": "FY2025-FY2027"
+}

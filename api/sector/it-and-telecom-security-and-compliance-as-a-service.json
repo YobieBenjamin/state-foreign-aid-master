@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TH2025P1868",
+   "obligated_usd": 38890.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "03161309090, 03161409059 ILEA: RFQ 25Q0063 ILEA BANGKOK PALO ALTO SUBSCRIPTIONS"
+  },
+  {
+   "award_id": "19AQMM25P1201",
+   "obligated_usd": 21768.19,
+   "origin": "State award",
+   "recipient": "GOVSMART, INC.",
+   "status": "ended",
+   "title": "DRL SHR CHECKMARX RENEWAL 20250722"
+  },
+  {
+   "award_id": "19ES6026P0949",
+   "obligated_usd": 19940.67,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA NETWORK SECURITY SOFTWARE ANNUAL SUPPORT 26/PR16136225"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60658.83,
+  "2026": 19940.67,
+  "2027": 0.0
+ },
+ "obligated_usd": 80599.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-as-a-service/",
+ "sector": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8026P0956",
+   "obligated_usd": 209550.0,
+   "origin": "State award",
+   "recipient": "INDUSTRIAS BENDIG SA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0612",
+   "obligated_usd": 108223.63,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8024P1378",
+   "obligated_usd": 91347.88,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01526P0162",
+   "obligated_usd": 67963.85,
+   "origin": "State award",
+   "recipient": "C&D INGENIERIA LTDA",
+   "status": "active",
+   "title": "46/A&E TRAINING BARRACKS FOR DICAR AT CENOP/0927"
+  },
+  {
+   "award_id": "19C01524P0393",
+   "obligated_usd": 12983.65,
+   "origin": "State award",
+   "recipient": "GOMEZ CAJIAO Y ASOCIADOS S.A.S.",
+   "status": "ended",
+   "title": "49/4425 A&E FOR CCOPI BUILDING DESIGN 09240125"
+  },
+  {
+   "award_id": "19MZ5024P1285",
+   "obligated_usd": -158999.02,
+   "origin": "State award",
+   "recipient": "ARQUIPLAN LDA",
+   "status": "ended",
+   "title": "CDC- CONSTRUCTION MONITORING SERVICES FOR INHAMBANE"
+  },
+  {
+   "award_id": "19GE5023F0400",
+   "obligated_usd": -306073.97,
+   "origin": "State award",
+   "recipient": "HOLLINGSWORTH-PACK CORPORATION",
+   "status": "ended",
+   "title": "A&E AND DESIGN SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -253811.7,
+  "2026": 278807.72,
+  "2027": 0.0
+ },
+ "obligated_usd": 24996.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-office-buildings/",
+ "sector": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OFFICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

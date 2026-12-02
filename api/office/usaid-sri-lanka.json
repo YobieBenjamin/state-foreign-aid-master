@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 18,
+ "largest_awards": [
+  {
+   "award_id": "72038321F00001",
+   "obligated_usd": 1945924.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SRI LANKA ENERGY AWARD"
+  },
+  {
+   "award_id": "72038323LA00001",
+   "obligated_usd": 1800000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "PROMOTING POSITIVE INFORMATION (PRO-INFO) ACTIVITY"
+  },
+  {
+   "award_id": "72038321C00001",
+   "obligated_usd": 1043000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "USAID CLIMATE CHANGE ADAPTATION ACTIVITY (CCAA)"
+  },
+  {
+   "award_id": "72038322C00001",
+   "obligated_usd": 911076.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO REDUCE PLASTICS AVAILABLE TO THE ENVIRONMENT, BY REDUCING PLASTICS INPUTS AND IMPROVING INTEGRATED SOLID WASTE MANAGEMENT PRACTICES"
+  },
+  {
+   "award_id": "72038325S00001",
+   "obligated_usd": 222727.02,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PURPOSE:  UNITED STATES PERSONNEL SERVICES CONTRACT FOR HILLERY MIDKIFF - MALDIVES PROGRAM COORDINATOR"
+  },
+  {
+   "award_id": "72038323S00001",
+   "obligated_usd": 188687.05,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "US PERSONAL SERVICES CONTRACT FOR RECRUITING A SENIOR DEVELOPMENT OUTREACH COMMUNICATIONS (DOC) ADVISOR"
+  },
+  {
+   "award_id": "72038320S00002",
+   "obligated_usd": 20110.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "US PERSONAL SERVICE CONTRACT FOR GENERAL DEVELOPMENT SPECIALIST USAID/SRI LANKA"
+  },
+  {
+   "award_id": "72038319F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "PFM+T SRI LANKA AWARD"
+  },
+  {
+   "award_id": "72038320F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "PFM MALDIVES ACTIVITY"
+  },
+  {
+   "award_id": "72038321C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "EEJ ACTIVITY AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6060827.15,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 6060827.15,
+ "office": "USAID/SRI LANKA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sri-lanka/",
+ "window": "FY2025-FY2027"
+}

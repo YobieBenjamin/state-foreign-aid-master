@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Romania",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -393346.59,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSJTIP24CA0026",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "SUPPORT THE US-ROMANIA CPC PARTNERSHIP WITH SUSTAINABLE INTERVENTIONS AGAINST CHILD TRAFFICKING"
+  },
+  {
+   "award_id": "SPRMCO24VC0111",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "TO SUPPORT REFUGEES FROM UKRAINE ACROSS EUROPE"
+  },
+  {
+   "award_id": "SSJTIP23GR0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "ended",
+   "title": "TO WORK COLLABORATIVELY WITH GOVERNMENTAL, NON-GOVERNMENTAL, AND GRASSROOTS STAKEHOLDERS TO ENSURE THE PROTECTION OF UKRAINIAN REFUGEES AND OTHER VULNERABLE POPULATIONS FROM HUMAN "
+  },
+  {
+   "award_id": "SSJTIP24CA0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE US-ROMANIA CHILD PROTECTION COMPACT (CPC) PARTNERSHIP"
+  },
+  {
+   "award_id": "SAQMIP23CA0444",
+   "obligated_usd": -173346.59,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "ended",
+   "title": "TO ENCOURAGE UNIVERSITY STUDENTS IN MOLDOVA, POLAND, ROMANIA, AND SLOVAKIA TO PROMOTE SOCIAL COHESION IN COMMUNITIES WHERE REFUGEES FROM UKRAINE RESIDE AND PUSH BACK AGAINST ANTI-U"
+  },
+  {
+   "award_id": "SRO10024GR0536",
+   "obligated_usd": -220000.0,
+   "origin": "State award",
+   "recipient": "FOUNDATION OF POLITEHNICA UNIVERSITY OF BUCHAREST-HIPOLITECH",
+   "status": "ended",
+   "title": "EDUCATE PRIMARILY HIGH SCHOOL STUDENTS AND TEACHERS, AS WELL AS UNIVERSITY STUDENTS, OTHER YOUNG PEOPLE, AND MEDIA, TO GET TO KNOW ROMANIAN TOTALITARIAN HISTORY BETTER, RECOGNIZE, "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2280000.0,
+  "2026": -173346.59,
+  "2027": 0.0
+ },
+ "obligated_usd": 2106653.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/romania/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,67 @@
+{
+ "awards": 8,
+ "awards_covering_other_countries": 2,
+ "country": "Belarus",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -53287.65,
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "72011324S00001",
+   "obligated_usd": 2696.23,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "DEVELOPMENT, OUTREACH AND COMMUNICATIONS (DOC) SPECIALIST, USAID/BELARUS"
+  },
+  {
+   "award_id": "7200AA20FA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO LAUNCH A DYNAMIC, ADVOCACY ORIENTED AMCHAM IN BELARUS TO FACILITATE TRADE AND INVESTMENT BETWEEN THE UNITED STATES AND BELARUS"
+  },
+  {
+   "award_id": "72011323F50003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "PROJECT MANAGER (DEMOCRACY AND COMMUNICATIONS) _ SUPPORT TO USAID/BELARUS UNDER THE BPA MENA CONTRACT"
+  },
+  {
+   "award_id": "72011323F50004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT FOR USAID/BELARUS FROM COUNTERTRADE"
+  },
+  {
+   "award_id": "72C0T122S00042",
+   "obligated_usd": -15582.31,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72011323P00001",
+   "obligated_usd": -37705.34,
+   "origin": "Former USAID award",
+   "recipient": "VASTINT LITHUANIA, UAB",
+   "status": "ended",
+   "title": "TO PROCURE FURNITURE FOR THE VILNIUS PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -50591.42,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -50591.42,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/belarus/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 71,
+ "awards_covering_other_countries": 0,
+ "country": "Yemen",
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -6817387.86,
+ "former_usaid": 33,
+ "largest_awards": [
+  {
+   "award_id": "720BHA25IO00012",
+   "obligated_usd": 10312740.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "PROVIDING IN-KIND THERAPEUTIC NUTRITION (RUTF) SUPPLIES TO CHILDREN UNDER FIVE YEARS OF AGE IN YEMEN TO SUSTAIN LIFESAVING TREATMENT FOR SEVERE ACUTE MALNUTRITION (SAM) AND MODERAT"
+  },
+  {
+   "award_id": "72027923CA00001",
+   "obligated_usd": 5905000.0,
+   "origin": "Former USAID award",
+   "recipient": "JOHN SNOW, INCORPORATED",
+   "status": "active",
+   "title": "USAID STRENGTHENING HEALTHCARE ACCESS"
+  },
+  {
+   "award_id": "SAQMIP23CA0125",
+   "obligated_usd": 2960039.0,
+   "origin": "State award",
+   "recipient": "VALAR LTD",
+   "status": "active",
+   "title": "TO SUPPORT AND EMPOWER YEMENI CIVIL AVIATION STAKEHOLDERS TO DEVELOP AND IMPLEMENT SOUND, COMPREHENSIVE CIVIL AVIATION SECURITY IN COMPLIANCE WITH INTERNATIONAL CIVIL AVIATION ORGA"
+  },
+  {
+   "award_id": "72027922CA00002",
+   "obligated_usd": 1800000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARK GROUP DMCC",
+   "status": "active",
+   "title": "THE YEMEN COMMUNITY RESILIENCE AWARD WILL STRENGTHEN THE RESILIENCE OF COMMUNITIES TO TRAFFICKING AND   RECRUITMENT—ESPECIALLY OF CHILDREN—INTO ARMED GROUPS AND WILL SUPPORT THE RE"
+  },
+  {
+   "award_id": "720BHA25IO00001",
+   "obligated_usd": 1600000.0,
+   "origin": "Former USAID award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "TO PROVIDE SUPPORT FOR HUMANITARIAN COORDINATION AND INFORMATION MANAGEMENT IN YEMEN"
+  },
+  {
+   "award_id": "SAQMMA26GR0294",
+   "obligated_usd": 1085347.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "ENHANCE CARGO CONTROL, STRATEGIC TRADE CONTROL, AND RELATED CAPABILITIES AT KEY PORTS OF ENTRY IN SELECT NEA COUNTRIES TO DETECT AND DISRUPT THE ILLICIT MOVEMENT OF STRATEGIC, DUAL"
+  },
+  {
+   "award_id": "SPMECO23GR0008",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "BUILD PSC CAPACITY TO ENSURE COMPLIANCE WITH INTERNATIONAL MARITIME REGULATIONS AND STANDARDS FOR EFFECTIVE MARITIME BORDER MANAGEMENT"
+  },
+  {
+   "award_id": "72027920C00001",
+   "obligated_usd": 623674.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "YEMEN CONTINUOUS LEARNING AND EVALUATION PROGRAM (YCLE)"
+  },
+  {
+   "award_id": "SNEAAC24GR0001",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "ended",
+   "title": "THIS AWARD SUPPORTS THE UN VERIFICATION AND INSPECTION MECHANISM (UNVIM)"
+  },
+  {
+   "award_id": "SPMWRA25GR0003",
+   "obligated_usd": 226212.33,
+   "origin": "State award",
+   "recipient": "DANSK FLYGTNINGEHJAELP",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $2,000,000"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 24684931.79,
+  "2026": -3173041.35,
+  "2027": 0.0
+ },
+ "obligated_usd": 21511890.44,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/yemen/",
+ "window": "FY2025-FY2027"
+}

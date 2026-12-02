@@ -1,0 +1,97 @@
+{
+ "awards": 22,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19SG2026P0960",
+   "obligated_usd": 143100.89,
+   "origin": "State award",
+   "recipient": "DH TECHNOLOGIES, INC.",
+   "status": "ended",
+   "title": "INL  / CISRT LICENSES FOR YOUTH OLYMPIC GAMES"
+  },
+  {
+   "award_id": "19SG2025F0374",
+   "obligated_usd": 97510.81,
+   "origin": "State award",
+   "recipient": "SAGA AFRICA HOLDINGS LIMITED SA",
+   "status": "ended",
+   "title": "STATE 1 FREE TASK ORDER MOBILE PHONE SERVICE JUL-DEC 2025"
+  },
+  {
+   "award_id": "19SG2026F0066",
+   "obligated_usd": 94315.18,
+   "origin": "State award",
+   "recipient": "SAGA AFRICA HOLDINGS LIMITED SA",
+   "status": "ended",
+   "title": "FREE STATE 1 TASK ORDER JANUARY JUNE 2026"
+  },
+  {
+   "award_id": "19SG2025F0131",
+   "obligated_usd": 88234.92,
+   "origin": "State award",
+   "recipient": "SAGA AFRICA HOLDINGS LIMITED SA",
+   "status": "ended",
+   "title": "STATE1 FREE TASK ORDER MOBILE PHONE SERVICE JAN  JUNE 2025"
+  },
+  {
+   "award_id": "19SG2026F0310",
+   "obligated_usd": 31762.14,
+   "origin": "State award",
+   "recipient": "SAGA AFRICA HOLDINGS LIMITED SA",
+   "status": "ended",
+   "title": "YAS - STATE 1 TASK ORDER  JULY-AUG 2026"
+  },
+  {
+   "award_id": "19SG2025F0343",
+   "obligated_usd": 31425.24,
+   "origin": "State award",
+   "recipient": "SONATEL SA",
+   "status": "ended",
+   "title": "STATE 1 ORANGE TASK ORDER MOBILE PHONE SERVICE JUL-DEC 2025"
+  },
+  {
+   "award_id": "19SG2025F0129",
+   "obligated_usd": 30058.89,
+   "origin": "State award",
+   "recipient": "SONATEL SA",
+   "status": "ended",
+   "title": "STATE1 ORANGE TASK ORDER MOBILE PHONE SERVICE JAN JUNE 2025"
+  },
+  {
+   "award_id": "19SG2026F0065",
+   "obligated_usd": 29481.7,
+   "origin": "State award",
+   "recipient": "SONATEL SA",
+   "status": "ended",
+   "title": "ORANGE STATE 1 TASK ORDER JANUARY TO JUNE 2026"
+  },
+  {
+   "award_id": "19SG2025P0928",
+   "obligated_usd": 28170.59,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICASS - MAME NDELLA DECOMMISSIONING OF THE CENTRAL AC"
+  },
+  {
+   "award_id": "19SG2025F0484",
+   "obligated_usd": 24510.64,
+   "origin": "State award",
+   "recipient": "CAPTOURS SARL",
+   "status": "ended",
+   "title": "MULTIPLE TASK ORDER FOR SCHOOL BUS 2025-2026 FOR CONS MCC ICASS CDC PRM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 290247.61,
+  "2026": 336779.65,
+  "2027": 0.0
+ },
+ "obligated_usd": 627027.26,
+ "office": "U.S. EMBASSY DAKAR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dakar/",
+ "window": "FY2025-FY2027"
+}

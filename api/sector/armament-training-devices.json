@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0070",
+   "obligated_usd": 4805027.0,
+   "origin": "State award",
+   "recipient": "VIRTRA, INC.",
+   "status": "active",
+   "title": "COLOMBIA VIRTUAL SHOOTING RANGE"
+  },
+  {
+   "award_id": "191NLE25C0019",
+   "obligated_usd": 955469.33,
+   "origin": "State award",
+   "recipient": "VIRTRA, INC.",
+   "status": "ended",
+   "title": "CONTRACT AWARD AWARD FOR THE PURCHASE OF A TRAINING SIMULATOR IN THE AMOUNT OF $948,615 IN ADDITION TO TWO (02) OPTION YEAR RENEWALS SUPPORTING THE US EMBASSY IN COSTA RICA"
+  },
+  {
+   "award_id": "191NLE25C0004",
+   "obligated_usd": 176702.0,
+   "origin": "State award",
+   "recipient": "BRAVO, INC.",
+   "status": "active",
+   "title": "CONTRACT AWARD AWARD FOR THE PURCHASE OF A TRAINING SIMULATOR IN THE AMOUNT OF $948,615 IN ADDITION TO TWO (02) OPTION YEAR RENEWALS SUPPORTING THE US EMBASSY IN COSTA RICA"
+  },
+  {
+   "award_id": "191NLE24P0066",
+   "obligated_usd": 116602.62,
+   "origin": "State award",
+   "recipient": "VIRTRA, INC.",
+   "status": "active",
+   "title": "PURCHASE AWARD FOR INL/EL SALVADOR FOR THE PROCUREMENT OF A VIRTUAL SHOOTING SIMULATOR WITH THE OPTION TO EXERCISE FOR TWO (02) OPTIONAL PERIODS FOR WARRANTY SERVICES"
+  },
+  {
+   "award_id": "19MX9026P0012",
+   "obligated_usd": 21728.5,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "TRAINING EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE24P0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BERING STRAITS PROFESSIONAL SERVICES, LLC",
+   "status": "ended",
+   "title": "PURCHASE AWARD FOR INL/EL SALVADOR FOR THE PROCUREMENT OF BOATS FOR COASTAL POLICE"
+  },
+  {
+   "award_id": "191NLE26C0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VIRTRA, INC.",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $337,529"
+  },
+  {
+   "award_id": "19AQMM19F2443",
+   "obligated_usd": -79938.0,
+   "origin": "State award",
+   "recipient": "VIRTRA, INC.",
+   "status": "ended",
+   "title": "REQUIREMENT FOR DRIVING/TRAINING SIMULATORS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5921093.95,
+  "2026": 74497.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 5995591.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/armament-training-devices/",
+ "sector": "ARMAMENT TRAINING DEVICES",
+ "window": "FY2025-FY2027"
+}

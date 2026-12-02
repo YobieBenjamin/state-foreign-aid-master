@@ -1,0 +1,97 @@
+{
+ "awards": 55,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 55,
+ "largest_awards": [
+  {
+   "award_id": "72052123N00001",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "USAID/HAITI - CITIZEN SECURITY PROGRAM"
+  },
+  {
+   "award_id": "72052122CA00007",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERCHURCH MEDICAL ASSISTANCE, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS COOPERATIVE AGREEMENT IS TO PROVIDE A SUPPORT FOR A PROGRAM CALLED \"IMPROVED HEALTH SERVICE DELIVERY (IHSD)-INTEGRATED HEALTH RESILIENCE ACTIVITY\""
+  },
+  {
+   "award_id": "72052123C00002",
+   "obligated_usd": 5578176.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "PROJET PAYSAGES RESILIENTS - NORD (PPR-NORD) IS A FIVE-YEAR ACTIVITY DESIGNED TO BUILD ON THE FOUNDATION OF THE USAID/HAITI REFORESTATION PROJECT, HONE IN ON THE MOST CRITICALLY DE"
+  },
+  {
+   "award_id": "72052123LA00001",
+   "obligated_usd": 4800000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "HAITI ELECTORAL SECURITY AND SUPPORT PROGRAM (HESSP)"
+  },
+  {
+   "award_id": "72052125C00001",
+   "obligated_usd": 3809581.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES FOR THE IMPLEMENTATION OF THE USAID JUSTICE RENEWAL AND ADVANCEMENT PROGRAM (JRAP) ACTIVITY"
+  },
+  {
+   "award_id": "72052122CA00006",
+   "obligated_usd": 3350000.0,
+   "origin": "Former USAID award",
+   "recipient": "SAINT BONIFACE HAITI FOUNDATION INC",
+   "status": "active",
+   "title": "IMPROVED HEALTH SERVICE DELIVERY (IHSD)-PARTNERSHIPS FOR EQUITY IN HEALTH ACTIVITY"
+  },
+  {
+   "award_id": "72052121IO00002",
+   "obligated_usd": 2900000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "SINCE THE END OF AUGUST 2021, THERE ARE THOUSANDS OF HAITIANS ASSEMBLING IN MAKESHIFT SITES ON THE MEXICAN SIDE OF THE BORDER TO WAIT WHILE DECIDING WHETHER TO ATTEMPT ENTRY INTO T"
+  },
+  {
+   "award_id": "72052122F00001",
+   "obligated_usd": 2162701.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "ended",
+   "title": "SERVICES REQUESTED INCLUDE TECHNICAL EVALUATION, SURVEY AND STUDY SUPPORT, CAPACITY BUILDING AND LEARNING EVENTS, AND IN-COUNTRY THIRD PARTY MONITORING (TPM) OF SOME USAID ACTIVITI"
+  },
+  {
+   "award_id": "72052124CA00001",
+   "obligated_usd": 1925000.0,
+   "origin": "Former USAID award",
+   "recipient": "INSTITUT PANOS",
+   "status": "active",
+   "title": "INTEGRATED SOCIAL AND BEHAVIOR CHANGE (SBC) ACTIVITY"
+  },
+  {
+   "award_id": "72052125P00004",
+   "obligated_usd": 1667815.2,
+   "origin": "Former USAID award",
+   "recipient": "UNITEDENGINEPARTS INC",
+   "status": "ended",
+   "title": "CARACOL INDUSTRIAL PARK INTERIM ENERGY SUPPORT PROGRAM, PURCHASE OF REMAINING SPARE PARTS FOR THE REPAIR OF THE DIESEL GENERATORS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 46275019.77,
+  "2026": 1710141.34,
+  "2027": 0.0
+ },
+ "obligated_usd": 47985161.11,
+ "office": "USAID/HAITI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-haiti/",
+ "window": "FY2025-FY2027"
+}

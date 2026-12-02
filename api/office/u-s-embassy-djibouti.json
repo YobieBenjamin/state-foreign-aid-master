@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19DJ1025P0101",
+   "obligated_usd": 21947.11,
+   "origin": "State award",
+   "recipient": "PZI INTERNATIONAL CONSULTING, INC.",
+   "status": "ended",
+   "title": "USAID IN PERSON WORKSHOP WITH PZI INTERNATIONAL CONSULTING"
+  },
+  {
+   "award_id": "19DJ1025P0485",
+   "obligated_usd": 21223.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PACK-OUT FOR NANCY OSTROWSKI"
+  },
+  {
+   "award_id": "19DJ1025P0420",
+   "obligated_usd": 11549.67,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PACK-OUT FOR LAUREN GREUBEL"
+  },
+  {
+   "award_id": "19DJ1023P0627",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID INTERNET RENEWAL AIDNET AND GALAXY"
+  },
+  {
+   "award_id": "SDJ10024GR0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT WILL BE IMPLEMENTED BY RENOVATING (CLEANING AND PAINTING) OF THE PREMISES HOUSING THE PHYSIOTHERAPY CENTER AND SUPPLYING THE NECESSARY MATERIALS, EQUIPMENT, AND OTHER A"
+  },
+  {
+   "award_id": "SDJ10024GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COMITE INTERNATIONAL POUR L'AIDE D'URGENCE ET LE DEVELOPPEMENT (CIAUD)",
+   "status": "ended",
+   "title": "THE PROJECT PROPOSES TO PLANT 1,000 TREES IN PUBLIC SCHOOLS AT THE SECONDARY AND HIGH SCHOOL LEVELS AND WILL RAISE THE AWARENESS OF ENVIRONMENTAL ISSUES"
+  },
+  {
+   "award_id": "19DJ1024P0860",
+   "obligated_usd": -13200.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "AFRIFIBER CONNECTION FOR USAID DJIBOUTI NOVEMBER 2024 TO SEPTEMBER 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 41519.88,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 41519.88,
+ "office": "U.S. EMBASSY DJIBOUTI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-djibouti/",
+ "window": "FY2025-FY2027"
+}

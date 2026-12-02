@@ -1,0 +1,99 @@
+{
+ "awards": 65,
+ "awards_covering_other_countries": 1,
+ "country": "Côte d'Ivoire",
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5521384.96,
+ "former_usaid": 24,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP26CA0007",
+   "obligated_usd": 150000000.0,
+   "origin": "State award",
+   "recipient": "ZIPLINE INTERNATIONAL INC",
+   "status": "active",
+   "title": "ENHANCE AND EXPAND RECIPIENT 'S AUTONOMOUS DRONE DELIVERY NETWORK ACROSS UP TO FIVE STRATEGICALLY SELECTED AFRICAN COUNTRIES"
+  },
+  {
+   "award_id": "72062418CA00005",
+   "obligated_usd": 6694444.0,
+   "origin": "Former USAID award",
+   "recipient": "NOUVELLE PHARMACIE DE LA SANTE PUBLIQUE DE COTE D'IVOIRE",
+   "status": "active",
+   "title": "THE LHSPLA ACTIVITY IS ENVISIONED AS A FIVE-YEAR ACTIVITY"
+  },
+  {
+   "award_id": "SAQMIP24CA5195",
+   "obligated_usd": 4933379.0,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "active",
+   "title": "TO BOLSTER CROAT'S CAPABILITIES TO RECOGNIZE, MONITOR, GATHER, PROCESS, EXPLOIT, AND DISSEMINATE INFORMATION AND SHARE INFORMATION WITHIN THE IVOIRIAN INTERAGENCY AND REGIONALLY, A"
+  },
+  {
+   "award_id": "72062421CA00002",
+   "obligated_usd": 4053959.0,
+   "origin": "Former USAID award",
+   "recipient": "EQUAL ACCESS INTERNATIONAL",
+   "status": "ended",
+   "title": "THE GOAL OF R4P IS TO STRENGTHEN COMMUNITY RESILIENCE AND LEARNING, PARTICULARLY FOR YOUTH AND WOMEN, TO COUNTER VIOLENT EXTREMISM (CVE) AND PREVENT THE SPILL OVER OF VE FROM THE S"
+  },
+  {
+   "award_id": "72062421CA00003",
+   "obligated_usd": 3800000.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID CÔTE D'IVOIRE BILATERAL MALARIA ACTIVITY ALSO KNOWN AS \"STOP DJEKOIDJO\" IS A 5 YEAR COOPERATIVE AGREEMENT WITH A TOTAL ESTIMATED AMOUNT OF $19,399,396"
+  },
+  {
+   "award_id": "72062424LA00002",
+   "obligated_usd": 3543835.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "THE GOAL OF THE SIECLE ACTIVITY IS TO THAT INCREASE TRUST AMONG ELECTION STAKEHOLDERS AND CONTRIBUTE TO   MORE PARTICIPATORY AND RESPONSIVE GOVERNANCE IN CÔTE D’IVOIRE"
+  },
+  {
+   "award_id": "19AQMM24F2243",
+   "obligated_usd": 3301315.73,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "CDI ZON CT"
+  },
+  {
+   "award_id": "72062425CA00002",
+   "obligated_usd": 2600000.0,
+   "origin": "Former USAID award",
+   "recipient": "ONG LA GRACE DIVINE ETERNELLE (O.GRA.DIE)",
+   "status": "active",
+   "title": "THIS ACTIVITY IS ENTITLED SOUNGOUROU FARIMA AND IS ONE OF THE TWO DREAMS ACTIVITY BEING TRANSITIONED FROM AN INTERNATIONAL ORGANIZATION TO A LOCAL ONE"
+  },
+  {
+   "award_id": "SSJTIP23CA0025",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "A COOPERATIVE AGREEMENT WILL BE AWARDED FOR A BASE PERIOD OF 36 MONTHS WITH NCCS FOR TWO ADDITIONAL 12-MONTH PERIODS"
+  },
+  {
+   "award_id": "SAQMMA26CA0336",
+   "obligated_usd": 1761680.0,
+   "origin": "State award",
+   "recipient": "NOUVELLE PHARMACIE DE LA SANTE PUBLIQUE DE COTE D'IVOIRE",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUSTAINABLY STRENGTHEN COTE D 'IVOIRE 'S HEALTH SUPPLY CHAIN BY IMPROVING PRODUCT AVAILABILITY, QUALITY, ACCESSIBILITY, AND RATIONAL USE THROUGH ENHAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 33332492.4,
+  "2026": 152287440.89,
+  "2027": 0.0
+ },
+ "obligated_usd": 185619933.29,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/c-te-d-ivoire/",
+ "window": "FY2025-FY2027"
+}

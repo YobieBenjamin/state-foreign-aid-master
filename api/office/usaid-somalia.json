@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72062322CA00005",
+   "obligated_usd": 2600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "THIS PROGRAM CREATES OPPORTUNITIES FOR COMMUNITIES IN CONFLICT TO BUILD MUTUAL UNDERSTANDING, TRUST, EMPATHY, AND RESILIENT SOCIAL TIES BY ADDRESSING DIVISIONS THAT MAY BE ROOTED I"
+  },
+  {
+   "award_id": "72064923IO00001",
+   "obligated_usd": 2350000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNFPA",
+   "status": "active",
+   "title": "72074923IO00001 - UNFPA HEALTHIER SOMALI WOMEN AND GIRLS PROGRAM"
+  },
+  {
+   "award_id": "72064925S00002",
+   "obligated_usd": 41768.81,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO BRING ON BOARD THE USPSC RESIDENT HIRE SENIOR SOCIAL SECTOR ADVISOR IN THE SOCIAL SERVICES OFFICE, USAID/SOMALIA"
+  },
+  {
+   "award_id": "72064923S00002",
+   "obligated_usd": 31725.45,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RESIDENT HIRE U"
+  },
+  {
+   "award_id": "72064924P00004",
+   "obligated_usd": -99114.0,
+   "origin": "Former USAID award",
+   "recipient": "RA INTERNATIONAL FZCO",
+   "status": "ended",
+   "title": "PROVISION OF THIRD-PARTY CONTRACTING SERVICES TO USAID SOMALIA PER THE ATTACHED SCOPE OF WORK"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4924380.26,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 4924380.26,
+ "office": "USAID/SOMALIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-somalia/",
+ "window": "FY2025-FY2027"
+}

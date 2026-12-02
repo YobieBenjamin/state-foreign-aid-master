@@ -1,0 +1,97 @@
+{
+ "awards": 22,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25GR0022",
+   "obligated_usd": 315860780.03,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT NED WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "SAQMMA26GR0011",
+   "obligated_usd": 315000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT THE NED 'S WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "SAQMMA26CA0479",
+   "obligated_usd": 2960039.0,
+   "origin": "State award",
+   "recipient": "THE JOBS FOUNDATION",
+   "status": "active",
+   "title": "THIS PROJECT?WILL SUPPORT?THE DEVELOPMENT OF?A COMMON GOOD CAPITALISM INDEX, INCLUDING?TARGETED RESEARCH, DATA ANALYSIS, AND STAKEHOLDER ENGAGEMENT TO GENERATE ACTIONABLE INSIGHTS "
+  },
+  {
+   "award_id": "SAQMIP22CA0231",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY",
+   "status": "ended",
+   "title": "TO ADDRESS THE GROWING CRISIS OF DEMOCRATIC EROSION WORLDWIDE, DEVELOP A PARTNERSHIP AMONG A DIVERSE SET OF DRG STAKEHOLDERS THROUGH WHICH DATA, THEORIES, RESEARCH QUESTIONS, AND P"
+  },
+  {
+   "award_id": "SAQMIP23CA0387",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MERCY CORPS",
+   "status": "ended",
+   "title": "ADVANCE INCLUSIVE ECONOMIC GROWTH DIGITALLY AND ONLINE SAFETY FOR WOMEN IN BUSINESS"
+  },
+  {
+   "award_id": "SAQMIP23CA0450",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VITAL VOICES GLOBAL PARTNERSHIP INC",
+   "status": "ended",
+   "title": "TO IMPROVE THE QUALITY AND REACH OF SERVICES AND PROVISION OF ASSISTANCE TO SURVIVORS OF GBV INCLUDING IN CONFLICT AND INSECURITY AND ENHANCE ACCESS TO PREVENTION, PROTECTION, AND "
+  },
+  {
+   "award_id": "SAQMIP23GR0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "ended",
+   "title": "THE PROJECT SEEKS TO EQUIP JOURNALISTS, CIVIL SOCIETY, AND OTHER INFORMATION ACTORS WILL RESOURCES AND KNOWLEDGE TO REPORT SAFELY AND HOLD GOVERNMENT AND INSTITUTIONS ACCOUNTABLE"
+  },
+  {
+   "award_id": "SAQMIP23GR0397",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INCREASE ACCESS TO JUSTICE FOR WOMEN AND CHILDREN IN THE PACIFIC ISLANDS REGION"
+  },
+  {
+   "award_id": "SAQMIP24CA5087",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS EDUCATIONAL, SCIENTIFIC AND CULTURAL ORGANISATION",
+   "status": "ended",
+   "title": "THE PROJECT WILL CONTRIBUTE TOWARDS ACHIEVING THE OVERARCHING IMPACT OF PROMOTING THE SAFETY OF JOURNALISTS, AND THEREBY STRENGTHENING DEMOCRATIC PROCESSES, IN AT LEAST FIVE REGION"
+  },
+  {
+   "award_id": "SAQMIP24CA5157",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL COALITION OF SITES OF CONSCIENCE",
+   "status": "ended",
+   "title": "THIS PROJECT WILL EQUIP CIVIL SOCIETY ORGANIZATIONS (CSOS), COMMUNITY BASED ORGANIZATIONS (CBOS) AND SURVIVOR NETWORKS ACROSS THE GLOBE WITH THE SKILLS AND FINANCIAL RESOURCES TO A"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 314666238.68,
+  "2026": 316865974.26,
+  "2027": 0.0
+ },
+ "obligated_usd": 631532212.94,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-programs-to-support-democracy-human-rights-and-labor/",
+ "sector": "INTERNATIONAL PROGRAMS TO SUPPORT DEMOCRACY, HUMAN RIGHTS AND LABOR",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 142,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SOESCI25GR0027",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "ended",
+   "title": "YEAR 1 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SOESCI26GR0001",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "ended",
+   "title": "YEAR 2 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SOESCI25VC0005",
+   "obligated_usd": 59250000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "THE AF IS A PIONEER INSTITUTION IN ADAPTATION FINANCING"
+  },
+  {
+   "award_id": "SAQMMA26GR0005",
+   "obligated_usd": 39467189.0,
+   "origin": "State award",
+   "recipient": "CENTRO INTERNACIONAL DE MEJORAMIENTO DE MAIZ Y TRIGO INTERNACIONAL",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SOESCI25GR0007",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "CCAC WILL ADDRESS SHORT LIVED CLIMATE POLLUTANTS (SLCPS) INCLUDING METHANE, THE FASTEST WAY TO LIMIT NEAR TERM GLOBAL WARMING"
+  },
+  {
+   "award_id": "SAQMMA26CA0407",
+   "obligated_usd": 6905500.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF SOUTH FLORIDA",
+   "status": "active",
+   "title": "TO SUPPORT THE COLLECTION OF HIGH-QUALITY SCIENTIFIC DATA THAT PIC GOVERNMENTS NEED TO CONSIDER SEABED EXPLORATION AND RESOURCE DEVELOPMENT"
+  },
+  {
+   "award_id": "SOESCI25VC0006",
+   "obligated_usd": 2750000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "THE LEAST DEVELOPED COUNTRIES FUND (LDCF) ENABLES LDCS TO PREPARE FOR A MORE RESILIENT FUTURE"
+  },
+  {
+   "award_id": "SAQMMA26CA0422",
+   "obligated_usd": 1465192.0,
+   "origin": "State award",
+   "recipient": "CIRCULATE INITIATIVE, INC.",
+   "status": "active",
+   "title": "TO SCALE PRIVATE SECTOR INVESTMENTS AND SOLUTIONS TO REDUCE PLASTIC POLLUTION IN THE MARINE ENVIRONMENT AND SUPPORT THE FINAL STEP IN IMPLEMENTATION OF NATIONAL PLASTIC POLLUTION A"
+  },
+  {
+   "award_id": "SAQMIP25GR0064",
+   "obligated_usd": 241837.7,
+   "origin": "State award",
+   "recipient": "THE ALEUT INTERNATIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "FACILITATE THE INVOLVEMENT OF THE ALASKAN ARCTIC COMMUNITIES IN THE ARCTIC COUNCIL, GENERATE SCIENTIFIC DATA BY THE ARCTIC COMMUNITIES, AND TO BUILD THE CAPACITY OF ALL FOUR ALASKA"
+  },
+  {
+   "award_id": "SAQMIP24CA5102",
+   "obligated_usd": 107265.88,
+   "origin": "State award",
+   "recipient": "SIECA",
+   "status": "ended",
+   "title": "THIS AWARD WILL CONTRIBUTE TO THE OPERATING BUDGET OF THE UNITED STATES-DOMINICAN REPUBLIC-CENTRAL AMERICA FREE TRADE AGREEMENT  (CAFTA-DR) SECRETARIAT FOR ENVIRONMENTAL MATTERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 75543326.11,
+  "2026": 97117331.02,
+  "2027": 0.0
+ },
+ "obligated_usd": 172660657.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/environmental-and-scientific-partnerships-and-programs/",
+ "sector": "ENVIRONMENTAL AND SCIENTIFIC PARTNERSHIPS AND PROGRAMS",
+ "window": "FY2025-FY2027"
+}

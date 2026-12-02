@@ -1,0 +1,99 @@
+{
+ "awards": 12,
+ "awards_covering_other_countries": 0,
+ "country": "Denmark",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -343070.64,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200GH24IO00001",
+   "obligated_usd": 59027214.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "NEW PIO ASSISTANT AGREEMENT FOR UNOPS STOP TB II"
+  },
+  {
+   "award_id": "SOESCI26AC0025",
+   "obligated_usd": 255000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL COUNCIL FOR THE EXPLORATION OF THE SEA",
+   "status": "ended",
+   "title": "INTERNATIONAL COUNCIL FOR THE EXPLORATION OF THE SEA (ICES) ANNUAL ASSESSED DUES PAYMENT FOR FY26"
+  },
+  {
+   "award_id": "SAQMIP25GR0064",
+   "obligated_usd": 241837.7,
+   "origin": "State award",
+   "recipient": "THE ALEUT INTERNATIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "FACILITATE THE INVOLVEMENT OF THE ALASKAN ARCTIC COMMUNITIES IN THE ARCTIC COUNCIL, GENERATE SCIENTIFIC DATA BY THE ARCTIC COMMUNITIES, AND TO BUILD THE CAPACITY OF ALL FOUR ALASKA"
+  },
+  {
+   "award_id": "SOESCI25AC0028",
+   "obligated_usd": 237000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL COUNCIL FOR THE EXPLORATION OF THE SEA",
+   "status": "ended",
+   "title": "INTERNATIONAL COUNCIL FOR THE EXPLORATION OF THE SEA (ICES) ANNUAL ASSESSED DUES PAYMENT FOR FY25"
+  },
+  {
+   "award_id": "SBOIOA25AC0038",
+   "obligated_usd": 178804.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2025 FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO) - DENMARK AGREEMENT"
+  },
+  {
+   "award_id": "SBOIOA26AC0026",
+   "obligated_usd": 163574.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO) - DENMARK AGREEMENT"
+  },
+  {
+   "award_id": "720BHA22CA00038",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DANSK FLYGTNINGEHJAELP",
+   "status": "ended",
+   "title": "TO STRENGTHEN COLLECTIVE EVIDENCE FOR SITUATION AND RISK ANALYSIS, AND SUBSEQUENTLY SUPPORT PRIORITIZATION AND   TARGETING OF OPERATIONAL RESPONSE IN HUMANITARIAN CONTEXTS, THROUGH"
+  },
+  {
+   "award_id": "SDA20021GR3017",
+   "obligated_usd": -19959.0,
+   "origin": "State award",
+   "recipient": "TRUSTEES OF DARTMOUTH COLLEGE",
+   "status": "ended",
+   "title": "GREENLAND SMALL GRANT PROGRAM - STUDY IMPACT OF BITING INSECTS AND POTENTIAL IMPACTS ON COMMUNITIES IN GREENLAND"
+  },
+  {
+   "award_id": "72016820GR00002",
+   "obligated_usd": -48178.0,
+   "origin": "Former USAID award",
+   "recipient": "THE OCEAN FOUNDATION",
+   "status": "ended",
+   "title": "GREENLAND ECOTOURISM ACTIVITY"
+  },
+  {
+   "award_id": "SLMAQM20CA2433",
+   "obligated_usd": -70670.07,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF UTAH",
+   "status": "ended",
+   "title": "THE CA WILL FOCUS ON BUILDING CAPACITY IN GREENLAND TO OVERSEE GREENLAND GROWING MINERAL RESOURCE SECTOR AND BOLSTER DOMESTIC EXPERTISE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 59546048.63,
+  "2026": 221377.23,
+  "2027": 0.0
+ },
+ "obligated_usd": 59767425.86,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/denmark/",
+ "window": "FY2025-FY2027"
+}

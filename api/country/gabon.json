@@ -1,0 +1,99 @@
+{
+ "awards": 14,
+ "awards_covering_other_countries": 0,
+ "country": "Gabon",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -492020.96,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "72060525LA00002",
+   "obligated_usd": 11900000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID GABON DEMOCRATIC FOUNDATIONS IS TO SUPPORT AN INCLUSIVE AND PARTICIPATORY TRANSITION TO DEMOCRATIC GOVERNANCE IN GABON"
+  },
+  {
+   "award_id": "SINLEC25LA0143",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO SUPPORT GABON 'S EFFORTS TO COMBAT IUU FISHING AND SECURE ITS MARITIME DOMAIN THROUGH ENHANCED PATROL CAPACITY AND OPERATIONAL TRAINING"
+  },
+  {
+   "award_id": "SGB50025GR0014",
+   "obligated_usd": 1249997.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "active",
+   "title": "THIS INITIATIVE WILL REVITALIZE CYBER LEGISLATION, STRENGTHEN CRITICAL INFRASTRUCTURE PROTECTION, AND ESTABLISH SUSTAINABLE CYBERSECURITY PRACTICES TO CREATE A SECURE AND RESILIENT"
+  },
+  {
+   "award_id": "72060525S00002",
+   "obligated_usd": 295566.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "HIRING OF A SENIOR DEVELOPMENT ADVISOR(GABON/CAROU)"
+  },
+  {
+   "award_id": "19AQMM25F1556",
+   "obligated_usd": 18284.96,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT FOR DS/ATA TRAINING  THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA GB24TACMED01"
+  },
+  {
+   "award_id": "SAQMIP24GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WILDAID, INC.",
+   "status": "ended",
+   "title": "PROVIDE CAPACITY-BUILDING TRAININGS AND SUPPORT TO CIVIL SOCIETY ORGANIZATIONS IN GABON TO IMPROVE THE EFFECTIVENESS AND REACH CITIZEN OUTREACH AND GOVERNMENT ADVOCACY CAMPAIGNS AN"
+  },
+  {
+   "award_id": "SGB50024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL REPUBLICAN INSTITUTE",
+   "status": "ended",
+   "title": "THIS PROJECT FOCUSES ON SUPPORTING PEOPLE WITH DISABILITIES IN GABON TO PARTICIPATE IN DEMOCRATIC AND EDUCATIONAL SYSTEMS"
+  },
+  {
+   "award_id": "SGB50024GR0019",
+   "obligated_usd": -2000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE NKOK CLEAN PROJECT IS AN ENVIRONMENTAL PROJECT THAT CONSISTS ON THE ONE HAND, IN WASTE MANAGEMENT, AND ON THE OTHER HAND, IN CLEANING UP THE ROADS LOCATED IN THE NKOK VILLAGE"
+  },
+  {
+   "award_id": "SGB50024GR0017",
+   "obligated_usd": -2100.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INHABITANTS OF CITE DAMAS AND SURROUNDING AREAS HAVE SUFFERED FROM LIMITED ACCESS TO POTABLE WATER"
+  },
+  {
+   "award_id": "SGB50024GR0018",
+   "obligated_usd": -6029.53,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAKING FAMILIES, SCHOOLS AND COLLEGES APPROPRIATE PROTECTIVE ENVIRONMENTS FOR CHILDREN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17272032.43,
+  "2026": -300205.43,
+  "2027": 0.0
+ },
+ "obligated_usd": 16971827.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/gabon/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STU15026GR0004",
+   "obligated_usd": 375000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE SECOND PHASE OF CRITICAL STABILIZATION INTERVENTIONS AND FURTHER PROGRESS ON THE RECONSTRUCTION AND REHABILITATION TO ANTIOCH'S GREEK ORTHODOX CHURCH, DEDICATED TO S"
+  },
+  {
+   "award_id": "STU15026GR0011",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+   "status": "active",
+   "title": "TO SUPPORT THE CONSERVATION OF GORDION 'S CITADEL, SPECIFICALLY THE TERRACE BUILDING'S MONUMENTAL STAIRCASE AND THE SURROUNDING WALLS, AND THE RESTORATION OF MEGARON 3, A LARGE 9TH"
+  },
+  {
+   "award_id": "19TU1526F3209",
+   "obligated_usd": 47123.0,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "active",
+   "title": "MOBILE VOICE-DATA PLAN"
+  },
+  {
+   "award_id": "19TU1525F3257",
+   "obligated_usd": 38356.32,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "MISSION MOBILE VOICE-DATA SERVICE PLAN"
+  },
+  {
+   "award_id": "19TU1525K3050",
+   "obligated_usd": 21851.35,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GRATUITIES"
+  },
+  {
+   "award_id": "19TU1525F3281",
+   "obligated_usd": 15171.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FE INSURANCE - 2 MONTH EXTENSION - STATE"
+  },
+  {
+   "award_id": "19TU1524F3413",
+   "obligated_usd": 299.23,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELL PHONE SERVICE"
+  },
+  {
+   "award_id": "STU15022GR0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OZYEGIN UNIVERSITESI",
+   "status": "ended",
+   "title": "TO RESTORE THE GREEK ORTHODOX CHURCH OF PANAGIA PARAMYTHIA IN THE FENER NEIGHBORHOOD OF ISTANBUL AND BRING IT BACK TO LIFE FOR THE LOCAL COMMUNITY"
+  },
+  {
+   "award_id": "STU15023GR0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "ended",
+   "title": "TO SUPPORT EARTHQUAKE RELIEF EFFORTS THROUGH EMERGENCY STABILIZATION OF ANTIOCH GREEK ORTHODOX CHURCH AND PROTECTIVE MEASURES AT ANTIOCH SYNAGOGUE, AS WELL AS DOCUMENTATION OF DAMA"
+  },
+  {
+   "award_id": "STU15024GR0077",
+   "obligated_usd": -640.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO FORTIFY ADVOCACY FOR LGBTI+ RIGHTS IN MERSIN BY LEVERAGING STRATEGIC COLLABORATIONS AND STAKEHOLDER ENGAGEMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 67239.9,
+  "2026": 529921.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 597161.18,
+ "office": "U.S. EMBASSY ANKARA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ankara/",
+ "window": "FY2025-FY2027"
+}

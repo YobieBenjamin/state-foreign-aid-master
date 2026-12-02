@@ -1,0 +1,99 @@
+{
+ "awards": 93,
+ "awards_covering_other_countries": 0,
+ "country": "Kyrgyzstan",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3743205.16,
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "SKG10023CA0003",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "DELIVER ENGLISH INSTRUCTION AND CURATE NETWORKING EVENTS TO DEVELOP A COHORT OF 1,080 ENERGY AND ENVIRONMENTAL PROFESSIONALS FROM C5 COUNTRIES WITH THE LANGUAGE SKILLS AND CONNECTI"
+  },
+  {
+   "award_id": "SPMWRA25CA0013",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,000,000 FOR CONVENTIONAL WEAPONS DESTRUCTION AND AMMUNITION MANAGEMENT IN KYRGYZ REPUBLIC"
+  },
+  {
+   "award_id": "72011524C00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/KYRGYZ REPUBLIC GREEN SOLUTIONS ACTIVITY IS REQUIRED TO PROMOTE ECONOMIC GROWTH WHILE BUILDING THE CAPACITY OF THE KYRGYZ REPUBLIC TO ADAPT TO AND MITIGATE THE EFFECTS OF CLI"
+  },
+  {
+   "award_id": "72011524CA00003",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "CURE TUBERCULOSIS PROJECT 2"
+  },
+  {
+   "award_id": "SKG10024CA0055",
+   "obligated_usd": 300000.0,
+   "origin": "State award",
+   "recipient": "SHKOLA ANGLISKOGO YAZYKA, OF",
+   "status": "active",
+   "title": "TO IMPLEMENT ENGLISH FOR YOUNG PROFESSIONALS PROGRAM IN SEVEN REGIONS OF KYRGYZSTAN 2024-2025"
+  },
+  {
+   "award_id": "72011523S00002",
+   "obligated_usd": 30096.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SAL/BEN USPSC OFFSHORE-HIRE GLOBAL HEALTH SECURITY AGENDA ADVISOR, USAID/KYRGYZ REPUBLIC"
+  },
+  {
+   "award_id": "72011520F00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE USAID KYRGYZ REPUBLIC AGRO TRADE ACTIVITY WILL SUPPORT JOB CREATION, STRENGTHEN VALUE CHAINS (VCS), AND IMPROVE THE BUSINESS ENABLING ENVIRONMENT THROUGH INTERVENTIONS THAT BOO"
+  },
+  {
+   "award_id": "72011521P00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "OSOO M-VECTOR",
+   "status": "ended",
+   "title": "THE PUBLIC OPINION POLL ACTIVITY WILL BE CONDUCTED OVER THE PERIOD OF FIVE YEARS AND WILL INCLUDE FIVE PUBLIC OPINION POLLS AND ASSOCIATED FOCUS GROUP DISCUSSION, WHICH WILL BE CON"
+  },
+  {
+   "award_id": "72011521S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SAL/BEN USPSC OFF-SHORE, SENIOR DEMOCRATIC DEVELOPMENT SPECIALIST, USAID/KYRGYZ REPUBLIC, JUNE 20, 2021- JUNE 17, 2023 INCREMENTALLY FUNDED THROUGH JUNE 18, 2022"
+  },
+  {
+   "award_id": "72011523F50006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "20 MONITORS FOR USAID/KR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2708829.96,
+  "2026": -121939.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 2586890.84,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kyrgyzstan/",
+ "window": "FY2025-FY2027"
+}

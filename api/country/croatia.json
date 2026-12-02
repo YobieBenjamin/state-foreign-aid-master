@@ -1,0 +1,91 @@
+{
+ "awards": 9,
+ "awards_covering_other_countries": 0,
+ "country": "Croatia",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1796401.18,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SHR90024GR0070",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTAR ZA DEMOKRACIJU I PRAVO MIKO TRIPALO",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO ADDRESS THE INSUFFICIENT FOCUS ON RULE OF LAW, GOOD GOVERNANCE, AND ANTI-CORRUPTION AT THE LOCAL LEVEL IN CROATIA"
+  },
+  {
+   "award_id": "SHR90024GR0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "KUCA LJUDSKIH PRAVA ZAGREB",
+   "status": "ended",
+   "title": "THE PROJECT TITLED \" STRENGTHENING THE RESEARCH, MONITORING, ADVOCACY AND WATCHDOG CAPACITIES OF CIVIL SOCIETY FOR UPHOLDING DEMOCRACY, HUMAN RIGHTS AND THE RULE OF LAW IN CROATIA "
+  },
+  {
+   "award_id": "SHR90024GR0072",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "APR",
+   "status": "active",
+   "title": "THIS PROJECT AIMS TO COMBAT CORRUPTION IN THE WESTERN BALKANS BY EMPOWERING YOUNG LEADERS TO PROMOTE ACTIVE CITIZENSHIP AND DEMOCRATIC PARTICIPATION"
+  },
+  {
+   "award_id": "19AQMM21F7634",
+   "obligated_usd": -24336.16,
+   "origin": "State award",
+   "recipient": "DELOITTE & TOUCHE LLP",
+   "status": "ended",
+   "title": "PSP BALKANS RENEWABLE ENERGY"
+  },
+  {
+   "award_id": "SHR90024GR0069",
+   "obligated_usd": -56874.67,
+   "origin": "State award",
+   "recipient": "UDRUGA POMAK",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO IMPROVE PUBLIC SECTOR TRANSPARENCY AND SUPPORT ACCOUNTABILITY IN CROATIA BY ENHANCING ACCESS TO INFORMATION, RAISING AWARENESS ON RULE OF LAW, AND STRENGTHENING"
+  },
+  {
+   "award_id": "SHR90023GR0022",
+   "obligated_usd": -67301.0,
+   "origin": "State award",
+   "recipient": "APR",
+   "status": "ended",
+   "title": "THIS PROJECT WILL CREATE FOR THE FIRST TIME IN CROATIA A CROSS SECTORAL COMMUNITY OF WOMEN AND ADVOCATES TO STRENGTHEN THE NEGOTIATION CAPACITY OF CROATIAN WOMEN"
+  },
+  {
+   "award_id": "SINLEC24GR5207",
+   "obligated_usd": -234822.47,
+   "origin": "State award",
+   "recipient": "LIGA ZA LUDSKE PRAVA",
+   "status": "ended",
+   "title": "BUILDING VICTIM-CENTERED, TRAUMA-INFORMED CRIMINAL JUSTICE SYSTEM CAPACITIES IN SLOVAKIA TO BETTER TACKLE CRIMES RELATED TO THE WAR OF RUSSIA AGAINST UKRAINE"
+  },
+  {
+   "award_id": "19AQMM22F1499",
+   "obligated_usd": -358799.09,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "ended",
+   "title": "CROATIA - TWO (2) NON-INTRUSIVE INSPECTION SYSTEMS, TRAINING, INSTALLATION, PROGRAM MANAGEMENT SUPPORT, AND EXTENDED WARRANTY PERIODS"
+  },
+  {
+   "award_id": "SPMWRA22GR0029",
+   "obligated_usd": -1054267.79,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "ended",
+   "title": "NEW AWARD FOR $1,200,000 TO ITF IN CROATIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -660922.51,
+  "2026": -1135478.67,
+  "2027": 0.0
+ },
+ "obligated_usd": -1796401.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/croatia/",
+ "window": "FY2025-FY2027"
+}

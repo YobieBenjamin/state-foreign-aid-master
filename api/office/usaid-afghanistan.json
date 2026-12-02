@@ -1,0 +1,97 @@
+{
+ "awards": 72,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 72,
+ "largest_awards": [
+  {
+   "award_id": "72030620CA00006",
+   "obligated_usd": 4154313.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72030624C00001",
+   "obligated_usd": 694801.33,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE TECHNICAL SERVICES UNDER THE WOMEN AND MEN IN AGRICULTURE (WAMA) ACTIVITY FOR USAID AFGHANISTAN MISSION AS DESCRIBED IN THE SECTION C OF "
+  },
+  {
+   "award_id": "72030625S00001",
+   "obligated_usd": 39073.79,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SAL/BEN USPSC EPP SENIOR PROGRAM AND PROJECT DEVELOPMENT ADVISOR, USAID/AFGHANISTAN"
+  },
+  {
+   "award_id": "72030625P00004",
+   "obligated_usd": 13189.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OUTPLACEMENT SERVICES FOR 11 USDHS SERVED IN THE AFGHANISTAN MISSION"
+  },
+  {
+   "award_id": "72030622S00013",
+   "obligated_usd": 908.57,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS TO OBLIGATE $196,994"
+  },
+  {
+   "award_id": "72030618C00011",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USAID OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72030619C00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USAID OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72030620CA00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72030621CA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72030622IO00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "STRENGTHENING RURAL LIVELIHOODS AND FOOD SECURITY ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -7057358.99,
+  "2026": -18507436.53,
+  "2027": 0.0
+ },
+ "obligated_usd": -25564795.52,
+ "office": "USAID/AFGHANISTAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-afghanistan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 92,
+ "awards_covering_other_countries": 1,
+ "country": "Kazakhstan",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5369884.98,
+ "former_usaid": 32,
+ "largest_awards": [
+  {
+   "award_id": "72011520F00010",
+   "obligated_usd": 5900000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "TASK ORDER TO IMPLEMENT USAIDS POWER CENTRAL ASIA ACTIVITY PHASE I"
+  },
+  {
+   "award_id": "SINLEC25LA0055",
+   "obligated_usd": 2800332.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "STRENGTHEN THE INSTITUTIONAL AND PROFESSIONAL CAPACITY OF THE POLICE TO PROVIDE RELIABLE AND EFFECTIVE SERVICES TO THE COMMUNITY AND REBUILD PUBLIC TRUST IN THE LAW ENFORCEMENT SYS"
+  },
+  {
+   "award_id": "72011523F00005",
+   "obligated_usd": 2506174.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THE GOAL OF E4 IS TO INCREASE EMPLOYMENT AND JOBS THROUGH INCREASED PRIVATE PRODUCTIVITY AND COMPETITIVENESS"
+  },
+  {
+   "award_id": "SSJTIP23GR0009",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "PROTECTION CHILD VICTIMS OF TRAFFICKING IN SOUTHERN KAZAKHSTAN"
+  },
+  {
+   "award_id": "72011522CA00004",
+   "obligated_usd": 900000.0,
+   "origin": "Former USAID award",
+   "recipient": "L'ASSOCIATION INTERNATIONALE DES PERSONNES LESBIENNES, GAYS, BISEXUELLES, TRANS ET INTERSEXES DE LA REGION EUROPEENNE",
+   "status": "ended",
+   "title": "STRENGTHENING HUMAN RIGHTS AND EQUALITY IN CENTRAL ASIA"
+  },
+  {
+   "award_id": "SPMWRA21CA3039",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,500,000 IN FY21/22 NADR-CWD KAZAKHSTAN BILATERAL FUNDS"
+  },
+  {
+   "award_id": "SKZ10026CA0005",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "MADENI QAZYNA QORY, OF",
+   "status": "active",
+   "title": "TO DIGITALLY PRESERVE ENDANGERED KAZAKH TRADITIONAL DANCES USING U"
+  },
+  {
+   "award_id": "SKZ10026CA0018",
+   "obligated_usd": 180000.0,
+   "origin": "State award",
+   "recipient": "ABAI REGIONAL UNIVERSAL LIBRARY DEVELOPMENT FUND OF THE ABAI REGION",
+   "status": "active",
+   "title": "CELEBRATION OF THE LEGACY OF THE 19TH-CENTURY AMERICAN EXPLORER AND JOURNALIST GEORGE KENNAN AT THE ABAI REGIONAL UNIVERSAL LIBRARY"
+  },
+  {
+   "award_id": "19KZ1025F0049",
+   "obligated_usd": 168582.86,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC"
+  },
+  {
+   "award_id": "72011524FA00001",
+   "obligated_usd": 120000.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSOCIATION OF LEGAL ENTITIES \"CENTRAL ASIAN ASSOCIATION OF PEOPLE LIVING WITH HIV\"",
+   "status": "active",
+   "title": "USAID/CENTRAL ASIA'S ENSURING ACCESSIBILITY TO QUALITY HIV SERVICES \"SAPA\" ACTIVITY IN KAZAKHSTAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 15089581.82,
+  "2026": -3031971.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 12057610.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kazakhstan/",
+ "window": "FY2025-FY2027"
+}

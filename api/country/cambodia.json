@@ -1,0 +1,99 @@
+{
+ "awards": 46,
+ "awards_covering_other_countries": 1,
+ "country": "Cambodia",
+ "currently_funded": 13,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3311699.76,
+ "former_usaid": 26,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26VC0032",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO PROVIDE STABILITY , SELF-RELIANCE, AND RELOCATION ASSISTANCE ALONG THE THAILAND-CAMBODIA BORDER IN SUPPORT OF THE THAILAND CAMBODIA PEACE PLAN"
+  },
+  {
+   "award_id": "SPMWRA24GR0027",
+   "obligated_usd": 12104182.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,250,000 IN CAMBODIA"
+  },
+  {
+   "award_id": "SPMWRA24GR0028",
+   "obligated_usd": 11200000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,400,000 IN CAMBODIA"
+  },
+  {
+   "award_id": "72044222C00002",
+   "obligated_usd": 5716154.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "EO14042 THE OVERARCHING GOAL OF THE FEED THE FUTURE CAMBODIA AGRICULTURE PARTNERSHIP HUB ACTIVITY IS TO PROMOTE SUSTAINABLE, BROAD-BASED ECONOMIC GROWTH THROUGH INCREASED DIVERSIFI"
+  },
+  {
+   "award_id": "72044222C00001",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "EO14042 - THE GOAL OF USAID MORODOK BAITANG IS TO FOSTER SUSTAINABLE, CONSERVATION-FRIENDLY, CLIMATE-SMART, AND SOCIALLY EQUITABLE ECONOMIC GROWTH TO ACHIEVE CAMBODIAN NATIONAL DEV"
+  },
+  {
+   "award_id": "SPMWRA26CA0004",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "NORSK FOLKEHJELP",
+   "status": "active",
+   "title": "APPROVES A NEW AWARD FOR $5,000,000 FOR DEMINING AND UXO CLEARANCE"
+  },
+  {
+   "award_id": "72044221CA00001",
+   "obligated_usd": 4778489.0,
+   "origin": "Former USAID award",
+   "recipient": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID DIGITAL FUTURE CAMBODIA IS TO CREATE A COHORT OF CAMBODIAN YOUTH WITH ENTERPRISE-DRIVEN SKILLS, TRAINING, AND QUALIFICATIONS THAT WILL HELP THEM CONTRIBUTE TO "
+  },
+  {
+   "award_id": "SPMWRA26CA0017",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "APOPO US INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $3,000,000 IN CAMBODIA FOR 36 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA25CA0012",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "GOLDEN WEST HUMANITARIAN FOUNDATION",
+   "status": "active",
+   "title": "APPROVES A NEW AWARD FOR $2"
+  },
+  {
+   "award_id": "SSJTIP25GR0004",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO STRENGTHEN SURVIVOR PROTECTION AND SERVICES FOR ALL FORMS OF TIP THROUGH ENHANCED VICTIM IDENTIFICATION DEMAND DRIVEN DELIVERY OF SERVICES AND REINTEGRATION OPTIONS IN PROVINCES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 28143174.99,
+  "2026": 39248844.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 67392019.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cambodia/",
+ "window": "FY2025-FY2027"
+}

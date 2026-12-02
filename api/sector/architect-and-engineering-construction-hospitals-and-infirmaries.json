@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0163",
+   "obligated_usd": 243547.48,
+   "origin": "State award",
+   "recipient": "ASINTER INGENIEROS S A S",
+   "status": "active",
+   "title": "45/3128/A&E PROTECTION TO GRIN3 /10261027"
+  },
+  {
+   "award_id": "72065624C00006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TEC - TECNICOS CONSTRUTORES LIMITADA",
+   "status": "ended",
+   "title": "CONSTRUCTION OF HEALTH FACILITIES (HFS) IN NAMPULA PROVINCE"
+  },
+  {
+   "award_id": "72065624C00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SERRALHARIA E CONSTRUCOES NASSER, LDA",
+   "status": "ended",
+   "title": "CONSTRUCTION OF HEALTH FACILITIES (HFS) IN CABO DELGADO PROVINCE (LOT 2)"
+  },
+  {
+   "award_id": "72066924C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BK ENTERPRISE, INC",
+   "status": "ended",
+   "title": "EG/HEALTH:SOLARIZATION OF JOHN F"
+  },
+  {
+   "award_id": "72066924P00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BK ENTERPRISE, INC",
+   "status": "ended",
+   "title": "EG/HEALTH: THIS ACTION IS TO REHABILITATE TWO COUNTY DEPOTS IN GRAND GEDEH AND RIVER GEE"
+  },
+  {
+   "award_id": "19GE5022F0572",
+   "obligated_usd": -280.6,
+   "origin": "State award",
+   "recipient": "ZIAS ARCHITECTURE & ENGINEERING, PLLC",
+   "status": "ended",
+   "title": "CMS FOR THE FIRST OPTION YEAR, CDC ETHIOPIA  - TRAVEL COSTS TO RPSO, GERMANY, FOR TEP"
+  },
+  {
+   "award_id": "19GE5024F0038",
+   "obligated_usd": -20000.0,
+   "origin": "State award",
+   "recipient": "ZIAS ARCHITECTURE & ENGINEERING, PLLC",
+   "status": "ended",
+   "title": "TASK ORDER FOR OY3 OF AE DESIGN CMS ZIAS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -280.6,
+  "2026": 223547.48,
+  "2027": 0.0
+ },
+ "obligated_usd": 223266.88,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-hospitals-and-infirmaries/",
+ "sector": "ARCHITECT AND ENGINEERING- CONSTRUCTION: HOSPITALS AND INFIRMARIES",
+ "window": "FY2025-FY2027"
+}

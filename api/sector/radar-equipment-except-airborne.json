@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25C1050",
+   "obligated_usd": 35316331.0,
+   "origin": "State award",
+   "recipient": "ECHODYNE CORP",
+   "status": "ended",
+   "title": "COUNTER-DRONE RADARS, TECHNICAL SUPPORT, AND TRAINING"
+  },
+  {
+   "award_id": "19AQMM26C0298",
+   "obligated_usd": 26886117.97,
+   "origin": "State award",
+   "recipient": "ECHODYNE CORP",
+   "status": "active",
+   "title": "INL KYIV RADAR SYSTEMS, SPARE PARTS, TRAINING, AND TECHNICAL SUPPORT"
+  },
+  {
+   "award_id": "19AQMM26C0301",
+   "obligated_usd": 24664616.39,
+   "origin": "State award",
+   "recipient": "RADA TECHNOLOGIES LLC",
+   "status": "active",
+   "title": "INL RADARS, SPARE PARTS, TECHNICAL SUPPORT, AND TRAINING"
+  },
+  {
+   "award_id": "19AQMM25C1051",
+   "obligated_usd": 8996350.0,
+   "origin": "State award",
+   "recipient": "RADA TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "COUNTER-UAS RADARS, TECHNICAL SUPPORT, AND TRAINING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 44312681.0,
+  "2026": 51550734.36,
+  "2027": 0.0
+ },
+ "obligated_usd": 95863415.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/radar-equipment-except-airborne/",
+ "sector": "RADAR EQUIPMENT, EXCEPT AIRBORNE",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 72,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 42,
+ "largest_awards": [
+  {
+   "award_id": "19TS8026P1064",
+   "obligated_usd": 152189.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA PEDAGOGICAL BLOCK FURNITURE"
+  },
+  {
+   "award_id": "19SS3025P0055",
+   "obligated_usd": 48668.0,
+   "origin": "State award",
+   "recipient": "GEEBEE GARMENTS FZE",
+   "status": "ended",
+   "title": "JUBA - MGT_ASSORTED CARTRIDGES/TONERS FOR OPENET PRINTERS"
+  },
+  {
+   "award_id": "19TS8025P1380",
+   "obligated_usd": 44938.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15576690: INL - JUS - PROBATION OFFICE IT EQUIPMENT"
+  },
+  {
+   "award_id": "19KE5026P1759",
+   "obligated_usd": 44850.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA-NIR LAB DRUG TESTING EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMA25F0185",
+   "obligated_usd": 38205.9,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOPS"
+  },
+  {
+   "award_id": "19SS3025P0060",
+   "obligated_usd": 37958.14,
+   "origin": "State award",
+   "recipient": "PACIFIC STAR CORPORATION",
+   "status": "ended",
+   "title": "PROCUREMENT OF OFFICE SUPPLIES - QUARTER THREE ORDERS"
+  },
+  {
+   "award_id": "19KV4225P0091",
+   "obligated_usd": 35072.4,
+   "origin": "State award",
+   "recipient": "GJIRAFA, INC - DEGA NE KOSOVE",
+   "status": "ended",
+   "title": "INL XKS - COMPUTERS FOR SPECIALIST CHAMBER"
+  },
+  {
+   "award_id": "7200GH25PC00029",
+   "obligated_usd": 19950.0,
+   "origin": "Former USAID award",
+   "recipient": "CQ-ROLL CALL, INC",
+   "status": "ended",
+   "title": "QUARTERLY CONGRESSIONAL SUBSCRIPTIONS FOR P3 OFFICE (1 YEAR)"
+  },
+  {
+   "award_id": "72049225P00032",
+   "obligated_usd": 18000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "SECURED DRIVE/KEYS AEGIS & TONERS"
+  },
+  {
+   "award_id": "7200GH25PC00003",
+   "obligated_usd": 17611.28,
+   "origin": "Former USAID award",
+   "recipient": "PANERA BREAD COMPANY",
+   "status": "ended",
+   "title": "FY24 DIRECT: PANERA BREAD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 298308.61,
+  "2026": 204589.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 502897.73,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-supplies/",
+ "sector": "OFFICE SUPPLIES",
+ "window": "FY2025-FY2027"
+}

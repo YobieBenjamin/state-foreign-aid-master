@@ -1,0 +1,97 @@
+{
+ "awards": 42,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SIS50026CA0013",
+   "obligated_usd": 391834.0,
+   "origin": "State award",
+   "recipient": "ASSOCIAZIONE PRO TERRA SANCTA ETS",
+   "status": "active",
+   "title": "TO PROTECT AND PRESERVE THE HISTORICAL, ARTISTIC, AND ARCHAEOLOGICAL HERITAGE OF CHRISTIANITY IN THE CITY OF TAYBEH THROUGH THE CONTINUATION OF THE CONSERVATION AND REHABILITATION "
+  },
+  {
+   "award_id": "191S4026P0246",
+   "obligated_usd": 229500.85,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "TRANSLATION SERVICES"
+  },
+  {
+   "award_id": "191S4025F0022",
+   "obligated_usd": 198851.3,
+   "origin": "State award",
+   "recipient": "BITUHIT - YOSSI SCHWARTZ INSURANCE AGANCY",
+   "status": "ended",
+   "title": "GOV MANDATORY INSURANCES PER LOCAL LAW"
+  },
+  {
+   "award_id": "191S4026P0401",
+   "obligated_usd": 80428.95,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LOCAL PURCHASE OF A VEHICLE FOR OFFICIAL USE"
+  },
+  {
+   "award_id": "191S4025F0250",
+   "obligated_usd": 38881.89,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "POST LANGUAGE PROGRAM"
+  },
+  {
+   "award_id": "191S4025P0611",
+   "obligated_usd": 25000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "STORAGE FEES"
+  },
+  {
+   "award_id": "191S4024P0491",
+   "obligated_usd": 24000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191S4026K0104",
+   "obligated_usd": 9170.23,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "ANNUAL GPS COVERAGEW FOR 86 GOVERNMENT OWNED VEHICLES"
+  },
+  {
+   "award_id": "SIS40025IN0002",
+   "obligated_usd": 1000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SIS40025IN0003",
+   "obligated_usd": 600.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1968.68,
+  "2026": 371797.87,
+  "2027": 0.0
+ },
+ "obligated_usd": 369829.19,
+ "office": "U.S. EMBASSY JERUSALEM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-jerusalem/",
+ "window": "FY2025-FY2027"
+}

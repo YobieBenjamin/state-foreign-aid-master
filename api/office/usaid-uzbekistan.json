@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72012223C00001",
+   "obligated_usd": 2110000.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "TO ACHIEVE SUSTAINABLE AND INCLUSIVE ECONOMIC GROWTH, THE MARKET SYSTEMS TRANSFORMED ACTIVITY WILL FOCUS ON STRENGTHENING BUSINESSES AND THE BUSINESS-ENABLING ENVIRONMENT IN TARGET"
+  },
+  {
+   "award_id": "72012225P00002",
+   "obligated_usd": 13491.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE OUTPLACEMENT SERVICES OUTLINES THE SCOPE OF WORK AS FOLLOWING:  SCOPE OF WORK:   CAREER DOCUMENTS  THREE (3) KEYWORD-OPTIMIZED RESUMES: TAILORED FOR DIFFERENT ROLES, EACH RESUM"
+  },
+  {
+   "award_id": "72012223CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE TB FREE UZBEKISTAN ACTIVITY IS TO ACHIEVE 2027 NATIONAL/ UNITED NATIONS HIGH LEVEL MEETING (UNHLM) TUBERCULOSIS TARGETS THROUGH OPTIMIZED REACH, CURE, PREVENT AN"
+  },
+  {
+   "award_id": "72012223F00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID LOCAL GOVERNANCE ACTIVITY"
+  },
+  {
+   "award_id": "72012224P00001",
+   "obligated_usd": -26566.0,
+   "origin": "Former USAID award",
+   "recipient": "PRAXIS PLUS LLC",
+   "status": "ended",
+   "title": "USAID/UZBEKISTAN - DEIA FELLOWSHIP - CULTIVATING INCLUSION FELLOWSHIPS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2096925.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2096925.0,
+ "office": "USAID/UZBEKISTAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-uzbekistan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 66,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19C01527P0004",
+   "obligated_usd": 240060.09,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "45/2330/CONSTRUCTION MATERIALS AND TOOLS FOR COLAR/1026"
+  },
+  {
+   "award_id": "19GT5026C0008",
+   "obligated_usd": 227087.65,
+   "origin": "State award",
+   "recipient": "TORRES IN SITU SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "GUATEMALA - INL-G MRI IBI CHAHAL ALTA VERAPAZ CHECKPOINT"
+  },
+  {
+   "award_id": "19C01526P0132",
+   "obligated_usd": 163310.17,
+   "origin": "State award",
+   "recipient": "ANGEL RAFAEL RINCON MARINO",
+   "status": "ended",
+   "title": "43/DIRAN/HARDWARE SUPPLIES & FILL MATTS/0926"
+  },
+  {
+   "award_id": "19C01525P0123",
+   "obligated_usd": 153400.83,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "46/RSE/CNP K9 UNIT INFRASTRUCTURE IMPROVEMENT CENOP/0925"
+  },
+  {
+   "award_id": "19C01525P0154",
+   "obligated_usd": 144361.33,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "46/RSE/CONSTR MATERIALS FOR SAFETY LOPEZ DE MICAY/CAUCA/1025"
+  },
+  {
+   "award_id": "19C01526P0089",
+   "obligated_usd": 144169.53,
+   "origin": "State award",
+   "recipient": "DISEFER LTDA",
+   "status": "ended",
+   "title": "46/FORT/CNP BASE SECURITY CONSTRUCTION MATERIAL DICAR/0826"
+  },
+  {
+   "award_id": "19C01526P0069",
+   "obligated_usd": 138178.94,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "46/FORT/BASE SECURITY IMPROVEMENTMATERIAL JAMBALO DECAU/0726"
+  },
+  {
+   "award_id": "19C01526P0076",
+   "obligated_usd": 134641.64,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "CONSTRUCTION MATERIAL FOR STATIONS"
+  },
+  {
+   "award_id": "19C01526P0146",
+   "obligated_usd": 130039.22,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "46/FORT/BASE SECURITY MATERIALPETROLEA DENOR/0926"
+  },
+  {
+   "award_id": "19C01526P0103",
+   "obligated_usd": 125818.44,
+   "origin": "State award",
+   "recipient": "LA CASA DEL COLOR AS SAS",
+   "status": "ended",
+   "title": "46/FORT/BASE SECURITY MATERIAL PIEDRA SENTADA DECAU/0826"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 903636.53,
+  "2026": 3061263.19,
+  "2027": 651551.78
+ },
+ "obligated_usd": 4616451.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-construction-materials/",
+ "sector": "MISCELLANEOUS CONSTRUCTION MATERIALS",
+ "window": "FY2025-FY2027"
+}

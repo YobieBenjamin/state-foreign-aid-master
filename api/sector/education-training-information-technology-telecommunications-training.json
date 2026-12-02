@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0154",
+   "obligated_usd": 116753.18,
+   "origin": "State award",
+   "recipient": "GLOBAL SATELLITE ENGINEERING, LLC",
+   "status": "active",
+   "title": "48/SIU/ GSE TRACKING DEVICES AND PLATFORM/BRAND NAME 0926"
+  },
+  {
+   "award_id": "72052724P00063",
+   "obligated_usd": 32501.88,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRE A CONTRACTOR TO PROVIDE LOGISTICAL SUPPORT FOR PARTICIPANTS AND MANAGE THE PLANNING OF THE USAID-SPONSORED APEC HACKATHON EVENT ENTITLED \"INDIGENOUS WOMEN, ACCESS TO MARKETS  "
+  },
+  {
+   "award_id": "72011323F50004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT FOR USAID/BELARUS FROM COUNTERTRADE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32501.88,
+  "2026": 116753.18,
+  "2027": 0.0
+ },
+ "obligated_usd": 149255.06,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-information-technology-telecommunications-training/",
+ "sector": "EDUCATION/TRAINING- INFORMATION TECHNOLOGY/TELECOMMUNICATIONS TRAINING",
+ "window": "FY2025-FY2027"
+}

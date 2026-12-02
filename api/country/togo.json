@@ -1,0 +1,99 @@
+{
+ "awards": 71,
+ "awards_covering_other_countries": 0,
+ "country": "Togo",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -982675.51,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24VC0327",
+   "obligated_usd": 749995.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "FUNDING FOR UNICEF'S PROJECT IN TOGO ENTITLED \"ENSURING ACCESS TO BASIC SERVICES FOR REFUGEES, INTERNALLY DISPLACED PERSONS AND HOST COMMUNITIES IN AND AROUND SCHOOLS IN THE SAVANE"
+  },
+  {
+   "award_id": "72062425S00003",
+   "obligated_usd": 184890.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TOGO PMI ADVISOR"
+  },
+  {
+   "award_id": "72C0T122S00061",
+   "obligated_usd": 31232.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "19T04026F0011",
+   "obligated_usd": 17772.97,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT-TASK ORDER-CELLPHONE SERVICES PROVISION-JAN - MARCH 26"
+  },
+  {
+   "award_id": "19T04025F0263",
+   "obligated_usd": 17290.91,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT-TASK ORDER-CELLPHONE SERVICES PROVISION-SEPT-OCT 2025"
+  },
+  {
+   "award_id": "19AQMM19F3278",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DOWNRANGE OPERATIONS AND TRAINING LLC",
+   "status": "ended",
+   "title": "TOGO PMTC CONSTRUCTION"
+  },
+  {
+   "award_id": "SAQMIP23GR0049",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS CAPITAL DEVELOPMENT FUND",
+   "status": "active",
+   "title": "AAI FOOD SECURITY ACCELERATOR WILL WORK TO SCALE UP AFRICAN INVESTMENT FUNDS AND INCREASE THEIR ACCESS TO GLOBAL OR REGIONAL CAPITAL MARKETS"
+  },
+  {
+   "award_id": "STO40022GR0025",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPLY DRINKING WATER TO THE SCHOOL"
+  },
+  {
+   "award_id": "STO40022GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF A TRICYCLE AND FARMING EQUIPMENT TO IMPROVE CROP PRODUCTION AND ANIMAL HUSBANDRY"
+  },
+  {
+   "award_id": "STO40022GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSISTANCE REQUESTED FOR THE PURCHASE OF A TRICYCLE AND TRASH REMOVAL MATERIAL TO PROMOTE CLEAN ENVIRONMENT FOR THE COMMUNITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 773261.49,
+  "2026": -752616.26,
+  "2027": 0.0
+ },
+ "obligated_usd": 20645.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/togo/",
+ "window": "FY2025-FY2027"
+}

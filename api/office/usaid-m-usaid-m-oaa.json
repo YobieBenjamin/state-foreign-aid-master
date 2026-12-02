@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24N00002",
+   "obligated_usd": 69643295.24,
+   "origin": "Former USAID award",
+   "recipient": "IT CONCEPTS, INC.",
+   "status": "ended",
+   "title": "NEW PERSONNEL AWARD FOR HCTM"
+  },
+  {
+   "award_id": "7200AA22N00007",
+   "obligated_usd": 15488303.55,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "THE CONTRACTOR SHALL PROVIDE HUMAN RESOURCES DELIVERY AND TRANSFORMATION (HRDT) SERVICES TO THE   OFFICE OF HUMAN CAPITAL AND TALENT MANAGEMENT (HCTM)"
+  },
+  {
+   "award_id": "7200AA25C00007",
+   "obligated_usd": 2083567.5,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG EMERGING TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO IMPLEMENT THE USAID EMPLOYEE ASSISTANCE PROGRAM AND OTHER CRITICAL PSYCHO-SOCIAL SUPPORT SERVICES PROGRAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60785639.29,
+  "2026": 26429527.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 87215166.29,
+ "office": "USAID M|USAID M/OAA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-oaa/",
+ "window": "FY2025-FY2027"
+}

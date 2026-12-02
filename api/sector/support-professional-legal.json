@@ -1,0 +1,97 @@
+{
+ "awards": 33,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F7025",
+   "obligated_usd": 4205651.58,
+   "origin": "State award",
+   "recipient": "PRO-TELLIGENT, LLC",
+   "status": "active",
+   "title": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME"
+  },
+  {
+   "award_id": "19GE5024C0015",
+   "obligated_usd": 2200756.8,
+   "origin": "State award",
+   "recipient": "PRO-TELLIGENT, LLC",
+   "status": "ended",
+   "title": "ACQUISITION OF SERVICES FOR JUSTICE SECTOR ASSISTANCE PROGRAM (JSAP) ON BEHALF OF U"
+  },
+  {
+   "award_id": "7200AA25P00024",
+   "obligated_usd": 250000.0,
+   "origin": "Former USAID award",
+   "recipient": "BUCHANAN INGERSOLL & ROONEY PC",
+   "status": "ended",
+   "title": "INCREMENT PAYMENT OF $66,000 OF $200,000 FOR LAW FIRM CONTRACT FOR 6 MONTHS"
+  },
+  {
+   "award_id": "72051722C00001",
+   "obligated_usd": 95000.0,
+   "origin": "Former USAID award",
+   "recipient": "GIS GRUPO CONSULTOR EIRL",
+   "status": "ended",
+   "title": "NEW SUPPLY CHAIN MANAGEMENT STRENGTHENING (TECHNICAL ASSISTANCE TO THE DOMINICAN GOVERNMENT)"
+  },
+  {
+   "award_id": "19AM1026F0300",
+   "obligated_usd": 88880.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "POL-ECON-TO2-LEGAL SERV"
+  },
+  {
+   "award_id": "72MC1023M00008",
+   "obligated_usd": 61243.8,
+   "origin": "Former USAID award",
+   "recipient": "RELX INC.",
+   "status": "active",
+   "title": "PROCURE LEXISNEXIS LEGAL SOFTWARE FOR THE OFFICE OF GENERAL COUNSEL"
+  },
+  {
+   "award_id": "7200AA22S00034",
+   "obligated_usd": 48220.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "ADD $5,000 FOR RLO TIGER TEAM"
+  },
+  {
+   "award_id": "72038621P00014",
+   "obligated_usd": 47025.0,
+   "origin": "Former USAID award",
+   "recipient": "AZB & PARTNERS",
+   "status": "ended",
+   "title": "TO ACQUIRE SERVICES FROM LOCAL LAW FIRM TO PROVIDE LEGAL AND STRATEGY ADVICE"
+  },
+  {
+   "award_id": "72060825P00001",
+   "obligated_usd": 45000.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO PROCURE THE SERVICES OF A LOCAL LEGAL ATTORNEY"
+  },
+  {
+   "award_id": "19AM1026F0188",
+   "obligated_usd": 44040.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "POL-ECON-TO1-LEGAL SERV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2787802.56,
+  "2026": 4235832.93,
+  "2027": 0.0
+ },
+ "obligated_usd": 7023635.49,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-legal/",
+ "sector": "SUPPORT- PROFESSIONAL: LEGAL",
+ "window": "FY2025-FY2027"
+}

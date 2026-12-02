@@ -1,0 +1,99 @@
+{
+ "awards": 136,
+ "awards_covering_other_countries": 1,
+ "country": "Indonesia",
+ "currently_funded": 18,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -17530518.44,
+ "former_usaid": 60,
+ "largest_awards": [
+  {
+   "award_id": "72049722N00001",
+   "obligated_usd": 7990000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "USAID INDONESIA URBAN RESILIENT WATER, SANITATION, AND HYGIENE (IUWASH) TANGGUH ACTIVITY"
+  },
+  {
+   "award_id": "72049721F00001",
+   "obligated_usd": 7253133.47,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "SINAR"
+  },
+  {
+   "award_id": "72049721C00001",
+   "obligated_usd": 5503491.55,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "TERRESTRIAL ACTIVITY WILL ADVANCE INDONESIA'S OWN DEVELOPMENT GOALS TO BECOME SELF-RELIANT IN PROTECTING NATURAL RESOURCES WHILE BALANCING BIODIVERSITY CONSERVATION, REDUCTION OF G"
+  },
+  {
+   "award_id": "720DD122IO00005",
+   "obligated_usd": 4941765.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR INTERNATIONAL FORESTRY RESEARCH (CIFOR)",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO ALLOW USAID TO CONTRIBUTE TO MULTI-DONOR SUPPORTED, POLICY-RELEVANT RESEARCH PROJECTS LED BY CIFOR-ICRAF IN SUPPORT OF MANY USAID PRIORITIES, INC"
+  },
+  {
+   "award_id": "SEAPPD26CA0001",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "VELOS SOLUTIONS, LLC",
+   "status": "active",
+   "title": "THIS THREE YEAR PROGRAM PROVIDES ESSENTIAL CAPABILITIES TO INDONESIAN CYBER OFFICIALS TO BE ABLE TO 1"
+  },
+  {
+   "award_id": "72048624M00001",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "ASEAN USAID PARTNERSHIP PROGRAM"
+  },
+  {
+   "award_id": "72049722CA00005",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "YAYASAN KEANEKARAGAMAN HAYATI INDONESIA",
+   "status": "active",
+   "title": "COOPERATIVE AGREEMENT AWARD FOR EFFECTIVE MARINE CONSERVATION OR KONSERVASI LAUT EFEKTIF (KOLEKTIF) ACTIVITY"
+  },
+  {
+   "award_id": "SAQMMA26CA0477",
+   "obligated_usd": 3946719.29,
+   "origin": "State award",
+   "recipient": "THE ALLIANCE OF INDEPENDENT JOURNALISTS",
+   "status": "active",
+   "title": "TO STRENGTHEN THE CAPACITY OF JOURNALISTS, MEDIA OUTLETS, AND GOVERNMENT COMMUNICATORS ACROSS INDONESIA, THE PHILIPPINES, MALAYSIA, AND THE PACIFIC ISLANDS"
+  },
+  {
+   "award_id": "SPRMCO25VC0014",
+   "obligated_usd": 3200000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "IOM INDONESIA 2025 - ??ENHANCING THE HUMANITARIAN AND PROTECTION ENVIRONMENT TO REFUGEE ARRIVALS IN INDONESIA?"
+  },
+  {
+   "award_id": "72049722CA00001",
+   "obligated_usd": 2339659.0,
+   "origin": "Former USAID award",
+   "recipient": "KEMITRAAN BAGI PEMBARUAN TATA PEMERINTAHAN",
+   "status": "active",
+   "title": "DRG-INTEGRITAS WILL SUPPORT THE GOVERNMENT OF INDONESIA IN ITS CORRUPTION PREVENTION EFFORTS THROUGH STRENGTHENING A CULTURE OF INTEGRITY FOR BOTH THE PUBLIC AND PRIVATE SECTORS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 48036656.39,
+  "2026": 9122930.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 57159587.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/indonesia/",
+ "window": "FY2025-FY2027"
+}

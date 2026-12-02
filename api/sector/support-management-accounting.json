@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F0006",
+   "obligated_usd": 26902380.42,
+   "origin": "State award",
+   "recipient": "TREWON TECHNOLOGIES LLC",
+   "status": "active",
+   "title": "FINANCIAL RESOURCE MANAGEMENT SUPPORT SERVICES"
+  },
+  {
+   "award_id": "7200AA23C00024",
+   "obligated_usd": 10174817.42,
+   "origin": "Former USAID award",
+   "recipient": "CHUGACH DYNAMIC SOLUTIONS LLC",
+   "status": "active",
+   "title": "CAR ACCOUNTING SUPPORT SERVICES CONTRACT"
+  },
+  {
+   "award_id": "7200AA26C00001",
+   "obligated_usd": 1794816.06,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "FORENSIC ACCOUNTING AND LITIGATION RISK CONSULTANT SERVICES"
+  },
+  {
+   "award_id": "191NLE23C0008",
+   "obligated_usd": 519637.99,
+   "origin": "State award",
+   "recipient": "FIVE STONES INTELLIGENCE, INC.",
+   "status": "ended",
+   "title": "THE DEVELOPMENT AND DELIVERY OF COMPREHENSIVE FINANCIAL INVESTIGATIVE/ANALYSIS COURSES AS WELL AS IN-PERSON MENTORING AND ASSISTANCE IN CASE PREPARATION FROM HIGHLY EXPERIENCED SUB"
+  },
+  {
+   "award_id": "72001G25M00003",
+   "obligated_usd": 39585.0,
+   "origin": "Former USAID award",
+   "recipient": "SIKICH CPA LLC",
+   "status": "ended",
+   "title": "FOLLOW-ON FOR FORENSIC ACCOUNTING SERVICES UNDER 72001G20A00001/72001G21F50001"
+  },
+  {
+   "award_id": "191NLE24C0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTEGRATION TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "IT CONSULTING SERVICE"
+  },
+  {
+   "award_id": "72068520A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CABINET AUDIT AND MANAGEMENT CONSULTING SERVICES",
+   "status": "unknown",
+   "title": "BPA SET UP FOR FINANCIAL, AUDIT AND TECHNICAL ASSISTANCE SERVICES FOR USAID/SENEGAL FUNDED ACTIVITIES"
+  },
+  {
+   "award_id": "72068520A00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "GRANT THORNTON SENEGAL",
+   "status": "unknown",
+   "title": "BPA SET UP FOR FINANCIAL AUDIT AND TECHNICAL ASSISTANCE SERVICES FOR USAID/SENEGAL FUNDED ACTIVITIES"
+  },
+  {
+   "award_id": "72068520A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "KPMG SENEGAL",
+   "status": "unknown",
+   "title": "BPA SET UP FOR FINANCIAL AUDIT AND TECHNICAL ASSISTANCE SERVICES FOR USAID/SENEGAL FUNDED ACTIVITIES"
+  },
+  {
+   "award_id": "72068520A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MAX CONSULTING GROUP - SUARL",
+   "status": "unknown",
+   "title": "BPA SET UP FOR FINANCIAL AUDIT AND TECHNICAL ASSISTANCE SERVICES FOR USAID/SENEGAL FUNDED ACTIVITIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17224041.66,
+  "2026": 22204595.23,
+  "2027": 2600.0
+ },
+ "obligated_usd": 39431236.89,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-accounting/",
+ "sector": "SUPPORT- MANAGEMENT: ACCOUNTING",
+ "window": "FY2025-FY2027"
+}

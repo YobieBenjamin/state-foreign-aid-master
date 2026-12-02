@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE24F0014",
+   "obligated_usd": 2098998.56,
+   "origin": "State award",
+   "recipient": "SAFE BOATS INTERNATIONAL LLC",
+   "status": "active",
+   "title": "JOINT MARITIME FORCE-PANAMA: MARITIME INTERCEPTORS"
+  },
+  {
+   "award_id": "19CS8026P0766",
+   "obligated_usd": 237893.88,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8027P0085",
+   "obligated_usd": 187200.0,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01525P0137",
+   "obligated_usd": 99260.3,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "ended",
+   "title": "48/GRIN3/MARITIME ACCESSORIES/0925"
+  },
+  {
+   "award_id": "19C01525P0143",
+   "obligated_usd": 78605.45,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "ended",
+   "title": "48/GRIN3/ MATERIALS OVERHAUL  COLOMBIAN NAVY GRIN3 BOAT/0925"
+  },
+  {
+   "award_id": "19PM0726P0010",
+   "obligated_usd": 55309.0,
+   "origin": "State award",
+   "recipient": "CENTRAL FLORIDA YAMAHA INC",
+   "status": "ended",
+   "title": "MERCURY BOAT PARTS FOR INSTALL OF 300HP MOTORS"
+  },
+  {
+   "award_id": "191NLE24F0013",
+   "obligated_usd": 18747.0,
+   "origin": "State award",
+   "recipient": "SAFE BOATS INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "MARITIME INTERCEPTOR VESSELS"
+  },
+  {
+   "award_id": "19CS8025K0033",
+   "obligated_usd": 18658.66,
+   "origin": "State award",
+   "recipient": "ADVANCED THERMAL PRODUCTS, INC.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19CS8025K0649",
+   "obligated_usd": 11475.42,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8024P0470",
+   "obligated_usd": 175.0,
+   "origin": "State award",
+   "recipient": "THORDON BEARINGS INC",
+   "status": "ended",
+   "title": "1930"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 241001.83,
+  "2026": 2345021.44,
+  "2027": 187200.0
+ },
+ "obligated_usd": 2773223.27,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/ship-and-boat-propulsion-components/",
+ "sector": "SHIP AND BOAT PROPULSION COMPONENTS",
+ "window": "FY2025-FY2027"
+}

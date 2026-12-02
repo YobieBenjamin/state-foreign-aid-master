@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEG30021GR3047",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "ended",
+   "title": "CONDUCT A 33 MONTH CONSERVATION AND PRESERVATION PROJECT ENTITLED, TAKIYYAT IBRAHIM AL GULSHANI COMPLEX CONSERVATION PROJECT, PHASE TWO FROM OCTOBER 1, 2021 THROUGH JUNE 30, 2024"
+  },
+  {
+   "award_id": "SEG30022GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARCHINOS LTD",
+   "status": "ended",
+   "title": "CONSERVATION WORK OF THE FUNERARY COMPLEX OF SULTAN QAITBEY WHICH IS LOCATED WITHIN THE NORTHERN CEMETERY SECTION OF THE CITY OF THE DEAD IN CAIRO, KNOWN AS THE DESERT OF THE MAMLU"
+  },
+  {
+   "award_id": "SEG30024CA0014",
+   "obligated_usd": -77775.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GRANT OF FUNDS TO SUPPORT ASWAN INTERNATIONAL WOMEN FILM FESTIVAL WHICH AIMS TO EMPOWER EGYPTIAN YOUTH AUDIENCES, TO INCLUDE ESPECIALLY YOUNG FEMALE FILMMAKERS THROUGH ESTABLISHING"
+  },
+  {
+   "award_id": "SEG30024CA0022",
+   "obligated_usd": -133460.2,
+   "origin": "State award",
+   "recipient": "AMERICA-MIDEAST EDUCATIONAL AND TRAINING SERVICES, INC.",
+   "status": "ended",
+   "title": "GRANT OF FUNDS TO INCREASE THE EMPLOYABILITY AND EMPLOYMENT OF PERSONS WITH DISABILITIES, WOMEN, AND INDIVIDUALS FROM MARGINALIZED COMMUNITIES IN FULL TIME POSITIONS THAT OFFER UPW"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -77775.0,
+  "2026": -133460.2,
+  "2027": 0.0
+ },
+ "obligated_usd": -211235.2,
+ "office": "U.S.  EMBASSY CAIRO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-cairo/",
+ "window": "FY2025-FY2027"
+}

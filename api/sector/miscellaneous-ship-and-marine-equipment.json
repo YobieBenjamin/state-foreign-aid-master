@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RP3826P0045",
+   "obligated_usd": 45068.26,
+   "origin": "State award",
+   "recipient": "TIGRIS WAY CORP.",
+   "status": "ended",
+   "title": "INL - MARITIME VESSEL SPACE ACCOUNTABILITY KITS"
+  },
+  {
+   "award_id": "19CS8025K0179",
+   "obligated_usd": 16767.13,
+   "origin": "State award",
+   "recipient": "WING INFLATABLES, INC.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "191NLE23C0004",
+   "obligated_usd": -338.4,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "PURCHASE ORDER FOR INFLATABLE BOATS, ENGINES, SPARE PARTS AND TRAINING"
+  },
+  {
+   "award_id": "19CS8024P1098",
+   "obligated_usd": -16767.13,
+   "origin": "State award",
+   "recipient": "WING INFLATABLES, INC.",
+   "status": "ended",
+   "title": "1930"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -338.4,
+  "2026": 45068.26,
+  "2027": 0.0
+ },
+ "obligated_usd": 44729.86,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-ship-and-marine-equipment/",
+ "sector": "MISCELLANEOUS SHIP AND MARINE EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 43,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19UG5025F0106",
+   "obligated_usd": 1002639.82,
+   "origin": "State award",
+   "recipient": "JUBILEE HEALTH INSURANCE COMPANY OF UGANDA LIMITED",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19UG5026F0033",
+   "obligated_usd": 795645.11,
+   "origin": "State award",
+   "recipient": "JUBILEE HEALTH INSURANCE COMPANY OF UGANDA LIMITED",
+   "status": "active",
+   "title": "LES HEALTH INSURANCE SERVICES-BASE YEAR"
+  },
+  {
+   "award_id": "19UG5025P0336",
+   "obligated_usd": 26461.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DIESEL FUEL FOR RESIDENTIAL GENERATORS"
+  },
+  {
+   "award_id": "19UG5026P0096",
+   "obligated_usd": 25575.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DIESEL FUEL FOR RESIDENTIAL GENERATOR TOP UP"
+  },
+  {
+   "award_id": "SUG50019GR0018",
+   "obligated_usd": -0.01,
+   "origin": "State award",
+   "recipient": "WOMEN CARING AND COUNSELLING CENTRE",
+   "status": "ended",
+   "title": "PROVIDE INFO TO RELIGIOUS LEADERS AND ENCOURAGE POSITIVE PARENTING AND LIFE SKILLS TO MITYANA DIOCESE PARISHIONERS"
+  },
+  {
+   "award_id": "SUG50024GR0005",
+   "obligated_usd": -1.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "STRENGTHEN HIV/AIDS PREVENTION EFFORTS BY TRAINING 30 KPS AS PEER EDUCATORS, PROVIDE COMPREHENSIVE PSYCHO-SUPPORT TO SEX WORKERS, FISHERMEN, AND BODA BODA RIDERS, AND EQUIP THEM WI"
+  },
+  {
+   "award_id": "SUG50023GR0063",
+   "obligated_usd": -9.73,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE SSH PHILOSOPHY IS TO HELP COMMUNITIES TO HELP THEMSELVES"
+  },
+  {
+   "award_id": "SUG50019GR0027",
+   "obligated_usd": -20.63,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RAISE AWARENESS OF HIV/AIDS PREVENTION STRATEGIES AND EMPOWER LOCAL COMMUNITIES IN OYAM"
+  },
+  {
+   "award_id": "SUG50019GR0028",
+   "obligated_usd": -30.0,
+   "origin": "State award",
+   "recipient": "UGANDA MUSLIM SUPREME COUNCIL",
+   "status": "ended",
+   "title": "THE PROJECT WILL CONTRIBUTE TO THE IMPROVED HEALTH"
+  },
+  {
+   "award_id": "SUG50019GR0061",
+   "obligated_usd": -35.76,
+   "origin": "State award",
+   "recipient": "EMPOWERMENT FOR THE POOR UGANDA",
+   "status": "ended",
+   "title": "HIV/AIDS PREVENTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1025897.75,
+  "2026": 747625.13,
+  "2027": 0.0
+ },
+ "obligated_usd": 1773522.88,
+ "office": "U.S. EMBASSY KAMPALA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kampala/",
+ "window": "FY2025-FY2027"
+}

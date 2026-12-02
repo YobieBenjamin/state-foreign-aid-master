@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72065621C00001",
+   "obligated_usd": 13966803.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICA GLOBAL LOGISTICS MOCAMBIQUE, S.A",
+   "status": "active",
+   "title": "THE AUTHORIZED AGENT IS REQUESTED TO ISSUE AN RFP TO PROCURE 4PL SERVICES FOR THE TRANSPORTATION OF COMMODITIES"
+  },
+  {
+   "award_id": "191NLE26F0005",
+   "obligated_usd": 1599999.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT INTEGRATED LOGISTICS SERVICES, LLC",
+   "status": "active",
+   "title": "INL COLOMBIA FREIGHT FORWARDING OY2"
+  },
+  {
+   "award_id": "191NLE25F0002",
+   "obligated_usd": 759075.34,
+   "origin": "State award",
+   "recipient": "GOLDBELT INTEGRATED LOGISTICS SERVICES, LLC",
+   "status": "ended",
+   "title": "OPTION YEAR ONE TASK ORDER FOR FREIGHT FORWARDING INL COLOMBIA"
+  },
+  {
+   "award_id": "72001G24C00010",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "WILLIAMS, ADLEY & COMPANY DC LLP",
+   "status": "ended",
+   "title": "TRAVEL FOLLOW-ON CONTRACT FOR FINANCIAL STATEMENT AUDIT SERVICES"
+  },
+  {
+   "award_id": "72001G24C00020",
+   "obligated_usd": 84321.35,
+   "origin": "Former USAID award",
+   "recipient": "RMA ASSOCIATES LLC",
+   "status": "ended",
+   "title": "USAID FISMA FY24 AUDIT INTERNATIONAL TRAVEL FOLLOW-ON"
+  },
+  {
+   "award_id": "19MG1025P0010",
+   "obligated_usd": 83797.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE FOR ONE YEAR 2024-2025"
+  },
+  {
+   "award_id": "19VE3026P0237",
+   "obligated_usd": 39500.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRUCKS AND BATHROOMS FOR THE EARTHQUAKE SUPPORT MISSION"
+  },
+  {
+   "award_id": "19MG1026F0017",
+   "obligated_usd": 35761.8,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR DECEMBER 2025"
+  },
+  {
+   "award_id": "19MG1026F0075",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR MARCH 2026"
+  },
+  {
+   "award_id": "19MG1026F0100",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR APRIL 2026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3984054.66,
+  "2026": 12971367.57,
+  "2027": 0.0
+ },
+ "obligated_usd": 16955422.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-other-other/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- OTHER: OTHER",
+ "window": "FY2025-FY2027"
+}

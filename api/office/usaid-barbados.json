@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "72053822M00002",
+   "obligated_usd": 6070617.88,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THE YOUTH RESILIENCE TO CRIME & VIOLENCE IN THE CARIBBEAN ACTIVITY IS TO ENGAGE AND EMPOWER YOUTH AND OTHER KEY POPULATIONS TO BUILD RESILIENT COMMUNITIES IN THE CAR"
+  },
+  {
+   "award_id": "72053822IO00002",
+   "obligated_usd": 4376442.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "THIS COST-TYPE PIO AGREEMENT WITH UNDP SEEKS TO STRENGTHEN EVIDENCE BASED DECISION MAKING AMONG AGENCIES RESPONSIBLE FOR REDUCING AND RESPONDING TO YOUTH CRIME"
+  },
+  {
+   "award_id": "72053822F00002",
+   "obligated_usd": 2599264.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY WOULD BE TO STRENGTHEN THE BUSINESS ENABLING ENVIRONMENT IN OUR AREAS OF RESPONSIBILITY"
+  },
+  {
+   "award_id": "72053822M00001",
+   "obligated_usd": 1526148.0,
+   "origin": "Former USAID award",
+   "recipient": "THE CADMUS GROUP LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS POLICY AND REGULATORY REFORM FOR RESILIENCE ACTIVITY (PROSE) TASK ORDER (TO) IS TO SUPPORT NATIONAL GOVERNMENTS WITHIN THE EASTERN AND SOUTHERN CARIBBEAN IN STR"
+  },
+  {
+   "award_id": "72053825IO00001",
+   "obligated_usd": 307625.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "SURINAME 2025 ELECTIONS SUPPORT ACTIVITY"
+  },
+  {
+   "award_id": "72053822F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BIXAL SOLUTIONS INCORPORATED",
+   "status": "ended",
+   "title": "THE CONTRACTOR WILL PROVIDE TECHNICAL SERVICES TO DESIGN AND CARRY OUT MONITORING, EVALUATION AND LEARNING SERVICES FOR THE USAID/ EASTERN AND SOUTHERN CARIBBEAN REGION"
+  },
+  {
+   "award_id": "72053823IO00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ORGANISATION OF EASTERN CARIBBEAN STATES OECS",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS TO PROVIDE SUPPORT FOR OPPORTUNITIES TO ADVANCE AND SUPPORT YOUTH FOR SUCCESS ACTIVITY (OASYS) ACTIVITY"
+  },
+  {
+   "award_id": "72053824C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE CARIBBEAN RESILIENT ECONOMIES AND SECTORS ACTIVITY IS TO REDUCE CONSTRAINTS TO CLIMATE AND DISASTER FINANCE AND INCREASE INVESTMENTS IN CLIMATE AND DISASTER RESI"
+  },
+  {
+   "award_id": "72053824F50002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "BPA CALL FOR THE PURCHASE OF IT EQUIPMENT FOR USAID/ESC"
+  },
+  {
+   "award_id": "72053824GR00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SAINT VINCENT AND THE GRENADINES RED CROSS SOCIETY",
+   "status": "ended",
+   "title": "HUMANITARIAN ASSISTANCE TO SAINT VINCENT AND THE GRENADINES IN RESPONSE TO HURRICANE BERYL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14769398.88,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 14769398.88,
+ "office": "USAID/BARBADOS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-barbados/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,27 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 2,
+ "country": "Palau",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "720BHA22IO00138",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "INCLUSIVE MITIGATION AND COMMUNITY-BASED DISASTER RISK MANAGEMENT IN PALAU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palau/",
+ "window": "FY2025-FY2027"
+}

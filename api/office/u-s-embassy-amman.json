@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SJO10025GR0007",
+   "obligated_usd": 1600000.0,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CENTER OF RESEARCH, INCORPORATED",
+   "status": "active",
+   "title": "ADVANCING PRESERVATION AND PROTECTION OF CULTURAL HERITAGE IN THE HOLY LAND: THE PALACE AND PORT AT KALLIRHOE ON THE DEAD SEA"
+  },
+  {
+   "award_id": "SJO10026GR0003",
+   "obligated_usd": 410522.0,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CENTER OF RESEARCH, INCORPORATED",
+   "status": "active",
+   "title": "CONSERVATION OF THE ROMAN IMPERIAL (2ND-CENTURY A"
+  },
+  {
+   "award_id": "19J01025P1096",
+   "obligated_usd": 47810.73,
+   "origin": "State award",
+   "recipient": "AL WASITA FOR SUPPORT SERVICES LLC",
+   "status": "ended",
+   "title": "EMBASSY FLEET WASHING SERVICE"
+  },
+  {
+   "award_id": "19J01025P1952",
+   "obligated_usd": 43251.41,
+   "origin": "State award",
+   "recipient": "ASTREA PROJECT MANAGEMENT & TRADING SERVICES",
+   "status": "ended",
+   "title": "IPHONES"
+  },
+  {
+   "award_id": "19J01025F0300",
+   "obligated_usd": 16907.34,
+   "origin": "State award",
+   "recipient": "JORDAN MOBILE TELEPHONE SERVICES",
+   "status": "ended",
+   "title": "MOBILE TELEPHONE SERVICES-3 MONTH EXTENSIONS -STATE1 ACCOUNT"
+  },
+  {
+   "award_id": "19J01026F0082",
+   "obligated_usd": 14915.25,
+   "origin": "State award",
+   "recipient": "DONE BY NATIVE LLC",
+   "status": "ended",
+   "title": "ARABIC LANGUAGE SESSIONS - PROG, CONS, RSO, RSU & ICASS"
+  },
+  {
+   "award_id": "19J01025F0027",
+   "obligated_usd": 14634.75,
+   "origin": "State award",
+   "recipient": "AL-NISR AL-ARABI INSURANCE",
+   "status": "ended",
+   "title": "LIFE INSURANCE/ STATE- PP25-26-1-2"
+  },
+  {
+   "award_id": "19J01025F0009",
+   "obligated_usd": 11132.58,
+   "origin": "State award",
+   "recipient": "AL-NISR AL-ARABI INSURANCE",
+   "status": "ended",
+   "title": "LIFE INSURANCE / STATE - PP22, 23 AND 24"
+  },
+  {
+   "award_id": "19J01025F0129",
+   "obligated_usd": 1548.02,
+   "origin": "State award",
+   "recipient": "JORDAN MODERN OIL & FUEL SERVICES LTD. CO.",
+   "status": "ended",
+   "title": "SUPPLY HIGH GRADE OIL (DIESEL) FOR EMBASSY PRM RES-MAY2025"
+  },
+  {
+   "award_id": "19J01025F0050",
+   "obligated_usd": 1536.02,
+   "origin": "State award",
+   "recipient": "JORDAN MODERN OIL & FUEL SERVICES LTD. CO.",
+   "status": "ended",
+   "title": "SUPPLING HIGH GRADE OIL (DIESEL) FOR PRM RESIDENTS -MAR 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1672817.74,
+  "2026": 274129.05,
+  "2027": 0.0
+ },
+ "obligated_usd": 1946946.79,
+ "office": "U.S. EMBASSY AMMAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-amman/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0088",
+   "obligated_usd": 47476.04,
+   "origin": "State award",
+   "recipient": "AIRTEC, INC.",
+   "status": "ended",
+   "title": "08/SUBSCRIPTION MAINT&OPS MANUALS DASH-8/042025042026"
+  },
+  {
+   "award_id": "19PE5026P0121",
+   "obligated_usd": 41888.0,
+   "origin": "State award",
+   "recipient": "TRM LABS, INC.",
+   "status": "ended",
+   "title": "DEA[AIP RA INL FUNDS]TRM LICENSE FOR SIU C3[GS GRAYSON]"
+  },
+  {
+   "award_id": "19BC4025F0121",
+   "obligated_usd": 41744.16,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 2 | SEP 2025-AUG 2026"
+  },
+  {
+   "award_id": "19BC4026F0119",
+   "obligated_usd": 41016.25,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 3 | SEP 2026-AUG 2027"
+  },
+  {
+   "award_id": "19C01524P0195",
+   "obligated_usd": -2288.43,
+   "origin": "State award",
+   "recipient": "IFX NETWORKS COLOMBIA S A S",
+   "status": "ended",
+   "title": "47/DIJIN/GCO/RENEWALL INTERNET SERVICE FOR THE GCO/0424 0425"
+  },
+  {
+   "award_id": "19C01524P0133",
+   "obligated_usd": -3513.5,
+   "origin": "State award",
+   "recipient": "DIPLOMAT WYNDHAM BOGOTA",
+   "status": "ended",
+   "title": "01/CELL PHONE SERVICES FOR INL /1YEAR/0324 0325"
+  },
+  {
+   "award_id": "19C01524P0156",
+   "obligated_usd": -3600.0,
+   "origin": "State award",
+   "recipient": "PULSAR SOLUTIONS INC.",
+   "status": "ended",
+   "title": "46-27/ IRIDIUM PTT SERVICE DICAR/0624 / 0525"
+  },
+  {
+   "award_id": "19C01524P0136",
+   "obligated_usd": -4620.69,
+   "origin": "State award",
+   "recipient": "SMART WORLDS S A S",
+   "status": "ended",
+   "title": "27/ SPOT DICAR/0424 0325"
+  },
+  {
+   "award_id": "19C01523P0238",
+   "obligated_usd": -5860.21,
+   "origin": "State award",
+   "recipient": "COMUNICACION CELULAR S A COMCEL S A",
+   "status": "ended",
+   "title": "38- CELL PHONE SERVICES TO SUPPORT SIU PROGRAM 0523 0524"
+  },
+  {
+   "award_id": "19C01524P0203",
+   "obligated_usd": -20297.74,
+   "origin": "State award",
+   "recipient": "COMUNICACION CELULAR S A COMCEL S A",
+   "status": "ended",
+   "title": "38- CELLPHONELINESFORSIUPROGRAMMAY2024MAY2025/0524 0525"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10456.3,
+  "2026": 60318.08,
+  "2027": 0.0
+ },
+ "obligated_usd": 70774.38,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-as-a-service/",
+ "sector": "IT AND TELECOM - DATA CENTER AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

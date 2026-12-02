@@ -1,0 +1,43 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 0,
+ "country": "Malta",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMT85026GR0004",
+   "obligated_usd": 55000.0,
+   "origin": "State award",
+   "recipient": "TAYAR FOUNDATION FOR JEWISH HERITAGE IN MALTA",
+   "status": "active",
+   "title": "THE TAYAR FOUNDATION FOR JEWISH HERITAGE IN MALTA (TFJHM), THE MOST PROMINENT JEWISH ORGANIZATION IN MALTA, WILL UNDERTAKE CONSERVATION WORK AT THE MARSA JEWISH CEMETERY, MALTA'S O"
+  },
+  {
+   "award_id": "191NLE25P0001",
+   "obligated_usd": 7255.5,
+   "origin": "State award",
+   "recipient": "S365 INC",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS AND CONFERENCE FEES FOR PARTICIPANTS OF THE INTERNATIONAL ASSOCIATION OF PROSECUTORS (IAP) CONFERENCE 2024"
+  },
+  {
+   "award_id": "SAQMIP24CA5199",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE INTERNATIONAL INSTITUTE FOR JUSTICE AND THE RULE OF LAW FOUNDATION",
+   "status": "ended",
+   "title": "TO SUPPORT THE IIJ'S CRIMINAL JUSTICE TRAINING PROGRAMS AND OPERATIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7255.5,
+  "2026": 55000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 62255.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malta/",
+ "window": "FY2025-FY2027"
+}

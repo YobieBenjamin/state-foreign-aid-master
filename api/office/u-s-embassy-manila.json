@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RP3826P0034",
+   "obligated_usd": 226621.01,
+   "origin": "State award",
+   "recipient": "TIGRIS WAY CORP.",
+   "status": "ended",
+   "title": "INL - COAST GUARD STATION POWER SUPPLY"
+  },
+  {
+   "award_id": "19RP3825F1540",
+   "obligated_usd": 118727.7,
+   "origin": "State award",
+   "recipient": "OWYHEE GROUP COMPANIES",
+   "status": "ended",
+   "title": "INL - VESSEL BOARDING EQUIPMENT FOR PERSONNEL"
+  },
+  {
+   "award_id": "19RP3825P0430",
+   "obligated_usd": 58532.41,
+   "origin": "State award",
+   "recipient": "SYNERJE GLOBAL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "SOUTHEAST ASIA TRAINING TEAM - TRAINING EVENT DAVAO (HOTEL)"
+  },
+  {
+   "award_id": "19RP3826P0045",
+   "obligated_usd": 45068.26,
+   "origin": "State award",
+   "recipient": "TIGRIS WAY CORP.",
+   "status": "ended",
+   "title": "INL - MARITIME VESSEL SPACE ACCOUNTABILITY KITS"
+  },
+  {
+   "award_id": "19RP3825P0325",
+   "obligated_usd": 27651.52,
+   "origin": "State award",
+   "recipient": "EAGLE EXPRESS LINES, INC.",
+   "status": "ended",
+   "title": "RSO/ATA: STORAGE AREA"
+  },
+  {
+   "award_id": "19RP3825P0089",
+   "obligated_usd": 27184.08,
+   "origin": "State award",
+   "recipient": "IPGS CORPORATION PTE. LTD.",
+   "status": "ended",
+   "title": "ROOM ACCOMMODATION AND CONFERENCE PACKAGE"
+  },
+  {
+   "award_id": "19RP3825P0157",
+   "obligated_usd": 25859.37,
+   "origin": "State award",
+   "recipient": "REDORANGE LLC",
+   "status": "ended",
+   "title": "INL - VESSEL MAINTENANCE WORKSHOP FURNITURE"
+  },
+  {
+   "award_id": "19RP3825F1434",
+   "obligated_usd": 19880.64,
+   "origin": "State award",
+   "recipient": "ALLIANCE GLOBAL TECH INC.",
+   "status": "ended",
+   "title": "INL - VESSEL BOARDING TEAM RADIOS"
+  },
+  {
+   "award_id": "19RP3826P1637",
+   "obligated_usd": 19447.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/PDEA COUNTER_NARCOTICS TRAINING CAMPAIGN VIDEO MATERIALS"
+  },
+  {
+   "award_id": "19RP3825P1964",
+   "obligated_usd": 19441.09,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USFA - MOBILE PHONES, POWER ADAPTERS AND HEADSETS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 328735.65,
+  "2026": 291136.33,
+  "2027": 0.0
+ },
+ "obligated_usd": 619871.98,
+ "office": "U.S. EMBASSY MANILA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-manila/",
+ "window": "FY2025-FY2027"
+}

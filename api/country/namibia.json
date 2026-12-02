@@ -1,0 +1,99 @@
+{
+ "awards": 28,
+ "awards_covering_other_countries": 0,
+ "country": "Namibia",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -322001.46,
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0328",
+   "obligated_usd": 6598095.0,
+   "origin": "State award",
+   "recipient": "INTRAHEALTH NAMIBIA",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT NAMIBIA ACROSS DIVERSE GEOGRAPHIC AND EPIDEMIOLOGICAL CONTEXTS IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED HEALTH PROGRAMS THAT STR"
+  },
+  {
+   "award_id": "72067323CA00002",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "PROJECT HOPE NAMIBIA",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS COOPERATIVE AGREEMENT IS TO AVERT NEW INFECTIONS FOR CHILDREN AND YOUTH AND IMPROVE TREATMENT OUTCOMES FOR HIV POSITIVE CHILDREN AND ADOLESCENTS BY INCREASING A"
+  },
+  {
+   "award_id": "72067320CA00001",
+   "obligated_usd": 247688.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "SCALING UP ACCESS FOR EXPANDED VOLUNTARY MEDICAL MALE CIRCUMCISION SERVICES (SAFE) ACTIVITY"
+  },
+  {
+   "award_id": "72067322S00002",
+   "obligated_usd": 178357.97,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR PEPFAR COORDINATOR, NAMIBIA"
+  },
+  {
+   "award_id": "19WA8026F0027",
+   "obligated_usd": 172888.64,
+   "origin": "State award",
+   "recipient": "MOBILE TELECOMMUNICATIONS LIMITED",
+   "status": "active",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19WA8025F0162",
+   "obligated_usd": 159919.68,
+   "origin": "State award",
+   "recipient": "MOBILE TELECOMMUNICATIONS LIMITED",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "72067322S00003",
+   "obligated_usd": 155000.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR SENIOR TECHNICAL ADVISOR FOR STRATEGIC INFORMATION, NAMIBIA"
+  },
+  {
+   "award_id": "72067322S00001",
+   "obligated_usd": 137000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT SENIOR TECHNICAL ADVISOR: HIV/AIDS PREVENTION"
+  },
+  {
+   "award_id": "19WA8024F0422",
+   "obligated_usd": 95.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "72067320CA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTRAHEALTH NAMIBIA",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID/NAMIBIA¿S ¿KEY POPULATIONS - STRENGTHENING TECHNICAL ASSISTANCE AND RESPONSE FOR SUSTAINABLE HIV PREVENTION AND TREATMENT (KP-STAR) ACTIVITY (HEREAFTER REFERRE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2397083.69,
+  "2026": 6940871.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 9337955.33,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/namibia/",
+ "window": "FY2025-FY2027"
+}

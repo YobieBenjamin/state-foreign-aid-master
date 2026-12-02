@@ -1,0 +1,97 @@
+{
+ "awards": 50,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SNEAAC25VC0002",
+   "obligated_usd": 34000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SNEAAC26VC0001",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY 2026 VOLUNTARY CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SNEAAC25GR0003",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "THIS AWARD SUPPORTS THE UN VERIFICATION AND INSPECTION MECHANISM (UNVIM)"
+  },
+  {
+   "award_id": "SNEAAC26CA0032",
+   "obligated_usd": 1536511.0,
+   "origin": "State award",
+   "recipient": "CROSSBOUNDARY LLC",
+   "status": "active",
+   "title": "ANCHOR U"
+  },
+  {
+   "award_id": "SNEAAC24GR0001",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "ended",
+   "title": "THIS AWARD SUPPORTS THE UN VERIFICATION AND INSPECTION MECHANISM (UNVIM)"
+  },
+  {
+   "award_id": "SLY80026GR0012",
+   "obligated_usd": 106000.0,
+   "origin": "State award",
+   "recipient": "SOLIYA INC",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SLY80026IN0009",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLY80026IN0015",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLY80026GR0011",
+   "obligated_usd": 99999.0,
+   "origin": "State award",
+   "recipient": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+   "status": "active",
+   "title": "TO STRENGTHEN LIBYA 'S DISASTER PREPAREDNESS BY TRAINING GOVERNMENT OFFICIALS AND UNIVERSITY EXPERTS TO ACCESS AND USE RELIABLE DATA, IMPROVE FLOOD FORECASTING, AND APPLY EARLY WAR"
+  },
+  {
+   "award_id": "SLY80026GR0010",
+   "obligated_usd": 99065.0,
+   "origin": "State award",
+   "recipient": "MOOMKEN ORGANIZATION FOR AWARENESS AND MEDIA",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 39179225.33,
+  "2026": 23082312.91,
+  "2027": 0.0
+ },
+ "obligated_usd": 62261538.24,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-near-eastern-affairs/",
+ "sector": "BUREAU OF NEAR EASTERN AFFAIRS",
+ "window": "FY2025-FY2027"
+}

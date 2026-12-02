@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19SS3025F0020",
+   "obligated_usd": 199200.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MOBILE CELLPHONE SERVICE"
+  },
+  {
+   "award_id": "19SS3025F0001",
+   "obligated_usd": 108276.56,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "JUBA - MISSION MOBILE CELLPHONE SERVICE TASK ORDER"
+  },
+  {
+   "award_id": "19SS3026F0003",
+   "obligated_usd": 95350.02,
+   "origin": "State award",
+   "recipient": "THE SOUTH SUDANESE MOBILE TELEPHONE (ZAIN). CO. LTD",
+   "status": "ended",
+   "title": "MOBILE CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19SS3025P0055",
+   "obligated_usd": 48668.0,
+   "origin": "State award",
+   "recipient": "GEEBEE GARMENTS FZE",
+   "status": "ended",
+   "title": "JUBA - MGT_ASSORTED CARTRIDGES/TONERS FOR OPENET PRINTERS"
+  },
+  {
+   "award_id": "19SS3026F0019",
+   "obligated_usd": 45000.0,
+   "origin": "State award",
+   "recipient": "THE SOUTH SUDANESE MOBILE TELEPHONE (ZAIN). CO. LTD",
+   "status": "ended",
+   "title": "JUBA - CELLPHONE CHARGES - MAY 01 THROUGH JULY 31, 2026"
+  },
+  {
+   "award_id": "19SS3025P0060",
+   "obligated_usd": 37958.14,
+   "origin": "State award",
+   "recipient": "PACIFIC STAR CORPORATION",
+   "status": "ended",
+   "title": "PROCUREMENT OF OFFICE SUPPLIES - QUARTER THREE ORDERS"
+  },
+  {
+   "award_id": "19SS3026F0050",
+   "obligated_usd": 30000.0,
+   "origin": "State award",
+   "recipient": "THE SOUTH SUDANESE MOBILE TELEPHONE (ZAIN). CO. LTD",
+   "status": "ended",
+   "title": "CELLPHONE SERVICE"
+  },
+  {
+   "award_id": "19SS3025P0054",
+   "obligated_usd": 26029.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SAFE CLEAN DRINKING WATER"
+  },
+  {
+   "award_id": "19SS3025P0070",
+   "obligated_usd": 22753.5,
+   "origin": "State award",
+   "recipient": "WESTWIND COMPUTER PRODUCTS, INC.",
+   "status": "ended",
+   "title": "JUBA - DTO_SMART UPS 750VA LCD 220V-240V"
+  },
+  {
+   "award_id": "19SS3025P0072",
+   "obligated_usd": 16264.9,
+   "origin": "State award",
+   "recipient": "O.K.I GENERAL TRADING (L.L.C)",
+   "status": "ended",
+   "title": "JUBA - MGT_CLEANING SUPPLIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 460814.24,
+  "2026": 181153.85,
+  "2027": 0.0
+ },
+ "obligated_usd": 641968.09,
+ "office": "U.S. EMBASSY JUBA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-juba/",
+ "window": "FY2025-FY2027"
+}

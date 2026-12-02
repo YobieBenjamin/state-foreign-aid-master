@@ -1,0 +1,97 @@
+{
+ "awards": 79,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 31,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM22F3916",
+   "obligated_usd": 22826713.42,
+   "origin": "State award",
+   "recipient": "ALUTIIQ SOLUTIONS, LLC",
+   "status": "active",
+   "title": "ATA SPEAR STAFFING"
+  },
+  {
+   "award_id": "19AQMM22F3858",
+   "obligated_usd": 13269658.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT C6, LLC",
+   "status": "active",
+   "title": "ATA DOMESTIC STAFFING"
+  },
+  {
+   "award_id": "72061222N00001",
+   "obligated_usd": 9372250.97,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE NEXT GENERATION EARLY GRADE READING (NEXTGEN) ACTIVITY WILL SOLIDIFY AND BUILD ON THE CONTRIBUTIONS MADE TO DATE AS PART OF THE IMPLEMENTATION OF MALAWI NATIONAL READING PROGRA"
+  },
+  {
+   "award_id": "19AQMM24F1629",
+   "obligated_usd": 8440560.89,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "DELIVERY OF APC'S TO ZAMBIA"
+  },
+  {
+   "award_id": "72062121M00001",
+   "obligated_usd": 3599970.44,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "JIFUNZE UEWELE (LEARNING FOR UNDERSTANDING)"
+  },
+  {
+   "award_id": "19AQMM26F1175",
+   "obligated_usd": 3334780.91,
+   "origin": "State award",
+   "recipient": "SKYBRIDGE TACTICAL, LLC",
+   "status": "active",
+   "title": "IAW THE GLOBALCAP IDIQ SMALL BUSINESS POOL"
+  },
+  {
+   "award_id": "19AQMM24F2243",
+   "obligated_usd": 3301315.73,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "CDI ZON CT"
+  },
+  {
+   "award_id": "SAQMMA17F2554",
+   "obligated_usd": 2446293.69,
+   "origin": "State award",
+   "recipient": "ACADEMI TRAINING CENTER LLC",
+   "status": "ended",
+   "title": "TRAINING SERVICES"
+  },
+  {
+   "award_id": "19AQMM25C0151",
+   "obligated_usd": 2108682.93,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "GPOI CAPACITY BUILDING ASSISTANCE IN CHAD"
+  },
+  {
+   "award_id": "19AQMM23F2864",
+   "obligated_usd": 698921.0,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "BENIN FAB FOUNDATIONAL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 86486878.89,
+  "2026": -36264389.43,
+  "2027": -1125282.86
+ },
+ "obligated_usd": 49097206.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-other/",
+ "sector": "EDUCATION/TRAINING- OTHER",
+ "window": "FY2025-FY2027"
+}

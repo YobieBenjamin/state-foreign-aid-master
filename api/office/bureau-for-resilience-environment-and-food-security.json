@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 24,
+ "largest_awards": [
+  {
+   "award_id": "AIDBFSIO1700005",
+   "obligated_usd": 14964074.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "PUBLIC INTERNATIONAL ORGANIZATION GRANT TO CGIAR FUND AT THE WORLD BANK"
+  },
+  {
+   "award_id": "7200AA20F00013",
+   "obligated_usd": 7667000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "SCALING UP RENEWABLE ENERGY II (SURE II) TASK ORDER - ENERGY II IDIQ"
+  },
+  {
+   "award_id": "720DD122IO00005",
+   "obligated_usd": 4941765.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR INTERNATIONAL FORESTRY RESEARCH (CIFOR)",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO ALLOW USAID TO CONTRIBUTE TO MULTI-DONOR SUPPORTED, POLICY-RELEVANT RESEARCH PROJECTS LED BY CIFOR-ICRAF IN SUPPORT OF MANY USAID PRIORITIES, INC"
+  },
+  {
+   "award_id": "7200AA23F00008",
+   "obligated_usd": 2700000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "AWARD FRAGILE WATERS PROCUREMENT"
+  },
+  {
+   "award_id": "7200AA21M00009",
+   "obligated_usd": 2632446.0,
+   "origin": "Former USAID award",
+   "recipient": "ICF INCORPORATED, L.L.C.",
+   "status": "ended",
+   "title": "THE USAID SURVEYS FOR MONITORING IN RFS TASK ORDER WILL SUPPORT THE WORK OF THE USAID BUREAU FOR RESILIENCE AND FOOD SECURITY IN SUPPORT OF THE COLLECTION AND USE OF HIGH-QUALITY P"
+  },
+  {
+   "award_id": "7200AA20C00054",
+   "obligated_usd": 2622997.8,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE MSP ACTIVITY WOULD ADDRESS UNMET SERVICE NEEDS AND KNOWLEDGE GAPS IDENTIFIED BY USAID MISSIONS AND OUS NECESSARY TO: 1"
+  },
+  {
+   "award_id": "720DD123GR00001",
+   "obligated_usd": 1283370.0,
+   "origin": "Former USAID award",
+   "recipient": "DEUTSCHE GESELLSCHAFT FUER INTERNATIONALE ZUSAMMENARBEIT (GIZ) GMBH",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS TO SUPPORT THE CITIES FINANCE FACILITY PROJECT (THE \"PROJECT\")"
+  },
+  {
+   "award_id": "7200AA23M00007",
+   "obligated_usd": 425000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE EVIDENCE MAPPING, SYSTEMATIC REVIEW, AND IMPACT EVALUATION (EMSRIE) ACTIVITY IS TO PROVIDE SUPPORT FOR SYSTEMATIC REVIEWS (SRS), EVIDENCE GAP MAPS (EGMS), AND IM"
+  },
+  {
+   "award_id": "7200AA23C00089",
+   "obligated_usd": 420000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE CADMUS GROUP LLC",
+   "status": "ended",
+   "title": "THE ENVIRONMENTAL AND SOCIAL SAFEGUARDING AWARD IS TO PROVIDE OUS AND MISSIONS WITH THE ENVIRONMENTAL AND SOCIAL TECHNICAL ASSISTANCE, TRAINING SUPPORT AND KNOWLEDGE MANAGEMENT SUP"
+  },
+  {
+   "award_id": "720BFS20IO00003",
+   "obligated_usd": 200000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL CENTRE FOR INTEGRATED MOUNTAIN DEVELOPMENT (ICIMOD)",
+   "status": "ended",
+   "title": "SERVIR- HINDU KUSH HIMALAYA - W/INTEGRATED CENTER FOR INTERGRATED MOUNTAIN DEV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 31716128.22,
+  "2026": -806999.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 30909129.02,
+ "office": "BUREAU FOR RESILIENCE, ENVIRONMENT, AND FOOD SECURITY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-resilience-environment-and-food-security/",
+ "window": "FY2025-FY2027"
+}

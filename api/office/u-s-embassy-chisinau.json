@@ -1,0 +1,97 @@
+{
+ "awards": 114,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMD70023CA0041",
+   "obligated_usd": 299999.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO SUPPORT THE PROJECT EXCHANGE SPEAKER PROGRAM: NCSU-TUM WITH PARTICIPATION OF OTHER UNIVERSITIES (SEPT 2023-SEPT 2026)"
+  },
+  {
+   "award_id": "SMD70025CA0039",
+   "obligated_usd": 125000.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "active",
+   "title": "THE U"
+  },
+  {
+   "award_id": "19MD7026P0054",
+   "obligated_usd": 67000.0,
+   "origin": "State award",
+   "recipient": "TRI-TECH FORENSICS, INC.",
+   "status": "ended",
+   "title": "INL - MEDICAL EQUIPMENT FOR SWAT"
+  },
+  {
+   "award_id": "19MD7025P0064",
+   "obligated_usd": 52673.45,
+   "origin": "State award",
+   "recipient": "KIJERO, LLC",
+   "status": "ended",
+   "title": "INL- PROTECTIVE EQUIPMENT FOR GPI"
+  },
+  {
+   "award_id": "19MD7025P0051",
+   "obligated_usd": 27695.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE EQUIPMENT FOR TETRA TOWERS"
+  },
+  {
+   "award_id": "SMD70025GR0016",
+   "obligated_usd": 10580.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTER FOR WOMEN'S RIGHTS PROTECTION AND PROMOTION LA STRADA",
+   "status": "ended",
+   "title": "INCREASE THE LEVEL OF INFORMATION AND AWARENESS AMONG WOMEN AND GIRLS ABOUT THE FORMS OF ABUSE AND VIOLENCE, AS WELL AS THE SERVICES THEY CAN ACCESS IN CRISIS SITUATIONS"
+  },
+  {
+   "award_id": "SMD70025IN0035",
+   "obligated_usd": 8150.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SMD70026IN0042",
+   "obligated_usd": 7160.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SMD70025IN0034",
+   "obligated_usd": 6950.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SMD70026IN0037",
+   "obligated_usd": 6570.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1413840.19,
+  "2026": -21590.79,
+  "2027": 0.0
+ },
+ "obligated_usd": -1435430.98,
+ "office": "U.S. EMBASSY CHISINAU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-chisinau/",
+ "window": "FY2025-FY2027"
+}

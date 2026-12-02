@@ -1,0 +1,99 @@
+{
+ "awards": 206,
+ "awards_covering_other_countries": 0,
+ "country": "El Salvador",
+ "currently_funded": 40,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -9053623.83,
+ "former_usaid": 69,
+ "largest_awards": [
+  {
+   "award_id": "72051920IO00001",
+   "obligated_usd": 14750000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "TO REDUCE IRREGULAR MIGRATION FROM CENTRAL AMERICA, CONTRIBUTING TO SAFE, ORDERLY AND REGULAR MIGRATION, AND LOWERING BOTH THE NUMBER OF IRREGULAR MIGRANTS TO THE UNITED STATES AND"
+  },
+  {
+   "award_id": "72051922CA00002",
+   "obligated_usd": 10733610.0,
+   "origin": "Former USAID award",
+   "recipient": "ARIZONA STATE UNIVERSITY",
+   "status": "active",
+   "title": "THE GBV PREVENTION, PROTECTION AND ACCOUNTABILITY IN EL SALVADOR ACTIVITY WILL AIM TO PROMOTE IMPROVEMENTS IN PREVENTION OF GBV, VICTIMS’ ASSISTANCE, AND JUDICIAL ACCOUNTABILITY FO"
+  },
+  {
+   "award_id": "72051923CA00003",
+   "obligated_usd": 10713952.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "THIS ACTIVITY AIMS TO EQUIP LIKELY SALVADORAN MIGRANTS, RETURNEES, AND VULNERABLE POPULATIONS WITH SOCIAL EMOTIONAL   AND TECHNICAL SKILLS FOR EMPLOYMENT BY MATCHING WORKFORCE SKIL"
+  },
+  {
+   "award_id": "72051923CA00002",
+   "obligated_usd": 9941974.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE CITIZEN SECURITY PROJECT WILL AIM TO ADVANCE REAL AND PERCEIVED SECURITY IN EL SALVADOR THROUGH INNOVATIVE OR   ALREADY PROVEN APPROACHES IN PRIMARY PREVENTION (BENEFITING YOUT"
+  },
+  {
+   "award_id": "72051925F00003",
+   "obligated_usd": 9499792.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS THE IMPLEMENTATION OF THE USAID ROOTS FOR PROSPERITY PROJECT THAT AIMS TO ASSIST EL SALVADOR IN INCREASING JOBS AND INCOMES FOR POTENTIAL MIGRANTS"
+  },
+  {
+   "award_id": "72051925F00001",
+   "obligated_usd": 9203151.57,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "USAID INVESTMENT PROMOTION PROJECT IS AIMED AT INCREASING PRIVATE INVESTMENT IN DEVELOPMENTALLY IMPACTFUL SECTORS TO GROW BUSINESSES, CREATE JOBS AND EXPAND ECONOMIC GROWTH"
+  },
+  {
+   "award_id": "SPMWRA24CA0040",
+   "obligated_usd": 9000000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,500,000 IN THE NORTHERN TRIANGLE"
+  },
+  {
+   "award_id": "72051924F00005",
+   "obligated_usd": 6958079.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THE REGIONAL TRADE AND INVESTMENT ACTIVITY IS AIMED AT INCREASING REGIONAL INTEGRATION AND TRADE INVESTMENT PRIMARILY IN EL SALVADOR, GUATEMALA AND HONDURAS, WITH A FOCUS ON CLEAN "
+  },
+  {
+   "award_id": "72051923CA00004",
+   "obligated_usd": 6164465.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "WORK TO INCREASE CHILDREN AND YOUTH’S RETENTION IN SCHOOL VIA  ACCESS TO QUALITY EDUCATION AND IMPROVED SOCIO-EMOTIONAL OUTCOMES"
+  },
+  {
+   "award_id": "72051925LA00001",
+   "obligated_usd": 6000000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THIS ACTIVITY IS AN AWARD WITH PRIVATE AGENCIES COLLABORATING TOGETHER (PACT), INC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 155942125.22,
+  "2026": 8293958.79,
+  "2027": 96415.4
+ },
+ "obligated_usd": 164332499.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/el-salvador/",
+ "window": "FY2025-FY2027"
+}

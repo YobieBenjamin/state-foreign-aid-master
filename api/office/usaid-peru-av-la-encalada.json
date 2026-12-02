@@ -1,0 +1,97 @@
+{
+ "awards": 55,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 55,
+ "largest_awards": [
+  {
+   "award_id": "72052720CA00001",
+   "obligated_usd": 6217852.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD COUNCIL OF CREDIT UNIONS INC",
+   "status": "ended",
+   "title": "FACILITATE THE ECONOMIC INSERTION OF VENEZUELAN MIGRANTS AND REFUGEES IN PERU AND ECUADOR"
+  },
+  {
+   "award_id": "72052721CA00009",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "ended",
+   "title": "THIS ACTIVITY WILL CONTRIBUTE TO EFFORTS THAT INCREASE COOPERATION AND CAPACITY TO REDUCE DEMAND FOR ILLEGAL HARVEST AND TRADE IN TIMBER/PLANTS, FISH/WILDLIFE, GOLD/MINERALS THAT D"
+  },
+  {
+   "award_id": "72052721IO00001",
+   "obligated_usd": 3300000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "THE GOAL OF THE TCCA PROJECT IS TO REDUCE TRANSNATIONAL CONSERVATION CRIME, THEREBY CONTRIBUTING TO THE PRESERVATION OF THE AMAZON ECOSYSTEM, ITS BIODIVERSITY, AND THE COMMUNITIES "
+  },
+  {
+   "award_id": "72052725CA00001",
+   "obligated_usd": 2250000.0,
+   "origin": "Former USAID award",
+   "recipient": "PROFONANPE",
+   "status": "active",
+   "title": "TO STRENGTHEN THE PROTECTION OF THE INDIGENOUS DEFENDERS RIGHTS"
+  },
+  {
+   "award_id": "72052720CA00004",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSERVATION INTERNATIONAL FOUNDATION",
+   "status": "active",
+   "title": "TO CREATE A CUTTING-EDGE ECONOMIC DEVELOPMENT ALLIANCE COMMITTED TO BUSINESS CONSERVATION ENTERPRISES IN PERU"
+  },
+  {
+   "award_id": "72052718CA00002",
+   "obligated_usd": 1791648.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREST TRENDS ASSOCIATION",
+   "status": "ended",
+   "title": "GREEN INFRASTRUCTURE FOR WATER SECURITY"
+  },
+  {
+   "award_id": "72052723CA00002",
+   "obligated_usd": 1600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRO DE INFORMACION Y EDUCACION PARA LA PREVENCION DEL ABUSO DE DROGAS CEDRO",
+   "status": "ended",
+   "title": "ROUTES TOWARDS INTEGRATION IN PERU"
+  },
+  {
+   "award_id": "72052722CA00002",
+   "obligated_usd": 1294336.0,
+   "origin": "Former USAID award",
+   "recipient": "SOLIDARIDAD NORTH AMERICA",
+   "status": "active",
+   "title": "AMAZONIA CONNECT PURPOSE IS TO REDUCE COMMODITY-DRIVEN DEFORESTATION (CDD) IN THE AMAZON"
+  },
+  {
+   "award_id": "72052724FA00001",
+   "obligated_usd": 1250000.0,
+   "origin": "Former USAID award",
+   "recipient": "INKA TERRA ASOCIACION",
+   "status": "active",
+   "title": "MADRE DE DIOS SUSTAINABLE LANDSCAPE (MDSL) ACTIVITY TO SUPPORT THE COMMISSIONING OF PRE-FEASIBILITY AND FEASIBILITY STUDIES FOR ENTERPRISE-LED CONSERVATION PROJECTS THAT COULD BE U"
+  },
+  {
+   "award_id": "72052724IO00002",
+   "obligated_usd": 1136500.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRO INTERNACIONAL DE AGRICULTURA TROPICAL",
+   "status": "active",
+   "title": "THIS PHASE OF THE SERVIR-AMAZONIA PROGRAM WILL COMPLETE AND DELIVER SERVICES ALREADY STARTED IN PHASE I"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 22954563.31,
+  "2026": -81044.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 22873518.94,
+ "office": "USAID/PERU AV. LA ENCALADA,",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-peru-av-la-encalada/",
+ "window": "FY2025-FY2027"
+}

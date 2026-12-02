@@ -1,0 +1,97 @@
+{
+ "awards": 70,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24CA0340",
+   "obligated_usd": 36133036.0,
+   "origin": "State award",
+   "recipient": "LUTHERAN IMMIGRATION AND REFUGEE SERVICE INC",
+   "status": "ended",
+   "title": "TO ENSURE THAT  REFUGEES ADMITTED TO THE UNITED STATES RECEIVE RECEPTION AND PLACEMENT SERVICES"
+  },
+  {
+   "award_id": "SPRMCO24CA0342",
+   "obligated_usd": 30177333.0,
+   "origin": "State award",
+   "recipient": "UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO ENSURE THE ABILITY TO RECEIVE PROMPTLY INTO THE UNITED STATES REFUGEES APPROVED FOR ADMISSION UNDER APPLICABLE PROVISIONS OF THE IMMIGRATION AND NATIONALITY ACT"
+  },
+  {
+   "award_id": "SPRMCO24CA0356",
+   "obligated_usd": 27892511.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "TO PROMOTE THE SUCCESSFUL RECEPTION AND PLACEMENT OF ALL PERSONS WHO ARE ADMITTED TO THE UNITED STATES UNDER THE U"
+  },
+  {
+   "award_id": "SPRMCO24CA0353",
+   "obligated_usd": 20200250.0,
+   "origin": "State award",
+   "recipient": "U.S. COMMITTEE FOR REFUGEES AND IMMIGRANTS, INC.",
+   "status": "ended",
+   "title": "TO ENSURE REFUGEES APPROVED FOR ADMISSION TO THE UNITED STATES ARE PROVIDED WITH RECEPTION AND PLACEMENT SERVICES"
+  },
+  {
+   "award_id": "SPRMCO24CA0323",
+   "obligated_usd": 20075222.0,
+   "origin": "State award",
+   "recipient": "WORLD RELIEF CORPORATION OF NATIONAL ASSOCIATION OF EVANGELICALS",
+   "status": "ended",
+   "title": "TO ENSURE THAT REFUGEES ADMITTED TO THE UNITED STATES RECEIVE RECEPTION AND PLACEMENT SERVICES"
+  },
+  {
+   "award_id": "SPRMCO24CA0322",
+   "obligated_usd": 18041553.0,
+   "origin": "State award",
+   "recipient": "CHURCH WORLD SERVICE, INC.",
+   "status": "ended",
+   "title": "TO ENSURE THAT ALL REFUGEES ADMITTED TO THE US RECEIVE RECEPTION AND PLACEMENT"
+  },
+  {
+   "award_id": "SPRMCO24CA0357",
+   "obligated_usd": 16689100.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "TO ENSURE AFGHAN REFUGEES AND AFGHAN SIVS COMING THROUGH THE OAW/EW PIPELINE RECEIVE RECEPTION AND PLACEMENT SERVICES"
+  },
+  {
+   "award_id": "SPRMCO25CA0026",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "COMMUNITY SPONSORSHIP HUB, INC",
+   "status": "ended",
+   "title": "SUPPORTING COMMUNITY EFFORTS TO PARTICIPATE IN REFUGEE RESETTLEMENT EFFORTS ACROSS THE UNITED STATES"
+  },
+  {
+   "award_id": "SPRMCO24CA0331",
+   "obligated_usd": 12858751.0,
+   "origin": "State award",
+   "recipient": "ETHIOPIAN COMMUNITY DEVELOPMENT COUNCIL, INC.",
+   "status": "ended",
+   "title": "TO ENSURE THE ABILITY TO RECEIVE PROMPTLY INTO THE UNITED STATES ALL REFUGEES APPROVED FOR ADMISSION UNDER APPLICABLE PROVISIONS OF THE INA, THAT ALL REFUGEES APPROVED FOR ADMISSIO"
+  },
+  {
+   "award_id": "SPRMCO24CA0348",
+   "obligated_usd": 11671653.0,
+   "origin": "State award",
+   "recipient": "HIAS INC",
+   "status": "ended",
+   "title": "TO ENSURE THAT  REFUGEES ADMITTED TO THE UNITED STATES RECEIVE RECEPTION AND PLACEMENT SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 186800770.09,
+  "2026": -1631538.02,
+  "2027": 0.0
+ },
+ "obligated_usd": 185169232.07,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/u-s-refugee-admissions-program/",
+ "sector": "U.S. REFUGEE ADMISSIONS PROGRAM",
+ "window": "FY2025-FY2027"
+}

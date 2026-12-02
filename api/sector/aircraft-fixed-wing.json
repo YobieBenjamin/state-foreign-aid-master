@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0104",
+   "obligated_usd": 263240.99,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "43/ISR/CUAS-LAB DRONES & PARTS/0926"
+  },
+  {
+   "award_id": "19C01525P0147",
+   "obligated_usd": 31731.0,
+   "origin": "State award",
+   "recipient": "GATEWAY INTERNATIONAL INC",
+   "status": "ended",
+   "title": "48/GRIN3/ DRONE BATTERY BUNDLES FOR GRIN3/1025"
+  },
+  {
+   "award_id": "19C01525P0135",
+   "obligated_usd": 18993.03,
+   "origin": "State award",
+   "recipient": "HYLIO INC",
+   "status": "ended",
+   "title": "43/ARINT/PECAT/DRONE SPRAY PROG COMPONENTS/0925"
+  },
+  {
+   "award_id": "19AQMM20F2457",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING DRONES"
+  },
+  {
+   "award_id": "19AQMM22F2830",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "PERFORM DOS AVIATION FIXED AND ROTARY WING SUAS TRAINING PROGRAM"
+  },
+  {
+   "award_id": "19AQMM22F3530",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "INL/A SAFETY SUAS AND FARO EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMM23F2670",
+   "obligated_usd": -202723.97,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "EMERGENCY ASSISTANCE: INL KYIV: FIXED-WING UAS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 50724.03,
+  "2026": 60517.02,
+  "2027": 0.0
+ },
+ "obligated_usd": 111241.05,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/aircraft-fixed-wing/",
+ "sector": "AIRCRAFT, FIXED WING",
+ "window": "FY2025-FY2027"
+}

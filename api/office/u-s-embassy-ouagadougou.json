@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19UV7025P0323",
+   "obligated_usd": 138932.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLULAR TELEPHONE SERVICES"
+  },
+  {
+   "award_id": "19UV7025P0275",
+   "obligated_usd": 12000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GSO/SHIP: PICK-UP TRANSPORTATION INL HHE/PRAIA"
+  },
+  {
+   "award_id": "19UV7024P1058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH REMOVAL SERVICES"
+  },
+  {
+   "award_id": "SUV70023GR0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ESTABLISH THE AFRICAN FILM LIBRARY OF OUAGADOUGOU AS A CENTER OF EXCELLENCE IN THE PRESERVATION AND PROMOTION OF FILM AND AUDIOVISUAL WORKS IN AFRICA"
+  },
+  {
+   "award_id": "SUV70024CA0041",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "APESI",
+   "status": "ended",
+   "title": "SUPPORT THE REHABILITATION OF AN URBAN GREEN SITE UNDER THE CAPITAL CITY'S GREENBELT PROGRAM TO MITIGATE CLIMATE CHANGE IMPACTS, REDUCE NET GREENHOUSE GAS EMISSIONS, AND STRENGTHEN"
+  },
+  {
+   "award_id": "SUV70024GR0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE MODERN EQUIPMENT TO ENHANCE OPERATIONS OF COMMUNITY FOOD GRAINS BANK"
+  },
+  {
+   "award_id": "SUV70024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE EQUIPMENT TO SUPPORT A SOAP FACTORY EMPOWERING VULNERABLE WOMEN"
+  },
+  {
+   "award_id": "SUV70024GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE EQUIPMENT FOR LOCAL PROCESSING OF CORN INTO COUSCOUS"
+  },
+  {
+   "award_id": "SUV70024GR0021",
+   "obligated_usd": -866.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INSTALL A GRAIN MILL FOR WOMEN-LED FLOUR PROCESSING"
+  },
+  {
+   "award_id": "SUV70024GR0022",
+   "obligated_usd": -900.4,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACQUIRE EQUIPMENT FOR A COMMUNITY-LED CASHEW PROCESSING UNIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 144524.03,
+  "2026": -9947.4,
+  "2027": 0.0
+ },
+ "obligated_usd": 134576.63,
+ "office": "U.S. EMBASSY OUAGADOUGOU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ouagadougou/",
+ "window": "FY2025-FY2027"
+}

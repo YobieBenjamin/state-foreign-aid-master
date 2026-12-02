@@ -1,0 +1,97 @@
+{
+ "awards": 63,
+ "currently_funded": 20,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0484",
+   "obligated_usd": 125741489.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO ADVANCE U"
+  },
+  {
+   "award_id": "SEAPRS26AC0001",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "active",
+   "title": "YEAR 3 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SAQMMA26GR0034",
+   "obligated_usd": 25500000.0,
+   "origin": "State award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "active",
+   "title": "TO SUSTAIN THE ANNUAL OPERATIONS AND PROGRAMS OF THE ASIA FOUNDATION"
+  },
+  {
+   "award_id": "SAQMIP25GR0021",
+   "obligated_usd": 16500000.0,
+   "origin": "State award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "TO SUSTAIN THE ANNUAL OPERATIONS AND PROGRAMS OF THE ASIA FOUNDATION"
+  },
+  {
+   "award_id": "SAQMMA26GR0033",
+   "obligated_usd": 13000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FINANCIAL SUPPORT FOR THE RECONSTRUCTION OF THE REPUBLIC OF THE MARSHALL ISLANDS ' PARLIAMENT BUILDING, IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT"
+  },
+  {
+   "award_id": "SAQMIP25GR0074",
+   "obligated_usd": 8385250.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FINANCIAL SUPPORT FOR THE PROCUREMENT OF A CESSNA SKYCOURIER FOR AIR MARSHALL ISLANDS (AMI) IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT"
+  },
+  {
+   "award_id": "SAQMMA26CA0478",
+   "obligated_usd": 4933399.11,
+   "origin": "State award",
+   "recipient": "MERIDIAN INTERNATIONAL CENTER",
+   "status": "active",
+   "title": "TO STRENGTHEN INNOVATION ECOSYSTEMS, PROMOTE ENTREPRENEURSHIP AND COMMERCIAL ENGAGEMENT, BUILD INSTITUTIONAL AND WORKSHOP CAPACITY, AND EXPAND ECONOMIC OPPORTUNITIES THROUGH SUSTAI"
+  },
+  {
+   "award_id": "SAQMMA26GR0049",
+   "obligated_usd": 4932500.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "TO ENABLE THE RESTORATION OF SHELTER, COMMUNITY INFRASTRUCTURE, AND LIVELIHOODS IN AREAS OF THE PHILIPPINES AFFECTED BY RECENT CATASTROPHIC AND COMPOUNDING IMPACTS OF TYPHOONS AND\n"
+  },
+  {
+   "award_id": "SAQMMA26CA0477",
+   "obligated_usd": 3946719.29,
+   "origin": "State award",
+   "recipient": "THE ALLIANCE OF INDEPENDENT JOURNALISTS",
+   "status": "active",
+   "title": "TO STRENGTHEN THE CAPACITY OF JOURNALISTS, MEDIA OUTLETS, AND GOVERNMENT COMMUNICATORS ACROSS INDONESIA, THE PHILIPPINES, MALAYSIA, AND THE PACIFIC ISLANDS"
+  },
+  {
+   "award_id": "SAQMMA26GR0349",
+   "obligated_usd": 3946000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE ?DROUGHT-RESPONSIVE NOURISHING FUTURES ' PROJECT IS A US$3"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 27754274.93,
+  "2026": 250325252.03,
+  "2027": -13000.0
+ },
+ "obligated_usd": 278066526.96,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/east-asia-and-pacific-grants-program/",
+ "sector": "EAST ASIA AND PACIFIC GRANTS PROGRAM",
+ "window": "FY2025-FY2027"
+}

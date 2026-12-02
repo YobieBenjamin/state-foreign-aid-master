@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 1,
+ "country": "Belgium",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -14000179.89,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0060",
+   "obligated_usd": 83530345.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR 2025-2026 FOR THE NORTH ATLANTIC TREATY ORGANIZATION (NATO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0010",
+   "obligated_usd": 80980738.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR 2024-2025 FOR THE NORTH ATLANTIC TREATY ORGANIZATION (NATO)"
+  },
+  {
+   "award_id": "SINLEC26LA0129",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE COOPERATION DOUANIERE - CUSTOMS CO-OPERATION COUNCIL",
+   "status": "active",
+   "title": "REDUCE THE FLOW OF SYNTHETIC DRUGS TOWARD THE UNITED STATES"
+  },
+  {
+   "award_id": "SBOIOA26AC0041",
+   "obligated_usd": 4452284.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "2026 ASSESSED CONTRIBUTION FOR 2025-2026 FOR THE CUSTOMS COOPERATION COUNCIL (CCC) - WORLD CUSTOMS ORGANIZATION (WCO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0024",
+   "obligated_usd": 4321779.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR 2024-2025 FOR THE CUSTOMS COOPERATION COUNCIL (CCC) - WORLD CUSTOMS ORGANIZATION (WCO)"
+  },
+  {
+   "award_id": "SINLEC26LA0172",
+   "obligated_usd": 2700000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE COOPERATION DOUANIERE - CUSTOMS CO-OPERATION COUNCIL",
+   "status": "active",
+   "title": "TO CARRY OUT OPERATIONS WITH CUSTOMS SERVICES, INVESTIGATORS, PROSECUTORS, AND FINANCIAL INTELLIGENCE UNITS TO COMBAT TRADE-BASED MONEY LAUNDERING"
+  },
+  {
+   "award_id": "SBOIOA25AC0009",
+   "obligated_usd": 888040.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CY 2025 ASSESSED CONTRIBUTION FOR NATO PARLIAMENTARY ASSEMBLY (NATO-PA)"
+  },
+  {
+   "award_id": "SBOIOA26AC0061",
+   "obligated_usd": 845404.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CY 2026 ASSESSED CONTRIBUTION FOR NATO PARLIAMENTARY ASSEMBLY (NATO-PA)"
+  },
+  {
+   "award_id": "72C0T121S00031",
+   "obligated_usd": 318317.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAMS DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "19BE2025F1148",
+   "obligated_usd": 49322.58,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2025-08-01 TO 2025-11-30 - DOS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 86635984.52,
+  "2026": 96171368.48,
+  "2027": 0.0
+ },
+ "obligated_usd": 182807353.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/belgium/",
+ "window": "FY2025-FY2027"
+}

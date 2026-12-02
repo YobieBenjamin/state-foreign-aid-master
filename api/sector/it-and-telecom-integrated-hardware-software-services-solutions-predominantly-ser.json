@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72MC1020F50001",
+   "obligated_usd": 1925302.4,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS MOD IS TO ADD $291,881"
+  },
+  {
+   "award_id": "72001G20C00001",
+   "obligated_usd": 37419.34,
+   "origin": "Former USAID award",
+   "recipient": "CHEROKEE FEDERAL SOLUTIONS, L.L.C.",
+   "status": "ended",
+   "title": "NEW CASE MANAGEMENT SYSTEM"
+  },
+  {
+   "award_id": "7200AA20F50009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "ended",
+   "title": "PPL CALL UNDER CIO BPA DATASEED AND TABLEAU LICENSES"
+  },
+  {
+   "award_id": "72MC1020A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "unknown",
+   "title": "DATA ANALYSIS TOOLS AND SOFTWARE FOR ENHANCED EVIDENCE AND DECISIONS (DATASEED)"
+  },
+  {
+   "award_id": "SAQMMA16F1155",
+   "obligated_usd": -3472.5,
+   "origin": "State award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "IGF::CL::IGF PROFESSIONAL PROGRAM MANAGEMENT SUPPORT SERVICES"
+  },
+  {
+   "award_id": "19AQMM20F4559",
+   "obligated_usd": -355910.57,
+   "origin": "State award",
+   "recipient": "MICROSOFT CORPORATION",
+   "status": "ended",
+   "title": "MICROSOFT DYNAMICS BUILDOUT (POWER PLATFORM)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1603338.67,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1603338.67,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-integrated-hardware-software-services-solutions-predominantly-ser/",
+ "sector": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+ "window": "FY2025-FY2027"
+}

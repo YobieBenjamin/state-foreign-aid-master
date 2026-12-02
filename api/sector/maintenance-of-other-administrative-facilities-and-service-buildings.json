@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026C0025",
+   "obligated_usd": 1594583.0,
+   "origin": "State award",
+   "recipient": "PALGAG BUILDING TECHNOLOGIES LTD",
+   "status": "ended",
+   "title": "CONSTRUCTION - ROOF REPLACEMENT"
+  },
+  {
+   "award_id": "19PE5025C0010",
+   "obligated_usd": 22765.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENOVATION PROJECTS AT GRUPO 8 - CALLAO"
+  },
+  {
+   "award_id": "19PE5025P0337",
+   "obligated_usd": 22689.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "01 YEAR OF CLEANING SERVICE FOR INL FACILITIES @ G8"
+  },
+  {
+   "award_id": "19ES6026P0570",
+   "obligated_usd": 17325.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS"
+  },
+  {
+   "award_id": "72062024A00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DAJ CONSTRUCTION AND REMODELLING LIMITED",
+   "status": "unknown",
+   "title": "BPA FOR MATERIAL SUPPLIES, REPAIRS AND MAINTENANCE AT THE USAID WAREHOUSE, HARLEM COMPOUND AND USAID OFFICE"
+  },
+  {
+   "award_id": "72062024A00006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "unknown",
+   "title": "BPA FOR MATERIAL SUPPLIES, MAINTENANCE AND REPAIRS AT WAREHOUSE, HARLEM AND USAID OFFICE"
+  },
+  {
+   "award_id": "72062024A00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "unknown",
+   "title": "BPA FOR MATERIAL SUPPLIES, MAINTENANCE AND REPAIRS AT THE WAREHOUSE, HARLEM AND USAID OFFICE"
+  },
+  {
+   "award_id": "72062024A00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "unknown",
+   "title": "BPA FOR MATERIAL SUPPLIES, REPAIRS AND MAINTENANCE AT THE WAREHOUSE, HARLEM AND USAID OFFICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 45454.0,
+  "2026": 1611908.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1657362.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-other-administrative-facilities-and-service-buildings/",
+ "sector": "MAINTENANCE OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

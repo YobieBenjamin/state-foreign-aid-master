@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Chile",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5755198.82,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0284",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "active",
+   "title": "BOLSTER EXPORT CONTROLS, CUSTOMS, AND INVESTMENT SCREENING IN UP TO 33 CRITICAL MINERAL PRODUCER AND TRANSIT STATES TO MITIGATE U"
+  },
+  {
+   "award_id": "SCI80026GR0005",
+   "obligated_usd": 185000.0,
+   "origin": "State award",
+   "recipient": "PONTIFICIA UNIVERSIDAD CATOLICA DE CHILE",
+   "status": "active",
+   "title": "RESTORE AND CONSERVE THE MANUEL FOSTER OBSERVATORY, HONORING A CENTURY OF U"
+  },
+  {
+   "award_id": "SAQMIP25CA0014",
+   "obligated_usd": 70392.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "ended",
+   "title": "TO STRENGTHEN CHILE'S LABORATORY NETWORK TO MEET STEADY-STATE OPERATIONAL DEMANDS AND INTERNATIONAL REQUIREMENTS WHILE MAINTAINING CAPACITY AND AGILITY TO SURGE LABORATORY OPERATIO"
+  },
+  {
+   "award_id": "SINLEC24GR5244",
+   "obligated_usd": -173825.94,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "TO MITIGATE FOREIGN INVESTMENT RISKS IN CHILE THROUGH ENGAGEMENT AND COLLABORATION WITH THE PRIVATE SECTOR, CIVIL SOCIETY, AND THE PUBLIC SECTOR"
+  },
+  {
+   "award_id": "SLMAQM19GR2242",
+   "obligated_usd": -319281.72,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "ended",
+   "title": "INTER-AMERICAN NETWORK ON COUNTER-TERRORISM"
+  },
+  {
+   "award_id": "SAQMIP24CA5370",
+   "obligated_usd": -352494.16,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "UTILIZE EXISTING PARTNERSHIPS AND PROJECTS TO ESTABLISH THE FOUNDATION FOR THE FIRST REGIONAL AIR QUALITY AGREEMENT IN LATIN AMERICA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 70392.0,
+  "2026": 6246156.18,
+  "2027": 0.0
+ },
+ "obligated_usd": 6316548.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/chile/",
+ "window": "FY2025-FY2027"
+}

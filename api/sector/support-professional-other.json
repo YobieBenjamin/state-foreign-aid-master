@@ -1,0 +1,97 @@
+{
+ "awards": 678,
+ "currently_funded": 56,
+ "data_date": "2026-12-02",
+ "former_usaid": 573,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24C00092",
+   "obligated_usd": 264610314.94,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "STRENGTHENING INFECTIOUS DISEASE DETECTION SYSTEM (STRIDES) ACTIVITY"
+  },
+  {
+   "award_id": "19AQMM20F7351",
+   "obligated_usd": 126445379.53,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE LLP",
+   "status": "active",
+   "title": "AWARD THE PROGRAM MANAGEMENT SUPPORT SERVICE BODY SHOP CALL ORDER TO GUIDEHOUSE, LLP"
+  },
+  {
+   "award_id": "19AQMM21F7091",
+   "obligated_usd": 85627641.23,
+   "origin": "State award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "PROGRAM MANAGEMENT SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72012118C00003",
+   "obligated_usd": 42878942.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "7200AA21C00056",
+   "obligated_usd": 29770300.71,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "IN PARTNERSHIP WITH PROSPER AFRICA, FEED THE FUTURE, AND OTHER INITIATIVES, THE USAID AFRICA BUREAU, AFRICA REGIONAL MISSIONS, AND THE MIDDLE EAST BUREAU ARE JOINTLY ESTABLISHING T"
+  },
+  {
+   "award_id": "72062122C00002",
+   "obligated_usd": 24912822.7,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LIMITED",
+   "status": "ended",
+   "title": "TECHNICAL ASSISTANCE SERVICES NECESSARY FOR THE SUCCESSFUL IMPLEMENTATION OF THE USAID TANZANIA CLIENT CENTERED HEALTH PROGRAM HIV AND TUBERCULOSIS"
+  },
+  {
+   "award_id": "19AQMM26F1429",
+   "obligated_usd": 18203544.0,
+   "origin": "State award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "COLOMBIAN NATIONAL POLICE (CNP) AVIATION (ARAVI) SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72062122C00001",
+   "obligated_usd": 18101469.87,
+   "origin": "Former USAID award",
+   "recipient": "ELIZABETH GLASER PEDIATRIC AIDS FOUNDATION",
+   "status": "ended",
+   "title": "IMPLEMENTATION FOR HIV AND TB ACTIVITIES FOR THE LOCAL AWARD ON COMPREHENSIVE CLIENT CENTERED HEALTH PROJECT"
+  },
+  {
+   "award_id": "72062122C00004",
+   "obligated_usd": 17228062.17,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL INCREASE THE DEMAND FOR AND USE OF QUALITY INTEGRATED RMNCAH SERVICES IN TARGET REGIONS, PARTICULARLY WOMEN OF REPRODUCTIVE AGE, YOUTH AND CHILDREN, BY IMPROVING "
+  },
+  {
+   "award_id": "72062123N00003",
+   "obligated_usd": 15064882.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE ACTIVITY STRENGTHENS THE HEALTH, WATER, AND MARKET-BASED FOOD AND SANITATION SYSTEMS THAT PROMOTE THE ADOPTION OF OPTIMAL NUTRITION-RELATED BEHAVIORS ACROSS A RANGE OF STAKEHOL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 845607601.76,
+  "2026": 296592585.41,
+  "2027": 6047132.92
+ },
+ "obligated_usd": 1148247320.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-other/",
+ "sector": "SUPPORT- PROFESSIONAL: OTHER",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 35,
+ "awards_covering_other_countries": 2,
+ "country": "Venezuela",
+ "currently_funded": 18,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1322458.16,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0060",
+   "obligated_usd": 100000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING VENEZUELA POOLED FUND IN RESPONSE TO THE EARTHQUAKES"
+  },
+  {
+   "award_id": "SFEXFA26GR0061",
+   "obligated_usd": 17000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "RESPONSE TO THE 2026 EARTHQUAKES IN VENEZUELA - PROVIDING IMMEDIATE MULTISECTORAL ASSISTANCE TO EARTHQUAKE AFFECTED COMMUNITIES IN VENEZUELA"
+  },
+  {
+   "award_id": "SPRMCO26GR0043",
+   "obligated_usd": 17000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "EMERGENCY FOOD ASSISTANCE FOR VENEZUELANS"
+  },
+  {
+   "award_id": "SFEXFA26GR0062",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "TO PROVIDE EMERGENCY HUMANITARIAN ASSISTANCE TO MEET CRITICAL SHELTER, NON-FOOD ITEM (NFI), WATER, SANITATION AND HYGIENE (WASH), AND HEALTH/MEDICAL NEEDS OF THOSE AFFECTED BY THE "
+  },
+  {
+   "award_id": "SFEXFA26GR0064",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE HUMANITARIAN LOGISTICS, SUPPLY CHAIN MANAGEMENT, EMERGENCY COORDINATION AND FOOD ASSISTANCE TO CRISIS-AFFECTED POPULATIONS IN VENEZUELA POST-EARTHQUAKE"
+  },
+  {
+   "award_id": "SFEXFA26GR0068",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO PROVIDE IMMEDIATE LIFE-SAVING RESPONSE TO EARTHQUAKES IN VENEZUELA"
+  },
+  {
+   "award_id": "SPRMCO26GR0044",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "DELIVER LIFESAVING ASSISTANCE AND SUSTAIN ESSENTIAL NUTRITION, HEALTH, WATER, SANITATION AND HYGIENE, AND CHILD PROTECTION SERVICES TO REDUCE PREVENTABLE MORBIDITY, MORTALITY AND P"
+  },
+  {
+   "award_id": "720BHA24GR00159",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "A NEW 24 MONTH AWARD FOR EMERGENCY PROTECTION, HEALTH, AND WASH ACTIVITIES IN VENEZUELA"
+  },
+  {
+   "award_id": "SFEXFA26GR0065",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "TO PROTECT LIVES RESTORE DIGNITY AND STRENGTHEN THE RESILIENCE OF COMMUNITIES AFFECTED BY THE VENEZUELAN EARTHQUAKE THROUGH TIMELY INCLUSIVE AND COORDINATED HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "award_id": "SFEXFA26GR0083",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "PROJECT HOPE - THE PEOPLE-TO-PEOPLE HEALTH FOUNDATION INC",
+   "status": "active",
+   "title": "EMERGENCY HEALTH, WASH, AND PROTECTION SERVICES IN STATES AFFECTED BY THE EARTHQUAKE IN VENEZUELA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17991194.0,
+  "2026": 229961285.02,
+  "2027": 0.0
+ },
+ "obligated_usd": 247952479.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/venezuela/",
+ "window": "FY2025-FY2027"
+}

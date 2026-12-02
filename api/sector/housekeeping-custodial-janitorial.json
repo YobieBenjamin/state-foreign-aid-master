@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19C02026F1060",
+   "obligated_usd": 314844.15,
+   "origin": "State award",
+   "recipient": "TECNILIMPIO S A S TECNICOS EN LIMPIEZA Y MANTENIMIENTO",
+   "status": "ended",
+   "title": "PR16153304: TASK ORDER JANITORIAL CONTRACT 19C02025D0003 SEPT/"
+  },
+  {
+   "award_id": "19C02025F1267",
+   "obligated_usd": 229722.08,
+   "origin": "State award",
+   "recipient": "TECNILIMPIO S A S TECNICOS EN LIMPIEZA Y MANTENIMIENTO",
+   "status": "ended",
+   "title": "PR15582370: TASKORDER JANITORIAL CONTRACT19C02025D0003 SEPT1/2"
+  },
+  {
+   "award_id": "19SF7526P0335",
+   "obligated_usd": 40361.03,
+   "origin": "State award",
+   "recipient": "CAMPERDOWN ENVIRONMENTAL SERVICES (PTY) LTD",
+   "status": "ended",
+   "title": "FAC ANNEX - MODULAR VILLAGE JANITORIAL SERVICES - 100 TOTIUS"
+  },
+  {
+   "award_id": "19GT5026F0026",
+   "obligated_usd": 38881.32,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "active",
+   "title": "INL-G MRI VU TAG - TASK ORDER JANITORIAL SERVICES"
+  },
+  {
+   "award_id": "19GT5025F0122",
+   "obligated_usd": 27584.64,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "ended",
+   "title": "INL-G MRI VU TAG - TASK ORDER JANITORIAL SERVICES"
+  },
+  {
+   "award_id": "19PE5026C0001",
+   "obligated_usd": 25808.53,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CLEANING SERVICE FOR INL FACILITIES @ G8"
+  },
+  {
+   "award_id": "19GT5025F0139",
+   "obligated_usd": 14607.45,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "ended",
+   "title": "INL WAREHOUSE - JANITORIAL SERVICES"
+  },
+  {
+   "award_id": "19GT5026F0029",
+   "obligated_usd": 13039.63,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "ended",
+   "title": "INL WAREHOUSE - JANITORIAL SERVICES"
+  },
+  {
+   "award_id": "19GT5026F0025",
+   "obligated_usd": 12909.24,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "active",
+   "title": "INL-G MRI I VU - JANITORIAL SERVICES - VU BLDG AT ICE VU"
+  },
+  {
+   "award_id": "19GT5025F0121",
+   "obligated_usd": 12458.43,
+   "origin": "State award",
+   "recipient": "J.PEREZ ENTERPRISES, INC.",
+   "status": "ended",
+   "title": "INL-G MRI VU I- TASK ORDER JANITORIAL SERVICES VU BLDG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 304372.11,
+  "2026": 430634.1,
+  "2027": 0.0
+ },
+ "obligated_usd": 735006.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-custodial-janitorial/",
+ "sector": "HOUSEKEEPING- CUSTODIAL JANITORIAL",
+ "window": "FY2025-FY2027"
+}

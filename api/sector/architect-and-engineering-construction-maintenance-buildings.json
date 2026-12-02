@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19PE5026C0009",
+   "obligated_usd": 90860.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE & INFRASTRUCTURE IMPROVEMENTS @G8 INL FACILITIES"
+  },
+  {
+   "award_id": "19CS8025P0695",
+   "obligated_usd": 75808.51,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19TS8025P1233",
+   "obligated_usd": 44183.98,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/ POL STUDY AND REPAIR OF DRAINAGE SYSTEM AT ENFIDHA ACAD"
+  },
+  {
+   "award_id": "19CS8024P0615",
+   "obligated_usd": 36997.0,
+   "origin": "State award",
+   "recipient": "INDUSTRIAS BENDIG SA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19GT5026F0062",
+   "obligated_usd": 7179.38,
+   "origin": "State award",
+   "recipient": "ETELCA, SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "FAC-15161-MR-GM-Z10RESERVAOAKLAND#414-INL-ROMERO,R"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 156989.49,
+  "2026": 98039.38,
+  "2027": 0.0
+ },
+ "obligated_usd": 255028.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-maintenance-buildings/",
+ "sector": "ARCHITECT AND ENGINEERING- CONSTRUCTION: MAINTENANCE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

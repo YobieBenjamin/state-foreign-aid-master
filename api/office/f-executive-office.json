@@ -1,0 +1,97 @@
+{
+ "awards": 113,
+ "currently_funded": 93,
+ "data_date": "2026-12-02",
+ "former_usaid": 16,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0002",
+   "obligated_usd": 750000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED  AND INCORPORATED IN THIS AGREE"
+  },
+  {
+   "award_id": "SFEXFA26GR0004",
+   "obligated_usd": 725000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "SFEXFA26CA0105",
+   "obligated_usd": 723073000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "DELIVERY OF LIFE-SAVING FOOD AND NUTRITION ASSISTANCE WHILE IMPROVING COORDINATION, REDUCING FUNDING FRAGMENTATION, AND STRENGTHENING ACCOUNTABILITY AND PERFORMANCE OVERSIGHT"
+  },
+  {
+   "award_id": "SFEXFA26GR0034",
+   "obligated_usd": 435000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED AS ANNEXES 1-4 AND INCORPORATED"
+  },
+  {
+   "award_id": "SFEXFA26GR0032",
+   "obligated_usd": 350000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE DEMOCRATIC REPUBLIC OF THE CONGO HUMANITARIAN FUND, THE REGIONAL H"
+  },
+  {
+   "award_id": "SFEXFA26VC0005",
+   "obligated_usd": 275000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE REGIONAL HUMANITARIAN POOLED FUND FOR EASTERN AND SOUTHERN AFRICA,"
+  },
+  {
+   "award_id": "SFEXFA26CA0102",
+   "obligated_usd": 218744229.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO SAVE LIVES AND PROTECT THE WELLBEING OF CRISIS-AFFECTED CHILDREN, WOMEN, AND FAMILIES BY DELIVERING TIMELY, EQUITABLE, AND COORDINATED LIFESAVING ASSISTANCE ACR"
+  },
+  {
+   "award_id": "SFEXFA26VC0001",
+   "obligated_usd": 200000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "SUPPORT TO THE SUDAN HUMANITARIAN FUND (SHF)"
+  },
+  {
+   "award_id": "SFEXFA26GR0043",
+   "obligated_usd": 160000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE FOOD AND CASH-BASED ASSISTANCE TO VULNERABLE POPULATIONS, PREVENT MALNUTRITION AMONG PREGNANT AND BREASTFEEDING WOMEN AND CHILDREN UNDER FIVE, AND SUPPORT LOGISTICS CLUSTER"
+  },
+  {
+   "award_id": "SFEXFA26GR0138",
+   "obligated_usd": 145000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "UN-OCHA POOLED FUND CONTRIBUTION FOR EL SALVADOR, GUATEMALA, HONDURAS, AND CHAD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 5236455744.76,
+  "2027": 0.0
+ },
+ "obligated_usd": 5236455744.76,
+ "office": "F EXECUTIVE OFFICE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/f-executive-office/",
+ "window": "FY2025-FY2027"
+}

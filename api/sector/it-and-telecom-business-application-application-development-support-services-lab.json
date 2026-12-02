@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F2319",
+   "obligated_usd": 90966924.62,
+   "origin": "State award",
+   "recipient": "IMPROVIX TECHNOLOGIES INC",
+   "status": "active",
+   "title": "CLOUD PROGRAM MANAGEMENT SERVICES - NEW AWARD"
+  },
+  {
+   "award_id": "19AQMM24F7235",
+   "obligated_usd": 14907807.5,
+   "origin": "State award",
+   "recipient": "CGI FEDERAL INC.",
+   "status": "active",
+   "title": "CGFS SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72MC1022C00013",
+   "obligated_usd": 5013331.76,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG MANAGEMENT SOLUTIONS LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS MODIFICATION IS TO FUND NEW AWARD FOR THE SIEM EXPANSION PROJECT SUPPORT IN THE AMOUNT OF $1,473,530 APPLIED TO CLIN 001 AGAINST OPDEFCODE C"
+  },
+  {
+   "award_id": "19AQMM25F7310",
+   "obligated_usd": 3706257.6,
+   "origin": "State award",
+   "recipient": "THE MIL CORPORATION",
+   "status": "ended",
+   "title": "PRM ANALYST SUPPORT: GRANTS, BUDGET AND PROGRAM"
+  },
+  {
+   "award_id": "19AQMM24F7005",
+   "obligated_usd": 3089389.11,
+   "origin": "State award",
+   "recipient": "THE MIL CORPORATION",
+   "status": "ended",
+   "title": "PRM SUPPORT SERVICES"
+  },
+  {
+   "award_id": "19AQMM26F7278",
+   "obligated_usd": 912799.0,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE LLP",
+   "status": "active",
+   "title": "VIPER MODERNIZATION"
+  },
+  {
+   "award_id": "191NLE26P0032",
+   "obligated_usd": 424340.65,
+   "origin": "State award",
+   "recipient": "GRUPO VISION S DE RL DE CV",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $424,340"
+  },
+  {
+   "award_id": "72001G26C00016",
+   "obligated_usd": 403448.44,
+   "origin": "Former USAID award",
+   "recipient": "THE CANTON GROUP LIMITED LIABILITY COMPANY",
+   "status": "active",
+   "title": "WEB DESIGN SERVICES"
+  },
+  {
+   "award_id": "19AQMM23F2303",
+   "obligated_usd": 255532.04,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "AWS - GEC FULLY MANAGED CONTAINER PLATFORM"
+  },
+  {
+   "award_id": "19AQMM24F1050",
+   "obligated_usd": 28283.11,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "ended",
+   "title": "COP CNP - 2024 FOR INL BOGOTA COLUMBIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 58851972.75,
+  "2026": 60259095.68,
+  "2027": 0.0
+ },
+ "obligated_usd": 119111068.43,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-support-services-lab/",
+ "sector": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

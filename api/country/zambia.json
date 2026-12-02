@@ -1,0 +1,99 @@
+{
+ "awards": 98,
+ "awards_covering_other_countries": 0,
+ "country": "Zambia",
+ "currently_funded": 14,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -11864614.72,
+ "former_usaid": 37,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0296",
+   "obligated_usd": 40194194.0,
+   "origin": "State award",
+   "recipient": "CENTRE FOR INFECTIOUS DISEASE RESEARCH IN ZAMBIA",
+   "status": "active",
+   "title": "THE PROGRAM WILL SUPPORT ZAMBIA TO DESIGN, STRENGTHEN, AND IMPLEMENT INTEGRATED, LOCALLY LED HEALTH PROGRAMS THAT ACCELERATE PROGRESS TOWARD EPIDEMIC CONTROL, IMPROVE EQUITABLE ACC"
+  },
+  {
+   "award_id": "SAQMMA26CA0276",
+   "obligated_usd": 24304077.0,
+   "origin": "State award",
+   "recipient": "RIGHT TO CARE ZAMBIA LIMITED",
+   "status": "active",
+   "title": "THE GOAL OF THE AWARD IS TO PROVIDE NATIONWIDE TECHNICAL ASSISTANCE TO STRENGTHEN AND TRANSITION ZAMBIA'S NATIONAL SUPPLY CHAIN TO THE GOVERNMENT OF THE REPUBLIC OF ZAMBIA, WHILE S"
+  },
+  {
+   "award_id": "72061123C00003",
+   "obligated_usd": 19617367.78,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID ZAMBIA INTEGRATED HEALTH IS TO IMPROVE HEALTH OUTCOMES OF ZAMBIANS THROUGH EQUITABLE ACCESS TO HIGH-QUALITY, CLIENT-CENTERED HIV, TB/HIV, MNCH, AND FP/RH SERVI"
+  },
+  {
+   "award_id": "72061121C00006",
+   "obligated_usd": 19581434.3,
+   "origin": "Former USAID award",
+   "recipient": "RIGHT TO CARE ZAMBIA LIMITED",
+   "status": "active",
+   "title": "THE PRIMARY PURPOSE OF USAID MECH IS TO REDUCE HIV MORTALITY, MORBIDITY AND TRANSMISSION BY ACHIEVING THE UNAIDS AND PEPFAR GOAL OF 95/95/95 HIV TREATMENT COVERAGE AND PROVIDING CO"
+  },
+  {
+   "award_id": "72061121C00004",
+   "obligated_usd": 10356310.82,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "FAMILY HEALTH AND NUTRITION ACTIVITY"
+  },
+  {
+   "award_id": "19AQMM24F1629",
+   "obligated_usd": 8440560.89,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "DELIVERY OF APC'S TO ZAMBIA"
+  },
+  {
+   "award_id": "72061121C00002",
+   "obligated_usd": 6807026.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "USAID/ZAMBIA DRG OFFICE PLANS TO IMPLEMENT ACTIVITIES THAT SUPPORT GOOD GOVERNANCE, SOUND DEMOCRATIC PRINCIPLES AND PROMOTE HUMAN RIGHTS THROUGH CITIZEN ENGAGEMENT AND GOVERNMENT R"
+  },
+  {
+   "award_id": "SAQMMA26CA0341",
+   "obligated_usd": 5814111.0,
+   "origin": "State award",
+   "recipient": "PROJECT CONCERN ZAMBIA LIMITED",
+   "status": "active",
+   "title": "STRENGTHEN COMMUNITY HEALTH AND SOCIAL SYSTEMS TO ENSURE HIV DISEASE BURDEN REGIONS IN ZAMBIA HAVE SUSTAINABLE AND RESILIENT COMMUNITY HEALTH SYSTEMS TO CONTAIN HIV AND RELATED DIS"
+  },
+  {
+   "award_id": "72061121LA00002",
+   "obligated_usd": 2845020.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "THE USAID OPEN SPACES PROJECT AIMS TO STRENGTHEN THE DEMOCRATIC FOUNDATIONS OF FREEDOM OF SPEECH AND ASSEMBLY, INDEPENDENT AND NEW MEDIA, AND SAFEGUARDING A SPACE FOR ACTIVISTS, HU"
+  },
+  {
+   "award_id": "72061123C00001",
+   "obligated_usd": 2687634.42,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "PASCO IS A COMMODITY DISTRIBUTION PROGRAM WHOSE OBJECTIVE IS TO IMPROVE LIFESAVING COMMODITY AVAILABILITY AT SDPS THROUGH ZAMMSA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60884284.35,
+  "2026": 95206770.61,
+  "2027": -0.18
+ },
+ "obligated_usd": 156091054.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zambia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72067024N00001",
+   "obligated_usd": 701887.38,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ENHANCED PARTNERSHIPS FOR INSTITUTIONAL CAPACITY (EPIC)"
+  },
+  {
+   "award_id": "72067022CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/LIBYA ECONOMIC ACCELERATION PROJECT (LEAP/AQFUZ)"
+  },
+  {
+   "award_id": "72067023CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN BAR ASSOCIATION",
+   "status": "active",
+   "title": "RECONCILIATION AND TRANSITIONAL JUSTICE ACTIVITY (LRJA)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 701887.38,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 701887.38,
+ "office": "USAID/LIBYA GIESSENER STR 30",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-libya-giessener-str-30/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 92,
+ "awards_covering_other_countries": 1,
+ "country": "North Macedonia",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -12906005.93,
+ "former_usaid": 26,
+ "largest_awards": [
+  {
+   "award_id": "72016523C00001",
+   "obligated_usd": 3737533.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN NATIONAL-LEVEL SYSTEMS TO REDUCE INSTITUTIONAL VULNERABILITIES TO CORRUPTION AND FOR THE GOVERNMENT AND OTHER ANTI- CORRUPTION ENTITIE"
+  },
+  {
+   "award_id": "SAQMMA17F2554",
+   "obligated_usd": 2446293.69,
+   "origin": "State award",
+   "recipient": "ACADEMI TRAINING CENTER LLC",
+   "status": "ended",
+   "title": "TRAINING SERVICES"
+  },
+  {
+   "award_id": "72016523CA00003",
+   "obligated_usd": 2381606.0,
+   "origin": "Former USAID award",
+   "recipient": "IMPROVING ECONOMIES FOR STRONGER COMMUNITIES",
+   "status": "active",
+   "title": "YOUTH ACTIVELY CREATE OPPORTUNITIES (YACO)"
+  },
+  {
+   "award_id": "7200AA24CA00023",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN BAR ASSOCIATION",
+   "status": "active",
+   "title": "SHIELD:  STRENGTHENING HUMAN RIGHTS, INFORMATION INTEGRITY, EQUALITY, AND DEMOCRACY FOR THE LGBTQI+ POPULATION IN THE WESTERN BALKANS"
+  },
+  {
+   "award_id": "SINLEC25CA0018",
+   "obligated_usd": 600000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "ended",
+   "title": "TO CREATE A TRUSTED JUDICIAL ADVOCACY NETWORK MODELED AFTER THE AMERICAN INNS OF COURT THAT FURTHERS PROFESSIONALISM, INTEGRITY, JUDICIAL INDEPENDENCE, RULE OF LAW, AND MUTUAL RESP"
+  },
+  {
+   "award_id": "SINLEC25LA0045",
+   "obligated_usd": 400000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "SUPPORT TO THE IMPLEMENTATION OF THE NATIONAL DRUGS STRATEGY IN THE REPUBLIC OF NORTH MACEDONIA"
+  },
+  {
+   "award_id": "72016525F00001",
+   "obligated_usd": 227382.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THIS HYBRID MID-TERM PERFORMANCE EVALUATION AIMS TO INFORM DECISION-MAKING REGARDING POTENTIAL ADJUSTMENTS TO THE APPROACH AND ITS IMPLEMENTATION FOR THE REMAINDER OF THE PERIOD OF"
+  },
+  {
+   "award_id": "SMK80024CA0062",
+   "obligated_usd": 154000.0,
+   "origin": "State award",
+   "recipient": "MLADINSKI OBRAZOVEN FORUM SKOPJE",
+   "status": "active",
+   "title": "SUSTAIN AND SUPPORT THE FOUR AMERICAN CORNERS IN NORTH MACEDONIA LOCATED IN BITOLA, SKOPJE, STIP, AND STRUGA"
+  },
+  {
+   "award_id": "19MK8025F0354",
+   "obligated_usd": 53508.02,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15311778: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - MAY 2025"
+  },
+  {
+   "award_id": "19MK8025F0304",
+   "obligated_usd": 52494.89,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15242701: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - APRIL 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9788153.74,
+  "2026": -3051273.08,
+  "2027": 0.0
+ },
+ "obligated_usd": 6736880.66,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/north-macedonia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,51 @@
+{
+ "awards": 4,
+ "awards_covering_other_countries": 0,
+ "country": "Bahrain",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -540.67,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBA30026GR0005",
+   "obligated_usd": 145000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT THE DESIGN AND INSTALLATION OF THREE DEDICATED EXHIBITION ROOMS"
+  },
+  {
+   "award_id": "SNEAAP24CA0053",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DONE FIRM CONSULTANCY",
+   "status": "ended",
+   "title": "YOUTUBE MASTERS 2 PROGRAM AIMS TO TRAIN OVER 60 INDIVIDUALS WITH A DIGITAL ENTREPRENEURIAL MINDSET, CONTRIBUTING TO BAHRAIN'S SELF-SUSTAINED ECONOMIC GROWTH THROUGH TECHNOLOGY, MED"
+  },
+  {
+   "award_id": "SBA30023GR0023",
+   "obligated_usd": -54.78,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORT STEM COMMUNITY LEADERS IN TEACHING PHYSICAL COMPUTATION SKILLS IN GROUPS IN A VENUE AROUND THEIR LOCAL COMMUNITY AFTER ATTAINING SPECIFIC TRAINING ON THE EDUCATIONAL MAT"
+  },
+  {
+   "award_id": "SBA30023GR0019",
+   "obligated_usd": -485.89,
+   "origin": "State award",
+   "recipient": "AMERICAN CHAMBER OF COMMERCE - BAHRAIN",
+   "status": "ended",
+   "title": "TO HOST THE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -540.67,
+  "2026": 145000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 144459.33,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bahrain/",
+ "window": "FY2025-FY2027"
+}

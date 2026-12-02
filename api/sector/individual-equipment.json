@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0063",
+   "obligated_usd": 2495081.8,
+   "origin": "State award",
+   "recipient": "CAPE FOX EXPEDITIONARY, LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $2,495,081"
+  },
+  {
+   "award_id": "191NLE26P0005",
+   "obligated_usd": 1899437.42,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $1,812,180"
+  },
+  {
+   "award_id": "19AQMM25F1710",
+   "obligated_usd": 260307.12,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA  ATA JO24RTCEO01 JORDAN EO TACMED CONSUMABLES"
+  },
+  {
+   "award_id": "19AQMM25F1711",
+   "obligated_usd": 181522.44,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE  ATA PK24TACMED0304 PAKISTAN TACMED    THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19MX9026P0059",
+   "obligated_usd": 165300.0,
+   "origin": "State award",
+   "recipient": "CUKOLICE LLC",
+   "status": "ended",
+   "title": "INL-MX-CD-IN41MX72-RESTRAINT DEVICES-HRIT CDMX_WHP"
+  },
+  {
+   "award_id": "19AQMM25F1709",
+   "obligated_usd": 90761.22,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE TRAINING  ATA BA24TACMED01CTPF   THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19PE5026P1062",
+   "obligated_usd": 54494.41,
+   "origin": "State award",
+   "recipient": "YELLOW BRIDGE LLC",
+   "status": "ended",
+   "title": "FLIGHT SUITS, GLOVES, BOOTS, FINGER-LIP LIGHTS FOR HN AIRCREWS"
+  },
+  {
+   "award_id": "19MX9026P0025",
+   "obligated_usd": 18090.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MX66- TACTICAL EQUIPMENT FOR OAXACA FGE"
+  },
+  {
+   "award_id": "191NLE19P0083",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SENSATIONAL TEES LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER FOR UNIFORMS&BOOTS FOR INL/PAKISTAN TO BE DELIVERED FOB DESTINATION IN PAKISTAN BY 12/17/2019 FOR $441,159"
+  },
+  {
+   "award_id": "19GE5020P0117",
+   "obligated_usd": -68711.22,
+   "origin": "State award",
+   "recipient": "IRIS KIM, INC.",
+   "status": "ended",
+   "title": "ISAC L"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2958961.36,
+  "2026": 2137321.83,
+  "2027": 0.0
+ },
+ "obligated_usd": 5096283.19,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/individual-equipment/",
+ "sector": "INDIVIDUAL EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

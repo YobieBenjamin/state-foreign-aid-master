@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMR25F5006",
+   "obligated_usd": 4377148.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "active",
+   "title": "THERMO FISHER SCIENTIFIC GEMINI HANDHELD CHEMICAL IDENTIFICATION ANALYZERS FOR MEXICAN ARMY AND MEXICAN NAVY"
+  },
+  {
+   "award_id": "19PM0725P0063",
+   "obligated_usd": 33965.21,
+   "origin": "State award",
+   "recipient": "SAVE AGAIN.COM",
+   "status": "ended",
+   "title": "PREPAID SATELLITE PHONE SERVICES"
+  },
+  {
+   "award_id": "19EC7524P0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "HANDHELD RAMAN PORTABLE CHEMICAL ANALYSIS SYSTEM"
+  },
+  {
+   "award_id": "19ES6024P0770",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BCS USA INC",
+   "status": "ended",
+   "title": "INL - (5) HANDHELD NARCOTICS ANALYZER  F/ PNC-DAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4411113.21,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 4411113.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/chemical-analysis-instruments/",
+ "sector": "CHEMICAL ANALYSIS INSTRUMENTS",
+ "window": "FY2025-FY2027"
+}

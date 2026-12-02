@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TD5526F0159",
+   "obligated_usd": 120975.22,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ALL AGENCIES MOBILE PHONE SERVICES-07/01/2026 TO 06/30/2029"
+  },
+  {
+   "award_id": "STD55024GR0033",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO STRENGTHEN TRINIDAD AND TOBAGO'S CAPACITY FOR COORDINATED AND EFFECTIVE DISASTER RESPONSE BY ENHANCING THE EXISTING MECHANISMS AND CAPABILITIES OF KEY STAKEHOLDERS INCLUDING THE"
+  },
+  {
+   "award_id": "19TD5526P0060",
+   "obligated_usd": 60107.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 01/01/2026 TO 06/30/2026"
+  },
+  {
+   "award_id": "19TD5525P0396",
+   "obligated_usd": 40054.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 9/1/2025 TO 12/31/2025"
+  },
+  {
+   "award_id": "19TD5525P0018",
+   "obligated_usd": 39491.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST TRUSTEE FEE YEAR ENDING MARCH 31, 2024"
+  },
+  {
+   "award_id": "STD55025GR0007",
+   "obligated_usd": 15000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DETER AT-RISK YOUTH FROM CRIMINAL INFLUENCES THROUGH CULTURAL INNOVATION AND COMMUNITY COLLABORATION, FOSTERING PERSONAL GROWTH AND DRIVING POSITIVE SOCIAL CHANGE"
+  },
+  {
+   "award_id": "STD55025GR0008",
+   "obligated_usd": 14200.0,
+   "origin": "State award",
+   "recipient": "THE ORAL TRADITION ROOTS FOUNDATION",
+   "status": "ended",
+   "title": "THIS PROJECT SEEKS TO EMPOWER AT-RISK YOUTH IN BEETHAM GARDENS, ST"
+  },
+  {
+   "award_id": "19TD5525P0191",
+   "obligated_usd": 11445.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EMBASSY MAIN SIP TELEPHONE SERVICE"
+  },
+  {
+   "award_id": "19TD5525P0113",
+   "obligated_usd": 10645.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACTUARIAL FEES (TATIL) - HR"
+  },
+  {
+   "award_id": "19TD5521P0066",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "CELL PHONE SERVICES FOR ALL AGENCIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 226991.29,
+  "2026": 181083.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 408074.41,
+ "office": "U.S. EMBASSY PORT OF SPAIN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-of-spain/",
+ "window": "FY2025-FY2027"
+}

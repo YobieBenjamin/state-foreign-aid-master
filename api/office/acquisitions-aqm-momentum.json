@@ -1,0 +1,97 @@
+{
+ "awards": 1077,
+ "currently_funded": 171,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM23F0766",
+   "obligated_usd": 526387828.23,
+   "origin": "State award",
+   "recipient": "XATOR LLC",
+   "status": "ended",
+   "title": "CARE LOGISTICAL SUPPORT SERVICES - CLSS"
+  },
+  {
+   "award_id": "19AQMM24F0570",
+   "obligated_usd": 265136052.35,
+   "origin": "State award",
+   "recipient": "MINBURN TECHNOLOGY GROUP, LLC",
+   "status": "active",
+   "title": "MICROSOFT LICENSES"
+  },
+  {
+   "award_id": "19AQMM20F7351",
+   "obligated_usd": 126445379.53,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE LLP",
+   "status": "active",
+   "title": "AWARD THE PROGRAM MANAGEMENT SUPPORT SERVICE BODY SHOP CALL ORDER TO GUIDEHOUSE, LLP"
+  },
+  {
+   "award_id": "19AQMM22F3911",
+   "obligated_usd": 113049801.64,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "OFFICE OF WEAPONS REMOVAL AND ABATEMENT HAS A HUMANITARIAN DEMINING REQUEST FOR INTERNATIONAL ASSISTANCE TO UKRAINE/CONVENTIONAL WEAPONS DESTRUCTION (CWD)"
+  },
+  {
+   "award_id": "19AQMM24F2319",
+   "obligated_usd": 90966924.62,
+   "origin": "State award",
+   "recipient": "IMPROVIX TECHNOLOGIES INC",
+   "status": "active",
+   "title": "CLOUD PROGRAM MANAGEMENT SERVICES - NEW AWARD"
+  },
+  {
+   "award_id": "19AQMM21F7091",
+   "obligated_usd": 85627641.23,
+   "origin": "State award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "PROGRAM MANAGEMENT SUPPORT SERVICES"
+  },
+  {
+   "award_id": "19AQMM24C0106",
+   "obligated_usd": 75427521.35,
+   "origin": "State award",
+   "recipient": "AKUMEN, INC.",
+   "status": "ended",
+   "title": "DIPLOMATIC TECHNOLOGY APPLICATION SERVICES"
+  },
+  {
+   "award_id": "19AQMM26F0439",
+   "obligated_usd": 59040420.25,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "active",
+   "title": "DOS ELA RENEWAL AND PROVISIONING OF SALESFORCE PRODUCTS & RELATED SUPPT SVCS, UNDER ESTABLISHED AGENCY CATALOGUE UNDER VENDOR NASA SEWP CONTRACT NNG15SD27B"
+  },
+  {
+   "award_id": "19AQMM25F0567",
+   "obligated_usd": 53299157.96,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "ended",
+   "title": "PROVISIONING OF SALESFORCE PRODUCT LICENSES AND ASSOCIATED SUPPORT SERVICES SUBJECT TO ESTABLISHED NASA SEWP AGENCY CATALOGUE"
+  },
+  {
+   "award_id": "19AQMM26F0774",
+   "obligated_usd": 50921748.6,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "active",
+   "title": "FY 2026 AGENCY CATALOGUE SUBJECT TO NASA SEWP V GWAC - BASED ELA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1644626749.24,
+  "2026": 1131256931.33,
+  "2027": -3555143.64
+ },
+ "obligated_usd": 2772328536.93,
+ "office": "ACQUISITIONS - AQM MOMENTUM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum/",
+ "window": "FY2025-FY2027"
+}

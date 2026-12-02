@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19TS8026P1193",
+   "obligated_usd": 138907.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA SERVER ROOM IT EQUIPMENT"
+  },
+  {
+   "award_id": "19AR2025F0042",
+   "obligated_usd": 58644.35,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "PREMIUM UNLIMITED IOS SOFTWARE"
+  },
+  {
+   "award_id": "19C01526P0057",
+   "obligated_usd": 48000.0,
+   "origin": "State award",
+   "recipient": "INT80.IO, LLC",
+   "status": "ended",
+   "title": "48 JWIP - CASPER-DIEGO/SUPPORT AND MAINT - JOFOC-BRAND- 0626"
+  },
+  {
+   "award_id": "19TH2025P0834",
+   "obligated_usd": 46187.44,
+   "origin": "State award",
+   "recipient": "CHAIYAGARN CONSULTING COMPANY LIMITED",
+   "status": "ended",
+   "title": "03161009462 ILEA MICROSOFT365 E5 WITH TEAMS RENEWAL"
+  },
+  {
+   "award_id": "19AR2025F0043",
+   "obligated_usd": 15559.59,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "PREMIUM UNLIMITED IOS SOFTWARE"
+  },
+  {
+   "award_id": "19EC7525P0007",
+   "obligated_usd": 10060.2,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12907280: LAPTOPS FOR PROSECUTOR'S JUVENILE JUSTICE UNIT"
+  },
+  {
+   "award_id": "72052723P00052",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INTERNET SERVICE USAID PERU WIRE 120 MBPS (1:1)/WIFI: 80 MBPS (1:1)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 130451.58,
+  "2026": 186907.17,
+  "2027": 0.0
+ },
+ "obligated_usd": 317358.75,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-adp-equipment-software-supplies-support-equipmen/",
+ "sector": "EQUIPMENT AND MATERIALS TESTING- ADP EQUIPMENT/SOFTWARE/SUPPLIES/SUPPORT EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

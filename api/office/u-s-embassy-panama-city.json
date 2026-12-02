@@ -1,0 +1,97 @@
+{
+ "awards": 73,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPM07026GR0040",
+   "obligated_usd": 245000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS PROJECT RESTORES BUILDING 310, A 1906 U"
+  },
+  {
+   "award_id": "19PM0725P0170",
+   "obligated_usd": 223321.34,
+   "origin": "State award",
+   "recipient": "ASEGURADORA ANCON, S.A.",
+   "status": "ended",
+   "title": "HELICOPTER INSURANCE"
+  },
+  {
+   "award_id": "19PM0725P0047",
+   "obligated_usd": 147500.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL POLYGRAPH TRAINING CENTER S.A.",
+   "status": "ended",
+   "title": "POLYGRAPH EQUIPMENT AND ACCESSORIES"
+  },
+  {
+   "award_id": "19PM0726P0294",
+   "obligated_usd": 136000.0,
+   "origin": "State award",
+   "recipient": "ASEGURADORA ANCON, S.A.",
+   "status": "ended",
+   "title": "HELICOPTER INSURANCE"
+  },
+  {
+   "award_id": "19PM0726F0215",
+   "obligated_usd": 130797.0,
+   "origin": "State award",
+   "recipient": "COMMUNICATIONS PROFESSIONALS INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "19PM0726P0079",
+   "obligated_usd": 110998.6,
+   "origin": "State award",
+   "recipient": "RICARDO PEREZ S.A.",
+   "status": "ended",
+   "title": "OPERATIONAL VEHICLES"
+  },
+  {
+   "award_id": "19PM0726P0563",
+   "obligated_usd": 79586.01,
+   "origin": "State award",
+   "recipient": "ISOBOX INC",
+   "status": "ended",
+   "title": "CONSTRUCTION & ELECTRICAL MATERIALS"
+  },
+  {
+   "award_id": "19PM0726F0170",
+   "obligated_usd": 69762.0,
+   "origin": "State award",
+   "recipient": "METOCEAN TELEMATICS LIMITED",
+   "status": "ended",
+   "title": "SATELLITE RADIO SERVICE"
+  },
+  {
+   "award_id": "19PM0726P0443",
+   "obligated_usd": 60000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INVESTIGATIVE SOFTWARE LICENSE"
+  },
+  {
+   "award_id": "19PM0726F0196",
+   "obligated_usd": 57651.0,
+   "origin": "State award",
+   "recipient": "BARFIELD INC",
+   "status": "ended",
+   "title": "SUAS AND ACCESSORIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 700642.17,
+  "2026": 1337007.72,
+  "2027": 0.0
+ },
+ "obligated_usd": 2037649.89,
+ "office": "U.S. EMBASSY PANAMA CITY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-panama-city/",
+ "window": "FY2025-FY2027"
+}

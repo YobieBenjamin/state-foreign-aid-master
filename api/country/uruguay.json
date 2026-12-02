@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Uruguay",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -20400.17,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSJTIP25GR0013",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO CREATE AN INTEGRAL FRAMEWORK TO COMBAT LABOR TRAFFICKING WITH AN EMPHASIS ON MALE VICTIMS STRENGTHENING THE GOVERNMENT OF URUGUAYS RESPONSE THROUGH A VICTIM CENTERED TRAUMA INFO"
+  },
+  {
+   "award_id": "SPMWRA26CA0021",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,000,000 FOR WSS IN URUGUAY FOR 12 MONTHS"
+  },
+  {
+   "award_id": "SUY60026GR0009",
+   "obligated_usd": 210000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO RESTORE THE MUSEO DEL FUTBOL AT ESTADIO CENTENARIO, PRESERVING ITS 1930 WORLD CUP HERITAGE AND HONORING THE HISTORIC TIES BETWEEN URUGUAY AND THE UNITED STATES AS WORLD CUP HOST"
+  },
+  {
+   "award_id": "19UY6025P0361",
+   "obligated_usd": 29000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ODC - HAP DONATION #88963 MOH MICROSCOPE"
+  },
+  {
+   "award_id": "SUY60024CA0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ALIANZA CULTURAL URUGUAY ESTADOS UNIDOS DE AMERICA",
+   "status": "active",
+   "title": "THIS CA AIMS TO SUPPORT URUGUAY IN ESTABLISHING A CIVIL SPACE AGENCY, BUILDING CAPACITY IN SPACE-RELATED FIELDS, STRENGTHENING SPACE EDUCATION PROGRAMS, AND INCREASING ECONOMIC DIV"
+  },
+  {
+   "award_id": "19AQMM23C0156",
+   "obligated_usd": -20400.17,
+   "origin": "State award",
+   "recipient": "OSPREA LOGISTICS USA LLC",
+   "status": "ended",
+   "title": "MAMBA MK7 APCS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2508600.0,
+  "2026": 1209999.83,
+  "2027": 0.0
+ },
+ "obligated_usd": 3718599.83,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/uruguay/",
+ "window": "FY2025-FY2027"
+}

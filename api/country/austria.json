@@ -1,0 +1,99 @@
+{
+ "awards": 68,
+ "awards_covering_other_countries": 1,
+ "country": "Austria",
+ "currently_funded": 23,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -16484101.98,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0021",
+   "obligated_usd": 125395489.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2025/2026 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA25AC0014",
+   "obligated_usd": 116498120.77,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2024/2025 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SISNEX26VC0002",
+   "obligated_usd": 74314716.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NONPROLIFERATION, ANTI-TERRORISM, DEMINING, AND RELATED PROGRAMS (NADR) FUNDING PLEDGED AS THE 2025 U"
+  },
+  {
+   "award_id": "SISNEX26VC0011",
+   "obligated_usd": 51000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "NADR VOLUNTARY CONTRIBUTION TO IAEA FOR CHORNOBYL PROJECT"
+  },
+  {
+   "award_id": "SAU91025GR0004",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (AEECA) IN 2025 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SISNEX26VC0005",
+   "obligated_usd": 14701000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SACVAC26AC0002",
+   "obligated_usd": 13239990.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "COMPREHENSIVE NUCLEAR TEST BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0001",
+   "obligated_usd": 13160000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAKE A SECOND PAYMENT ON OUR CY2024 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0004",
+   "obligated_usd": 12950924.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS REPRESENTS THE FIRST PAYMENT ON THE CY2025 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SAU91026GR0004",
+   "obligated_usd": 10407818.39,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (NSIP/FIELD OPERATIONS) IN 2026 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 197330138.75,
+  "2026": 312908262.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 510238400.95,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/austria/",
+ "window": "FY2025-FY2027"
+}

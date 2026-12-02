@@ -1,0 +1,97 @@
+{
+ "agency": "Department of State (USAID record)",
+ "awards": 5933,
+ "currently_funded": 597,
+ "data_date": "2026-12-02",
+ "former_usaid": 5933,
+ "largest_awards": [
+  {
+   "award_id": "7200EE22IO00002",
+   "obligated_usd": 3414695782.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "TO SUPPORT MACROECONOMIC ASSISTANCE FOR THE GOVERNMENT OF UKRAINE"
+  },
+  {
+   "award_id": "AIDGHIO1700003",
+   "obligated_usd": 1300000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "GLOBAL FUNDS CONTRIBUTION"
+  },
+  {
+   "award_id": "72012124C00003",
+   "obligated_usd": 856251058.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIAB"
+  },
+  {
+   "award_id": "AIDOAATO1500009",
+   "obligated_usd": 551780881.02,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "IGF::CL::IGF - GHSC IDIQ - MALARIA TASK ORDER"
+  },
+  {
+   "award_id": "AIDOAATO1500007",
+   "obligated_usd": 551069272.86,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF - GHSC IDIQ - HIV/AIDS TO"
+  },
+  {
+   "award_id": "720BHA24IO00005",
+   "obligated_usd": 512107295.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "(ME20241038) PROVISION OF UNCONDITIONAL FOOD ASSISTANCE (INCLUDING THROUGH CBT AND IN-KIND MODALITIES) TO POOR AND FOOD INSECURE HOUSEHOLDS IN THE WB AND GAZA"
+  },
+  {
+   "award_id": "7200AA24C00092",
+   "obligated_usd": 264610314.94,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "STRENGTHENING INFECTIOUS DISEASE DETECTION SYSTEM (STRIDES) ACTIVITY"
+  },
+  {
+   "award_id": "7200AA23C00111",
+   "obligated_usd": 163003235.18,
+   "origin": "Former USAID award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "REACHING EVERY AT-RISK COMMUNITY AND HOUSEHOLD WITH MALARIA SERVICES (REACH)"
+  },
+  {
+   "award_id": "7200AA23C00012",
+   "obligated_usd": 156392326.68,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "PREVENTION OF MALARIA THROUGH VECTOR CONTROL"
+  },
+  {
+   "award_id": "720BHA24IO00046",
+   "obligated_usd": 119000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FOOD AND NUTRITION ASSISTANCE FOR REFUGEES IN DJIBOUTI, RWANDA, AND TANZANIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12365336735.42,
+  "2026": 1332121716.73,
+  "2027": 3317155.62
+ },
+ "obligated_usd": 13700775607.77,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state-usaid-record/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 245,
+ "awards_covering_other_countries": 1,
+ "country": "Guatemala",
+ "currently_funded": 30,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -24602134.77,
+ "former_usaid": 73,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0259",
+   "obligated_usd": 20720276.0,
+   "origin": "State award",
+   "recipient": "AGROPECUARIA POPOYAN, S.A.",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SAQMMA26CA0358",
+   "obligated_usd": 17374452.0,
+   "origin": "State award",
+   "recipient": "ASOCIACION PANAMERICANA DE MERCADEO SOCIAL",
+   "status": "active",
+   "title": "SUPPORT CENTRAL AMERICA REGION COUNTRIES IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT INTEGRATED HEALTH PROGRAMS THAT ADDRESS THE INDIVIDUAL COUNTRIES ' BURDEN OF INFECTIOUS DISEASES"
+  },
+  {
+   "award_id": "SFEXFA26GR0161",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "GOVERNMENT OF GUATEMALA'S  HUMANITARIAN AND MIGRATION RELATED NEEDS BY FUNDING ASSISTANCE TO OR ON BEHALF OF REFUGEES AND MIGRANTS"
+  },
+  {
+   "award_id": "72052021IO00001",
+   "obligated_usd": 9370000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "ADDRESSING THE ROOT CAUSES OF IRREGULAR MIGRATION IN GUATEMALA PROJECT"
+  },
+  {
+   "award_id": "72052023CA00003",
+   "obligated_usd": 8571007.0,
+   "origin": "Former USAID award",
+   "recipient": "ASOCIACION PANAMERICANA DE MERCADEO SOCIAL",
+   "status": "active",
+   "title": "HIV PREVENTION, CARE AND TREATMENT ACTIVITY"
+  },
+  {
+   "award_id": "AID520A1700006",
+   "obligated_usd": 6666764.0,
+   "origin": "Former USAID award",
+   "recipient": "AGROPECUARIA POPOYAN, S.A.",
+   "status": "active",
+   "title": "CA TO IMPLEMENT FOMENTING AGRICULTURE INCOMES & RESILIENCE IN GUATEMALA"
+  },
+  {
+   "award_id": "72052024CA00004",
+   "obligated_usd": 5428000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION CRISALIDA INTERNACIONAL",
+   "status": "active",
+   "title": "1"
+  },
+  {
+   "award_id": "72052023CA00002",
+   "obligated_usd": 5404000.0,
+   "origin": "Former USAID award",
+   "recipient": "RAINFOREST ALLIANCE, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE PROSPEROUS AND RESILIENT LANDSCAPES (PRL) ACTIVITY IS TO REDUCE  GUATEMALA’S LAND-BASED GREENHOUSE GAS EMISSIONS AND INCREASE CARBON SEQUESTRATION  FROM LAND USE"
+  },
+  {
+   "award_id": "SAQMMA26CA0260",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "KANSAS STATE UNIVERSITY",
+   "status": "active",
+   "title": "DEPLOY AMERICAN AGRICULTURAL TECHNOLOGIES AND ENHANCE CURRENT GUATEMALA 'S EXISTING EXTENSION SERVICES BY INTEGRATING PROVEN U"
+  },
+  {
+   "award_id": "720BHA23GR00031",
+   "obligated_usd": 4560074.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "THREE YEAR AWARD TO PROVIDE HUMANITARIAN ASSISTANCE TO VULNERABLE COMMUNITIES IN GUATEMALA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 79668384.02,
+  "2026": 66566428.11,
+  "2027": 79411.89
+ },
+ "obligated_usd": 146314224.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guatemala/",
+ "window": "FY2025-FY2027"
+}

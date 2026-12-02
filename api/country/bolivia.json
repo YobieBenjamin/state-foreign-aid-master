@@ -1,0 +1,99 @@
+{
+ "awards": 17,
+ "awards_covering_other_countries": 0,
+ "country": "Bolivia",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -702235.51,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0036",
+   "obligated_usd": 12000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE HUMANITARIAN LOGISTICS AND SUPPLY CHAIN SUPPORT AND FOOD ASSISTANCE TO VULNERABLE POPULATIONS IN BOLIVIA"
+  },
+  {
+   "award_id": "19AQMM26F7012",
+   "obligated_usd": 9328204.09,
+   "origin": "State award",
+   "recipient": "DELOITTE & TOUCHE LLP",
+   "status": "active",
+   "title": "THIS PROJECT WILL ASSESS CRITICAL MINERAL DEPOSITS IN BOLIVIA, REDUCE EXPLORATION RISKS FOR U"
+  },
+  {
+   "award_id": "19GE5026C0050",
+   "obligated_usd": 8477760.0,
+   "origin": "State award",
+   "recipient": "SUSTAINABLE ATLANTIC FUELS, SOCIEDAD LIMITADA",
+   "status": "active",
+   "title": "JET FUEL"
+  },
+  {
+   "award_id": "191NLE26P0021",
+   "obligated_usd": 3177850.49,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $2,880,288"
+  },
+  {
+   "award_id": "SINLEC26CA0141",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO DELIVER TIMELY TECHNICAL ASSISTANCE TO KEY BOLIVIAN AGENCIES WORKING TO COMBAT TRANSNATIONAL CRIMINAL ORGANIZATIONS (TCOS) AND PREVENT FOREIGN TERRO"
+  },
+  {
+   "award_id": "SSJTIP25GR0011",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT TIP PREVENTION CAMPAIGNS AIM TO SHIFT ATTITUDES TOWARDS TRAFFICKING SURVIVORS AND THEIR FAMILIES SUPPORTING PREVENTION EFFORTS BY REDUCING STIGMA AND PROMOTING THE USE"
+  },
+  {
+   "award_id": "SAQMMA26GR0237",
+   "obligated_usd": 700000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT THE OPERATION OF HUMANITARIAN AIR CARGO BRIDGES INTO BOLIVIA DURING A POLITICAL CRISIS, WHICH MAY INCLUDE SUPPORT RENDERED BY MILITARY AND/OR OTHER AIRCRAFT OPERATED BY "
+  },
+  {
+   "award_id": "72052725GR00001",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "PLAN INTERNATIONAL USA, INC.",
+   "status": "ended",
+   "title": "HUMANITARIAN RESPONSE TO NATIONAL EMERGENCY DUE TO FLOODINGS N BOLIVIA"
+  },
+  {
+   "award_id": "SBL40026IN0002",
+   "obligated_usd": 66240.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "72ASHA18CA00019",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "HUGHES SCHOOLS",
+   "status": "ended",
+   "title": "2018 ASHA COOPERATIVE AGREEMENTS CONSTRUCTION PROJECT AND COMMODITIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2570011.91,
+  "2026": 35622138.07,
+  "2027": 0.0
+ },
+ "obligated_usd": 38192149.98,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bolivia/",
+ "window": "FY2025-FY2027"
+}

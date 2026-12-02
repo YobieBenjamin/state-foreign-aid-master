@@ -1,0 +1,97 @@
+{
+ "awards": 168,
+ "currently_funded": 18,
+ "data_date": "2026-12-02",
+ "former_usaid": 168,
+ "largest_awards": [
+  {
+   "award_id": "72061521C00003",
+   "obligated_usd": 45929505.15,
+   "origin": "Former USAID award",
+   "recipient": "MISSION FOR ESSENTIAL DRUGS AND SUPPLIES",
+   "status": "active",
+   "title": "USAID SUPPLY CHAIN STRENGTHENING"
+  },
+  {
+   "award_id": "72061521CA00010",
+   "obligated_usd": 16975344.0,
+   "origin": "Former USAID award",
+   "recipient": "LVCT HEALTH",
+   "status": "active",
+   "title": "KENYA HEALTH PARTNERSHIPS FOR QUALITY SERVICES (KHPQS) - CLUSTER 1"
+  },
+  {
+   "award_id": "72061521CA00020",
+   "obligated_usd": 13666501.0,
+   "origin": "Former USAID award",
+   "recipient": "MOI TEACHING AND REFERRAL HOSPITAL",
+   "status": "active",
+   "title": "USAID AMPATH UZIMA - INTEGRATED ACTIVITY COVERING HIV/AIDS CLINICAL, OVC, FP/RMNCAH, NUTRITION AND WASH"
+  },
+  {
+   "award_id": "72061521CA00007",
+   "obligated_usd": 13303776.0,
+   "origin": "Former USAID award",
+   "recipient": "PROGRAM FOR APPROPRIATE TECHNOLOGY IN HEALTH",
+   "status": "ended",
+   "title": "USAID NURU YA MTOTO - OVC & DREAMS ACTIVITY"
+  },
+  {
+   "award_id": "72061521CA00006",
+   "obligated_usd": 12311080.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE & TOUCHE LLP",
+   "status": "active",
+   "title": "USAID|KEA/ USAID TUJENGE JAMII ACTIVITY - KENYA HEALTH PARTNERSHIPS FOR QUALITY SERVICES (KHPQS) CLUSTER 4 - INTEGRATED HIV CLINICAL, FP/RMNCAH, NUTRITION AND WASH"
+  },
+  {
+   "award_id": "72061524CA00006",
+   "obligated_usd": 10300000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRE FOR HEALTH SOLUTIONS - KENYA",
+   "status": "active",
+   "title": "TUBERCULOSIS PROGRAM SUPPORT ACTIVITY TO SUPPORT THE MINISTRY OF HEALTH (MOH) TO CONTROL AND PREVENT TUBERCULOSIS (TB) IN KENYA"
+  },
+  {
+   "award_id": "72061525C00002",
+   "obligated_usd": 10217512.39,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "USAID KENYA PRIVATE SECTOR ACTIVITY"
+  },
+  {
+   "award_id": "72061523C00001",
+   "obligated_usd": 6000001.79,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "USAID/KENYA AND EAST AFRICA SUSTAINABLE, TRANSFORMATIONAL AND ACCESSIBLE WATER INTERVENTIONS (STAWI) ACTIVITY"
+  },
+  {
+   "award_id": "72061521CA00002",
+   "obligated_usd": 5717055.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION KENYA",
+   "status": "ended",
+   "title": "USAID KENYA HEALTH PARTNERSHIPS FOR QUALITY SERVICES (KHPQS) PROGRAM FOR OVC AND DREAMS CLUSTER 8"
+  },
+  {
+   "award_id": "72061521CA00009",
+   "obligated_usd": 5545726.0,
+   "origin": "Former USAID award",
+   "recipient": "CHRISTIAN HEALTH ASSOCIATION OF KENYA",
+   "status": "ended",
+   "title": "USAID JAMII TEKELEZI - HIV AND OVC PROGRAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 132907262.49,
+  "2026": 53608471.33,
+  "2027": 10000.0
+ },
+ "obligated_usd": 186525733.82,
+ "office": "AMER EMBASSY NAIROBI - USAID/KENYA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/amer-embassy-nairobi-usaid-kenya/",
+ "window": "FY2025-FY2027"
+}

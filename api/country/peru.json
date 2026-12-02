@@ -1,0 +1,99 @@
+{
+ "awards": 145,
+ "awards_covering_other_countries": 0,
+ "country": "Peru",
+ "currently_funded": 20,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -16565753.28,
+ "former_usaid": 53,
+ "largest_awards": [
+  {
+   "award_id": "72052720CA00001",
+   "obligated_usd": 6217852.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD COUNCIL OF CREDIT UNIONS INC",
+   "status": "ended",
+   "title": "FACILITATE THE ECONOMIC INSERTION OF VENEZUELAN MIGRANTS AND REFUGEES IN PERU AND ECUADOR"
+  },
+  {
+   "award_id": "SPMWRA21CA3040",
+   "obligated_usd": 4340295.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD FOR $3,500,000 SUPPORTING MAG PERU"
+  },
+  {
+   "award_id": "72052721CA00009",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "ended",
+   "title": "THIS ACTIVITY WILL CONTRIBUTE TO EFFORTS THAT INCREASE COOPERATION AND CAPACITY TO REDUCE DEMAND FOR ILLEGAL HARVEST AND TRADE IN TIMBER/PLANTS, FISH/WILDLIFE, GOLD/MINERALS THAT D"
+  },
+  {
+   "award_id": "72052721IO00001",
+   "obligated_usd": 3300000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "THE GOAL OF THE TCCA PROJECT IS TO REDUCE TRANSNATIONAL CONSERVATION CRIME, THEREBY CONTRIBUTING TO THE PRESERVATION OF THE AMAZON ECOSYSTEM, ITS BIODIVERSITY, AND THE COMMUNITIES "
+  },
+  {
+   "award_id": "19AQMM25C0456",
+   "obligated_usd": 2737274.06,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "MULTI-ROLE EOD EQUIPMENT AND TRAINING - PERU"
+  },
+  {
+   "award_id": "SSJTIP25GR0014",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO ENHANCE THE CAPACITY OF SPECIALIZED TIP PROSECUTORS AND LAW ENFORCEMENT UNITS TO EFFECTIVELY IDENTIFY INVESTIGATE AND PROSECUTE CASES OF TRAFFICKING IN PERSONS FOR FORCED CRIMIN"
+  },
+  {
+   "award_id": "SINLEC24CA5025",
+   "obligated_usd": 2268444.44,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "FACILITATE THAT INL LIMA ACHIEVES ITS PERU PARTNERS' CAPACITY-BUILDING PROJECTS THROUGH EFFICIENT LOGISTICAL AND ADMINISTRATIVE CUSTOMIZED SUPPORT SERVICES THAT PRIORITIZE INL PROG"
+  },
+  {
+   "award_id": "72052725CA00001",
+   "obligated_usd": 2250000.0,
+   "origin": "Former USAID award",
+   "recipient": "PROFONANPE",
+   "status": "active",
+   "title": "TO STRENGTHEN THE PROTECTION OF THE INDIGENOUS DEFENDERS RIGHTS"
+  },
+  {
+   "award_id": "72052720CA00004",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSERVATION INTERNATIONAL FOUNDATION",
+   "status": "active",
+   "title": "TO CREATE A CUTTING-EDGE ECONOMIC DEVELOPMENT ALLIANCE COMMITTED TO BUSINESS CONSERVATION ENTERPRISES IN PERU"
+  },
+  {
+   "award_id": "SFEXFA26CA0006",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "CAPITAL HUMANO Y SOCIAL ALTERNATIVO",
+   "status": "active",
+   "title": "STRENGTHEN PROTECTION SERVICES FOR THOSE EXPLOITED IN LABOR AND SEX TRAFFICKING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 36629972.83,
+  "2026": 3410558.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 40040531.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/peru/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25C0040",
+   "obligated_usd": 6434592.5,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "COMPLETE DESIGN MECHATRONICS COUNTER UAS SYSTEM INSTALLED IN A BRAND NEW 2024 / 2025 LANDTREK 4X4 PICK UP"
+  },
+  {
+   "award_id": "191NLE25P0027",
+   "obligated_usd": 1430999.98,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "TACTICAL EQUIPMENT/VEHICLES FOR MSS: -ARMORED AMBULANCE QTY OF 3 -JCB 930 ROUGH TERRAIN FORKLIFT QTY OF 2  -T660 WATER TANK TRUCKS QTY OF 2 -FUEL TRUCK QTY OF 2 SHIPPING"
+  },
+  {
+   "award_id": "191NLE25P0071",
+   "obligated_usd": 1054473.0,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "ended",
+   "title": "INTERCEPTOR BOATS FOR ECUADORIAN COAST GUARD"
+  },
+  {
+   "award_id": "19CS8025P0231",
+   "obligated_usd": 48040.0,
+   "origin": "State award",
+   "recipient": "EVOQUA WATER TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "1930 INL CAPAC POWER SUPPLY UPGRADE FOR GC110-1"
+  },
+  {
+   "award_id": "191NLE24C0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "BOATS AND TRAILERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8783507.23,
+  "2026": 184598.25,
+  "2027": 0.0
+ },
+ "obligated_usd": 8968105.48,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-service-vessels/",
+ "sector": "SPECIAL SERVICE VESSELS",
+ "window": "FY2025-FY2027"
+}

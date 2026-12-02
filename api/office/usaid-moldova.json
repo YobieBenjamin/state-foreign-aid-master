@@ -1,0 +1,97 @@
+{
+ "awards": 32,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 32,
+ "largest_awards": [
+  {
+   "award_id": "72011722C00002",
+   "obligated_usd": 10105411.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "RCRA'S GOAL IS TO STIMULATE A SUSTAINABLE AND INCLUSIVE RECOVERY FROM THE REGIONAL CRISIS CAUSED BY THE RUSSIAN INVASION OF UKRAINE, BY ACCELERATING THE TRANSFORMATIVE, CLIMATE-RES"
+  },
+  {
+   "award_id": "72011718CA00002",
+   "obligated_usd": 6609658.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "ended",
+   "title": "COMUNITATEA MEA"
+  },
+  {
+   "award_id": "72011721C00001",
+   "obligated_usd": 5271838.63,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE FUTURE TECHNOLOGIES ACTIVITY (FTA) WILL ENHANCE THE COMPETITIVENESS OF THE MOLDOVAN TRANSFORMATIVE SECTORS, INCLUDING LIGHT MANUFACTURING, INFORMATION AND COMMUNICATION TECHNOL"
+  },
+  {
+   "award_id": "72011722C00001",
+   "obligated_usd": 4950000.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "active",
+   "title": "MISRA GOAL IS TO STIMULATE A SUSTAINABLE AND INCLUSIVE RECOVERY FROM THE REGIONAL CRISIS, IMPROVE THE INSTITUTIONAL, BUSINESS, AND TRADE ENABLING ENVIRONMENT IN MOLDOVA BY SUPPORTI"
+  },
+  {
+   "award_id": "72011723F00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS TASK ORDER 3 (TO3) IS TO SUPPORT THE MOLDOVAN GOVERNMENT EFFORTS TO IMPLEMENT JUSTICE REFORM AND PROMOTE ITS ANTI-CORRUPTION COMMITMENTS"
+  },
+  {
+   "award_id": "72011721F00001",
+   "obligated_usd": 1601578.94,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "active",
+   "title": "MODEL COURTE INITIATIVE UNDER EFFECTIVE JUSTICE IDIQ"
+  },
+  {
+   "award_id": "72011725S00001",
+   "obligated_usd": 222977.41,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC SENIOR ENERGY ADVISOR GS-15"
+  },
+  {
+   "award_id": "72011724S00004",
+   "obligated_usd": 172343.19,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE USAID ENERGY SPECIALIST IS RESPONSIBLE FOR MANAGEMENT OF MAJOR ACTIVITIES (PROJECTS) OF THE USAID/MOLDOVA ENERGY SECURITY PORTFOLIO"
+  },
+  {
+   "award_id": "72011724S00001",
+   "obligated_usd": 163606.53,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE USAID ENERGY TECHNICAL ADVISOR IS RESPONSIBLE FOR MANAGEMENT OF MAJOR ACTIVITIES (PROJECTS) OF THE USAID/MOLDOVA ENERGY SECURITY PORTFOLIO"
+  },
+  {
+   "award_id": "72011725S00002",
+   "obligated_usd": 147710.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "PRO WRITER/EDITOR USPSC-LH"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 31907010.75,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 31907010.75,
+ "office": "USAID/MOLDOVA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-moldova/",
+ "window": "FY2025-FY2027"
+}

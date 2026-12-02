@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SLO10023GR0058",
+   "obligated_usd": -9112.41,
+   "origin": "State award",
+   "recipient": "DUHOVE RODINY",
+   "status": "ended",
+   "title": "AWARD AIMS TO PROVIDE ACCESS OF SAME-SEX COUPLES AND LGBTQI+ FAMILIES TO PROFESSIONAL SUPPORT AND COUNSELING SERVICES, AND TO PROMOTE THEIR SOCIETAL ACCEPTANCE"
+  },
+  {
+   "award_id": "SLO10023GR0055",
+   "obligated_usd": -10711.61,
+   "origin": "State award",
+   "recipient": "VIA IURIS",
+   "status": "ended",
+   "title": "THIS AWARD AIMS TO SUPPORT EXPERT ANALYSIS OF AND DISCUSSION ON THE REFORM OF THE PUBLIC PROSECUTION SERVICE IN SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10023GR0043",
+   "obligated_usd": -11826.65,
+   "origin": "State award",
+   "recipient": "INICIATIVA INAKOST",
+   "status": "ended",
+   "title": "THIS AWARD AIMS TO SUPPORT OPERATION OF A FULL-FLEDGED COMMUNITY CENTER FOR LGBTQI+ PEOPLE IN BRATISLAVA, SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10024GR0079",
+   "obligated_usd": -12601.29,
+   "origin": "State award",
+   "recipient": "INICIATIVA INAKOST",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO CREATE A SUPPORTIVE ENVIRONMENT FOR SLOVAKIA'S LGBTQI+ MINORITY"
+  },
+  {
+   "award_id": "SLO10024GR0080",
+   "obligated_usd": -13475.0,
+   "origin": "State award",
+   "recipient": "SAPLINQ",
+   "status": "ended",
+   "title": "THE PURPOSE IF THIS AWARD IS TO HELP PROMOTE AND PROTECT THE HUMAN RIGHTS OF LGBTQI+ PEOPLE IN SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10024GR0081",
+   "obligated_usd": -13936.31,
+   "origin": "State award",
+   "recipient": "NADÁCIA MILANA ŠIMEČKU",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE AWARD IS TO COUNTER RELIGIOUS AND ETHNIC INTOLERANCE THROUGH EDUCATING AND ENGAGING HIGH SCHOOL STUDENTS"
+  },
+  {
+   "award_id": "SLO10024GR0086",
+   "obligated_usd": -13992.0,
+   "origin": "State award",
+   "recipient": "PARLAMENT SVETOVYCH NABOZENSTIEV - SLOVENSKO (PARLIAMENT OF THE WORLD'S RELIGIONS - SLOVAKIA), SKRATENE PSN - SK",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE AWARD IS PROMOTE INTERFAITH UNDERSTANDING AND COUNTER RELIGIOUS INTOLERANCE AMONG THE YOUTH IN SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10023GR0054",
+   "obligated_usd": -21428.95,
+   "origin": "State award",
+   "recipient": "TRANSPARENCY INTERNATIONAL SLOVENSKO",
+   "status": "ended",
+   "title": "THE AWARD AIMS TO STRENGTHEN DEMOCRATIC RESILIENCE THROUGH FOSTERING INSTITUTIONAL INDEPENDENCE AND ACCOUNTABILITY IN SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10023GR0057",
+   "obligated_usd": -24122.69,
+   "origin": "State award",
+   "recipient": "INSTITUT PRE DOBRE SPRAVOVANU SPOLOCNOST",
+   "status": "ended",
+   "title": "THIS AWARD AIMS TO INCREASE THE INDEPENDENCE AND ACCOUNTABILITY OF JUDGES AND THE PUBLIC TRUST IN THE JUDICIARY IN SLOVAKIA"
+  },
+  {
+   "award_id": "SLO10024GR0011",
+   "obligated_usd": -27162.16,
+   "origin": "State award",
+   "recipient": "INVESTIGATIVNE CENTRUM JANA KUCIAKA",
+   "status": "ended",
+   "title": "THE AWARD AIMS TO STRENGTHEN TRANSPARENCY, INCREASE THE EFFICIENCY OF EU SANCTIONS ENFORCEMENT AND BUILD CAPACITIES OF YOUNG JOURNALISTS AND ACTIVISTS IN SLOVAKIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -566883.29,
+  "2026": -13475.01,
+  "2027": 0.0
+ },
+ "obligated_usd": -580358.3,
+ "office": "U.S. EMBASSY BRATISLAVA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bratislava/",
+ "window": "FY2025-FY2027"
+}

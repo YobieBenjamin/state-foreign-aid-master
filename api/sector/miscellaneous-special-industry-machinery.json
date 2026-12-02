@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0107",
+   "obligated_usd": 42518.94,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "43/ARINT/PECAT/WEEDWHACKERS & SPARE PARTS/0825"
+  },
+  {
+   "award_id": "19C01525P0085",
+   "obligated_usd": 29235.0,
+   "origin": "State award",
+   "recipient": "KEY MARKET S A S EN REORGANIZACION",
+   "status": "ended",
+   "title": "43/ERAD/ARINT/PURCHASE OF BRUSHCUTTERS & EPP /0423"
+  },
+  {
+   "award_id": "19C01525P0083",
+   "obligated_usd": 13398.47,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "43/ERAD/PECAT/BACKPACK SPRAYERS/0425"
+  },
+  {
+   "award_id": "19LA9024P0530",
+   "obligated_usd": -200.0,
+   "origin": "State award",
+   "recipient": "R M ASIA LAO CO., LTD",
+   "status": "ended",
+   "title": "INL - FORKLIFT FOR CUSTOMS WAREHOUSE VTE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 84952.41,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 84952.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-special-industry-machinery/",
+ "sector": "MISCELLANEOUS SPECIAL INDUSTRY MACHINERY",
+ "window": "FY2025-FY2027"
+}

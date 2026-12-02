@@ -1,0 +1,97 @@
+{
+ "awards": 88,
+ "currently_funded": 28,
+ "data_date": "2026-12-02",
+ "former_usaid": 33,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F0570",
+   "obligated_usd": 265136052.35,
+   "origin": "State award",
+   "recipient": "MINBURN TECHNOLOGY GROUP, LLC",
+   "status": "active",
+   "title": "MICROSOFT LICENSES"
+  },
+  {
+   "award_id": "19AQMM25F0567",
+   "obligated_usd": 53299157.96,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "ended",
+   "title": "PROVISIONING OF SALESFORCE PRODUCT LICENSES AND ASSOCIATED SUPPORT SERVICES SUBJECT TO ESTABLISHED NASA SEWP AGENCY CATALOGUE"
+  },
+  {
+   "award_id": "19AQMM26F0774",
+   "obligated_usd": 50921748.6,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "active",
+   "title": "FY 2026 AGENCY CATALOGUE SUBJECT TO NASA SEWP V GWAC - BASED ELA"
+  },
+  {
+   "award_id": "19AQMM25F0979",
+   "obligated_usd": 43731177.36,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "NASA SEWP AGENCY CATALOGUE-BASED DELIVERY ORDER SERVICENOW ELA RENEWAL"
+  },
+  {
+   "award_id": "19GE5026C0049",
+   "obligated_usd": 19000000.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "IT INFRASTRUCTURE UPGRADE"
+  },
+  {
+   "award_id": "19AQMM25F1626",
+   "obligated_usd": 4819734.99,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "ADOBE ELA"
+  },
+  {
+   "award_id": "72001G23C00019",
+   "obligated_usd": 1810413.71,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "MICROSOFT LICENSES"
+  },
+  {
+   "award_id": "191NLE22C0010",
+   "obligated_usd": 1408973.39,
+   "origin": "State award",
+   "recipient": "RCH PARTNERS LLC",
+   "status": "active",
+   "title": "SOFTWARE UPDATES, MANAGEMENT AND MAINTENANCE TO AN EXISTING DATABASE"
+  },
+  {
+   "award_id": "72001G26C00017",
+   "obligated_usd": 897163.8,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "active",
+   "title": "MICROSOFT LICENSES (M365, PROJECT, VISIO, DEFENDER, AZURE, & SERVER MGMT)"
+  },
+  {
+   "award_id": "19AQMM25F1873",
+   "obligated_usd": 836141.18,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "SERVICENOW SOFTWARE LICENSE RENEWALS VIA D"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 224359918.88,
+  "2026": 223225920.96,
+  "2027": 0.0
+ },
+ "obligated_usd": 447585839.84,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-software-perpetual-license-software/",
+ "sector": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 222,
+ "currently_funded": 49,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SINLEC25CA0189",
+   "obligated_usd": 16540105.35,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE TRAVEL-RELATED LOGISTICS FOR INL/RCD-FUNDED TRAINING, STUDY VISITS, AND OTHER EVENTS TO IMPROVE PARTNER NATION CAPABILITIES TO COUNTER-TRANSNATIONAL ORGANIZED CRIME"
+  },
+  {
+   "award_id": "SINLEC26CA0110",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "SUPPORT LOGISTICAL NEEDS OF RULE OF LAW AND LAW ENFORCEMENT DEVELOPMENT ACTIVITIES, TRAININGS, EVENTS AND OPERATIONS IN HONDURAS"
+  },
+  {
+   "award_id": "SINLEC24CA5035",
+   "obligated_usd": 5145000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE LOGISTICAL SUPPORT FOR BENEFICIARIES ENGAGED IN INL ECUADOR FOREIGN ASSISTANCE PROGRAMMING ACROSS THE TRANSNATIONAL THREATS AND CRIME, CITIZEN SECURITY AND LAW ENFORCEMENT,"
+  },
+  {
+   "award_id": "SINLEC25LA0156",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "REGIONAL CENTERS OF MONEY LAUNDERING EXPERTS ADVISE AND ASSIST MULTIPLE COUNTRIES ON LEGAL REFORM, STRATEGY DEVELOPMENT, AND ADVANCED INVESTIGATIVE TECHNIQUES"
+  },
+  {
+   "award_id": "SINLEC26CA0111",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE SPECIALIZED CAPACITY-BUILDING TRAINING, TRAVEL COORDINATION, AND LOGISTICAL SUPPORT TO ADVANCE INL OBJECTIVES IN PANAMA"
+  },
+  {
+   "award_id": "SINLEC26CA0126",
+   "obligated_usd": 3497658.7,
+   "origin": "State award",
+   "recipient": "STRATEGIC CAPACITY GROUP, INC",
+   "status": "active",
+   "title": "TO PROVIDE LOGISTICAL AND ADMINISTRATIVE SUPPORT TO THE INTERNATIONAL LAW ENFORCEMENT ACADEMY (ILEA) PROGRAM CAPACITY BUILDING PROGRAM"
+  },
+  {
+   "award_id": "SINLEC26LA0180",
+   "obligated_usd": 3443110.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION INTERNAT POLICE CRIMINELLE",
+   "status": "active",
+   "title": "IDENTIFY AND DISRUPT CYBERCRIME-AS-A-SERVICE PROVIDERS"
+  },
+  {
+   "award_id": "SINLEC26LA0122",
+   "obligated_usd": 3301000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DEVELOP AND EXPAND FTZ CERTIFICATION PROGRAM, ASSESS PILOT PHASE, AND USER FEE-BASED MODEL"
+  },
+  {
+   "award_id": "SINLEC25GR0185",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "active",
+   "title": "COMBAT NATURAL RESOURCE CRIME IN MESOAMERICA BY STRENGTHENING LEGISLATIVE AND REGULATORY FRAMEWORKS, IMPROVING LAW ENFORCEMENT CAPABILITIES, AND FOSTERING INTERNATIONAL COOPERATION"
+  },
+  {
+   "award_id": "SINLEC26LA0107",
+   "obligated_usd": 2713187.36,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "OAS-HAITI-STRENGTHENING HNP CAPACITY TO COMBAT GANGS BY ESTABLISHING A MODERN TACTICAL POLICE TRAINING CENTER (TPTC) - $2,713,187"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 51621654.19,
+  "2026": 31155132.33,
+  "2027": 0.0
+ },
+ "obligated_usd": 82776786.52,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/trans-national-crime/",
+ "sector": "TRANS-NATIONAL CRIME",
+ "window": "FY2025-FY2027"
+}

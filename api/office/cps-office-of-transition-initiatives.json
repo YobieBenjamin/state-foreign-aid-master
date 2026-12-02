@@ -1,0 +1,97 @@
+{
+ "awards": 101,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 101,
+ "largest_awards": [
+  {
+   "award_id": "7200AA23F00003",
+   "obligated_usd": 5800000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/OTI MOLDOVA INITIAL FUNDING REQ"
+  },
+  {
+   "award_id": "7200AA20F00004",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "INITIAL OBLIGATION FOR USAID/OTI ETHIOPIA PROGRAM UNDER SWIFT 5-PROGRAMS"
+  },
+  {
+   "award_id": "72C0T121S00031",
+   "obligated_usd": 318317.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAMS DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T122S00043",
+   "obligated_usd": 253795.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T121S00033",
+   "obligated_usd": 216897.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES,  FIELD PROGRAMS DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T123S00030",
+   "obligated_usd": 198393.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, PROGRAM LEARNING AND INNOVATION DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T123S00034",
+   "obligated_usd": 197593.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T123S00015",
+   "obligated_usd": 191899.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T123S00036",
+   "obligated_usd": 185518.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, FIELD PROGRAM DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72C0T121S00024",
+   "obligated_usd": 178295.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES,  FIELD PROGRAMS DIVISION AND ITS OBJECTIVES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8901454.32,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 8901454.32,
+ "office": "CPS OFFICE OF TRANSITION INITIATIVES",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/cps-office-of-transition-initiatives/",
+ "window": "FY2025-FY2027"
+}

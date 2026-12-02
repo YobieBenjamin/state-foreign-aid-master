@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19PK3325F1149",
+   "obligated_usd": 461821.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3326F1071",
+   "obligated_usd": 448873.85,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325F1667",
+   "obligated_usd": 439818.99,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325F1319",
+   "obligated_usd": 397383.29,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325F1511",
+   "obligated_usd": 382899.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325P1017",
+   "obligated_usd": 170750.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DRUG DETECTION DEVICES FOR ETNC-S"
+  },
+  {
+   "award_id": "19PK3325P1043",
+   "obligated_usd": 95511.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PORTABLE CAMP OFFICE FOR ETNC-S"
+  },
+  {
+   "award_id": "19PK3326P1571",
+   "obligated_usd": 29786.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INLP-PAP: EOD HOOK & LINE KIT FOR BALOCHISTAN POLICE"
+  },
+  {
+   "award_id": "19PK3325F1079",
+   "obligated_usd": 29565.08,
+   "origin": "State award",
+   "recipient": "PAK QATAR FAMILY TAKAFUL LIMITED",
+   "status": "ended",
+   "title": "LIFE INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325F1637",
+   "obligated_usd": 29478.08,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLULAR SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1932737.39,
+  "2026": 459542.84,
+  "2027": 0.0
+ },
+ "obligated_usd": 2392280.23,
+ "office": "U.S. EMBASSY ISLAMABAD",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-islamabad/",
+ "window": "FY2025-FY2027"
+}

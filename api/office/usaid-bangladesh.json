@@ -1,0 +1,97 @@
+{
+ "awards": 50,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 50,
+ "largest_awards": [
+  {
+   "award_id": "72038825CA00001",
+   "obligated_usd": 8334428.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN CENTER FOR INTERNATIONAL LABOR SOLIDARITY",
+   "status": "active",
+   "title": "SHAKTI: BUILDING WORKER POWER FOR EQUITY AND JUSTICE ACTIVITY"
+  },
+  {
+   "award_id": "72038818CA00005",
+   "obligated_usd": 8195034.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "THE FEED THE FUTURE BANGLADESH NUTRITION ACTIVITY WILL IMPROVE NUTRITION OUTCOMES FOR CHILDREN UNDER FIVE, PREGNANT AND LACTATING WOMEN AND ADOLESCENT GIRLS IN THE SOUTH WEST REGIO"
+  },
+  {
+   "award_id": "72038824CA00008",
+   "obligated_usd": 7180000.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "URBAN HEALTH ACTIVITY"
+  },
+  {
+   "award_id": "72038822LA00001",
+   "obligated_usd": 6044000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "USAID’S AMAR VOTE AMAR (AVA) ACTIVITY"
+  },
+  {
+   "award_id": "72038821CA00004",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID PROTIBESH (ECOSYSTEMS IN BENGALI) ACTIVITY SEEKS TO IMPROVE ECOSYSTEM CONSERVATION IN BANGLADESH BY STRENGTHENING ENVIRONMENTAL GOVERNANCE AND MANAGEMENT, REDUCING KEY THREAT"
+  },
+  {
+   "award_id": "AID388A1600004",
+   "obligated_usd": 4130000.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIAL MARKETING COMPANY",
+   "status": "ended",
+   "title": "MARKETING INNOVATIONS FOR SUSTAINABLE HEALTH DEVELOPMENT"
+  },
+  {
+   "award_id": "72038823CA00006",
+   "obligated_usd": 3764223.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "active",
+   "title": "AIN SHOHAYOTA (LEGAL AID) ACTIVITY"
+  },
+  {
+   "award_id": "72038821F00002",
+   "obligated_usd": 3236000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "BANGLADESH ADVANCING DEVELOPMENT AND GROWTH THROUGH ENERGY (BADGE) ACTIVITY"
+  },
+  {
+   "award_id": "72038824CA00003",
+   "obligated_usd": 3068753.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "USAID'S TUBERCULOSIS DIAGNOSTIC NETWORK STRENGTHENING ACTIVITY"
+  },
+  {
+   "award_id": "72038821CA00005",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE GOAL OF FEED THE FUTURE BANGLADESH LIVESTOCK AND NUTRITION ACTIVITY IS TO SUSTAINABLY INCREASING LIVESTOCK PRODUCTIVITY, MARKETABILITY, AND CONSUMPTION OF LIVESTOCK PRODUCTS WI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 66394398.87,
+  "2026": 849289.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 67243687.87,
+ "office": "USAID/BANGLADESH",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-bangladesh/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 47,
+ "awards_covering_other_countries": 1,
+ "country": "Lesotho",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -33199.22,
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "72067423FA00005",
+   "obligated_usd": 4847635.0,
+   "origin": "Former USAID award",
+   "recipient": "BAYLOR COLLEGE OF MEDICINE CHILDREN'S FOUNDATION - LESOTHO",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE LEADR ACTIVITY IS TO PROVIDE EFFECTIVE DECENTRALIZED, DIFFERENTIATED, AND INTEGRATED FACILITY AND COMMUNITY SERVICES TO MAXIMIZE EQUITABLE ACCESS TO COMPREHENSIV"
+  },
+  {
+   "award_id": "72067424CA00010",
+   "obligated_usd": 4553294.0,
+   "origin": "Former USAID award",
+   "recipient": "MOTHERS2MOTHERS SOUTH AFRICA",
+   "status": "active",
+   "title": "THE ACTIVITY WILL CONTRIBUTE TO SUSTAINING THE ACHIEVEMENTS OF LESOTHO’S HIV RESPONSE BY PREVENTING NEW INFECTIONS IN GIRLS AND YOUNG WOMEN AND STRENGTHENING THE WELLBEING OF HIGHL"
+  },
+  {
+   "award_id": "SAQMMA26CA0307",
+   "obligated_usd": 2989360.0,
+   "origin": "State award",
+   "recipient": "BAYLOR COLLEGE OF MEDICINE CHILDREN'S FOUNDATION - LESOTHO",
+   "status": "active",
+   "title": "THE OVERARCHING GOAL OF THIS PROGRAM IS TO SUPPORT LESOTHO IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, COMMUNITY-FOCUSED INTEGRATED HEALTH PROGRAMS THAT ADDRESS THE COUNTRY'S BURDE"
+  },
+  {
+   "award_id": "72067424CA00008",
+   "obligated_usd": 2094822.0,
+   "origin": "Former USAID award",
+   "recipient": "ELIZABETH GLASER PEDIATRIC AIDS FOUNDATION",
+   "status": "ended",
+   "title": "THE GOAL OF THIS AWARD IS TO SUPPORT THE GOKL TO IMPROVE HEALTH OUTCOMES THROUGH THE DELIVERY OF HIGH-QUALITY INTEGRATED PEOPLE-CENTERED PREVENTION, CARE AND TREATMENT SERVICES THA"
+  },
+  {
+   "award_id": "72067424CA00011",
+   "obligated_usd": 1347540.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID SUSTAINING EPIDEMIC CONTROL THROUGH UNIFIED PREVENTION (SECURE) ACTIVITY"
+  },
+  {
+   "award_id": "720BHA25GR00003",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "NEW 6-MONTH IDA-FUNDED AWARD FOR $1,000,000 TO WORLD VISION IN LESOTHO TO PROVIDE FOOD ASSISTANCE THROUGH CASH DISTRIBUTIONS TO VULNERABLE POPULATIONS IMPACTED BY THE EL NINO DROUG"
+  },
+  {
+   "award_id": "72067421S00006",
+   "obligated_usd": 196946.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "FOLLOW ON CONTRACT, DEPUTY PEPFAR PROGRAM DIRECTOR"
+  },
+  {
+   "award_id": "72067423S00011",
+   "obligated_usd": 118000.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "FOLLOW ON TCNPSC CONTRACT FOR A SENIOR CLINICAL SERVICES AND INTEGRATION ADVISOR FOR THE USAID LESOTHO PEPFAR TEAM"
+  },
+  {
+   "award_id": "19LT6025P0314",
+   "obligated_usd": 50303.51,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY MASERU"
+  },
+  {
+   "award_id": "19LT6026P0154",
+   "obligated_usd": 45912.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY 7/1/26-12/31/26"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8992931.99,
+  "2026": 8421168.09,
+  "2027": 0.0
+ },
+ "obligated_usd": 17414100.08,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lesotho/",
+ "window": "FY2025-FY2027"
+}

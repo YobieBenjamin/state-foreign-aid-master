@@ -1,0 +1,97 @@
+{
+ "awards": 1286,
+ "currently_funded": 38,
+ "data_date": "2026-12-02",
+ "former_usaid": 1269,
+ "largest_awards": [
+  {
+   "award_id": "72066323C00003",
+   "obligated_usd": 17000000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "TO AWARD NEW CONTRACT FOR USAID/ETHIOPIA FEED THE FUTURE ETHIOPIA FOOD & AGRICULTURE SYSTEM TRANSFORMATION (FAST) ACTIVITY"
+  },
+  {
+   "award_id": "191NLE24C0024",
+   "obligated_usd": 8534102.83,
+   "origin": "State award",
+   "recipient": "TRIARII INTERNATIONAL CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "THE REQUIREMENT IS TO PROVIDE MAINTENANCE AD SPARE PARTS"
+  },
+  {
+   "award_id": "19AQMM24F0027",
+   "obligated_usd": 7538602.36,
+   "origin": "State award",
+   "recipient": "HTGS-CULMEN JV LLC",
+   "status": "ended",
+   "title": "COMPETITIVE AWARD OF TASK ORDER 003 RPM II"
+  },
+  {
+   "award_id": "191NLE26C0004",
+   "obligated_usd": 6493570.0,
+   "origin": "State award",
+   "recipient": "HERO CLIENT RESCUE S.A.",
+   "status": "active",
+   "title": "HAITI EMERGENCY MEDICAL SERVICES"
+  },
+  {
+   "award_id": "191NLE24C0018",
+   "obligated_usd": 5084776.46,
+   "origin": "State award",
+   "recipient": "HERO CLIENT RESCUE S.A.",
+   "status": "ended",
+   "title": "MEDICAL SERVICES FOR THE HAITIAN NATIONAL POLICE"
+  },
+  {
+   "award_id": "191NLE24C0019",
+   "obligated_usd": 806538.44,
+   "origin": "State award",
+   "recipient": "MODEL CONCEPT COMMUNICATIONS, LLC",
+   "status": "active",
+   "title": "THE REQUIREMENT IS TO PROVIDE FIVE INTELLIGENCE TRAINING COURSES OF FIVE DAYS EACH FOR FIVE TIMES ANNUALLY FOR FIVE YEARS IN PORT-AU-PRINCE AT A TOTAL COST OF $1"
+  },
+  {
+   "award_id": "72062423M00002",
+   "obligated_usd": 743252.9,
+   "origin": "Former USAID award",
+   "recipient": "JEFFERSON SOLUTIONS GROUP, LLC",
+   "status": "ended",
+   "title": "ACQUISITION AND ASSISTANCE SUPPORT INCLUDE THE AWARD AND ADMINISTRATION OF GRANTS AND CONTRACTS THROUGHOUT THE ACQUISITION AND ASSISTANCE LIFE CYCLE, FROM PLANNING TO CLOSEOUT"
+  },
+  {
+   "award_id": "72062125S00001",
+   "obligated_usd": 527931.5,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTION IS TO CREATE A NEW CONTRACT FOR THE SENIOR PUBLIC PRIVATE PARTNERSHIP (PPP) ADVISOR POSITION"
+  },
+  {
+   "award_id": "72067525S00001",
+   "obligated_usd": 524685.34,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE AWARD CONTRACT FOR THE USPSC COUNTRY COORDINATOR FOR US STRATEGY TO PREVENT CONFLICT AND PROMOTE STABILITY IN GUINEA"
+  },
+  {
+   "award_id": "72062121S00005",
+   "obligated_usd": 518656.08,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS TO REQUEST THE AUTHORIZED AGENT TO FUND A NEW CONTRACT FOR THE SENIOR FAMILY PLANNING ADVISOR POSITION IN THE COMMUNITY BASED  SERVICES TEAM - HE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 89741618.14,
+  "2026": 14403405.55,
+  "2027": 0.0
+ },
+ "obligated_usd": 104145023.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-personal-services-contracts/",
+ "sector": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+ "window": "FY2025-FY2027"
+}

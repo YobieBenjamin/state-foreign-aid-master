@@ -1,0 +1,97 @@
+{
+ "awards": 35,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "72026324P00064",
+   "obligated_usd": 2661727.0,
+   "origin": "Former USAID award",
+   "recipient": "TRANSCENTURY ASSOCIATES INC",
+   "status": "active",
+   "title": "TO PROCURE, DELIVER, AND INSTALL FAB LABS EQUIPMENT AND CORRESPONDING TRAINING TO EQUIP UP TO NINE (9) SCIENCE, TECHNOLOGY, ENGINEERING, AND MATHEMATICS (STEM) HIGH SCHOOLS WITH LA"
+  },
+  {
+   "award_id": "7200AA23C00109",
+   "obligated_usd": 374856.17,
+   "origin": "Former USAID award",
+   "recipient": "WOLF LAKE SERVICES, LLC",
+   "status": "ended",
+   "title": "INSTITUTIONAL SUPPORT CONTRACTORS TO PROVIDE FACILITATION AND TRAINING SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72065621C00002",
+   "obligated_usd": 370519.0,
+   "origin": "Former USAID award",
+   "recipient": "EUROSIS CONSULTORIA E FORMACAO EM GESTAO LDA.",
+   "status": "ended",
+   "title": "THE AUTHORIZED AGENT IS REQUESTED TO ISSUE A REQUEST FOR PROPOSAL (RFP) FOR THE UPCOMING CAPACITY STRENGTHENING AWARD (LEAD), AND OBLIGATE THE AMOUNT OF $725"
+  },
+  {
+   "award_id": "19TH2026P1512",
+   "obligated_usd": 249967.0,
+   "origin": "State award",
+   "recipient": "GUARDIAN CENTERS OF GEORGIA, LLC",
+   "status": "ended",
+   "title": "03162425423_DHS/ICE-HSI: ADVANCED AGENT TRAINING 2026"
+  },
+  {
+   "award_id": "7200AA22N00009",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE MANAGEMENT BUREAU, OFFICE OF ACQUISITION AND ASSISTANCE, ACCOUNTABILITY COMPLIANCE AND TRANSPARENCY AND SUPPORT, PROFESSIONAL DEVELOPMENT AND TRAINING DIVISION (M/OAA/ACTS/PDT)"
+  },
+  {
+   "award_id": "19GT5026P0856",
+   "obligated_usd": 44250.0,
+   "origin": "State award",
+   "recipient": "ANCHOR INNOVATION, INC.",
+   "status": "ended",
+   "title": "INL-G-MR&LI TRAINING ANCHOR"
+  },
+  {
+   "award_id": "19GT5026P0832",
+   "obligated_usd": 28067.0,
+   "origin": "State award",
+   "recipient": "HAMILTON JET, INC.",
+   "status": "ended",
+   "title": "INL - G - RM&LI HAMILTONJET TRAINING"
+  },
+  {
+   "award_id": "72061525P00007",
+   "obligated_usd": 13000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROCURE HR STAFF TEAM LICENSE"
+  },
+  {
+   "award_id": "19PCRD25K3301",
+   "obligated_usd": 11490.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY",
+   "status": "ended",
+   "title": "LEADERSHIP COACHING FOR ORGANIZATIONAL PERFORMANCE"
+  },
+  {
+   "award_id": "72048624P00157",
+   "obligated_usd": 9956.0,
+   "origin": "Former USAID award",
+   "recipient": "COMMCORE INC",
+   "status": "ended",
+   "title": "PRESENTATION AND STORYTELLING (VIRTUAL TRAINING)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3191288.88,
+  "2026": 269418.18,
+  "2027": 0.0
+ },
+ "obligated_usd": 3460707.06,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-general/",
+ "sector": "EDUCATION/TRAINING- GENERAL",
+ "window": "FY2025-FY2027"
+}

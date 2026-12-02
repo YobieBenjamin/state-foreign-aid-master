@@ -1,0 +1,99 @@
+{
+ "awards": 23,
+ "awards_covering_other_countries": 0,
+ "country": "Mongolia",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -198704.85,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1364",
+   "obligated_usd": 11520762.0,
+   "origin": "State award",
+   "recipient": "TRIBALCO LLC",
+   "status": "active",
+   "title": "INL MOHJA RADIO COMMUNICATION MODERNIZATION"
+  },
+  {
+   "award_id": "72043823LA00001",
+   "obligated_usd": 2325000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THIS ACTIVITY AIMS TO CONTRIBUTE TO THE WIDER OBJECTIVE OF STRENGTHENING DEMOCRATIC GOVERNANCE BY SUPPORTING AND   BOLSTERING SOCIAL ACCOUNTABILITY MECHANISMS AND IMPROVING PUBLIC "
+  },
+  {
+   "award_id": "SSJTIP20CA0025",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "INCREASE CAPACITY AND COLLABORATION OF THE GOVERNMENT, CIVIL SOCIETY, AND PRIVATE STAKEHOLDERS TO STRENGTHEN MONGOLIA'S EFFORTS"
+  },
+  {
+   "award_id": "SINLEC25LA0173",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL DEVELOPMENT LAW ORGANIZATION",
+   "status": "active",
+   "title": "ANTI-CORRUPTION IN MONGOLIA"
+  },
+  {
+   "award_id": "SINLEC25GR0186",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "active",
+   "title": "REDUCE ILLEGAL MINING AND OTHER NATURAL RESOURCE CRIMES BY BUILDING GREATER CAPACITY TO DETECT, INVESTIGATE, AND PROSECUTE VIOLATIONS AND CRIMINAL CASES, THROUGH MORE INTEGRATED AP"
+  },
+  {
+   "award_id": "72043822F00001",
+   "obligated_usd": 284125.29,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "AWARD TITLE: MONGOLIA ENERGY GOVERNANCE (MEG) ACTIVITY BASE AWARD INITIAL OBLIGATION: $2,950,000 TEC: $11,998,303"
+  },
+  {
+   "award_id": "19MG1025P0010",
+   "obligated_usd": 83797.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE FOR ONE YEAR 2024-2025"
+  },
+  {
+   "award_id": "19MG1026F0017",
+   "obligated_usd": 35761.8,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR DECEMBER 2025"
+  },
+  {
+   "award_id": "19MG1026F0075",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR MARCH 2026"
+  },
+  {
+   "award_id": "19MG1026F0100",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR APRIL 2026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5070196.24,
+  "2026": 13628014.81,
+  "2027": 0.0
+ },
+ "obligated_usd": 18698211.05,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mongolia/",
+ "window": "FY2025-FY2027"
+}

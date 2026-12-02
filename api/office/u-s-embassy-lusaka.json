@@ -1,0 +1,97 @@
+{
+ "awards": 46,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19ZA6026F0037",
+   "obligated_usd": 452576.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MTN MISSION WIDE MOBILE SERVICES - OPTION YEAR 4 JAN 2026"
+  },
+  {
+   "award_id": "19ZA6025F0073",
+   "obligated_usd": 435549.74,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MTN - MISSION WIDE MOBILE SERVICES - OPTION YEAR 3 JAN 2025- DEC 2025"
+  },
+  {
+   "award_id": "19ZA6025F0366",
+   "obligated_usd": 201408.35,
+   "origin": "State award",
+   "recipient": "SMARTENERGY INLAND (PTY) LTD",
+   "status": "ended",
+   "title": "INSTALLATION OF SOLAR PV SYSTEMS AT 14 RESIDENCES"
+  },
+  {
+   "award_id": "19ZA6025F0269",
+   "obligated_usd": 137568.44,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (JUNE 29 - OCTOBER 4, 2025)"
+  },
+  {
+   "award_id": "19ZA6026F0108",
+   "obligated_usd": 123339.46,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (APR 19, 2026 - JUL 25, 2026)"
+  },
+  {
+   "award_id": "19ZA6026F0049",
+   "obligated_usd": 120584.93,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (JAN 11, 2026 - APR 18, 2026)"
+  },
+  {
+   "award_id": "19ZA6025F0395",
+   "obligated_usd": 104820.98,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "HEALTH INSURANCE FOR LOCALLY EMPLOYED STAFF"
+  },
+  {
+   "award_id": "19ZA6025F0101",
+   "obligated_usd": 94411.71,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (JANUARY 12 - APRIL 5, 2025)"
+  },
+  {
+   "award_id": "19ZA6026F0175",
+   "obligated_usd": 36536.45,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (JUL 26, 2026 - AUG 22, 2026)"
+  },
+  {
+   "award_id": "19ZA6024F0211",
+   "obligated_usd": 1173.07,
+   "origin": "State award",
+   "recipient": "PRUDENTIAL LIFE ASSURANCE ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "LE STAFF HEALTH INSURANCE (JUNE 30, 2024 - OCTOBER 5, 2024)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 900155.8,
+  "2026": 735314.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 1635470.62,
+ "office": "U.S. EMBASSY LUSAKA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lusaka/",
+ "window": "FY2025-FY2027"
+}

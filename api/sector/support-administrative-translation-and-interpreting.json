@@ -1,0 +1,97 @@
+{
+ "awards": 64,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 17,
+ "largest_awards": [
+  {
+   "award_id": "7200AA22C00037",
+   "obligated_usd": 510936.12,
+   "origin": "Former USAID award",
+   "recipient": "APPLIED DEVELOPMENT, LLC",
+   "status": "active",
+   "title": "ASL INTERPRETING/CART/NOTETAKING SERVICES ASL/CART/NT"
+  },
+  {
+   "award_id": "72001G25M00007",
+   "obligated_usd": 269000.0,
+   "origin": "Former USAID award",
+   "recipient": "AD ASTRA, INC.",
+   "status": "active",
+   "title": "AMERICAN SIGN LANGUAGE (ASL) INTERPRETING & COMMUNICATION ACCESS REALTIME TRANSLATION (CART) SERVICES"
+  },
+  {
+   "award_id": "191S4026P0246",
+   "obligated_usd": 229500.85,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "TRANSLATION SERVICES"
+  },
+  {
+   "award_id": "19ES6026P0232",
+   "obligated_usd": 58125.0,
+   "origin": "State award",
+   "recipient": "MYRNA STELLA AVILA DE POSADA",
+   "status": "ended",
+   "title": "ENGLISH / SPANISH INTERPRETATION 2026"
+  },
+  {
+   "award_id": "19ES6026P0214",
+   "obligated_usd": 39685.0,
+   "origin": "State award",
+   "recipient": "RICCARDO DE GASPARI TRIGUEROS",
+   "status": "ended",
+   "title": "SIMULTANEOUS INTERPRETATION SERVICES IN PORTUGUESE"
+  },
+  {
+   "award_id": "19ES6025P0512",
+   "obligated_usd": 36606.44,
+   "origin": "State award",
+   "recipient": "RICCARDO DE GASPARI TRIGUEROS",
+   "status": "ended",
+   "title": "ENGLISH-SPANISH SIMULTANEOUS INTERPRETATION 2025"
+  },
+  {
+   "award_id": "19M05526P0103",
+   "obligated_usd": 27904.95,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-6 INTERPRETERS IN TIFLET JANUARY 26-FEBRUARY 6, 2026"
+  },
+  {
+   "award_id": "19M05526P0229",
+   "obligated_usd": 24041.14,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-4 INTERPRETERS IN TIFLET - MARCH 30-APRIL 10, 2026"
+  },
+  {
+   "award_id": "19M05525P0657",
+   "obligated_usd": 21163.86,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INTERPRETATION SERVICES FOR INL FROM SEPTEMBER 22 TO OCTOBER 3, 2025"
+  },
+  {
+   "award_id": "19M05526P0052",
+   "obligated_usd": 19937.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 6 INTERPRETERS IN TIFLET ON  DECEMBER FROM 1 TO 12 DEC 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 636442.6,
+  "2026": 517956.19,
+  "2027": 0.0
+ },
+ "obligated_usd": 1154398.79,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-translation-and-interpreting/",
+ "sector": "SUPPORT- ADMINISTRATIVE: TRANSLATION AND INTERPRETING",
+ "window": "FY2025-FY2027"
+}

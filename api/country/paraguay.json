@@ -1,0 +1,99 @@
+{
+ "awards": 21,
+ "awards_covering_other_countries": 0,
+ "country": "Paraguay",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2779442.79,
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0256",
+   "obligated_usd": 8880118.0,
+   "origin": "State award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "TO  STRENGTHEN?BENEFICIARIES ' ABILITY TO HOLD FOREIGN TERRORIST ORGANIZATIONS (FTOS) ACCOUNTABLE BY?IMPROVING?LEGAL?FRAMEWORKS AND DISRUPTING THEIR FINANCIAL NETWORKS"
+  },
+  {
+   "award_id": "SAQMIP25CA0062",
+   "obligated_usd": 5918000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "THIS PROJECT SEEKS TO EXPAND PARAGUAY 'S RURAL INTERNET CONNECTIVITY, BUILD INSTITUTIONAL CAPACITY TO DELIVER SECURE ACCESS TO INFORMATION AND COMMUNICATIONS TECHNOLOGIES (ICTS), A"
+  },
+  {
+   "award_id": "SSJTIP25GR0012",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "PARTNERS OF THE AMERICAS, INC.",
+   "status": "active",
+   "title": "TO STRENGTHEN PROTECTION SERVICES PARTICULARLY AMONG ADULT MALE VICTIMS OF TRAFFICKING AND BUILD THE CAPACITY OF NONSPECIALIZED SHELTER STAFF TO PROVIDE TRAUMA INFORMED AND VICTIM "
+  },
+  {
+   "award_id": "SPMWRA23CA0042",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $895,000"
+  },
+  {
+   "award_id": "AIDOAAA1500065",
+   "obligated_usd": 375000.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD WILDLIFE FUND, INC.",
+   "status": "ended",
+   "title": "GLOBAL DEVELOPMENT ALLIANCE   TROPICAL FOREST ALLIANCE 2020 IN PARAGUAY"
+  },
+  {
+   "award_id": "72052624FA00001",
+   "obligated_usd": 138250.0,
+   "origin": "Former USAID award",
+   "recipient": "ORGANIZACION DE RECURSOS Y ENERGIA S.A.",
+   "status": "ended",
+   "title": "USAID WILL PROVIDE SUPPORT TO COLMENA TO SUPPORT EFFORTS OUTSIDE OF ASUNCION THAT SEEK TO MAINTAIN TRADITIONAL AND HERITAGE-BASED ECONOMIC ACTIVITIES IN POOR COMMUNITIES, IN A SUST"
+  },
+  {
+   "award_id": "19PA1025P0089",
+   "obligated_usd": 63021.0,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "DEA - CARAHSOFT - CELLEBRITE PREMIUM LICENSE RENEWAL"
+  },
+  {
+   "award_id": "19PA1026P0134",
+   "obligated_usd": 44268.92,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE INSEYETS 2026-2027 LICENSES - SIU-DEA"
+  },
+  {
+   "award_id": "19PA1025P0255",
+   "obligated_usd": 11571.18,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA-CCTV UPGRADE FOR SIU (MATERIALS ONLY)"
+  },
+  {
+   "award_id": "72052623FA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ECONSULT CONSULTING GROUP SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "THE GOAL OF THIS 18-MONTH ACTIVITY IS TO STRENGTHEN THE CAPACITY OF THE ELECTORAL TRIBUNAL TO PREVENT, DETECT,  EXPOSE AND CONTRIBUTE TO THE SANCTIONING OF THE ILLEGAL FLOW OF MONE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7308228.1,
+  "2026": 9852719.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 17160948.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/paraguay/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSL20024GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO IMPROVE ACCESS TO WATER, SANITATION AND HYGIENE IN HEALTH CARE FACILITIES IN TINKONKO CHIEFDOM, SOUTHERN SIERRA LEONE"
+  },
+  {
+   "award_id": "SSL20024GR0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FATU YEALIE'S FOUNDATION",
+   "status": "ended",
+   "title": "TO CONSTRUCT BATHROOM AND TOILET FACILITY IN BUBUYA VILLAGE TO PREVENT DISEASE OUTBRAKE"
+  },
+  {
+   "award_id": "SSL20024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO CONSTRUCT A STORAGE FACILITY AND A DRY FLOOR FOR THE KAGBANTHAMA COMMUNITY FOR AGRICULTURAL VALUE CHAIN ADDITION AND ECONOMIC EMPOWERMENT"
+  },
+  {
+   "award_id": "SSL20024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO CONSTRUCT AN AGRO-PROCESSING AND DRYING FLOOR FOR MABUNDUKA VILLAGE AND TO ENHANCE AGRICULTURAL CROP PRODUCTION AND PROCESSING THROUGH VALUE ADDITION FOR SUSTAINABLE IMPROVEMENT"
+  },
+  {
+   "award_id": "SSL20024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO INSTALL A BOREWELL FOR KPETEWOMA COMMUNITY TO IMPROVE ACCESS TO SAFE DRINKING WATER AND REDUCE WATERBORNE DISEASES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "office": "U.S. EMBASSY FREETOWN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-freetown/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 87,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 87,
+ "largest_awards": [
+  {
+   "award_id": "72068525LE00001",
+   "obligated_usd": 9597843.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "USAID SAHEL REGIONAL RESILIENCE ACTIVITY - LEADER WITH ASSOCIATES (LWA)"
+  },
+  {
+   "award_id": "72068521CA00005",
+   "obligated_usd": 8807208.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "INTEGRATED HEALTH SERVICES ACTIVITY"
+  },
+  {
+   "award_id": "72068520CA00005",
+   "obligated_usd": 8191199.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "USAID KULAWA ACTIVITY FOR IMPLEMENTATION OF HEALTH SERVICES DELIVERY ACTIVITY IN THE REPUBLIC OF NIGER"
+  },
+  {
+   "award_id": "72068523CA00001",
+   "obligated_usd": 5011967.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "ADVANCING HEALTH AND MALARIA SERVICES ACTIVITY IN NIGER: A NEW MALARIA SERVICE DELIVERY ACTIVITY TO INCREASE   COVERAGE AND USE OF KEY LIFE-SAVING MALARIA INTERVENTIONS IN SUPPORT "
+  },
+  {
+   "award_id": "72068525C00003",
+   "obligated_usd": 4456892.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "SCALING UP INVESTMENT IN WEATHER AND CLIMATE INFORMATION SERVICES\" (WCIS 2 ACTIVITY)"
+  },
+  {
+   "award_id": "72068522F00006",
+   "obligated_usd": 3709605.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCHA, LLC",
+   "status": "active",
+   "title": "SAHEL REGIONAL OFFICE MONITORING REPORTING AND CAPACITY STRENGTHENING SUPPORT CONTRACT"
+  },
+  {
+   "award_id": "72068519CA00010",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "ALIWILII II : TO ACHIEVE A PEACEFUL AND INCLUSIVE ENVIRONMENT THAT FACILITATES SOCIAL AND ECONOMIC DEVELOPMENT IN THE CASAMANCE AND KÉDOUGOU"
+  },
+  {
+   "award_id": "72068522CA00006",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "NATURAL RESOURCE GOVERNANCE INSTITUTE",
+   "status": "ended",
+   "title": "THE GOAL OF THIS FOUR-YEAR ACTIVITY (TRANSPARENCY AND ACCOUNTABILITY IN THE EXTRACTIVE SECTOR) IS TO INCREASE TRANSPARENCY AND ACCOUNTABILITY MECHANISMS IN THE MINING, OIL AND GAS "
+  },
+  {
+   "award_id": "72068522CA00007",
+   "obligated_usd": 2650000.0,
+   "origin": "Former USAID award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "UH WILL SUPPORT SENEGAL LOCAL GOVERNMENT AUTHORITIES (COLLECTIVITÉS TERRITORIALES), THE MINISTRY OF HEALTH (MOH), AND OTHER STAKEHOLDERS TO DEVELOP AND IMPLEMENT COMPREHENSIVE PLAN"
+  },
+  {
+   "award_id": "72068520LA00002",
+   "obligated_usd": 2631847.0,
+   "origin": "Former USAID award",
+   "recipient": "FREEDOM HOUSE, INC.",
+   "status": "ended",
+   "title": "NIGER ACCESS TO JUSTICE AND HUMAN RIGHTS ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 68582076.12,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 68582076.12,
+ "office": "USAID/SENEGAL",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-senegal/",
+ "window": "FY2025-FY2027"
+}

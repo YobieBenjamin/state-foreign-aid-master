@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24P00005",
+   "obligated_usd": 384854.92,
+   "origin": "Former USAID award",
+   "recipient": "XEROX CORPORATION",
+   "status": "ended",
+   "title": "CURRENT CONTRACT: 7200AA18C00041 IS ON 90 DAYS AND WILL EXPIRE 12/2/2023"
+  },
+  {
+   "award_id": "19CG5025P0103",
+   "obligated_usd": 14421.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEPFAR - T-SHRTS AND HATS FOR THE WAD EVENT"
+  },
+  {
+   "award_id": "72011724F50002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "COLOR PRINTERS FOR THE 6TH FLOOR - USAID MOLDOVA"
+  },
+  {
+   "award_id": "72038824P00053",
+   "obligated_usd": -519.61,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "SUPPLY OF HP PRINTERS AND DELL COMPUTER ACCESSORIES"
+  },
+  {
+   "award_id": "72039123F50003",
+   "obligated_usd": -1859.94,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PRINTING SERVICES FOR USAID PAKISTAN"
+  },
+  {
+   "award_id": "72066320P00043",
+   "obligated_usd": -7034.82,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FOR BUSINESS CARD PRINT FOR A YEAR CONTRACT WITH THE TOTAL COST OF $16,406"
+  },
+  {
+   "award_id": "191NLE20C0005",
+   "obligated_usd": -7980.15,
+   "origin": "State award",
+   "recipient": "ART LINE WHOLESALERS, INC",
+   "status": "ended",
+   "title": "UPDATE AND MAINTAIN INL MEMORIAL WALL PANELS"
+  },
+  {
+   "award_id": "72067424P00068",
+   "obligated_usd": -11459.21,
+   "origin": "Former USAID award",
+   "recipient": "PC PALACE CC",
+   "status": "ended",
+   "title": "USAID/SA - SUPPLY OF PRINTER CARTRIDGES FOR HP M880 AND HP MFP 776Z PRINTERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 385437.16,
+  "2026": -15014.97,
+  "2027": 0.0
+ },
+ "obligated_usd": 370422.19,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/printing-duplicating-and-bookbinding-equipment/",
+ "sector": "PRINTING, DUPLICATING, AND BOOKBINDING EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

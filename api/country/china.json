@@ -1,0 +1,51 @@
+{
+ "awards": 4,
+ "awards_covering_other_countries": 0,
+ "country": "China",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19CH5826P7268",
+   "obligated_usd": 15930.64,
+   "origin": "State award",
+   "recipient": "SHANGHAI LINKSTATION INTERNATIONAL TRANSPORTATION CO LTD",
+   "status": "ended",
+   "title": "UAB & HHE PACK OUT SERVICE"
+  },
+  {
+   "award_id": "72048622CA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "ASSISTANCE TO ETHNIC TIBETANS IN PEOPLE’S REPUBLIC OF CHINA"
+  },
+  {
+   "award_id": "SINLEC20GR3168",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "ended",
+   "title": "SHALL SUPPORT LEA PARTNERS TO SHARE INFORMATION BETWEEN CHINA AND COUNTRIES ALONG MAJOR ILLICIT SUPPLY CHAINS FOR WILDLIFE;"
+  },
+  {
+   "award_id": "SINLEC21GR3290",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TRAFFIC INTERNATIONAL",
+   "status": "ended",
+   "title": "AIMS TO CONTRIBUTE TO THE INL GOAL OF IMPROVING CHINAS WILL AND CAPACITY TO INVESTIGATE, ARREST, PROSECUTE, CONVICT, AND SENTENCE TO THE FULLEST EXTENT OF THE LAW THE PERPETRATORS "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 15930.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 15930.64,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/china/",
+ "window": "FY2025-FY2027"
+}

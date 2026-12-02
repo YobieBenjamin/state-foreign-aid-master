@@ -1,0 +1,99 @@
+{
+ "awards": 68,
+ "awards_covering_other_countries": 2,
+ "country": "Rwanda",
+ "currently_funded": 16,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1937986.24,
+ "former_usaid": 50,
+ "largest_awards": [
+  {
+   "award_id": "72069625F00002",
+   "obligated_usd": 29712680.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-10 BY $12,185,969 FOR COP24 HIV COMMODITY  PROCUREMENT"
+  },
+  {
+   "award_id": "72069623CA00004",
+   "obligated_usd": 28001439.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PURPOSE OF INTEGRATED SERVICE DELIVERY ACTIVITY (ISDA) IS TO ACCELERATE REDUCTIONS IN MATERNAL, NEWBORN, AND CHILD MORBIDITY AND MORTALITY BY PARTNERING WITH THE GOVERNMENT OF "
+  },
+  {
+   "award_id": "SPRMCO25VC0061",
+   "obligated_usd": 22612043.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "DRC-RWANDA VOLUNTARY RETURNS: FACILITATING SOLUTIONS AND DELIVERING LIFESAVING ASSISTANCE"
+  },
+  {
+   "award_id": "72069625F00001",
+   "obligated_usd": 11721461.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-9 BASE YEAR BY $5,558,171 FOR THE COMMODITY  PROCUREMENT  OF MOP22 AND MOP23  COMMODITIES"
+  },
+  {
+   "award_id": "72069621CA00006",
+   "obligated_usd": 5571707.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "INCLUSIVE NUTRITION AND EARLY CHILDHOOD DEVELOPMENT (INECD) ACTIVITY WILL SUPPORT THE GOVERNMENT OF RWANDA (GOR) IN HELPING EVERY RWANDAN CHILD REALIZE THEIR POTENTIAL IN LINE WITH"
+  },
+  {
+   "award_id": "72069623CA00001",
+   "obligated_usd": 5424268.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "active",
+   "title": "MODERNIZING AGRICULTURE ACTIVITY WILL INCREASE INCOMES AND IMPROVE NUTRITIONAL OUTCOMES, BY SUSTAINABLY INCREASING   AGRICULTURAL PRODUCTIVITY, AND STRENGTHENING DOMESTIC CONSUMPTI"
+  },
+  {
+   "award_id": "72069622C00001",
+   "obligated_usd": 4096504.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "EMPLOYMENT AND ENTREPRENEURSHIP (E&E) ACTIVITY WILL ADDRESS THE PROBLEM OF INSUFFICIENT EMPLOYMENT OPPORTUNITIES AND LIMITED ENTREPRENEURIAL SUCCESS FOR RWANDANS WHICH NEGATIVELY I"
+  },
+  {
+   "award_id": "72069621CA00002",
+   "obligated_usd": 3869453.0,
+   "origin": "Former USAID award",
+   "recipient": "WATER FOR PEOPLE",
+   "status": "ended",
+   "title": "THRIVE WATER, SANITATION AND HYGIENE (WASH) ACTIVITY WILL IMPROVE THE UTILIZATION OF SAFE DRINKING WATER AND SANITATION SERVICES AND WILL FOCUS ON THREE OBJECTIVES:  1"
+  },
+  {
+   "award_id": "72069622CA00004",
+   "obligated_usd": 3846855.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICAN EVANGELISTIC ENTERPRISE",
+   "status": "active",
+   "title": "THRIVE ORPHANS AND VULNERABLE CHILDREN (OVC) - DETERMINED, RESILIENT, EMPOWERED, AIDS-FREE, MENTORED, AND SAFE (DREAMS) ACTIVITY (ODA)"
+  },
+  {
+   "award_id": "72069622CA00006",
+   "obligated_usd": 3527242.0,
+   "origin": "Former USAID award",
+   "recipient": "FXB RWANDA",
+   "status": "active",
+   "title": "THRIVE ORPHANS AND VULNERABLE CHILDREN (OVC) - DETERMINED, RESILIENT, EMPOWERED, AIDS-FREE, MENTORED, AND SAFE (DREAMS) ACTIVITY (ODA) LOCALLY NAMED IGIRE-TURENGERE ABANA (BE RESIL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 121778069.75,
+  "2026": 25672944.62,
+  "2027": 0.0
+ },
+ "obligated_usd": 147451014.37,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/rwanda/",
+ "window": "FY2025-FY2027"
+}

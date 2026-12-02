@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMP10024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "RENOVATION AND SETTING UP OF A WAREHOUSE THAT WILL BE USED FOR TEMPORARY EXHIBITIONS"
+  },
+  {
+   "award_id": "SMP10020GR0026",
+   "obligated_usd": -2863.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GROWING VEGETABLES AND FISH IN AQUAPONIC SYSTEMS IN A VULNERABLE COMMUNITY"
+  },
+  {
+   "award_id": "SMP10018GR0004",
+   "obligated_usd": -6714.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "REPLACEMENT OF TWO BACKYARD JUNGLE GYMS FOR TWO SHELTERS AND PURCHASE OF FIRST AID BOXES"
+  },
+  {
+   "award_id": "SMP10022GR0015",
+   "obligated_usd": -15000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO ALLOW THE MAURITIAN WILDLIFE FOUNDATION TO RE-LAUNCH THE RESTORATION OF THE MONDRAIN RESERVE"
+  },
+  {
+   "award_id": "SMP10022GR0016",
+   "obligated_usd": -15000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO ALLOW APAS HELP LOCAL FARMERS REDUCE THEIR DEPENDENCY ON IMPORTED FERTILIZERS"
+  },
+  {
+   "award_id": "SMP10024GR0021",
+   "obligated_usd": -19987.0,
+   "origin": "State award",
+   "recipient": "CORAL GARDEN CONSERVATION",
+   "status": "ended",
+   "title": "ESTABLISHING A SUSTAINABLE SYSTEM FOR PROPAGATING NATIVE AND ENDEMIC PLANTS TO SUPPORT ONGOING AND FUTURE REFORESTATION EFFORTS WITHIN THE LE MORNE CULTURAL LANDSCAPE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -59564.5,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -59564.5,
+ "office": "U.S. EMBASSY PORT LOUIS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-louis/",
+ "window": "FY2025-FY2027"
+}

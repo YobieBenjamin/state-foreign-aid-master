@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SHR90024GR0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "KUCA LJUDSKIH PRAVA ZAGREB",
+   "status": "ended",
+   "title": "THE PROJECT TITLED \" STRENGTHENING THE RESEARCH, MONITORING, ADVOCACY AND WATCHDOG CAPACITIES OF CIVIL SOCIETY FOR UPHOLDING DEMOCRACY, HUMAN RIGHTS AND THE RULE OF LAW IN CROATIA "
+  },
+  {
+   "award_id": "SINLEC20LA3251",
+   "obligated_usd": -34382.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION INTERNAT POLICE CRIMINELLE",
+   "status": "ended",
+   "title": "TO BUILD CAPACITY AND PROVIDE INVESTIGATIVE AND OPERATIONAL SUPPORT TO LAW ENFORCEMENT AUTHORITIES WHOSE MANDATES DEAL WITH HUMAN TRAFFICKING, INCLUD"
+  },
+  {
+   "award_id": "SHR90024GR0069",
+   "obligated_usd": -56874.67,
+   "origin": "State award",
+   "recipient": "UDRUGA POMAK",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO IMPROVE PUBLIC SECTOR TRANSPARENCY AND SUPPORT ACCOUNTABILITY IN CROATIA BY ENHANCING ACCESS TO INFORMATION, RAISING AWARENESS ON RULE OF LAW, AND STRENGTHENING"
+  },
+  {
+   "award_id": "SHR90023GR0022",
+   "obligated_usd": -67301.0,
+   "origin": "State award",
+   "recipient": "APR",
+   "status": "ended",
+   "title": "THIS PROJECT WILL CREATE FOR THE FIRST TIME IN CROATIA A CROSS SECTORAL COMMUNITY OF WOMEN AND ADVOCATES TO STRENGTHEN THE NEGOTIATION CAPACITY OF CROATIAN WOMEN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -67301.0,
+  "2026": -91256.67,
+  "2027": 0.0
+ },
+ "obligated_usd": -158557.67,
+ "office": "U.S. EMBASSY ZAGREB",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-zagreb/",
+ "window": "FY2025-FY2027"
+}

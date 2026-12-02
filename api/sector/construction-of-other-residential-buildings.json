@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19GE5025C0010",
+   "obligated_usd": 295252.87,
+   "origin": "State award",
+   "recipient": "CONSTRUCTORA ANDRADE ASOCIADOS S.C.C",
+   "status": "ended",
+   "title": "U"
+  },
+  {
+   "award_id": "72061324P00048",
+   "obligated_usd": 8546.36,
+   "origin": "Former USAID award",
+   "recipient": "SANDENT TRADING (PRIVATE) LIMITED",
+   "status": "ended",
+   "title": "4 CAPEL STAFF HOUSE"
+  },
+  {
+   "award_id": "72067424P00127",
+   "obligated_usd": -1345.8,
+   "origin": "Former USAID award",
+   "recipient": "KEYSTONE TECH",
+   "status": "ended",
+   "title": "CONSTRUCTION OF PERGOLA AT 325 ARIES MISSION DIRECTORS RESIDENCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 302453.43,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 302453.43,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-other-residential-buildings/",
+ "sector": "CONSTRUCTION OF OTHER RESIDENTIAL BUILDINGS",
+ "window": "FY2025-FY2027"
+}

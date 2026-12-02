@@ -1,0 +1,99 @@
+{
+ "awards": 23,
+ "awards_covering_other_countries": 0,
+ "country": "France",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -27499.84,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0059",
+   "obligated_usd": 19738000.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION FOR ECONOMIC COOPERATION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "CY 2025 ASSESSED CONTRIBUTIONS FOR ORGANIZATION FOR ECONOMIC COOPERATION AND DEVELOPMENT (OECD)"
+  },
+  {
+   "award_id": "SINLEC26LA0180",
+   "obligated_usd": 3443110.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION INTERNAT POLICE CRIMINELLE",
+   "status": "active",
+   "title": "IDENTIFY AND DISRUPT CYBERCRIME-AS-A-SERVICE PROVIDERS"
+  },
+  {
+   "award_id": "SINLEC26LA0122",
+   "obligated_usd": 3301000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DEVELOP AND EXPAND FTZ CERTIFICATION PROGRAM, ASSESS PILOT PHASE, AND USER FEE-BASED MODEL"
+  },
+  {
+   "award_id": "SBOIOA26AC0034",
+   "obligated_usd": 1932045.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2024 - 2025 FOR THE INTERNATIONAL AGENCY FOR RESEARCH ON CANCER (IARC)"
+  },
+  {
+   "award_id": "SBOIOA26AC0063",
+   "obligated_usd": 1414418.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2025-2026 FOR THE INTERNATIONAL BUREAU OF WEIGHTS AND MEASURES (IBWM)"
+  },
+  {
+   "award_id": "SBOIOA25AC0002",
+   "obligated_usd": 1400012.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2024-2025 FOR THE INTERNATIONAL BUREAU OF WEIGHTS AND MEASURES (IBWM)"
+  },
+  {
+   "award_id": "SFEXFA26GR0160",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "HUMANITARIAN LOGISTICS COOPERATIVE",
+   "status": "active",
+   "title": "TO SHIFT PROCUREMENT AND SUPPLY CHAINS FROM A TRANSACTIONAL EXERCISE TO A \"LOG-SMART\" ECOSYSTEM: MUTUALIZING RESOURCES WHILE PRESERVING LOCAL ADAPTABILITY TO DELIVER BETTER-QUALITY"
+  },
+  {
+   "award_id": "SINTOA24VC0116",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS EDUCATIONAL, SCIENTIFIC AND CULTURAL ORGANISATION",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR UNITED NATIONS EDUCATIONAL, SCIENTIFIC AND CULTURAL ORGANIZATION (UNESCO) JUNIOR PROFESSIONAL OFFICER PROGRAM (JPO)"
+  },
+  {
+   "award_id": "SAQMIP24CA5206",
+   "obligated_usd": 986679.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION INTERNAT POLICE CRIMINELLE",
+   "status": "active",
+   "title": "TO EXTEND ACCESS TO THE ANALYTICAL PLATFORM DEVELOPED THROUGH PHASES I AND II BEYOND IPSG ANALYSTS TO SELECTED  INTERPOL MEMBER COUNTRIES"
+  },
+  {
+   "award_id": "SBOIOA26AC0040",
+   "obligated_usd": 385267.0,
+   "origin": "State award",
+   "recipient": "OFFICE INTERNATIONAL DES EPIZOOTIES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR WORLD ORGANIZATION FOR ANIMAL HEALTH (IOE)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2986723.64,
+  "2026": 32631670.52,
+  "2027": 0.0
+ },
+ "obligated_usd": 35618394.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/france/",
+ "window": "FY2025-FY2027"
+}

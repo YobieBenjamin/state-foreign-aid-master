@@ -1,0 +1,97 @@
+{
+ "awards": 100,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26F0016",
+   "obligated_usd": 100400.4,
+   "origin": "State award",
+   "recipient": "IGOV TECHNOLOGIES, INC.",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $100,400"
+  },
+  {
+   "award_id": "19AQMA25F0051",
+   "obligated_usd": 74260.8,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM"
+  },
+  {
+   "award_id": "19AQMA26F0279",
+   "obligated_usd": 59849.65,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM LAPTOPS"
+  },
+  {
+   "award_id": "19AQMA26F0300",
+   "obligated_usd": 53098.0,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOP"
+  },
+  {
+   "award_id": "19AQMA26F0324",
+   "obligated_usd": 44750.0,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM LAPTOP"
+  },
+  {
+   "award_id": "72001G25C00021",
+   "obligated_usd": 44221.2,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "40 DELL LAPTOPS FOR WINDOWS 11 DEPLOYMENT"
+  },
+  {
+   "award_id": "19AQMA26F0085",
+   "obligated_usd": 39110.96,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOP"
+  },
+  {
+   "award_id": "19AQMA26F0079",
+   "obligated_usd": 35853.5,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOPS"
+  },
+  {
+   "award_id": "19AQMA25F0710",
+   "obligated_usd": 26806.0,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOP"
+  },
+  {
+   "award_id": "19AQMA26F0374",
+   "obligated_usd": 26782.0,
+   "origin": "State award",
+   "recipient": "GOVERNMENT ACQUISITIONS LLC",
+   "status": "ended",
+   "title": "GITM DESKTOP"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 229481.25,
+  "2026": 656869.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 886350.25,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-end-user-help-desk-tier-1-2-workspace-print-output-productivity-t-x/",
+ "sector": "IT AND TELECOM - END USER: HELP DESK;TIER 1-2,WORKSPACE,PRINT,OUTPUT,PRODUCTIVITY TOOLS (HW/PERP SW)",
+ "window": "FY2025-FY2027"
+}

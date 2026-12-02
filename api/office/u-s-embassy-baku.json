@@ -1,0 +1,97 @@
+{
+ "awards": 34,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAJ20023GR0037",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "MERIDIAN INTERNATIONAL CENTER",
+   "status": "active",
+   "title": "THE PROGRAM IS DESIGNED TO BRING OFFLINE AND ONLINE U"
+  },
+  {
+   "award_id": "SAJ20023GR0039",
+   "obligated_usd": 39996.25,
+   "origin": "State award",
+   "recipient": "GEORGE MASON UNIVERSITY",
+   "status": "active",
+   "title": "TO PROMOTE REGIONAL SECURITY, STABILITY AND PEACE"
+  },
+  {
+   "award_id": "SAJ20024GR0087",
+   "obligated_usd": 19985.6,
+   "origin": "State award",
+   "recipient": "IMAGINE CENTER FOR CONFLICT TRANSFORMATION",
+   "status": "active",
+   "title": "TO STRENGTHEN THE NETWORK OF PEACE ADVOCATES IN ARMENIA AND AZERBAIJAN"
+  },
+  {
+   "award_id": "SAJ20024GR0059",
+   "obligated_usd": 11530.0,
+   "origin": "State award",
+   "recipient": "SUSTAINERA CONSULTING SERVICES LLC",
+   "status": "ended",
+   "title": "ASSISTING PAS BAKU STAFF WITH DATA ANALYSIS AND REPORTING OF THE PROJECTS FUNDED AND IMPLEMENTED IN 2023-2024 AND 2024-2025"
+  },
+  {
+   "award_id": "SAJ20024IN0080",
+   "obligated_usd": 10000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAJ20022IN0038",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAJ20023IN0045",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAJ20023IN0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAJ20024GR0086",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "IS INCREASING REGIONAL STUDENTS' ENGLISH LANGUAGE SKILLS AND ACCESS TO INFORMATION ABOUT STUDY OPPORTUNITIES IN THE U"
+  },
+  {
+   "award_id": "SAJ20024IN0056",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1139011.94,
+  "2026": -312601.79,
+  "2027": 0.0
+ },
+ "obligated_usd": -1451613.73,
+ "office": "U.S. EMBASSY BAKU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-baku/",
+ "window": "FY2025-FY2027"
+}

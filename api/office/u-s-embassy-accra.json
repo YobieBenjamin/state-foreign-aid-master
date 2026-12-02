@@ -1,0 +1,97 @@
+{
+ "awards": 22,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGH10023CA0057",
+   "obligated_usd": 76704.0,
+   "origin": "State award",
+   "recipient": "YEFL-GHANA (YOUTH EMPOWERMENT FOR LIFE)",
+   "status": "ended",
+   "title": "THIS AWARD SEEKS TO FOSTER SOCIAL, ECONOMIC, AND GOVERNMENTAL INCLUSION OF YOUNG MEN AND WOMEN, PARTICULARLY AMONG THE FULBE COMMUNITY, TO PROMOTE RESILIENCE IN AT-RISK COMMUNITIES"
+  },
+  {
+   "award_id": "19GH1026P0324",
+   "obligated_usd": 22523.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IPHONES"
+  },
+  {
+   "award_id": "19GH1025P0951",
+   "obligated_usd": 11205.02,
+   "origin": "State award",
+   "recipient": "PEN-LINK, LTD",
+   "status": "ended",
+   "title": "PEN-LINK SUBSCRIPTION RENEWAL"
+  },
+  {
+   "award_id": "SGH10023CA0058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE GHANA CENTER FOR DEMOCRATIC DEVELOPMENT",
+   "status": "ended",
+   "title": "THIS AWARD SEEKS TO PREVENT VULNERABLE GROUPS OF YOUNG MEN AND WOMEN FROM BEING RECRUITED INTO VIOLENT EXTREMIST ORGANIZATIONS BY FOSTERING SOCIAL AND GOVERNMENT INCLUSION TO PROMO"
+  },
+  {
+   "award_id": "SGH10023GR0042",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GLOBAL PURPOSE FOUNDATION",
+   "status": "ended",
+   "title": "TO IMPLEMENT HIV AWARENESS AND PREVENTION ACTIVITIES IN 25 SCHOOLS IN FIVE REGIONS OF GHANA"
+  },
+  {
+   "award_id": "SGH10023GR0056",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE P"
+  },
+  {
+   "award_id": "SGH10023GR0053",
+   "obligated_usd": -10.6,
+   "origin": "State award",
+   "recipient": "FOUNDATION FOR SECURITY AND DEVELOPMENT IN AFRICANT IN AFRICA (FOSDA)",
+   "status": "ended",
+   "title": "TO MITIGATE THE SUSCEPTIBILITY OF YOUNG GHANAIANS TO RADICALIZATION AND ENHANCE THE RESILIENCE OF TARGET COMMUNITIES AGAINST EXTREMIST AND TERRORIST ATTACKS AND ACTIVITIES DESPITE "
+  },
+  {
+   "award_id": "SGH10022GR0049",
+   "obligated_usd": -100.2,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENOVATE BUILDING AND RE-ROOF SEREBUOSO SCHOOL CLASSROOMS IN STATE OF DISREPAIR; DESK PROCUREMENT"
+  },
+  {
+   "award_id": "SGH10024GR0036",
+   "obligated_usd": -1000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DRILLING OF BOREHOLE"
+  },
+  {
+   "award_id": "SGH10024GR0040",
+   "obligated_usd": -1600.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROCUREMENT OF SEWING AND CULINARY EQUIPMENT'S FOR N ALL FEMALE SCHOOL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -24959.87,
+  "2026": -345224.65,
+  "2027": 0.0
+ },
+ "obligated_usd": -370184.52,
+ "office": "U.S. EMBASSY ACCRA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-accra/",
+ "window": "FY2025-FY2027"
+}

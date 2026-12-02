@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0573",
+   "obligated_usd": 230304.9,
+   "origin": "State award",
+   "recipient": "ASPETTO INC",
+   "status": "ended",
+   "title": "NIGHT VISION GOGGLES AS A DONATIONS TO MEXICO'S ELITE NAVY SPECIAL FORCES UNIT (UNOPES)"
+  },
+  {
+   "award_id": "19AQMM26F0576",
+   "obligated_usd": 96000.0,
+   "origin": "State award",
+   "recipient": "SECURITY 20/20, INC.",
+   "status": "ended",
+   "title": "BALLISTIC SHIELDS AS A DONATION TO MEXICO'S ELITE NAVY SPECIAL FORCES UNIT (UNOPES)"
+  },
+  {
+   "award_id": "191NLE18P0065",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO PROVIDE NIGHT VISION GOGGLES AND THERMAL BINOCULARS TO THE BELIZE POLICE DEPARTMENT ANTI-NARCOTICS UNIT"
+  },
+  {
+   "award_id": "191NLE20C0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "CONTRACT TO PROVIDE NIGHT VISION SPARE PARTS OF COLOMBIA"
+  },
+  {
+   "award_id": "191NLE20P0041",
+   "obligated_usd": -1362.25,
+   "origin": "State award",
+   "recipient": "NIGHT VISION DEVICES INC",
+   "status": "ended",
+   "title": "AWARD FOR THE NIGHT VISION EQUIPMENT UKRAINIAN SWAT TEAM AND SPECIAL UNIT POLICE WITH A DELIVERY DATE OF 12-31-2020 IN THE AMOUNT OF $442,362"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 324942.65,
+  "2027": 0.0
+ },
+ "obligated_usd": 324942.65,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/night-vision-equipment-emitted-and-reflected-radiation/",
+ "sector": "NIGHT VISION EQUIPMENT, EMITTED AND REFLECTED RADIATION",
+ "window": "FY2025-FY2027"
+}

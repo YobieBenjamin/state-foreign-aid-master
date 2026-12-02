@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "AIDOAATO1500004",
+   "obligated_usd": 53968761.0,
+   "origin": "Former USAID award",
+   "recipient": "REMOTE MEDICINE INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF THIS TASK ORDER IS FOR THE PROCUREMENT AND SUPPLY OF HIV RAPID TEST KITS (RTKS)"
+  },
+  {
+   "award_id": "7200AA23C00065",
+   "obligated_usd": 9735589.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "TO PROVIDE A HOLISTIC COMMERCIAL OFF THE SHELF (COTS) SOLUTION WHICH COMBINES TECHNICAL, DATA ANALYTICS, CHANGE MANAGEMENT, AND SUPPLY CHAIN EXPERTISE"
+  },
+  {
+   "award_id": "19AQMM25F7021",
+   "obligated_usd": 1530822.22,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "UKRAINE PROTECTIVE EQUIP GAS MASKS"
+  },
+  {
+   "award_id": "19H08025P0014",
+   "obligated_usd": 114973.08,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL AUTOPSY EQUIPMENT AT CHOLUTECA FY25"
+  },
+  {
+   "award_id": "19CS8026P0747",
+   "obligated_usd": 83800.24,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19MX9025P0080",
+   "obligated_usd": 34530.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MX66-MATERIAL TACTICAL LIFE SAVER COURSEWHP"
+  },
+  {
+   "award_id": "19CD3025P0028",
+   "obligated_usd": 24141.15,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NO"
+  },
+  {
+   "award_id": "19MX9026P0024",
+   "obligated_usd": 18160.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "WHP"
+  },
+  {
+   "award_id": "19H08025K0005",
+   "obligated_usd": 14978.25,
+   "origin": "State award",
+   "recipient": "CENTRAL VALLEY OFFICE SUPPLY, LLC",
+   "status": "ended",
+   "title": "INL CARSI FEN TCCC EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE21P0037",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LIGHTHOUSE SDVOSB LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $768,648"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 45463149.5,
+  "2026": 19897900.98,
+  "2027": 0.0
+ },
+ "obligated_usd": 65361050.48,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/medical-and-surgical-instruments-equipment-and-supplies/",
+ "sector": "MEDICAL AND SURGICAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES",
+ "window": "FY2025-FY2027"
+}

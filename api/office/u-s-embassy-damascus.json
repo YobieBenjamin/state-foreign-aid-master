@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSY40026GR0004",
+   "obligated_usd": 379890.0,
+   "origin": "State award",
+   "recipient": "HERITAGE FOR PEACE (PATRIMONIO POR LA PAZ)",
+   "status": "active",
+   "title": "ASSESS, DOCUMENT, AND DESIGN A STRATEGIC ROADMAP FOR PRESERVING SYRIA 'S CULTURAL HERITAGE IN THE CONTEXT OF POST-CONFLICT RECOVERY AND NATIONAL REBUILDING"
+  },
+  {
+   "award_id": "SSY40024IN0051",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SSY40024IN0052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SSY40022GR0012",
+   "obligated_usd": -16.87,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "ended",
+   "title": "TO PROMOTE ECONOMIC GROWTH AND SUSTAINABLE LIVELIHOODS IN HASAKAH GOVERNORATE, NORTHEAST SYRIA BY PROVIDING TRAINING IN BUSINESS MANAGEMENT SKILLS TO 72 VULNERABLE, AT-RISK YOUTH A"
+  },
+  {
+   "award_id": "SSY40023GR0010",
+   "obligated_usd": -635.0,
+   "origin": "State award",
+   "recipient": "INSTITUTE OF INTERNATIONAL EDUCATION INC",
+   "status": "ended",
+   "title": "FUND THE PARTICIPATION OF AN ANTICIPATED TWENTY (20) SYRIAN HIGH SCHOOL STUDENTS IN EDUCATIONUSA SYRIA'S ''ACADEMY CONNECTS''(AC) ACADEMIC ENRICHMENT PROGRAM DURING CALENDAR YEAR 2"
+  },
+  {
+   "award_id": "SSY40022GR0014",
+   "obligated_usd": -1141.79,
+   "origin": "State award",
+   "recipient": "GEORGE MASON UNIVERSITY",
+   "status": "ended",
+   "title": "STRENGTHEN SOCIAL COHESION IN THE CITY OF HASAKAH IN NORTHEAST SYRIA BY ENGAGING 60 TEACHERS AND LOCAL YOUTH AGED 18-30 YEARS VIA PROJECT ACTIVITIES FOCUSED ON EDUCATION AND THE PE"
+  },
+  {
+   "award_id": "SSY40024GR0054",
+   "obligated_usd": -27975.0,
+   "origin": "State award",
+   "recipient": "MGRT MERT MEDYA RADYO TELEVIZYON YAYINCILIGI VE REKLAMCILIK ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CREATE, PRODUCE, AND AIR A SUITE OF MEDIA PROGRAMMING ON ITS SOCIAL MEDIA PLATFORMS, NAMELY FACEBOOK, INSTAGRAM, AND YOUTUBE"
+  },
+  {
+   "award_id": "SSY40024GR0055",
+   "obligated_usd": -49451.26,
+   "origin": "State award",
+   "recipient": "RADIO ROZANA",
+   "status": "ended",
+   "title": "REPLACE ITS FM TRANSMITTER, PROCESSOR, AND POWER SUPPLY EQUIPMENT DAMAGED DURING THE FEBRUARY 2023 EARTHQUAKE; AND (2) TO CREATE AND TO BROADCAST A SUITE OF MEDIA PROGRAMS DESIGNED"
+  },
+  {
+   "award_id": "SSY40023GR0014",
+   "obligated_usd": -105183.92,
+   "origin": "State award",
+   "recipient": "CENTER FOR CIVIL SOCIETY & DEMOCRACY IN SYRIA",
+   "status": "ended",
+   "title": "TO DEVELOP AND TO IMPLEMENT THE PROJECT ENTITLED ''STRENGTHENING YOUTH CIVIL SOCIETY ORGANIZATIONS TOWARD SUSTAINABLE PEACE IN SYRIA''"
+  },
+  {
+   "award_id": "SSY40023GR0015",
+   "obligated_usd": -359085.12,
+   "origin": "State award",
+   "recipient": "EDRAAK FOR TRAINING AND SOCIAL DEVELOPMENT",
+   "status": "ended",
+   "title": "PROVIDE 400 YOUTH AGED 18-25 YEARS WITH A SCIENCE,TECHNOLOGY,ENGINEERING,ARTS & MATHEMATICS (STEAM) FOCUSED EDUCATIONAL CURRICULUM IN WHICH THE YOUTH BENEFICIARIES WILL BUILD & FOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -543488.96,
+  "2026": 379890.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -163598.96,
+ "office": "U.S. EMBASSY DAMASCUS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-damascus/",
+ "window": "FY2025-FY2027"
+}

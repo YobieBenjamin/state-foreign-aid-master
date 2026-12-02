@@ -1,0 +1,99 @@
+{
+ "awards": 115,
+ "awards_covering_other_countries": 2,
+ "country": "Armenia",
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -211742790.41,
+ "former_usaid": 33,
+ "largest_awards": [
+  {
+   "award_id": "SEUACE26GR0002",
+   "obligated_usd": 201000000.0,
+   "origin": "State award",
+   "recipient": "TRIPP+ ENTERPRISE FUND",
+   "status": "active",
+   "title": "TRIPP+ TRANS-CASPIAN ENTERPRISE FUND"
+  },
+  {
+   "award_id": "19AQMM26F7216",
+   "obligated_usd": 12045581.28,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "active",
+   "title": "NEW AWARD ---------- COMMENTS: ATTN: CONTRACTING OFFICER, PLEASE ISSUE A NEW CALL ORDER UNDER 19AQMM23A0106 FOR BPA CONTRACT HOLDER 'ADS' IN THE AMOUNT OF $12,045,581"
+  },
+  {
+   "award_id": "72011125F00001",
+   "obligated_usd": 7000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ARMENIA FOOD SECURITY ACTIVITY"
+  },
+  {
+   "award_id": "72011124LA00001",
+   "obligated_usd": 3900000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "THE GOAL OF THIS PROGRAM IS ELECTIONS AND POLITICAL PROCESSES THAT BETTER REFLECT AND RESPOND TO CITIZEN NEEDS"
+  },
+  {
+   "award_id": "72011125CA00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "EAST-WEST MANAGEMENT INSTITUTE INC",
+   "status": "active",
+   "title": "THE GOAL OF THE PROMOTING HUMAN RIGHTS IN ARMENIA ACTIVITY IS TO PROMOTE HUMAN RIGHTS AND FUNDAMENTAL FREEDOMS BY PREVENTING,  RESPONDING TO HUMAN RIGHTS VIOLATIONS AND ENHANCING R"
+  },
+  {
+   "award_id": "SEUACE26GR0010",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "active",
+   "title": "TO IMPROVE THE WELL-BEING, LIVING CONDITIONS, AND SOCIAL ENGAGEMENT OF VULNERABLE DISPLACED POPULATIONS AND HIGHLY VULNERABLE HOST COMMUNITY FAMILIES IN ARMENIA THROUGH INTEGRATED "
+  },
+  {
+   "award_id": "72011123CA00002",
+   "obligated_usd": 1750000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "active",
+   "title": "PROTECTION, INCLUSION AND EMPOWERMENT"
+  },
+  {
+   "award_id": "72011123CA00007",
+   "obligated_usd": 1600000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "active",
+   "title": "THE MEDIA PROGRAM IN ARMENIA ACTIVITY WILL WORK TO STRENGTHEN THE INTEGRITY OF THE INFORMATION SPACE IN ARMENIA BY ACHIEVING THE FOLLOWING OBJECTIVES:   (1) ENHANCE JOURNALISTIC ST"
+  },
+  {
+   "award_id": "72011119CA00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR AGRIBUSINESS & RURAL DEVELOPMENT",
+   "status": "active",
+   "title": "ARMENIA RURAL ECONOMIC DEVELOPMENT ¿ NEW ECONOMIC OPPORTUNITIES (RED-NEO) ACTIVITY AIMS TO PROMOTE INCLUSIVE, SUSTAINABLE ECONOMIC SECURITY AND ECONOMIC GROWTH IN TARGETED AREAS, W"
+  },
+  {
+   "award_id": "72011124C00001",
+   "obligated_usd": 1400000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID STRATEGIC COMMUNICATIONS SUPPORT ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 21341113.19,
+  "2026": 214329386.16,
+  "2027": 0.0
+ },
+ "obligated_usd": 235670499.35,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/armenia/",
+ "window": "FY2025-FY2027"
+}

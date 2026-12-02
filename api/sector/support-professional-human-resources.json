@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "7200AA22N00007",
+   "obligated_usd": 15488303.55,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "THE CONTRACTOR SHALL PROVIDE HUMAN RESOURCES DELIVERY AND TRANSFORMATION (HRDT) SERVICES TO THE   OFFICE OF HUMAN CAPITAL AND TALENT MANAGEMENT (HCTM)"
+  },
+  {
+   "award_id": "7200AA25C00007",
+   "obligated_usd": 2083567.5,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG EMERGING TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO IMPLEMENT THE USAID EMPLOYEE ASSISTANCE PROGRAM AND OTHER CRITICAL PSYCHO-SOCIAL SUPPORT SERVICES PROGRAM"
+  },
+  {
+   "award_id": "19AQMM25F7190",
+   "obligated_usd": 769141.42,
+   "origin": "State award",
+   "recipient": "MONSTER GOVERNMENT SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "DEPT OF STATE CIVIL SERVICE - MHME SUITE SUBSCRIPTION SUPPORT - MHME APPLICANT SUPPORT"
+  },
+  {
+   "award_id": "72052120C00004",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "ZEMITEK LLC",
+   "status": "ended",
+   "title": "THIS AWARD WILL PROVIDE SURGE SUPPORT SERVICES TO THE MISSION ON AN AS NEEDED BASIS"
+  },
+  {
+   "award_id": "19GE5026P0142",
+   "obligated_usd": 499532.28,
+   "origin": "State award",
+   "recipient": "GARDAWORLD MOCAMBIQUE LIMITADA",
+   "status": "active",
+   "title": "PROVIDE SECURITY LIAISON SERVICES TO SUPPORT USG FOREIGN ASSISTANCE IMPLEMENTERS OPERATING IN NORTHER MOZAMBIQUE'S HIGH-THREAT ENVIRONMENT"
+  },
+  {
+   "award_id": "72038823S00004",
+   "obligated_usd": 336497.69,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS FOR OH-USPSC, SENIOR HUMANITARIAN ADVISOR (SHA), GS-14, OH-USPSC, HAO"
+  },
+  {
+   "award_id": "7200AA24M00004",
+   "obligated_usd": 177979.04,
+   "origin": "Former USAID award",
+   "recipient": "THE KONTERRA GROUP LLC",
+   "status": "ended",
+   "title": "GLOBAL EMPLOYEE ASSISTANCE PROGRAM (EAP) SERVICES"
+  },
+  {
+   "award_id": "19TD5525P0018",
+   "obligated_usd": 39491.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST TRUSTEE FEE YEAR ENDING MARCH 31, 2024"
+  },
+  {
+   "award_id": "19EC7526F0125",
+   "obligated_usd": 20979.4,
+   "origin": "State award",
+   "recipient": "SEGUROS ATLANTIDA SEGURATLANTIDA S.A.",
+   "status": "ended",
+   "title": "INL RETIREES HEALTH PREMIUMS (OPTION YEAR 1)"
+  },
+  {
+   "award_id": "191V1025P0540",
+   "obligated_usd": 20731.71,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OUTPLACEMENT SERVICES FOR USAID STAFF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16891751.86,
+  "2026": 2962188.08,
+  "2027": 0.0
+ },
+ "obligated_usd": 19853939.94,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-human-resources/",
+ "sector": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19GE5024F0578",
+   "obligated_usd": 2519578.99,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0242",
+   "obligated_usd": 4508.82,
+   "origin": "State award",
+   "recipient": "RAYNAL ASSURANCES IARD",
+   "status": "ended",
+   "title": "HEALTH INSURABCE"
+  },
+  {
+   "award_id": "72067524P00007",
+   "obligated_usd": -801.4,
+   "origin": "Former USAID award",
+   "recipient": "DIGITIZED LOGOS INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS TO ORDER BRANDED MATERIALS FOR THE GUINEA AND SIERRA LEONE MISSIONS"
+  },
+  {
+   "award_id": "19GE5021F0421",
+   "obligated_usd": -4040.16,
+   "origin": "State award",
+   "recipient": "GBG INSURANCE LTD",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2738692.69,
+  "2026": -219446.44,
+  "2027": 0.0
+ },
+ "obligated_usd": 2519246.25,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-recreational/",
+ "sector": "SOCIAL- RECREATIONAL",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 36,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMO55026GR0023",
+   "obligated_usd": 196200.0,
+   "origin": "State award",
+   "recipient": "TANGIER AMERICAN LEGATION INSTITUTE FOR MOROCCAN STUDIES",
+   "status": "active",
+   "title": "STRENGTHEN THE PRESERVATION, DOCUMENTATION, AND GLOBAL ACCESSIBILITY OF THE TANGIER AMERICAN LEGATION 'S UNIQUE HISTORICAL COLLECTIONS"
+  },
+  {
+   "award_id": "19M05525F0171",
+   "obligated_usd": 138859.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES FOR RABAT, AUG 1, 2025-JUL 31, 2026"
+  },
+  {
+   "award_id": "19M05526F0214",
+   "obligated_usd": 123084.14,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "CELLPHONE SERVICES FOR RABAT, AUG 1, 2026-JUL 31, 2027"
+  },
+  {
+   "award_id": "19M05525P0225",
+   "obligated_usd": 44848.5,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CORRECTIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "INL/RABAT ACA PRE-ACCREDITATION ASSESSMENT"
+  },
+  {
+   "award_id": "19M05525F0103",
+   "obligated_usd": 43322.63,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FRENCH CLASSES-INDIVIDUAL CLASSES"
+  },
+  {
+   "award_id": "19M05526P0368",
+   "obligated_usd": 41837.5,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CORRECTIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "INL-ACCREDITATION AUDIT IN MOROCCO"
+  },
+  {
+   "award_id": "19M05526P0103",
+   "obligated_usd": 27904.95,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-6 INTERPRETERS IN TIFLET JANUARY 26-FEBRUARY 6, 2026"
+  },
+  {
+   "award_id": "19M05525P0187",
+   "obligated_usd": 25419.97,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL INSURANCE FOR RABAT SERVICED GOV 2025"
+  },
+  {
+   "award_id": "19M05526P0229",
+   "obligated_usd": 24041.14,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-4 INTERPRETERS IN TIFLET - MARCH 30-APRIL 10, 2026"
+  },
+  {
+   "award_id": "19M05525P0657",
+   "obligated_usd": 21163.86,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INTERPRETATION SERVICES FOR INL FROM SEPTEMBER 22 TO OCTOBER 3, 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -831390.13,
+  "2026": 464856.25,
+  "2027": 0.0
+ },
+ "obligated_usd": -366533.88,
+ "office": "U.S. EMBASSY RABAT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-rabat/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BL4026P0252",
+   "obligated_usd": 277183.98,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE"
+  },
+  {
+   "award_id": "191NLE24P0076",
+   "obligated_usd": 57919.6,
+   "origin": "State award",
+   "recipient": "I2 GROUP INC",
+   "status": "active",
+   "title": "HNP SOFTWARE"
+  },
+  {
+   "award_id": "19SS3025P0070",
+   "obligated_usd": 22753.5,
+   "origin": "State award",
+   "recipient": "WESTWIND COMPUTER PRODUCTS, INC.",
+   "status": "ended",
+   "title": "JUBA - DTO_SMART UPS 750VA LCD 220V-240V"
+  },
+  {
+   "award_id": "191NLE24P0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "INL HAITI MEALS READY TO EAT (MRE'S)"
+  },
+  {
+   "award_id": "191NLE24P0064",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "HNP RADIO PROCUREMENT"
+  },
+  {
+   "award_id": "191NLE24P0120",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "VEHICLE TRACKING SYSTEMS"
+  },
+  {
+   "award_id": "19GE5022P0126",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "ended",
+   "title": "RAPISCAN SYSTEMS RTT110 SCANNERS (INCLUDING CRATING/FREIGHT)"
+  },
+  {
+   "award_id": "19GE5023P0056",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "ended",
+   "title": "ACQUISITION OF POWERED CONVEYOR CONTROL SYSTEM UPGRADE ON BEHALF OF U"
+  },
+  {
+   "award_id": "19GE5024P0032",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FAIRDEAL HOLDINGS LLC",
+   "status": "ended",
+   "title": "COURT TRANSCRIBING-DIGITALIZATION EQUIPMENT -ADDIS ABABA"
+  },
+  {
+   "award_id": "19PK3325P1004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SOLAR SYSTEM FOR ANF TOWERS IN BALOCHISTAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 56769.01,
+  "2026": 289283.98,
+  "2027": 0.0
+ },
+ "obligated_usd": 346052.99,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-electrical-and-electronic-components/",
+ "sector": "MISCELLANEOUS ELECTRICAL AND ELECTRONIC COMPONENTS",
+ "window": "FY2025-FY2027"
+}

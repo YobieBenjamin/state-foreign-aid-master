@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Equatorial Guinea",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1431751.48,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26GR0010",
+   "obligated_usd": 7500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EQUATORIAL GUINEA 'S HUMANITARIAN AND MIGRATION-RELATED NEEDS TO BE USED FOR  \"ASSISTANCE TO OR ON BEHALF OF REFUGEES"
+  },
+  {
+   "award_id": "SEK20019GR0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "ended",
+   "title": "AFCP GRANT OF $100,000 TO WORLD MONUMENT FUND TO CONDUCT A RESTORATION OF THE WOODEN CHURCH OF BATETE VILLAGE"
+  },
+  {
+   "award_id": "SEK20024GR0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "STRENGTHENING RESPONSES TO COUNTER HUMAN TRAFFICKING AND PROTECTION FOR VICTIMS OF TRAFFICKING IN EQUATORIAL GUINEA"
+  },
+  {
+   "award_id": "SLMAQM24GR0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ILENDE Y PARTNERS SL.",
+   "status": "ended",
+   "title": "TRAINING MAGISTRATES, JUDGES, AND LAWYERS, WORKING WITH THE JUSTICE MINISTRY, TO IMPROVE HUMAN RIGHTS AND CREATE A DETAILED LEGAL MAP FOR BETTER LAW UNDERSTANDING AND USE"
+  },
+  {
+   "award_id": "SAQMIP24GR0050",
+   "obligated_usd": -709450.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE UNITED NATIONS HIGH COMMISSIONER FOR HUMAN RIGHTS",
+   "status": "ended",
+   "title": "ENHANCING INCLUSIVE PARTICIPATION AND ACCOUNTABILITY ON HUMAN RIGHTS IN EQUATORIAL GUINEA"
+  },
+  {
+   "award_id": "SAQMIP23CA0255",
+   "obligated_usd": -722301.48,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "SUSTAINABLE CIVIL SOCIETY CAPACITY BUILDING IN EQUATORIAL GUINEA IS INTENDED TO STRENGTHEN ACCOUNTABLE TRANSPARENT GOVERNANCE, PROMOTE HUMAN RIGHTS AND FUNDAMENTAL FREEDOMS, AND SU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 6068248.52,
+  "2027": 0.0
+ },
+ "obligated_usd": 6068248.52,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/equatorial-guinea/",
+ "window": "FY2025-FY2027"
+}

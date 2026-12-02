@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AL6023C0005",
+   "obligated_usd": 47285.18,
+   "origin": "State award",
+   "recipient": "PASTRIME SILVIO",
+   "status": "active",
+   "title": "TRASH COLLECTION SERVICE"
+  },
+  {
+   "award_id": "19MZ5025F0018",
+   "obligated_usd": 44684.85,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH COLLECTION FOR ALL MISSION JAN - DEZ 2025 BASE YEAR"
+  },
+  {
+   "award_id": "19MZ5026F0013",
+   "obligated_usd": 41253.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TRASH COLLECTION FOR ALL MISSION JAN-DEZ 2026 - OY 1"
+  },
+  {
+   "award_id": "19UV7024P1058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH REMOVAL SERVICES"
+  },
+  {
+   "award_id": "AID520C1700001",
+   "obligated_usd": -250.36,
+   "origin": "Former USAID award",
+   "recipient": "TRAN SERVI",
+   "status": "ended",
+   "title": "IGF::CL::IGF GARBAGE SVC CONTRACT BASE YEAR WITH 4 OPTION YEARS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 66842.88,
+  "2026": 66130.39,
+  "2027": 0.0
+ },
+ "obligated_usd": 132973.27,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-trash-garbage-collection/",
+ "sector": "HOUSEKEEPING- TRASH/GARBAGE COLLECTION",
+ "window": "FY2025-FY2027"
+}

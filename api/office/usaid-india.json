@@ -1,0 +1,97 @@
+{
+ "awards": 42,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 42,
+ "largest_awards": [
+  {
+   "award_id": "72038621F00002",
+   "obligated_usd": 6634242.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "REQUEST TO PROCURE A TASK ORDER UNDER THE USAID ENERGY IDIQ II TO OBTAIN SERVICES FOR SOUTH ASIA REGIONAL ENERGY PARTNERSHIP (SAREP)"
+  },
+  {
+   "award_id": "72038621IO00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL CENTRE FOR RESEARCH IN AGROFORESTRY",
+   "status": "ended",
+   "title": "THE TREES OUTSIDE FORESTS IN INDIA (TOFI) ACTIVITY IS DESIGNED TO ADDRESS VARIOUS POLICY, ECONOMIC, CAPACITY, AND   INFORMATION RELATED BARRIERS LOCKING IN PROMISING OPPORTUNITIES "
+  },
+  {
+   "award_id": "72038619CA00001",
+   "obligated_usd": 1572513.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY",
+   "status": "active",
+   "title": "THIS FIVE-YEAR COOPERATIVE AGREEMENT WILL ALLOW USAID/INDIA TO SUPPORT THE GOVERNMENT OF INDIA¿S GOAL OF AN AIDS-FREE GENERATION, THIS ACTIVITY WILL RAPIDLY DEMONSTRATE AND ASSESS "
+  },
+  {
+   "award_id": "72038624CA00001",
+   "obligated_usd": 1361047.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "PROMOTING EQUITY AND REPRODUCTIVE HEALTH ACCESS FOR NORTHEAST INDIA (PRERANA)"
+  },
+  {
+   "award_id": "72038625CA00001",
+   "obligated_usd": 1300000.0,
+   "origin": "Former USAID award",
+   "recipient": "IPE GLOBAL LIMITED",
+   "status": "active",
+   "title": "THE GOAL OF SAMRIDH 2"
+  },
+  {
+   "award_id": "72038624C00002",
+   "obligated_usd": 1180930.0,
+   "origin": "Former USAID award",
+   "recipient": "CONVERGENT VIEW RESEARCH & CONSULTANCY PRIVATE LIMITED",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE ORGANIZATIONAL AND PROGRAMMATIC MONITORING ASSESSMENTS RESEARCH AND LEARNING TO GENERATE THE DATA ANALYSIS AND COMMUNICATIONS THAT FURTHE"
+  },
+  {
+   "award_id": "72038620CA00001",
+   "obligated_usd": 950000.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "NISHTHA: TRANSFORMING COMPREHENSIVE HEALTHCARE IN INDIA"
+  },
+  {
+   "award_id": "72038624CA00002",
+   "obligated_usd": 851021.0,
+   "origin": "Former USAID award",
+   "recipient": "IPE GLOBAL LIMITED",
+   "status": "active",
+   "title": "YOUNG ADULTS FOR ACCESSIBLE, RESPECTFUL, AND INCLUSIVE REPRODUCTIVE HEALTH INITIATIVES (YAARI)”ACTIVITY"
+  },
+  {
+   "award_id": "72038624C00001",
+   "obligated_usd": 600000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE FOREST-PLUS 3"
+  },
+  {
+   "award_id": "72038623F00001",
+   "obligated_usd": 514517.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE IS TO AWARD - ADVANCING THE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17752980.07,
+  "2026": -117578.88,
+  "2027": 0.0
+ },
+ "obligated_usd": 17635401.19,
+ "office": "USAID/ INDIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-india/",
+ "window": "FY2025-FY2027"
+}

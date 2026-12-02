@@ -1,0 +1,97 @@
+{
+ "awards": 26,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0014",
+   "obligated_usd": 418266.34,
+   "origin": "State award",
+   "recipient": "ZLC SOLUTIONS LLC",
+   "status": "ended",
+   "title": "EQUIPMENT FOR INL KYIV"
+  },
+  {
+   "award_id": "7200AA23M00004",
+   "obligated_usd": 203320.24,
+   "origin": "Former USAID award",
+   "recipient": "FOUR POINTS TECHNOLOGY, L.L.C.",
+   "status": "active",
+   "title": "EMERGENCY NOTIFICATION SYSTEM (ENS)"
+  },
+  {
+   "award_id": "19GT5025C0014",
+   "obligated_usd": 131767.0,
+   "origin": "State award",
+   "recipient": "VOSMEDIA SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "GUATEMALA INL-G BORDER SEC  BCC (VIDEO WALL EQUIPMENT)"
+  },
+  {
+   "award_id": "19C01525P0153",
+   "obligated_usd": 89895.59,
+   "origin": "State award",
+   "recipient": "GLOBAL SATELLITE ENGINEERING, LLC",
+   "status": "ended",
+   "title": "48/SIU/GSE TRACKING DEVICES AND PLATFORM/09250926"
+  },
+  {
+   "award_id": "19CM8026F0022",
+   "obligated_usd": 23783.44,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS-PROG-DS-CONS MOBILE COMMUNICATION SERVICES NOV & DEC"
+  },
+  {
+   "award_id": "19C01525K0116",
+   "obligated_usd": 23043.37,
+   "origin": "State award",
+   "recipient": "JAFRI BROTHERS LLC",
+   "status": "ended",
+   "title": "48/ CAMERAS DIRAN SIU /1025"
+  },
+  {
+   "award_id": "19C01526P0106",
+   "obligated_usd": 22913.8,
+   "origin": "State award",
+   "recipient": "INTELLIGENT SYSTEMS DIVISION SAS",
+   "status": "ended",
+   "title": "38-BIOMETRICS CARTAGENA SIU OFFICE 0826"
+  },
+  {
+   "award_id": "19CV1025P0152",
+   "obligated_usd": 19669.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EAC AND EE RADIOS FOR THE NEW PERSONNEL"
+  },
+  {
+   "award_id": "191NLE18P0037",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO PROVIDE READERS AND EXTRACTORS OF FORENSIC INFORMATION FOR MOBILE DEVICES IN SUPPORT OF HONDURAS NATIONAL POLICE"
+  },
+  {
+   "award_id": "191NLE18P0097",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO UPGRADE UFED SYSTEMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 511513.36,
+  "2026": 189819.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 701333.05,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/communications-security-equipment-and-components/",
+ "sector": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS",
+ "window": "FY2025-FY2027"
+}

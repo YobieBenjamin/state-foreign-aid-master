@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F0262",
+   "obligated_usd": 2570494.07,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "INL: SMALL UAS"
+  },
+  {
+   "award_id": "19AQMM26F1507",
+   "obligated_usd": 2418000.0,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "INL: SMALL UAS"
+  },
+  {
+   "award_id": "19AQMM25F0693",
+   "obligated_usd": 80029.05,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "COSTA RICA KING AIR 250 RADAR REPAIR"
+  },
+  {
+   "award_id": "19AQMM25F1543",
+   "obligated_usd": 29167.46,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "INL: SMALL UAS"
+  },
+  {
+   "award_id": "19AQMM20F3701",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "PURCHASE OF TWO ADDITIONAL ADSB KITS"
+  },
+  {
+   "award_id": "19AQMM22D0092",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "unknown",
+   "title": "EO/IR VIDEO SURVEILLANCE SYSTEM WITH DATA LINK CAPABILITY FOR UH-1HII/UH-1ST AND UH-60 A/L AIRCRAFT TO BE MODIFIED FOR EO/IR SENSORS (A KITS), AND SENSOR PACKAGES (B KITS) FOR DEPL"
+  },
+  {
+   "award_id": "19AQMM22F2851",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "active",
+   "title": "EO/IR VIDEO SURVEILLANCE SYSTEM WITH DATA LINK CAPABILITY FOR UH-1HII/UH-1ST AND UH-60 A/L AIRCRAFT TO BE MODIFIED FOR EO/IR SENSORS (A KITS), AND SENSOR PACKAGES (B KITS) FOR DEPL"
+  },
+  {
+   "award_id": "19AQMM22F3503",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RMCI INC",
+   "status": "active",
+   "title": "ROTARY WING HEALTH AND USE MONITORING SYSTEMS (HUMS) AGENCY LEVEL"
+  },
+  {
+   "award_id": "19AQMM23D0051",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARISTA AVIATION SERVICES, LLC.",
+   "status": "unknown",
+   "title": "UH1 PROGRAMED DEPOT MAINTAINANCE AND H60 REPAIRS"
+  },
+  {
+   "award_id": "19AQMM23F1918",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "active",
+   "title": "EO/IR VIDEO SURVEILLANCE SYSTEM WITH DATA LINK CAPABILITY FOR UH-1HII/UH-1ST AND UH-60 A/L AIRCRAFT TO BE MODIFIED FOR EO/IR SENSORS (A KITS), AND SENSOR PACKAGES (B KITS) FOR DEPL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1439958.04,
+  "2026": 1107544.91,
+  "2027": 0.0
+ },
+ "obligated_usd": 2547502.95,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/aircraft-rotary-wing/",
+ "sector": "AIRCRAFT, ROTARY WING",
+ "window": "FY2025-FY2027"
+}

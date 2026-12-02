@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GT5026F0086",
+   "obligated_usd": 29737.87,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - ICE - PHOTOCOPIER SERVICES FOR ICE VETTED UNITS"
+  },
+  {
+   "award_id": "19GT5026F0085",
+   "obligated_usd": 19749.63,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - DEA - PHOTOCOPIER SERVICES FOR DEA VETTED UNITS"
+  },
+  {
+   "award_id": "19MD7022P0532",
+   "obligated_usd": -6264.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RECORDING SERVICES/ INL"
+  },
+  {
+   "award_id": "19GT5024F0148",
+   "obligated_usd": -8028.58,
+   "origin": "State award",
+   "recipient": "COMPANIA INTERNACIONAL DE PRODUCTOS Y SERVICIOS, SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL PHOTOCOPIER RENTAL SERVICE UNDER CONTRACT 19GT5021D0004"
+  },
+  {
+   "award_id": "19PM0723P0761",
+   "obligated_usd": -8868.11,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PHOTOCOPIER MAINTENANCE SERVICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -16896.69,
+  "2026": 43223.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 26326.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-office-machines-text-processing-systems-and-visible/",
+ "sector": "LEASE OR RENTAL OF EQUIPMENT- OFFICE MACHINES, TEXT PROCESSING SYSTEMS, AND VISIBLE RECORD EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

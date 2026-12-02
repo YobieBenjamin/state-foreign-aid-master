@@ -1,0 +1,97 @@
+{
+ "awards": 1017,
+ "currently_funded": 68,
+ "data_date": "2026-12-02",
+ "former_usaid": 1017,
+ "largest_awards": [
+  {
+   "award_id": "AIDOAATO1500009",
+   "obligated_usd": 551780881.02,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "IGF::CL::IGF - GHSC IDIQ - MALARIA TASK ORDER"
+  },
+  {
+   "award_id": "AIDOAATO1500007",
+   "obligated_usd": 551069272.86,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF - GHSC IDIQ - HIV/AIDS TO"
+  },
+  {
+   "award_id": "7200AA24C00092",
+   "obligated_usd": 264610314.94,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "STRENGTHENING INFECTIOUS DISEASE DETECTION SYSTEM (STRIDES) ACTIVITY"
+  },
+  {
+   "award_id": "7200AA23C00111",
+   "obligated_usd": 163003235.18,
+   "origin": "Former USAID award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "REACHING EVERY AT-RISK COMMUNITY AND HOUSEHOLD WITH MALARIA SERVICES (REACH)"
+  },
+  {
+   "award_id": "7200AA21N00004",
+   "obligated_usd": 77689394.75,
+   "origin": "Former USAID award",
+   "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "THE PURPOSE OF GHTASC IS TO PROMOTE EFFECTIVE GLOBAL HEALTH PROGRAMMING AND ADVANCE THE MISSION OF THE U"
+  },
+  {
+   "award_id": "AIDOAATO1500004",
+   "obligated_usd": 53968761.0,
+   "origin": "Former USAID award",
+   "recipient": "REMOTE MEDICINE INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF THIS TASK ORDER IS FOR THE PROCUREMENT AND SUPPLY OF HIV RAPID TEST KITS (RTKS)"
+  },
+  {
+   "award_id": "7200AA23M00003",
+   "obligated_usd": 46903520.71,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL SOLUTIONS VENTURES, LLC",
+   "status": "active",
+   "title": "LEAP GLOBAL"
+  },
+  {
+   "award_id": "7200AA19CA00002",
+   "obligated_usd": 34544994.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "MEETING TARGETS AND MAINTAINING EPIDEMIC CONTROL IS A COOPERATIVE AGREEMENT TO ENABLE THE LOCAL PARTNER INITIATIVE"
+  },
+  {
+   "award_id": "7200AA21C00056",
+   "obligated_usd": 29770300.71,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "IN PARTNERSHIP WITH PROSPER AFRICA, FEED THE FUTURE, AND OTHER INITIATIVES, THE USAID AFRICA BUREAU, AFRICA REGIONAL MISSIONS, AND THE MIDDLE EAST BUREAU ARE JOINTLY ESTABLISHING T"
+  },
+  {
+   "award_id": "7200AA20CA00002",
+   "obligated_usd": 28662387.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PROVISION OF TARGETED TECHNICAL AND CAPACITY DEVELOPMENT ASSISTANCE TO USAID MISSIONS, PARTNER COUNTRIES, AND LOCAL ORGANIZATIONS FOR SUSTAINED IMPROVEMENTS IN MATERNAL, NEWBOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2167816807.75,
+  "2026": 100387603.85,
+  "2027": 0.0
+ },
+ "obligated_usd": 2268204411.6,
+ "office": "USAID M/OAA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa/",
+ "window": "FY2025-FY2027"
+}

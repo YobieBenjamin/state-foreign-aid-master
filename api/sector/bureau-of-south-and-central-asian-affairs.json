@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25CA0045",
+   "obligated_usd": 6209535.0,
+   "origin": "State award",
+   "recipient": "IOS PARTNERS, INC.",
+   "status": "active",
+   "title": "LAUNCH QUAD PORTS OF THE FUTURE PARTNERSHIP TO SUPPORT INVESTMENT IN PORT INFRASTRUCTURE IN THE INDO-PACIFIC AND ADVANCE MARITIME TRADE TO FURTHER STRENGTHEN U"
+  },
+  {
+   "award_id": "SAQMMA26CA0409",
+   "obligated_usd": 1973359.64,
+   "origin": "State award",
+   "recipient": "ATHENA INFONOMICS LLC",
+   "status": "active",
+   "title": "ADVANCE U"
+  },
+  {
+   "award_id": "SAQMIP22GR0316",
+   "obligated_usd": 1973359.5,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "active",
+   "title": "TO IMPROVE THE BUSINESS ENVIRONMENT AND SUPPORT ECONOMIC SECURITY IN CENTRAL ASIA"
+  },
+  {
+   "award_id": "SQA10026IN0036",
+   "obligated_usd": 10300.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SQA10026IN0046",
+   "obligated_usd": 4600.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAQMIP22GR0333",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RURAL DEVELOPMENT INSTITUTE",
+   "status": "ended",
+   "title": "TO ASSIST WOMEN-LED CIVIL SOCIETY ORGANIZATIONS  PARTICIPATE FULLY IN POLICYMAKING AND PROGRAMMING REGARDING CLIMATE CHANGE"
+  },
+  {
+   "award_id": "SAQMIP22GR0347",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL WATER MANAGEMENT INSTITUTE",
+   "status": "ended",
+   "title": "TO BUILD THE TECHNICAL AND POLICY CAPACITY OF GOVERNMENTS, WATER MANAGEMENT PROFESSIONALS, CIVIL SOCIETY ORGANIZATIONS, AND OTHER RELEVANT ACTORS TO ADDRESS  CHALLENGES OF BUILT WA"
+  },
+  {
+   "award_id": "SAQMIP23GR0072",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AMENDMENT IS BUDGET REALIGNMENT TO REDUCE THE COST UNDER PERSONNEL LINE ITEM AND INCREASE THE ODC LINE ITEM IN THE BUDGET"
+  },
+  {
+   "award_id": "SAQMIP23GR0123",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "ended",
+   "title": "THIS PROJECT WILL BUILD THE ORGANIZATIONAL, TECHNICAL, AND POLICY CAPACITY OF YOUTH- AND WOMEN-LED CIVIL SOCIETY ORGANIZATIONS TO PROMOTE MORE INCLUSIVE AND RIGHTS-RESPECTING ICT, "
+  },
+  {
+   "award_id": "SAQMIP23GR0425",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HATCH WORKS PVT LTD",
+   "status": "ended",
+   "title": "TO FOSTER GROWTH AND INNOVATION THROUGH A PROJECT THAT WILL HELP INCUBATE AND ACCELERATE WOMEN-OWNED STARTUPS THROUGH MENTORSHIPS, BUSINESS DEVELOPMENT, AND INVESTOR MATCHING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4328725.5,
+  "2026": -1455841.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 2872883.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-south-and-central-asian-affairs/",
+ "sector": "BUREAU OF SOUTH AND CENTRAL ASIAN AFFAIRS",
+ "window": "FY2025-FY2027"
+}

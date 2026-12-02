@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CE2025F0393",
+   "obligated_usd": 150813.42,
+   "origin": "State award",
+   "recipient": "CONTINENTAL INSURANCE LANKA LIMITED",
+   "status": "ended",
+   "title": "GMC HEALTH INSURANCE CONTRACT 2ND OY- Q4 OCT TO DEC 2025"
+  },
+  {
+   "award_id": "SCE20026GR0001",
+   "obligated_usd": 77600.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "RESTORE AND CONSERVE THE ARCHITECTURAL AND STRUCTURAL INTEGRITY OF ALL SAINTS ' CHURCH GALLE, ENSURING THAT THIS HISTORIC MONUMENT REMAINS SAFE, ACCESSIBLE AND INSPIRING FOR FUTURE"
+  },
+  {
+   "award_id": "19CE2025F0081",
+   "obligated_usd": 55434.11,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL DIALOG CELL PHONE CONTRACT THIRD OPTION YEAR 2025"
+  },
+  {
+   "award_id": "19CE2026F0225",
+   "obligated_usd": 36154.53,
+   "origin": "State award",
+   "recipient": "DIALOG AXIATA PLC.",
+   "status": "ended",
+   "title": "CELL PHONE SERVICES CONTRACT BASE YEAR TASK ORDER"
+  },
+  {
+   "award_id": "19CE2025F0274",
+   "obligated_usd": 33573.9,
+   "origin": "State award",
+   "recipient": "OOREDOO MALDIVES PLC",
+   "status": "ended",
+   "title": "USEM OOREDOO CELL PHONE CONTRACT BASE YEAR 2025/2026"
+  },
+  {
+   "award_id": "19CE2026F0035",
+   "obligated_usd": 24455.59,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL DIALOG CELL PHONE CONTRACT FINAL YEAR 2026"
+  },
+  {
+   "award_id": "SCE20022GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTRAL CULTURAL FUND",
+   "status": "ended",
+   "title": "DOCUMENTATION AND CONSERVATION OF OBJECTS RECOVERED FROM THE 2ND-CENTURY B"
+  },
+  {
+   "award_id": "SCE20024GR0079",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ADVOCATA INSTITUTE",
+   "status": "ended",
+   "title": "THE ADVOCATA INSTITUTE WILL CREATE AN OPEN GOVERNMENT DATA PLATFORM THAT ALLOWS CITIZENS TO ACCESS KEY FISCAL DATA IN AN EASY TO UNDERSTAND FORMAT AND PROVIDES INFORMATION ON THE F"
+  },
+  {
+   "award_id": "SCE20020GR0021",
+   "obligated_usd": -376993.2,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTER FOR JOURNALISTS INC",
+   "status": "ended",
+   "title": "TO BUILD INVESTIGATIVE JOURNALISM CAPACITY, BY PROVIDING SRI LANKAN JOURNALISTS AND EDITORS WITH THE SKILLS TO CONDUCT INVESTIGATIONS AND FACT CHECK"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -141342.82,
+  "2026": 142381.17,
+  "2027": 0.0
+ },
+ "obligated_usd": 1038.35,
+ "office": "U.S. EMBASSY COLOMBO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-colombo/",
+ "window": "FY2025-FY2027"
+}

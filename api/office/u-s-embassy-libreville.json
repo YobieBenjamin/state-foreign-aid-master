@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGB50025GR0014",
+   "obligated_usd": 1249997.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "active",
+   "title": "THIS INITIATIVE WILL REVITALIZE CYBER LEGISLATION, STRENGTHEN CRITICAL INFRASTRUCTURE PROTECTION, AND ESTABLISH SUSTAINABLE CYBERSECURITY PRACTICES TO CREATE A SECURE AND RESILIENT"
+  },
+  {
+   "award_id": "SGB50024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL REPUBLICAN INSTITUTE",
+   "status": "ended",
+   "title": "THIS PROJECT FOCUSES ON SUPPORTING PEOPLE WITH DISABILITIES IN GABON TO PARTICIPATE IN DEMOCRATIC AND EDUCATIONAL SYSTEMS"
+  },
+  {
+   "award_id": "SGB50024GR0019",
+   "obligated_usd": -2000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE NKOK CLEAN PROJECT IS AN ENVIRONMENTAL PROJECT THAT CONSISTS ON THE ONE HAND, IN WASTE MANAGEMENT, AND ON THE OTHER HAND, IN CLEANING UP THE ROADS LOCATED IN THE NKOK VILLAGE"
+  },
+  {
+   "award_id": "SGB50024GR0017",
+   "obligated_usd": -2100.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INHABITANTS OF CITE DAMAS AND SURROUNDING AREAS HAVE SUFFERED FROM LIMITED ACCESS TO POTABLE WATER"
+  },
+  {
+   "award_id": "SGB50024GR0018",
+   "obligated_usd": -6029.53,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAKING FAMILIES, SCHOOLS AND COLLEGES APPROPRIATE PROTECTIVE ENVIRONMENTS FOR CHILDREN"
+  },
+  {
+   "award_id": "SGB50024GR0011",
+   "obligated_usd": -50000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "THIS PROJECT SEEKS TO EMPOWER LOCAL COMMUNITIES TO BETTER MANAGE MANGROVE AREAS IN ESTUAIRE PROVINCE IN BEST PRACTICES FOR CONSERVATION AND CLIMATE CHANGE MITIGATION, AND CONCURREN"
+  },
+  {
+   "award_id": "SGB50024GR0013",
+   "obligated_usd": -63809.0,
+   "origin": "State award",
+   "recipient": "GABTROTTER",
+   "status": "ended",
+   "title": "PROJECT TO SUPPORT POLITICAL PARTICIPATION AND ACCESS TO EDUCATION FOR PERSONS WITH DISABILITIES IN GABON"
+  },
+  {
+   "award_id": "SGB50024GR0009",
+   "obligated_usd": -67877.0,
+   "origin": "State award",
+   "recipient": "ACTE",
+   "status": "ended",
+   "title": "EMPOWERING EDUCATORS AND CAREGIVERS FOR DISABILITY INCLUSION IN THE EDUCATIONAL SYSTEMS WHILE ENHANCING THE QUALITY OF LIFE OF PERSONS WITH DISABILITIES THROUGHOUT GABON"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1058181.47,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1058181.47,
+ "office": "U.S. EMBASSY LIBREVILLE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-libreville/",
+ "window": "FY2025-FY2027"
+}

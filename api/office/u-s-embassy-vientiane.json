@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19LA9025P0050",
+   "obligated_usd": 21000.0,
+   "origin": "State award",
+   "recipient": "A&A HARRIS ENTERPRISES",
+   "status": "ended",
+   "title": "INL: CONTRABAND DETECTOR TRAINING FOR GOL"
+  },
+  {
+   "award_id": "19LA9024P0530",
+   "obligated_usd": -200.0,
+   "origin": "State award",
+   "recipient": "R M ASIA LAO CO., LTD",
+   "status": "ended",
+   "title": "INL - FORKLIFT FOR CUSTOMS WAREHOUSE VTE"
+  },
+  {
+   "award_id": "19LA9024P0859",
+   "obligated_usd": -500.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - LODGING FOR INL TDY FROM OCT TO DEC 2024 (3 MONTHS)"
+  },
+  {
+   "award_id": "SLA90024GR0005",
+   "obligated_usd": -2936.42,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLA90021GR3012",
+   "obligated_usd": -89000.0,
+   "origin": "State award",
+   "recipient": "PLAIN OF JARS WORLD HERITAGE OFFICE",
+   "status": "ended",
+   "title": "AFCP--PLAIN OF JARS WORLD HERITAGE OFFICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -71636.45,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -71636.45,
+ "office": "U.S. EMBASSY VIENTIANE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-vientiane/",
+ "window": "FY2025-FY2027"
+}

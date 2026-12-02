@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0116",
+   "obligated_usd": 143000.0,
+   "origin": "State award",
+   "recipient": "LINEV SYSTEMS US INC",
+   "status": "ended",
+   "title": "45/MAINTENANCE TRAINING ON ADANISCANNERS/JOFOC-SSJ/0826"
+  },
+  {
+   "award_id": "19GT5026P0769",
+   "obligated_usd": 44316.22,
+   "origin": "State award",
+   "recipient": "CATERPILLAR INC",
+   "status": "ended",
+   "title": "INL-G - RM&LI CATERPILLAR DEFENSE TRAINING"
+  },
+  {
+   "award_id": "72051424P00033",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONFERENCE ROOM RENTAL AND LOGISTICS SERVICES FOR THE PRO - EXTERNAL EIGHT (8) BREAKFAST MEETINGS WITH PRIVATE SECTOR 2024  ATTEDANCE CONFIRMATION: NUMBER OF PARTICIPANTS WILL BE I"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 187316.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 187316.22,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-training-aids-and-devices/",
+ "sector": "EQUIPMENT AND MATERIALS TESTING- TRAINING AIDS AND DEVICES",
+ "window": "FY2025-FY2027"
+}

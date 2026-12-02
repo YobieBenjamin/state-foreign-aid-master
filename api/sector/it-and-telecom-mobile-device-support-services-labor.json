@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19ZA6026F0037",
+   "obligated_usd": 452576.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MTN MISSION WIDE MOBILE SERVICES - OPTION YEAR 4 JAN 2026"
+  },
+  {
+   "award_id": "19ZA6025F0073",
+   "obligated_usd": 435549.74,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MTN - MISSION WIDE MOBILE SERVICES - OPTION YEAR 3 JAN 2025- DEC 2025"
+  },
+  {
+   "award_id": "72052225P00010",
+   "obligated_usd": 30549.98,
+   "origin": "Former USAID award",
+   "recipient": "TELEFONICA CELULAR S.A. DE C.V.",
+   "status": "ended",
+   "title": "ANNUAL MISSION WIDE - MOBILE COMMUNICATION SERVICES FOR CELL PHONE CONNECTIVITY (VOICE AND DATA COMMUNICATION SERVICES) FOR CALENDAR YEAR 2025ANNUAL MISSION WIDE - MOBILE COMMUNICA"
+  },
+  {
+   "award_id": "19AM1024F0528",
+   "obligated_usd": 1031.31,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IRM-TASK ORDER 18 FOR MOB"
+  },
+  {
+   "award_id": "72061322P00037",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "DATA PACKAGES FOR MIFI DEVICES - USAID/ZIMBABWE"
+  },
+  {
+   "award_id": "72049223P00066",
+   "obligated_usd": -3198.12,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEW DATA LINE"
+  },
+  {
+   "award_id": "72052224P00006",
+   "obligated_usd": -4977.32,
+   "origin": "Former USAID award",
+   "recipient": "TELEFONICA CELULAR S.A. DE C.V.",
+   "status": "ended",
+   "title": "ANNUAL MOBILE COMMUNICATION SERVICES FOR CELL PHONE CONNECTIVITY (VOICE AND DATA COMMUNICATION SERVICES) PLANS FOR USDH, USPSC AND FSN STAFF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 458955.59,
+  "2026": 452576.49,
+  "2027": 0.0
+ },
+ "obligated_usd": 911532.08,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-support-services-labor/",
+ "sector": "IT AND TELECOM - MOBILE DEVICE SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

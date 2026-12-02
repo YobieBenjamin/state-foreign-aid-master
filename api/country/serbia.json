@@ -1,0 +1,99 @@
+{
+ "awards": 127,
+ "awards_covering_other_countries": 0,
+ "country": "Serbia",
+ "currently_funded": 12,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -4139054.63,
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "72016925CA00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "active",
+   "title": "THIS PROGRAM DESCRIPTION (PD) DESCRIBES THE OBJECTIVE OF THE U"
+  },
+  {
+   "award_id": "72016922F00001",
+   "obligated_usd": 2941465.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SERBIA ENERGY SECURITY ACTIVITY"
+  },
+  {
+   "award_id": "72016922C00002",
+   "obligated_usd": 2851480.08,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "SERBIA IMPROVING PUBLIC PROCUREMENT PROJECT"
+  },
+  {
+   "award_id": "72016922CA00003",
+   "obligated_usd": 1771140.0,
+   "origin": "Former USAID award",
+   "recipient": "PARTNERSGLOBAL",
+   "status": "active",
+   "title": "CIVIL SOCIETY RESILIENCE STRENGTHENING (CSRS) ACTIVITY WILL HELP IMPROVE CIVIL SOCIETY ORGANIZATIONS’ ABILITY TO RESPOND TO SHRINKING CIVIC SPACE AND IMPROVE THE ENABLING ENVIRONME"
+  },
+  {
+   "award_id": "SPMWRA26GR0018",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,500,000 FOR DEMINING ACTIVITIES IN SERBIA FOR 24 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA25CA0016",
+   "obligated_usd": 1456115.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,000,000 FOR WEAPONS STOCKPILE MANAGEMENT IN SERBIA FOR 24 MONTHS"
+  },
+  {
+   "award_id": "SRB10024CA0130",
+   "obligated_usd": 1300000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO PROVIDE PROGRAMMING FOR THE AMERICAN RESOURCE CENTER THAT DEVELOPS FUTURE LEADERS, STRENGTHENS DEMOCRACY TO ADVANCE EUROPEAN INTEGRATION, AND INCREASES UNDERSTANDING OF DEMOCRAC"
+  },
+  {
+   "award_id": "72016923CA00002",
+   "obligated_usd": 1295000.0,
+   "origin": "Former USAID award",
+   "recipient": "CRTA",
+   "status": "active",
+   "title": "THROUGH THE ELECTIONS INTEGRITY ACTIVITY (EIA), USAID/SERBIA SEEKS TO SUPPORT A LOCAL ORGANIZATION OR A COALITION OF LOCAL ORGANIZATIONS TO CONDUCT ELECTION OBSERVATION OF NATIONAL"
+  },
+  {
+   "award_id": "72016919LA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "¿POLITICAL PROCESS STRENGTHENING ACTIVITY¿ IN SERBIA WILL BE A 2 (TWO) YEAR ACTIVITY WITH THE TOTAL ESTIMATED AMOUNT OF $3,500,000 AND THE MAIN GOAL IS TO STRENGTHEN POLITICAL ACTO"
+  },
+  {
+   "award_id": "72016923CA00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "TRAG FOUNDATION",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN SERBIA’S CIVIC ACTIVISM AND INCREASE CITIZEN ENGAGEMENT IN COMMUNITY DEVELOPMENT AND REFORM PROCESSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16791324.86,
+  "2026": 1803089.43,
+  "2027": 22141.33
+ },
+ "obligated_usd": 18616555.62,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/serbia/",
+ "window": "FY2025-FY2027"
+}

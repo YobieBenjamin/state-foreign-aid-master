@@ -1,0 +1,99 @@
+{
+ "awards": 205,
+ "awards_covering_other_countries": 0,
+ "country": "Tunisia",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -32754677.36,
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72066423C00001",
+   "obligated_usd": 6400000.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "EO14042 POWER TUNISIA ACTIVITY"
+  },
+  {
+   "award_id": "SINLEC26LA0124",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "STRENGTHEN THE SECURITY OF TUNISIA 'S HIGH-RISK PRISONS AND COURTS AND REINFORCE THE CORRECTION AND REHABILITATION INTERVENTION GROUP (GIPR)"
+  },
+  {
+   "award_id": "SINLEC25LA0181",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "SECURE AND RELIABLE LMS INFRASTRUCTURE AND RELATED OPERATIONS DEPLOYED THAT STRENGTHEN THE NATIONAL GUARDS ' READINESS AND CAPACITY TO COUNTER SECURITY THREATS"
+  },
+  {
+   "award_id": "SINLEC26LA0135",
+   "obligated_usd": 1899236.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "USE EFFECTIVE FORENSIC EVIDENCE TO INCREASE INVESTIGATIONS AND PROSECUTIONS OF TRANSNATIONAL ORGANIZED CRIME, NARCOTICS TRAFFICKING NETWORKS, CYBER-ENABLED CRIME AND RELATED CASES"
+  },
+  {
+   "award_id": "SNEAAC26CA0032",
+   "obligated_usd": 1536511.0,
+   "origin": "State award",
+   "recipient": "CROSSBOUNDARY LLC",
+   "status": "active",
+   "title": "ANCHOR U"
+  },
+  {
+   "award_id": "SINLEC25LA0182",
+   "obligated_usd": 1400000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "A MORE SECURE, EFFICIENT AND EFFECTIVE JUSTICE SYSTEM IN TUNISIA ENABLED BY SECURE REMOTE COURTS TO REDUCE PRISONER MOVEMENTS AND ENSURES CONTINUITY OF OPERATIONS"
+  },
+  {
+   "award_id": "19AQMM25F1917",
+   "obligated_usd": 494356.36,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE  ATA TN24TACMEDEO01 TUNISIA TACMEDEO   THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19TS8026P1064",
+   "obligated_usd": 152189.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA PEDAGOGICAL BLOCK FURNITURE"
+  },
+  {
+   "award_id": "19TS8026P1193",
+   "obligated_usd": 138907.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA SERVER ROOM IT EQUIPMENT"
+  },
+  {
+   "award_id": "STS80026GR0056",
+   "obligated_usd": 95000.0,
+   "origin": "State award",
+   "recipient": "CYARK",
+   "status": "active",
+   "title": "TO PRESERVE TUNISIAN HERITAGE SITES FEATURED IN THE STAR WARS FILM FRANCHISE, A 50-YEAR AMERICAN CULTURAL PHENOMENON, THROUGH 3D DOCUMENTATION, VIRTUAL TOURS , RESTORATION, AND DIG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10364804.97,
+  "2026": -10079997.52,
+  "2027": 0.0
+ },
+ "obligated_usd": 284807.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tunisia/",
+ "window": "FY2025-FY2027"
+}

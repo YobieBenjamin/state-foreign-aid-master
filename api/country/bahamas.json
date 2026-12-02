@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 1,
+ "country": "Bahamas",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3799078.73,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1175",
+   "obligated_usd": 3334780.91,
+   "origin": "State award",
+   "recipient": "SKYBRIDGE TACTICAL, LLC",
+   "status": "active",
+   "title": "IAW THE GLOBALCAP IDIQ SMALL BUSINESS POOL"
+  },
+  {
+   "award_id": "19AQMM25C0087",
+   "obligated_usd": 1962190.24,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "ended",
+   "title": "RBPF POLICE TRAINING COLLEGE RENOVATIONS"
+  },
+  {
+   "award_id": "SPMWRA26CA0014",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "BOULDER INSIGHTS",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,000,000 FOR CWD PROGRAM EVALUATION FOR 12 MONTHS"
+  },
+  {
+   "award_id": "SINLEC25GR0115",
+   "obligated_usd": 837500.0,
+   "origin": "State award",
+   "recipient": "STRATEGIC CAPACITY GROUP, INC",
+   "status": "active",
+   "title": "PROMOTING CRIMINAL JUSTICE SECTOR INSTITUTIONS AND COMBAT TRANSNATIONAL ORGANIZED CRIME, GANGS, AND CORRUPTION ACROSS SELECT COUNTRIES PARTICIPATING IN THE CARIBBEAN BASIN SECURITY"
+  },
+  {
+   "award_id": "191NLE23C0008",
+   "obligated_usd": 519637.99,
+   "origin": "State award",
+   "recipient": "FIVE STONES INTELLIGENCE, INC.",
+   "status": "ended",
+   "title": "THE DEVELOPMENT AND DELIVERY OF COMPREHENSIVE FINANCIAL INVESTIGATIVE/ANALYSIS COURSES AS WELL AS IN-PERSON MENTORING AND ASSISTANCE IN CASE PREPARATION FROM HIGHLY EXPERIENCED SUB"
+  },
+  {
+   "award_id": "191NLE25F0030",
+   "obligated_usd": 498648.0,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "DELIVERY ORDER IN THE AMOUNT OF $498,648"
+  },
+  {
+   "award_id": "19AQMM24C0147",
+   "obligated_usd": 497064.43,
+   "origin": "State award",
+   "recipient": "QUALITY LOGISTICS AND PROCUREMENT SERVICES LIMITED",
+   "status": "ended",
+   "title": "MARSH HARBOUR SECURITY UPGRADES"
+  },
+  {
+   "award_id": "SBF50026GR0004",
+   "obligated_usd": 245000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS AFCP PROJECT WILL EXECUTE THE CONSERVATION OF FORT MONTAGU, AN ACTIVE PUBLIC PARK AND THE HISTORIC SITE OF THE FIRST AMPHIBIOUS ASSAULT BY THE NEWLY CREATED CONTINENTAL MARINE"
+  },
+  {
+   "award_id": "191NLE23C0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FTR, LTD.",
+   "status": "ended",
+   "title": "AMERICAN EMBASSY NASSAU BAHAMAS DIGITAL TRANSCRIPTION EQUIPMENT, SOFTWARE AND TRAINING"
+  },
+  {
+   "award_id": "SBF50024GR0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "ended",
+   "title": "TO PROMOTE ACCESS TO PROTECTION MECHANISMS FOR UNDOCUMENTED AND STATELESS HAITIANS IN THE BAHAMAS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -32507.42,
+  "2026": 5987288.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 5954781.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bahamas/",
+ "window": "FY2025-FY2027"
+}

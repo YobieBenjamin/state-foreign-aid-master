@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F7305",
+   "obligated_usd": 8195541.25,
+   "origin": "State award",
+   "recipient": "ROSHEL LLC",
+   "status": "ended",
+   "title": "25 SENATOR APC ARMORED PERSONNEL CARRIERS (APCS)"
+  },
+  {
+   "award_id": "191NLE25P0024",
+   "obligated_usd": 189000.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "ARMORED SUV INSTALLATION AND PARTS FOR SEVEN GUN PORTS PER VEHICLE FOR 20 VEHICLES"
+  },
+  {
+   "award_id": "191NLE24P0097",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "MSS VEHICLES AND POLICE EQUIPMENT SUPPLIES"
+  },
+  {
+   "award_id": "19AQMM22F3340",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NOMAD GLOBAL COMMUNICATION SOLUTIONS, INCORPORATED",
+   "status": "ended",
+   "title": "MOBILE COMMAND CENTER BASED ON MEDIUM DUTY FRAME THAT WILL BE USED IN CASE OF RADIOLOGICAL AND NUCLEAR TRANSPORT ACCIDENTS IN ORDER TO ENSURE THE COMMAND STAFF WITH A MOBILE COMMAN"
+  },
+  {
+   "award_id": "19AQMM24A0130",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "unknown",
+   "title": "FEDERAL SUPPLY SCHEDULE (FSS) BLANKET PURCHASE AGREEMENT (BPA) FOR MINE RESISTANT AMBUSH PROTECTED (MRAPS) VEHICLES AND ARMORED PERSONNEL CARRIERS (APCS)"
+  },
+  {
+   "award_id": "19AQMM24A0131",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GLOBAL ENTERPRISE, INC",
+   "status": "unknown",
+   "title": "FEDERAL SUPPLY SCHEDULE (FSS) BLANKET PURCHASE AGREEMENT (BPA) FOR MINE RESISTANT AMBUSH PROTECTED (MRAPS) VEHICLES AND ARMORED PERSONNEL CARRIERS (APCS)"
+  },
+  {
+   "award_id": "19AQMM24A0132",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ROSHEL LLC",
+   "status": "unknown",
+   "title": "FEDERAL SUPPLY SCHEDULE (FSS) BLANKET PURCHASE AGREEMENT (BPA) FOR MINE RESISTANT AMBUSH PROTECTED (MRAPS) VEHICLES AND ARMORED PERSONNEL CARRIERS (APCS)"
+  },
+  {
+   "award_id": "19AQMM24A0133",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ARMORED GROUP US INC.",
+   "status": "unknown",
+   "title": "FEDERAL SUPPLY SCHEDULE (FSS) BLANKET PURCHASE AGREEMENT (BPA) FOR MINE RESISTANT AMBUSH PROTECTED (MRAPS) VEHICLES AND ARMORED PERSONNEL CARRIERS (APCS)"
+  },
+  {
+   "award_id": "19AQMM24F1911",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "ARMORED PICKUP TRUCKS FOR NPU"
+  },
+  {
+   "award_id": "19AQMM24F7439",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ROSHEL LLC",
+   "status": "ended",
+   "title": "BPA CALL FOR 200 MINE RESISTANT AMBUSH PROTECTED (MRAPS) VEHICLES AND 50 ARMORED PERSONNEL CARRIERS (APCS)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8384541.25,
+  "2026": -796144.89,
+  "2027": 0.0
+ },
+ "obligated_usd": 7588396.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combat-assault-and-tactical-vehicles-wheeled/",
+ "sector": "COMBAT, ASSAULT, AND TACTICAL VEHICLES, WHEELED",
+ "window": "FY2025-FY2027"
+}

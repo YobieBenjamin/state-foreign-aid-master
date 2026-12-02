@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19NP4026P1303",
+   "obligated_usd": 287816.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDHI ID PRIMARY CARTR"
+  },
+  {
+   "award_id": "19NP4026P1305",
+   "obligated_usd": 285425.46,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDINTEL"
+  },
+  {
+   "award_id": "19GE5026P0126",
+   "obligated_usd": 229236.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MEDICAL EQUIPMENT"
+  },
+  {
+   "award_id": "19NP4026P1306",
+   "obligated_usd": 187642.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDHIT ID ACE GLOBALFIL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 990120.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 990120.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/in-vitro-diagnostic-substances-reagents-test-kits-and-sets/",
+ "sector": "IN VITRO DIAGNOSTIC SUBSTANCES, REAGENTS, TEST KITS AND SETS",
+ "window": "FY2025-FY2027"
+}

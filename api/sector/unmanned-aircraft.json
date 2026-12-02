@@ -1,0 +1,97 @@
+{
+ "awards": 25,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F1638",
+   "obligated_usd": 27527527.27,
+   "origin": "State award",
+   "recipient": "QUANTUM-SYSTEMS INC",
+   "status": "active",
+   "title": "PURCHASE OF VECTOR DRONES SYSTEMS AND UPGRADES"
+  },
+  {
+   "award_id": "19AQMM26C0257",
+   "obligated_usd": 24998500.0,
+   "origin": "State award",
+   "recipient": "STREAM TECHNO LLC",
+   "status": "active",
+   "title": "INL DRONES AND GROUND CONTROL STATIONS"
+  },
+  {
+   "award_id": "19AQMM25F0189",
+   "obligated_usd": 19592152.9,
+   "origin": "State award",
+   "recipient": "QUANTUM-SYSTEMS INC",
+   "status": "active",
+   "title": "PURCHASE OF VECTOR DRONES SYSTEMS AND UPGRADES"
+  },
+  {
+   "award_id": "19AQMM26C0264",
+   "obligated_usd": 14994135.0,
+   "origin": "State award",
+   "recipient": "STREAM TECHNO LLC",
+   "status": "active",
+   "title": "INL DRONES AND GROUND CONTROL STATIONS"
+  },
+  {
+   "award_id": "19AQMM25F1639",
+   "obligated_usd": 8029392.76,
+   "origin": "State award",
+   "recipient": "QUANTUM-SYSTEMS INC",
+   "status": "ended",
+   "title": "PURCHASE OF VECTOR DRONES SYSTEMS AND UPGRADES"
+  },
+  {
+   "award_id": "19AQMM25F0190",
+   "obligated_usd": 5260438.07,
+   "origin": "State award",
+   "recipient": "QUANTUM-SYSTEMS INC",
+   "status": "ended",
+   "title": "PURCHASE OF VECTOR DRONE SYSTEMS AND UPGRADES"
+  },
+  {
+   "award_id": "19AQMM26F0930",
+   "obligated_usd": 2999721.92,
+   "origin": "State award",
+   "recipient": "BERRY AVIATION, INC.",
+   "status": "ended",
+   "title": "INL BOGOTA COUNTERUAS - DETECT AND DEFEAT PROJECT"
+  },
+  {
+   "award_id": "19AQMM26C0675",
+   "obligated_usd": 2800995.8,
+   "origin": "State award",
+   "recipient": "HYLIO INC",
+   "status": "active",
+   "title": "UAS SYSTEMS, SPARE PARTS, AND SUPPORT"
+  },
+  {
+   "award_id": "191NLE26F0014",
+   "obligated_usd": 130498.3,
+   "origin": "State award",
+   "recipient": "SKYDIO, INC",
+   "status": "ended",
+   "title": "NEW DELIVER ORDER IN THE AMOUNT OF $130,498"
+  },
+  {
+   "award_id": "19PE5026F0262",
+   "obligated_usd": 86588.18,
+   "origin": "State award",
+   "recipient": "SKYDIO, INC",
+   "status": "active",
+   "title": "DHS/HSI - SKYDIO X10D (TCIU)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 59443200.47,
+  "2026": 47191201.56,
+  "2027": 0.0
+ },
+ "obligated_usd": 106634402.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/unmanned-aircraft/",
+ "sector": "UNMANNED AIRCRAFT",
+ "window": "FY2025-FY2027"
+}

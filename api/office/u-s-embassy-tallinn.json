@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19EN1026F0035",
+   "obligated_usd": 16960.11,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USSS BCFT PROGRAM LODGING IN HILTON DEC 5-13, 2025"
+  },
+  {
+   "award_id": "19EN1026D0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "USSS:BFT PROGRAM TLL LODGING SERVICES IN HILTON TALLINN PARK"
+  },
+  {
+   "award_id": "19EN1026D0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "HOTEL LODGING FOR BFCT TRAINING ATTENDANTS AND INSTRUCTORS"
+  },
+  {
+   "award_id": "SEN10023GR0028",
+   "obligated_usd": -60175.0,
+   "origin": "State award",
+   "recipient": "ESTONIAN NETWORK OF PEOPLE LIVING WITH HIV",
+   "status": "ended",
+   "title": "PROVIDE PSYCHOSOCIAL SUPPORT FOR UKRAINIAN REFUGEES IN ESTONIA WHO ARE LIVING WITH HIV, UNDER THE COMPLEMENTARY RESPONSE SMALL GRANTS PROGRAM TO SUPPORT UKRAINIAN REFUGEES"
+  },
+  {
+   "award_id": "SEN10023GR0037",
+   "obligated_usd": -82801.3,
+   "origin": "State award",
+   "recipient": "E-RIIGI AKADEEMIA SA",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES IN ESTONIA BY PROVIDING  TRAINING ON E-SERVICES AND DIGITAL SOLUTIONS TO REDUCE DIGITAL VULNERABILITIES AND PROMOTE THE SUCCESSFUL INTEGRATION OF UKRA"
+  },
+  {
+   "award_id": "SEN10022CA0047",
+   "obligated_usd": -131949.14,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF TARTU",
+   "status": "ended",
+   "title": "DEVELOP AN ADVANCED STUDY PROGRAM IN COMBATING DISINFORMATION TO IMPROVE DEMOCRATIC RESILIENCE UNDER THE DEVELOPMENT COOPERATION PARTNERSHIP"
+  },
+  {
+   "award_id": "SEN10023GR0046",
+   "obligated_usd": -203016.31,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES IN ESTONIA BY PROVIDING  TRAINING ON E-SERVICES AND DIGITAL SOLUTIONS TO REDUCE DIGITAL VULNERABILITIES AND PROMOTE THE SUCCESSFUL INTEGRATION OF UKRA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -460981.64,
+  "2027": 0.0
+ },
+ "obligated_usd": -460981.64,
+ "office": "U.S. EMBASSY TALLINN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tallinn/",
+ "window": "FY2025-FY2027"
+}

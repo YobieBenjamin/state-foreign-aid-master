@@ -1,0 +1,97 @@
+{
+ "awards": 52,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 50,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24F00004",
+   "obligated_usd": 31277080.21,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "active",
+   "title": "REFS/CEIC/INFRASTRUCTURE (I):  NEW TASK ORDER (TO) CALLED \"PARTNERSHIP FOR GLOBAL INFRASTRUCTURE AND INVESTMENT (PGI) FUND TASK ORDER\""
+  },
+  {
+   "award_id": "72027823F00002",
+   "obligated_usd": 16888814.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM INTERNATIONAL INC",
+   "status": "active",
+   "title": "BUILDING WATER INFRASTRUCTURE"
+  },
+  {
+   "award_id": "72012123F00002",
+   "obligated_usd": 13642900.0,
+   "origin": "Former USAID award",
+   "recipient": "GREEN POWERED TECHNOLOGY LLC",
+   "status": "active",
+   "title": "UKRAINE RECONSTRUCTION SUPPORT (URS) PROGRAM"
+  },
+  {
+   "award_id": "72044023F00002",
+   "obligated_usd": 10106068.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "ARCHITECT-ENGINEERING SERVICES II FOR DIOXIN REMEDIATION AT BIEN HOA AIRBASE AREA ACTIVITY (A&E II)"
+  },
+  {
+   "award_id": "72026822F00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM INTERNATIONAL INC",
+   "status": "ended",
+   "title": "ARCHITECTURE AND ENGINEERING MISSION SUPPORT PROGRAM (A&E-MSP) TASK ORDER 2 (TO2)"
+  },
+  {
+   "award_id": "72027821F00005",
+   "obligated_usd": 1188770.0,
+   "origin": "Former USAID award",
+   "recipient": "MOSTAQBAL ENGINEERING & ENVIRONMENTAL CONSULTANTS",
+   "status": "ended",
+   "title": "RELEASE OF NEW AWARD, A&E SERVICES FOR JORDAN IRAQ POWER INTERCONNECTION ACTIVITY, THIS IS A BUY-IN TO THE EDY IDIQ, APPROXIMATELY $3,000,000"
+  },
+  {
+   "award_id": "72036723F00001",
+   "obligated_usd": 1087155.92,
+   "origin": "Former USAID award",
+   "recipient": "BIZSOLUTIONS 360 INC.",
+   "status": "ended",
+   "title": "USAID NEPAL ENGINEERING SERVICES SERVES TO SUPPORT USAID/NEPAL TECHNICAL OFFICES IN THE PROVISION OF ENGINEERING SERVICES, PROVIDING OVERSIGHT ON OTHER CONSTRUCTION AWARDS"
+  },
+  {
+   "award_id": "72052123F00002",
+   "obligated_usd": 737231.94,
+   "origin": "Former USAID award",
+   "recipient": "TRIGON ASSOCIATES LLC",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS TASK ORDER (TO) IS TO PROVIDE USAID/HAITI WITH CONSTRUCTION MANAGEMENT CONSULTANT (CMC) SERVICES TO SUPPORT THE REHABILITATION OF THE CAP-HAITIEN PORT THROUGH"
+  },
+  {
+   "award_id": "72061219F00002",
+   "obligated_usd": 661298.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "ARCHITECTURAL AND ENGINEERING (A&E) SERVICES FOR THE SECONDARY EDUCATION EXPANSION FOR DEVELOPMENT"
+  },
+  {
+   "award_id": "72038823F00001",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "GREEN POWERED TECHNOLOGY LLC",
+   "status": "active",
+   "title": "FEED THE FUTURE BANGLADESH QUALITY ASSURANCE SUPPORT (QA SUPPORT) ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 45731126.25,
+  "2026": 18490973.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 64222099.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-general-other/",
+ "sector": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+ "window": "FY2025-FY2027"
+}

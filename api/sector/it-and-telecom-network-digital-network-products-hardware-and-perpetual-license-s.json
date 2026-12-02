@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F0252",
+   "obligated_usd": 43046.79,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "THIS IS A DELIVERY ORDER FOR SOFTWARE SUBSCRIPTION"
+  },
+  {
+   "award_id": "19AQMM26F1403",
+   "obligated_usd": 18883.24,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "active",
+   "title": "TENABLE SECURITY CENTER SUBSCRIPTION RENEWAL FOR PM/DDTC"
+  },
+  {
+   "award_id": "72061523P00077",
+   "obligated_usd": 15360.0,
+   "origin": "Former USAID award",
+   "recipient": "SEACOM KENYA LIMITED",
+   "status": "ended",
+   "title": "LOCAL AREA NETWORK CONNECTION AND WIRELESS NETWORK CONNECTION"
+  },
+  {
+   "award_id": "72MC1023N00013",
+   "obligated_usd": 12886.56,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS DELIVERY ORDER IS TO PURCHASE STARLINK HIGH PERFORMANCE KITS AND SUBSCRIPTIONS PER QUOTE B-501665 IN THE AMOUNT OF $33,902"
+  },
+  {
+   "award_id": "72061523P00078",
+   "obligated_usd": 7000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "WIRELESS AREA NETWORK"
+  },
+  {
+   "award_id": "72067424P00041",
+   "obligated_usd": 4900.24,
+   "origin": "Former USAID award",
+   "recipient": "BITCO TELECOMS (PTY) LTD",
+   "status": "ended",
+   "title": "US CONSULATE CAPE TOWN - 100MBPS LINK INTERNET SERVICE"
+  },
+  {
+   "award_id": "72039124P00012",
+   "obligated_usd": 1135.04,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "10MBPS VPN LINK FOR DATA CONNECTIVITY BETWEEN IBD AND KHI, SERVING AS THE PRIMARY AND BACKUP LAST MILE CONNECTION"
+  },
+  {
+   "award_id": "19AQMM21F3052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
+   "status": "ended",
+   "title": "TO PROVIDE CONADIC BUSINESS INTELLIGENCE PLATFORM AND LEARNING MANAGEMENT SYSTEM DEPLOYED REGIONALLY INCLUDING SOFTWARE, HARDWARE, SERVICES, WARRANTIES, AND TECHNICAL SUPPORT"
+  },
+  {
+   "award_id": "19AQMM24P0953",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "HP SMART CARD READERS"
+  },
+  {
+   "award_id": "19SF7526K0507",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AT & T CORP",
+   "status": "ended",
+   "title": "PRM VILLAGE- WIFI APS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 82911.22,
+  "2026": 18883.24,
+  "2027": 0.0
+ },
+ "obligated_usd": 101794.46,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-digital-network-products-hardware-and-perpetual-license-s/",
+ "sector": "IT AND TELECOM - NETWORK: DIGITAL NETWORK PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 115,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0457",
+   "obligated_usd": 1776796.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "active",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0459",
+   "obligated_usd": 1504245.52,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0179",
+   "obligated_usd": 606833.05,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "LODGING FOR SERVICED AGENCIES PERSONNEL KYIV 3/1/25 - 5/1/25"
+  },
+  {
+   "award_id": "19GE5025F0181",
+   "obligated_usd": 597740.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5026F0243",
+   "obligated_usd": 582371.22,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0407",
+   "obligated_usd": 462512.92,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0355",
+   "obligated_usd": 386620.01,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0126",
+   "obligated_usd": 380495.1,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0306",
+   "obligated_usd": 377625.78,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  },
+  {
+   "award_id": "19GE5025F0098",
+   "obligated_usd": 365485.36,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL-BUSINESS CENTER TOV",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7748548.95,
+  "2026": 4562461.36,
+  "2027": 60139.38
+ },
+ "obligated_usd": 12371149.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-lodging-hotel-motel/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL",
+ "window": "FY2025-FY2027"
+}

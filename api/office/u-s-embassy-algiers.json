@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAG10019IN0089",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAG10021GR3059",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "CONDUCT WORK ON IMEDGHASSEN MAUSOLEUM TO UNDERSTAND OVERALL STRUCTURAL INTEGRITY AND DEVELOP EFFECTIVE SOLUTIONS TO PREVENT FUTURE PARTIAL COLLAPSE AND ENSURE ITS STABILITY AND SAF"
+  },
+  {
+   "award_id": "SAG10023GR0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COUNCIL ON LIBRARY AND INFORMATION RESOURCES",
+   "status": "ended",
+   "title": "THIS AWARD IS TO CONDUCT A TRAINING FOR KHIZANA MANAGERS ON MANUSCRIPTS DIGITIZATION AND PRESERVATION"
+  },
+  {
+   "award_id": "SAG10021GR3028",
+   "obligated_usd": -0.03,
+   "origin": "State award",
+   "recipient": "FUNDACION KOUNACTIVA DE LA COMUNITAT VALENCIANA",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO HELP OFFICIALS AT DIFFERENT MINISTRIES DEVELOP THEIR ENGLISH LANGUAGE SKILLS, AND ALSO EXPAND THEIR GENERAL PROFESSIONAL SKILLS"
+  },
+  {
+   "award_id": "SAG10021GR3061",
+   "obligated_usd": -660.0,
+   "origin": "State award",
+   "recipient": "GLOBAL HERITAGE FUND",
+   "status": "ended",
+   "title": "CULTURAL HERITAGE DEVELOPMENT IN ALGERIA, TIPAZA DEMONSTRATION PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -660.03,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -660.03,
+ "office": "U.S. EMBASSY ALGIERS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-algiers/",
+ "window": "FY2025-FY2027"
+}

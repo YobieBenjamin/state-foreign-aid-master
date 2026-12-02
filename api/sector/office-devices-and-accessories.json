@@ -1,0 +1,97 @@
+{
+ "awards": 35,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 21,
+ "largest_awards": [
+  {
+   "award_id": "19CS8025P0790",
+   "obligated_usd": 98221.66,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19ES6025P0602",
+   "obligated_usd": 84136.41,
+   "origin": "State award",
+   "recipient": "NEGOCIOS, INVERSIONES Y TECNOLOGIA,S.A. DE C.V.",
+   "status": "ended",
+   "title": "ION SCANNER FOR PNC DAN"
+  },
+  {
+   "award_id": "19ES6025P0603",
+   "obligated_usd": 84136.41,
+   "origin": "State award",
+   "recipient": "NEGOCIOS, INVERSIONES Y TECNOLOGIA,S.A. DE C.V.",
+   "status": "ended",
+   "title": "ION SCANNER DEVICES F/SIU"
+  },
+  {
+   "award_id": "19CS8026P1027",
+   "obligated_usd": 43848.06,
+   "origin": "State award",
+   "recipient": "COMPONENTES EL ORBE SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P1028",
+   "obligated_usd": 40062.38,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL SJO EQUIPMENT FOR PALMARES MONITORING CENTER"
+  },
+  {
+   "award_id": "19ET1026P0765",
+   "obligated_usd": 37342.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "MEDIA PROCESSOR - LC200 CAPTURE VISION SYSTEM"
+  },
+  {
+   "award_id": "19CS8025P0108",
+   "obligated_usd": 26642.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL"
+  },
+  {
+   "award_id": "19CS8026P0996",
+   "obligated_usd": 25810.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "72061525F50012",
+   "obligated_usd": 25739.27,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "ended",
+   "title": "ANNUAL SOFTWARE LICENSE RENEWAL STATA, TABLEUA, ARCGIS PRO"
+  },
+  {
+   "award_id": "19KE5026P1149",
+   "obligated_usd": 25113.98,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE EQUIPMENT AND LICENSE FOR A DEA-SIU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 221039.41,
+  "2026": 150440.21,
+  "2027": 0.0
+ },
+ "obligated_usd": 371479.62,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-devices-and-accessories/",
+ "sector": "OFFICE DEVICES AND ACCESSORIES",
+ "window": "FY2025-FY2027"
+}

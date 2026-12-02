@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMR23F5013",
+   "obligated_usd": 31247.36,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PREFABRICATED KENNEL FOR SONORA STATE POLICE"
+  },
+  {
+   "award_id": "191NLE19F0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ABSOLUTE STORAGE, LLC",
+   "status": "ended",
+   "title": "TASK ORDER FOR INL/MEXICO TO DELIVER METALLIC PRE-FABRICATED BUILDINGS TO SEMAR WAREHOUSE"
+  },
+  {
+   "award_id": "72066823P00108",
+   "obligated_usd": -0.02,
+   "origin": "Former USAID award",
+   "recipient": "BANARISS CONSTRUCTION & SUPPLY (AFRICA) CO. LTD",
+   "status": "ended",
+   "title": "USAID/SOUTH SUDAN - TO RENOVATE AND REPAINT PREFABRICATED TOWNHOUSES AT THE US EMBASSY RESIDENTIAL COMPOUND (RC)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 31247.34,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 31247.34,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/prefabricated-and-portable-buildings/",
+ "sector": "PREFABRICATED AND PORTABLE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

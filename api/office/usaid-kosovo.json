@@ -1,0 +1,97 @@
+{
+ "awards": 38,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 38,
+ "largest_awards": [
+  {
+   "award_id": "72016725C00001",
+   "obligated_usd": 4713745.67,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL STRENGTHEN CRITICAL INFRASTRUCTURE CYBERSECURITY RESILIENCE TO PREVENT OR MITIGATE DISRUPTIONS TO ESSENTIAL PUBLIC SERVICES, REDUCE THE CHANCE OF CATASTROPHIC SYS"
+  },
+  {
+   "award_id": "72016922F00001",
+   "obligated_usd": 2941465.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SERBIA ENERGY SECURITY ACTIVITY"
+  },
+  {
+   "award_id": "72016719C00001",
+   "obligated_usd": 2194446.74,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE MAJOR GOAL OF THE COMMERCIAL JUSTICE ACTIVITY IS TO IMPROVE COMMERCIAL DISPUTE RESOLUTION AND ENFORCEMENT TO REDUCE OPPORTUNITIES FOR ECONOMIC CORRUPTION, THEREBY ENCOURAGING I"
+  },
+  {
+   "award_id": "72016723CA00002",
+   "obligated_usd": 1989896.0,
+   "origin": "Former USAID award",
+   "recipient": "THE UNIVERSITY OF IOWA",
+   "status": "active",
+   "title": "PRIVATE SECTOR PARTNERSHIPS TO STRENGTHEN HIGHER EDUCATION AIMS TO STRENGTHEN PARTNERSHIPS BETWEEN THE PRIVATE SECTOR AND ACADEMIC INSTITUTIONS, AND SUPPORT DEVELOPMENT OF MARKET-O"
+  },
+  {
+   "award_id": "72016721CA00001",
+   "obligated_usd": 1784298.0,
+   "origin": "Former USAID award",
+   "recipient": "FONDACIONI KOSOVAR PER SHOQERI CIVILE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHENED CIVIL SOCIETY LINKS TO CONSTITUENCIES, ENERGIZED COMMUNITY ACTIVISM AND INCREASED DEMAND FOR ACCOUNTABILITY; ESTABLISHED CROSS-SECTO"
+  },
+  {
+   "award_id": "72016722C00002",
+   "obligated_usd": 1309107.54,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "KOSOVO MUNICIPAL INTEGRITY ACTIVITY WILL ADDRESS LONG-STANDING CHALLENGES RELATED TO CORRUPTION AND POOR QUALITY SERVICE DELIVERY BY THE GOVERNMENT OF KOSOVO BY ENHANCING PUBLIC FI"
+  },
+  {
+   "award_id": "72016723C00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN PRIVATE SECTOR LED GROWTH THROUGH TWO COMPONENTS: 1) ATTRACTING INVESTMENT AND 2) INCREASING ACCESS TO DIVERSIFIED FINANCE"
+  },
+  {
+   "award_id": "72016722C00001",
+   "obligated_usd": 712157.18,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL INTRODUCE SUSTAINABLE PRACTICES FOR PUBLIC PARTICIPATION IN ORDER TO IMPROVE KOSOVO CITIZENS QUALITY OF LIFE AND STRENGTHEN THEIR PARTNERSHIP WITH THE MUNICIPAL G"
+  },
+  {
+   "award_id": "72016722C00003",
+   "obligated_usd": 600000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "THE ACTIVITY, IN PARTNERSHIP WITH A BROAD SPECTRUM OF LOCAL STAKEHOLDERS, SUCH AS MUNICIPALITIES, CENTRAL GOVERNMENT, CIVIL SOCIETY, AND THE PRIVATE SECTOR, AS WELL AS OTHER DONORS"
+  },
+  {
+   "award_id": "72016723IO00001",
+   "obligated_usd": 350000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS TO SUPPORT THE IMPLEMENTATION OF “PUBLIC PULSE V” ACTIVITY THAT AIMS TO PROVIDE IMPROVED DATA ANALYSIS ON INSTITUTIONAL AND SOCIO-ECONOMIC STABILIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16811438.45,
+  "2026": 172567.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 16984005.45,
+ "office": "USAID/KOSOVO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-kosovo/",
+ "window": "FY2025-FY2027"
+}

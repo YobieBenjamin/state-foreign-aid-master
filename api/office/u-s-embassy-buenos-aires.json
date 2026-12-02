@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AR2026P0785",
+   "obligated_usd": 67075.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "19AR2025F0042",
+   "obligated_usd": 58644.35,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "PREMIUM UNLIMITED IOS SOFTWARE"
+  },
+  {
+   "award_id": "19AR2026P0250",
+   "obligated_usd": 32997.44,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC/INL - NEW WORKSTATIONS"
+  },
+  {
+   "award_id": "19AR2026P0862",
+   "obligated_usd": 25332.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT ITEMS"
+  },
+  {
+   "award_id": "19AR2025F0043",
+   "obligated_usd": 15559.59,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "PREMIUM UNLIMITED IOS SOFTWARE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 74203.94,
+  "2026": 125405.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 199609.86,
+ "office": "U.S. EMBASSY BUENOS AIRES",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-buenos-aires/",
+ "window": "FY2025-FY2027"
+}

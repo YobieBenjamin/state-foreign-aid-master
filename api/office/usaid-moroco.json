@@ -1,0 +1,97 @@
+{
+ "awards": 27,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 27,
+ "largest_awards": [
+  {
+   "award_id": "72060825CA00001",
+   "obligated_usd": 7600000.0,
+   "origin": "Former USAID award",
+   "recipient": "GIVEDIRECTLY INC",
+   "status": "active",
+   "title": "THE OVERALL GOAL OF THE COOPERATIVE RESILIENCE PROGRAM (CRP) ACTIVITY IS TO STRENGTHEN THE RESILIENCE OF   VULNERABLE COOPERATIVES AND INDIVIDUAL ENTREPRENEURS TO ADAPT TO CLIMATE "
+  },
+  {
+   "award_id": "72060822CA00001",
+   "obligated_usd": 7356426.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSEIL",
+   "status": "ended",
+   "title": "THE ULTIMATE OBJECTIVE OF THE PROGRAM IS TO ENHANCE INCLUSIVE DEVELOPMENT IN THE MS REGION"
+  },
+  {
+   "award_id": "72060821CA00001",
+   "obligated_usd": 3906382.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "INCLUSIVE SOCIO-ECONOMIC DEVELOPMENT IN BENI MELLAL-KHENIFRA (BMK), MOROCCO"
+  },
+  {
+   "award_id": "72060824IO00001",
+   "obligated_usd": 3394390.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "UNICEF AWARD FOR THE EARTHQUAKE CASH PLUS SERVICES (ECAPS) ACTIVITY"
+  },
+  {
+   "award_id": "72060823LA00001",
+   "obligated_usd": 1750000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "THE GOAL OF THE ILTIZAM IS TO SUPPORT MOROCCO’S OPEN GOVERNMENT PARTNERSHIP (OGP) AGENDA BY ENABLING CIVIL SOCIETY TO ENGAGE EFFECTIVELY WITH KEY GOVERNMENT DECISION MAKERS AND PUR"
+  },
+  {
+   "award_id": "72060825FA00001",
+   "obligated_usd": 1124257.0,
+   "origin": "Former USAID award",
+   "recipient": "AFCD FOUNDATION",
+   "status": "active",
+   "title": "THIS INITIATIVE AIMS TO TACKLE THE SOCIO-ECONOMIC CHALLENGES DRIVING RURAL YOUTH MIGRATION IN THE ORIENTAL REGION TO URBAN AREAS BY IMPLEMENTING A BOTTOM-UP DEVELOPMENT APPROACH TH"
+  },
+  {
+   "award_id": "72060825FA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "LIVING PLANET MOROCCO",
+   "status": "active",
+   "title": "AMAN FOCUSES ON DEVELOPING THE CAPABILITIES OF THE LOCAL COMMUNITIES, TO MANAGE WATER RESOURCES SUSTAINABLY, THEREBY NOT ONLY SAFEGUARDING BUT ALSO REVITALIZING THEIR NATURAL ECOSY"
+  },
+  {
+   "award_id": "72060825F50001",
+   "obligated_usd": 146209.0,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "TO PROCURE TECHNICAL SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72060825F50002",
+   "obligated_usd": 124000.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THIS ACTION IS UNDERTAKEN TO PROCURE THE SERVICES OF A FINANCIAL EXPERT, A BPA HOLDER, FOR THE PROVISION OF FINANCIAL SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72060823S00001",
+   "obligated_usd": 95264.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RESIDENT HIRE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26527593.36,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 26527593.36,
+ "office": "USAID/MOROCO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-moroco/",
+ "window": "FY2025-FY2027"
+}

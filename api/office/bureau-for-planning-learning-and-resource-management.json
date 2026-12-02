@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "7200AA20D00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BIXAL SOLUTIONS INCORPORATED",
+   "status": "unknown",
+   "title": "PPL/LER NEW EVALUATION IDIQS"
+  },
+  {
+   "award_id": "7200AA20D00026",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "unknown",
+   "title": "PPL/LER EVAL-ME II IDIQ"
+  },
+  {
+   "award_id": "7200AA21C00089",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTEGRATED BUSINESS & TECHNICAL CONSULTANTS, INC.",
+   "status": "ended",
+   "title": "PPL ORGANIZATIONAL CAPACITY REVIEW OF PIO'S"
+  },
+  {
+   "award_id": "7200AA20M00002",
+   "obligated_usd": -710.0,
+   "origin": "Former USAID award",
+   "recipient": "ENVIRONMENTAL INCENTIVES, INC.",
+   "status": "ended",
+   "title": "PPL PROGRAM CYCLE AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -710.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -710.0,
+ "office": "BUREAU FOR PLANNING, LEARNING, AND RESOURCE MANAGEMENT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-planning-learning-and-resource-management/",
+ "window": "FY2025-FY2027"
+}

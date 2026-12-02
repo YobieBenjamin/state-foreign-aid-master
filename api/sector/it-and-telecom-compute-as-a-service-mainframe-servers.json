@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F7050",
+   "obligated_usd": 2641272.57,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "active",
+   "title": "NEW AMAZON WEB SERVICES BPA CALL FOR REFUGEE PROCESSING CENTER"
+  },
+  {
+   "award_id": "19AQMM21F0317",
+   "obligated_usd": 1213560.0,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "AWS HOSTING SERVICES - RPC"
+  },
+  {
+   "award_id": "19AQMM25F7370",
+   "obligated_usd": 626081.73,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "active",
+   "title": "NEW AMAZON WEB SERVICES BPA CALL FOR GHSD ANALYTICS PLATFORM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2911616.0,
+  "2026": 1569298.3,
+  "2027": 0.0
+ },
+ "obligated_usd": 4480914.3,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-as-a-service-mainframe-servers/",
+ "sector": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+ "window": "FY2025-FY2027"
+}

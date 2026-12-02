@@ -1,0 +1,97 @@
+{
+ "awards": 93,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SRB10024CA0130",
+   "obligated_usd": 1300000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO PROVIDE PROGRAMMING FOR THE AMERICAN RESOURCE CENTER THAT DEVELOPS FUTURE LEADERS, STRENGTHENS DEMOCRACY TO ADVANCE EUROPEAN INTEGRATION, AND INCREASES UNDERSTANDING OF DEMOCRAC"
+  },
+  {
+   "award_id": "19RB1025F0040",
+   "obligated_usd": 110499.16,
+   "origin": "State award",
+   "recipient": "WIENER STADTISCHE OSIGURANJE ADO BEOGRAD",
+   "status": "ended",
+   "title": "STATE SUPPLEMENTAL HEALTH INSURANCE- NOV 6-FEB 5, 2025"
+  },
+  {
+   "award_id": "SRB10024GR0059",
+   "obligated_usd": 110000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TRAIN AND SUPPORT ALUMNI OF THE FLEX EXCHANGE PROGRAM"
+  },
+  {
+   "award_id": "SRB10024GR0102",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "ENTREPRENEURS FOR GLOBAL CHANGE INC.",
+   "status": "ended",
+   "title": "TO ORGANIZE AND EXECUTE BOLD RW ON ENTREPRENEURSHIP, BASED ON LEARNING BY DOING METHOD"
+  },
+  {
+   "award_id": "19RB1025P0017",
+   "obligated_usd": 23255.42,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: ACCOMMODATION FOR PROSECUTORS CONFERENCE"
+  },
+  {
+   "award_id": "19RB1027P0010",
+   "obligated_usd": 22141.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: CONFERENCE PACKAGE IN VRNJACKA BANJA, NOV 15-22, 2026"
+  },
+  {
+   "award_id": "19RB1025F0072",
+   "obligated_usd": 14639.41,
+   "origin": "State award",
+   "recipient": "GENERALI OSIGURANJE SRBIJA ADO",
+   "status": "ended",
+   "title": "STATE LIFE INSURANCE Y2Q3-NOVEMBER 13-FEB 12, 2025"
+  },
+  {
+   "award_id": "19RB1025P0009",
+   "obligated_usd": 13455.29,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: CONFERENCE PACKAGE AML TRAINING (NIS)"
+  },
+  {
+   "award_id": "19RB1025F0033",
+   "obligated_usd": 13272.29,
+   "origin": "State award",
+   "recipient": "WIENER STADTISCHE OSIGURANJE ADO BEOGRAD",
+   "status": "ended",
+   "title": "USAID SUPPLEMENTAL HEALTH INSURANCE NOV 6-FEB 5, 2025"
+  },
+  {
+   "award_id": "19RB1025F0259",
+   "obligated_usd": 12507.53,
+   "origin": "State award",
+   "recipient": "WIENER STADTISCHE OSIGURANJE ADO BEOGRAD",
+   "status": "ended",
+   "title": "USAID Q3 OY2 SUPPL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -209997.68,
+  "2026": 769764.64,
+  "2027": 22141.33
+ },
+ "obligated_usd": 581908.29,
+ "office": "U.S.  EMBASSY BELGRADE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belgrade/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 182,
+ "awards_covering_other_countries": 4,
+ "country": "Mexico",
+ "currently_funded": 29,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -22215842.45,
+ "former_usaid": 24,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26GR0005",
+   "obligated_usd": 39467189.0,
+   "origin": "State award",
+   "recipient": "CENTRO INTERNACIONAL DE MEJORAMIENTO DE MAIZ Y TRIGO INTERNACIONAL",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SINLEC22CA0122",
+   "obligated_usd": 15160000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "COOPERATIVE AGREEMENT TO THE NATIONAL CENTER FOR STATE COURTS FOR THE PROJECT ENTITLED MEXICO TRAVEL AND LOGISTICS TRAINING FOR TRAVEL SUPPORT"
+  },
+  {
+   "award_id": "19AQMM25F0929",
+   "obligated_usd": 8396026.83,
+   "origin": "State award",
+   "recipient": "SGI GLOBAL LLC",
+   "status": "active",
+   "title": "SME PROFESSIONAL AND ADMINISTRATIVE SERVICES SUPPORTING BUREAU OF INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS SECTION OPERATIONS IN U"
+  },
+  {
+   "award_id": "SPRMCO24VC0052",
+   "obligated_usd": 4811498.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "ASSISTANCE FOR INFORMED, SAFE, AND DIGNIFIED VOLUNTARY RETURNS OF VULNERABLE MIGRANTS IN PARTICIPATING COUNTRIES OF THE AMERICAS (WHA REGIONAL AVR PROGRAM)"
+  },
+  {
+   "award_id": "19AQMR25C5003",
+   "obligated_usd": 4519336.88,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PERSONAL PROTECTIVE EQUIPMENT FOR DONATION TO GOV"
+  },
+  {
+   "award_id": "19AQMR26F5001",
+   "obligated_usd": 3807712.66,
+   "origin": "State award",
+   "recipient": "TRIBALCO LLC",
+   "status": "active",
+   "title": "P25 TELECOMMUNICATIONS TRAINING AND WORKSHOP REPAIR TOOLS AS A DONATION TO THE GOVERNMENT OF MEXICO"
+  },
+  {
+   "award_id": "72052324FA00002",
+   "obligated_usd": 3500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FONDO MEXICANO PARA LA CONSERVACION DE LA NATURALEZA, A.C.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE KALAN ACTIVITY IS TO IMPROVE THE HABITAT AND POPULATIONS OF KEY BIODIVERSITY SPECIES, AND TO ENSURE THE LONG-TERM CONSERVATION OF THE RICH BIODIVERSITY, ENVIRONM"
+  },
+  {
+   "award_id": "19AQMM26F0001",
+   "obligated_usd": 2577613.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ TECHNICAL SERVICES LLC",
+   "status": "ended",
+   "title": "IBIS BALLISTICS HARDWARE AND SOFTWARE FOR MEXICAN STATE ATTORNEYS GENERAL OFFICES"
+  },
+  {
+   "award_id": "SINLEC26CA0121",
+   "obligated_usd": 2457380.2,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE SHERIFF OF MIAMI DADE COUNTY",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO CARRY OUT A PROJECT FOR A FULL-SERVICE, U"
+  },
+  {
+   "award_id": "19AQMM26F0374",
+   "obligated_usd": 2259230.43,
+   "origin": "State award",
+   "recipient": "MIG GOV, LLC",
+   "status": "ended",
+   "title": "4WD PICKUP TRUCKS AS A DONATION TO THE STATE OF SONORA FOR USE ALONG THE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 40320192.19,
+  "2026": 60793325.38,
+  "2027": -1983516.97
+ },
+ "obligated_usd": 99130000.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mexico/",
+ "window": "FY2025-FY2027"
+}

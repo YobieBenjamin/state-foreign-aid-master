@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SIN65026CA0024",
+   "obligated_usd": 249999.2,
+   "origin": "State award",
+   "recipient": "SALT LAKE CITY PRAYASAM",
+   "status": "active",
+   "title": "TO HONOR THE SACRIFICE OF AMERICAN WWII SERVICEMEN, ADVANCE AMERICA FIRST FOREIGN POLICY PRIORITIES, AND STRENGTHEN U"
+  },
+  {
+   "award_id": "191N6526F0378",
+   "obligated_usd": 94623.25,
+   "origin": "State award",
+   "recipient": "ARYA OMNITALK RADIO TRUNKING SERVICES PRIVATE LIMITED",
+   "status": "active",
+   "title": "E&E TRUNKED DIGITAL RADIO SERVICES"
+  },
+  {
+   "award_id": "SIN65022GR0066",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF MYSORE",
+   "status": "ended",
+   "title": "AFCP 2022 - CONSERVATION OF THE JAYALAKSHMI VILAS MANSION MUSEUM AND ITS COLLECTION IN MYSURU"
+  },
+  {
+   "award_id": "SIN65022GR0057",
+   "obligated_usd": -9606.38,
+   "origin": "State award",
+   "recipient": "AGA KHAN FOUNDATION",
+   "status": "ended",
+   "title": "AFCP - CONSERVATION OF SIX 18TH-20TH CENTURY PAIGAH MAUSOLEUMS IN HYDERABAD"
+  },
+  {
+   "award_id": "191N6524P1125",
+   "obligated_usd": -69891.0,
+   "origin": "State award",
+   "recipient": "SCRAPS PROJECTS COMPANY",
+   "status": "ended",
+   "title": "CAMERA WITH BATTERIES -"
+  },
+  {
+   "award_id": "SIN65024CA0105",
+   "obligated_usd": -339464.19,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL REPUBLICAN INSTITUTE",
+   "status": "ended",
+   "title": "DEVELOP NETWORK OF JOURNALISTS IN INDO PACIFIC WITH EXPERTISE IN TAIWAN AND A COMMON VISION FOR CONTRIBUTING POSITIVELY TO REGIONAL PROSPERITY AND CONNECTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -74339.12,
+  "2027": 0.0
+ },
+ "obligated_usd": -74339.12,
+ "office": "U.S.  EMBASSY NEW DELHI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-new-delhi/",
+ "window": "FY2025-FY2027"
+}

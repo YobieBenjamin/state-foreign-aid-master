@@ -1,0 +1,97 @@
+{
+ "awards": 28,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19WZ6026P0197",
+   "obligated_usd": 85209260.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT MTN PACKAGE SERVICE FOR THE EMBASSY STAFF"
+  },
+  {
+   "award_id": "SWZ60021GR3031",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO DRILL AND INSTALL A SOLAR PUMP BOREHOLE FOR SIGCINENI COMMUNITY"
+  },
+  {
+   "award_id": "SWZ60024GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO CONSTRUCT AN AGRICULTURAL LABORATORY FOR THE SCHOOL"
+  },
+  {
+   "award_id": "SWZ60024GR0013",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROCURE 30 COMPUTERS FOR ITS COMPUTER LABORATORY TO ENHANCE TEACHING AND LEARNING EXPERIENCE AT THE SCHOOL"
+  },
+  {
+   "award_id": "SWZ60024GR0016",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROCURE PLAY EQUIPMENT FOR THE KINDERGARTEN"
+  },
+  {
+   "award_id": "SWZ60024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "KWAKHA INDVODZA",
+   "status": "ended",
+   "title": "IMPROVE THE QUALITY OF HIV TREATMENT SERVICES THROUGH COMMUNITY -LED MONITORING IN HHOHHO REGION"
+  },
+  {
+   "award_id": "SWZ60024GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ESWATINI CHURCH FORUM ON HIV AND AIDS",
+   "status": "ended",
+   "title": "IMPROVE THE QUALITY OF HIV TREATMENT SERVICES THROUGH COMMUNITY -LED MONITORING IN THE SHISELWENI REGION"
+  },
+  {
+   "award_id": "SWZ60024GR0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IMPROVE THE QUALITY OF HIV TREATMENT SERVICES THROUGH COMMUNITY -LED MONITORING TARGETING PEOPLE LIVING WITH DISABILITIES"
+  },
+  {
+   "award_id": "SWZ60024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMICAALL",
+   "status": "ended",
+   "title": "IMPROVE THE QUALITY OF HIV TREATMENT SERVICES THROUGH COMMUNITY -LED MONITORING IN THE LUBOMBO REGION"
+  },
+  {
+   "award_id": "SWZ60024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ADVENTIST DEVELOPMENT AND RELIEF AGENCY ESWATINI",
+   "status": "ended",
+   "title": "IMPROVE THE QUALITY OF HIV TREATMENT SERVICES THROUGH COMMUNITY -LED MONITORING IN THE MANZINI REGION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 85030891.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 85030891.12,
+ "office": "U.S. EMBASSY MBABANE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-mbabane/",
+ "window": "FY2025-FY2027"
+}

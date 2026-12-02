@@ -1,0 +1,97 @@
+{
+ "awards": 779,
+ "currently_funded": 24,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO25VC0008",
+   "obligated_usd": 769867333.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2025 VOLUNTARY CONTRIBUTION TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SPRMCO24VC0298",
+   "obligated_usd": 286848587.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SPRMCO24CA0308",
+   "obligated_usd": 112519042.0,
+   "origin": "State award",
+   "recipient": "CHURCH WORLD SERVICE, INC.",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE IN AFRICA FOR ALL US REFUGEE ADMISSIONS"
+  },
+  {
+   "award_id": "SPRMCO24VC0303",
+   "obligated_usd": 84730583.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "SUPPORT OF THE SAFE MOBILITY OFFICES (SMOS) IN GUATEMALA, COLOMBIA, COSTA RICA, AND ECUADOR"
+  },
+  {
+   "award_id": "SPRMCO25VC0039",
+   "obligated_usd": 60011498.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "SUPPORT MIGRANTS, BOTH IN THE UNITED STATES AND IN THIRD COUNTRIES, TO ACCESS ASSISTED VOLUNTARY RETURN (AVR), TO THEIR COUNTRIES OF ORIGIN OR OF LEGAL STATUS, IN A SAFE AND DIGNIF"
+  },
+  {
+   "award_id": "SPRMCO26VC0039",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "UNHCR 2026 GLOBAL APPEAL FOR ITS OPERATIONS IN THE DEMOCRATIC REPUBLIC OF CONGO, IN SUPPORT OF THIRD COUNTRY NATIONAL ARRANGEMENT (TCNA) NEGOTIATIONS"
+  },
+  {
+   "award_id": "SPRMCO24VC0014",
+   "obligated_usd": 48200000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2024 VOLUNTARY CONTRIBUTIONS TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SPRMCO25VC0059",
+   "obligated_usd": 39000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "CONTRIBUTIONS TO UNICEF APPEALS SUPPORTING PALESTINIANS IN GAZA/WEST BANK, EGYPT, JORDAN, LEBANON, AND SYRIA"
+  },
+  {
+   "award_id": "SPRMCO24CA0340",
+   "obligated_usd": 36133036.0,
+   "origin": "State award",
+   "recipient": "LUTHERAN IMMIGRATION AND REFUGEE SERVICE INC",
+   "status": "ended",
+   "title": "TO ENSURE THAT  REFUGEES ADMITTED TO THE UNITED STATES RECEIVE RECEPTION AND PLACEMENT SERVICES"
+  },
+  {
+   "award_id": "SPRMCO24CA0342",
+   "obligated_usd": 30177333.0,
+   "origin": "State award",
+   "recipient": "UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO ENSURE THE ABILITY TO RECEIVE PROMPTLY INTO THE UNITED STATES REFUGEES APPROVED FOR ADMISSION UNDER APPLICABLE PROVISIONS OF THE IMMIGRATION AND NATIONALITY ACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1905937468.79,
+  "2026": 225164719.18,
+  "2027": -2500000.0
+ },
+ "obligated_usd": 2128602187.97,
+ "office": "BUREAU OF POPULATION, REFUGEES AND",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-population-refugees-and/",
+ "window": "FY2025-FY2027"
+}

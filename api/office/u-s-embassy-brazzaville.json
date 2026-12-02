@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SCF20023GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT IS AN AWARENESS CAMPAIGN TO COMBAT GENDERBASED VIOLENCE IN CONGOLESE URBAN HIGH SCHOOLS"
+  },
+  {
+   "award_id": "SCF20024GR0014",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL SUPPORT ECONOMIC LIVELIHOODS IN THE AREA, CONTRIBUTE TO ECONOMIC DIVERSIFICATION, AND REDUCE YOUTH UNEMPLOYMENT"
+  },
+  {
+   "award_id": "SCF20024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT WILL BE IMPLEMENTED IN BRAZZAVILLE, POINTE-NOIRE, EWO, OWANDO, DOLISIE, KINKALA, MAKOUA AND GAMBOMA"
+  },
+  {
+   "award_id": "SCF20024GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE AIM OF THIS PROJECT IS TO SET UP A BASIC COMPUTER TRAINING PROGRAM FOR UNDERPRIVILEGED GIRLS AGED 15-18 LIVING IN THE ORPHANAGE AND THOSE ATTENDING THE BRAZZAVILLE SPECIAL SCHO"
+  },
+  {
+   "award_id": "SCF20024GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT WILL INCLUDE TRAINING IN PERMACULTURE, COMPOSTING, CROP ROTATIONS AND OTHER TECHNIQUES TO REDUCE DEPENDENCE ON CHEMICAL FERTILIZERS, WHILE IMPROVING SOIL HEALTH AND LO"
+  },
+  {
+   "award_id": "SCF20024GR0025",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT CONSISTS IN BUILDING TWO SUSTAINABLE DRINKING WATER SOURCES IN THE VILLAGE OF LOUKAMI, POOL DEPARTMENT, AND IN MAYANGA IN BRAZZAVILLE FOR A PERIOD OF TWELVE MONTHS"
+  },
+  {
+   "award_id": "SCF20024GR0026",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS ORGANIZATION PROPOSES TO TRAIN YOUNG VULNERABLE PEOPLE OF KINKALA IN AGROPASTORAL PROFESSIONS LIKE FISHING, VEGETABLE GARDENING, AND ARBORICULTURE"
+  },
+  {
+   "award_id": "SCF20024GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE ORGANIZATION WILL NOT ONLY PURCHASE HAIRDRESSING AND SEWING EQUIPMENT BUT WILL ALSO CREATE A SEWING SPACE AND SET UP A HAIRDRESSING SALON, TO SOCIALLY INTEGRATE THE BENEFICIARI"
+  },
+  {
+   "award_id": "SCF20024GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT AIMS AT STRENGTHENING DIGITAL AND TECHNICAL SKILLS, PARTICULARLY AMONG YOUNG WOMEN, TO INCREASE THEIR EMPLOYABILITY IN STEM (SCIENCE, TECHNOLOGY, ENGINEERING, MATHEMATI"
+  },
+  {
+   "award_id": "SCF20024GR0029",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT WILL CONTRIBUTE TO ECONOMIC DIVERSIFICATION AND SUPPORT INCOME-GENERATING ACTIVITIES FOR THE UNEMPLOYED YOUNG PEOPLE OF THE COASTAL AND ECONOMIC CITY OF CONGO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -5.13,
+  "2027": 0.0
+ },
+ "obligated_usd": -5.13,
+ "office": "U.S. EMBASSY BRAZZAVILLE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brazzaville/",
+ "window": "FY2025-FY2027"
+}

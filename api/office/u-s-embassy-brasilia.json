@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BR2526F0342",
+   "obligated_usd": 618441.78,
+   "origin": "State award",
+   "recipient": "PLUXEE INSTITUICAO DE PAGAMENTO BRASIL S.A.",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL|PLUXEE MEAL VOUCHERS APR-MAY/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0733",
+   "obligated_usd": 202530.46,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO AUG-SEPT 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2526F0115",
+   "obligated_usd": 99359.38,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JAN-FEB/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0616",
+   "obligated_usd": 74691.58,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JUNE-JULY 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0376",
+   "obligated_usd": 72013.59,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO APRIL - MAY 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0216",
+   "obligated_usd": 69536.64,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO FEBRUARY - MARCH 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2526F0223",
+   "obligated_usd": 51866.95,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO MAR/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2524F0797",
+   "obligated_usd": 34770.11,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO SEP30 - DEC31 2024 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0190",
+   "obligated_usd": 6305.99,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DTO-BSB CELLPHONE CONTRACT SERVICED AGENCIES-JAN TO JUN 2025"
+  },
+  {
+   "award_id": "SBR25024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INSTITUTO AFRORIGENS",
+   "status": "active",
+   "title": "TO PRESERVE THE ENDANGERED ARCHEOLOGICAL SITE AND ARTIFACTS OF BRAZIL'S LAST SLAVE SHIP, THE CAMARGO, AND PROTECT AND CONSERVE THE MEMORY OF THE QUILOMBOLA (MAROON) COMMUNITY OF SA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 467453.56,
+  "2026": 762062.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 1229516.48,
+ "office": "U.S.  EMBASSY BRASILIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brasilia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 41,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72066825P00016",
+   "obligated_usd": 564000.0,
+   "origin": "Former USAID award",
+   "recipient": "SAMATAR INVESTMENT LTD",
+   "status": "ended",
+   "title": "DIESEL FOR MISSION'S GENERATORS AT THE RESIDENTIAL COMPOUND, EMBASSY COMPOUND, SPEARHOUSE, CONTAINERIZED STORAGE FACILITY AND VEHICLES"
+  },
+  {
+   "award_id": "19HA7027P0134",
+   "obligated_usd": 77250.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "PAP-INL-DIESEL FUEL FOR HNP SITES"
+  },
+  {
+   "award_id": "19HA7026P1098",
+   "obligated_usd": 68520.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "PAP INL DIESEL FUEL FOR HNP SITES"
+  },
+  {
+   "award_id": "19HA7025F0247",
+   "obligated_usd": 61400.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY FOR SWAT/UTAG 20K"
+  },
+  {
+   "award_id": "19HA7025F0249",
+   "obligated_usd": 46050.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY FOR BLTS PAP OFFICE 15K"
+  },
+  {
+   "award_id": "19HA7025F0246",
+   "obligated_usd": 31900.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY HNP-CRO ECC 10K"
+  },
+  {
+   "award_id": "19HA7025F0248",
+   "obligated_usd": 30062.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY TO HNP SCHOOL 10K"
+  },
+  {
+   "award_id": "19UG5026P0096",
+   "obligated_usd": 25575.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DIESEL FUEL FOR RESIDENTIAL GENERATOR TOP UP"
+  },
+  {
+   "award_id": "19ML2025P0380",
+   "obligated_usd": 19092.63,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICASS GASOLINE FOR OFFICIAL VEHICLES"
+  },
+  {
+   "award_id": "19LE2026F0550",
+   "obligated_usd": 18396.37,
+   "origin": "State award",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
+   "status": "ended",
+   "title": "GASOLINE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 895075.52,
+  "2026": 33150.57,
+  "2027": 77250.0
+ },
+ "obligated_usd": 1005476.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/fuel-oils/",
+ "sector": "FUEL OILS",
+ "window": "FY2025-FY2027"
+}

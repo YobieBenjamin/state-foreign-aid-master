@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0010",
+   "obligated_usd": 6316944.66,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "INL KYIV M3 WEAPONS AND MUNITIONS"
+  },
+  {
+   "award_id": "191NLE25P0032",
+   "obligated_usd": 4643270.1,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "INL KYIV WEAPONS AND AMMO FOR SBG"
+  },
+  {
+   "award_id": "191NLE25P0031",
+   "obligated_usd": 901448.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "INL HAITI HNP AMMUNITION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11861662.76,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 11861662.76,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-weapons/",
+ "sector": "MISCELLANEOUS WEAPONS",
+ "window": "FY2025-FY2027"
+}

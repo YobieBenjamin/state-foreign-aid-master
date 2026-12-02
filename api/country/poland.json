@@ -1,0 +1,99 @@
+{
+ "awards": 26,
+ "awards_covering_other_countries": 0,
+ "country": "Poland",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -768062.1,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO25VC0022",
+   "obligated_usd": 19900000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO SUPPORT UNICEF'S ACTIVITIES LISTED IN THE 2025 UKRAINE SITUATION REGIONAL REFUGEE RESPONSE PLAN"
+  },
+  {
+   "award_id": "SPRMCO25VC0020",
+   "obligated_usd": 12420000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "TO PROVIDE FUNDING TO IOM TO SUPPORT REFUGEES FROM UKRAINE IN THE REGION"
+  },
+  {
+   "award_id": "SEUACE25VC0005",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROGRAM TO INCREASE KNOWLEDGE OF THE HOLOCAUST BY CREATING AND DISPLAYING AN EXHIBIT OF PRISONER ART"
+  },
+  {
+   "award_id": "SPL90026GR0021",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "KOMITET KOPCA KOSCIUSZKI W KRAKOWIE",
+   "status": "active",
+   "title": "TO CREATE POLISH-AMERICAN CENTER TO BE OPENED AT RENOVATED CAPONIER AT KOSCIUSZKO MOUND"
+  },
+  {
+   "award_id": "SPL90026GR0018",
+   "obligated_usd": 90000.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA WIRTUALIZACJI NARODOWEGO DZIEDZICTWA KULTUROWEGO",
+   "status": "active",
+   "title": "TO FUND PROJECT ENTITLED: \"BRIDGES OF FREEDOM: DIGITAL PRESERVATION OF KOSCIUSZKO'S HERITAGE AT WEST POINT\" THROUGH U"
+  },
+  {
+   "award_id": "19AQMM25F7029",
+   "obligated_usd": 77231.31,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "ended",
+   "title": "UKRAINE LOGISTIC SERVICES"
+  },
+  {
+   "award_id": "SUP30025GR0019",
+   "obligated_usd": 24991.0,
+   "origin": "State award",
+   "recipient": "THE HENRY M. JACKSON FOUNDATION FOR THE ADVANCEMENT OF MILITARY MEDICINE, INC.",
+   "status": "ended",
+   "title": "THE AWARD FOCUSES ON PROVIDING PROGRAMMATIC SUPPORT FOR THE ASSESSMENT WORKSHOP TO IDENTIFY GAPS IN CURRENT TRAINING AND PROPOSE TAILORED, STRATEGIC SOLUTIONS TO IMPROVE THE CAPABI"
+  },
+  {
+   "award_id": "SPL90023GR0047",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PERFORMING JUSTICE PROJECT: A DEVISED THEATER PERFORMANCE WITH POLISH YOUTH WITH DISABILITIES"
+  },
+  {
+   "award_id": "SPL90023GR0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA KULAWA WARSZAWA",
+   "status": "ended",
+   "title": "TO CONDUCT A PROGRAM: DEVISED THEATER PROJECT- WORKSHOPS AND FINAL PERFORMANCE WITH POLISH YOUTH WITH DISABILITIES"
+  },
+  {
+   "award_id": "SPL90024GR0058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ZYWIECKA FUNDACJA ROZWOJU",
+   "status": "ended",
+   "title": "TO PROVIDE PSYCHOLOGICAL AND EDUCATIONAL SUPPORT TO THE UKRAINIAN REFUGEE CHILDREN LIVING IN THE ZYWIEC DISTRICT OF SOUTHERN POLAND; A JULIA TAFT FUND PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32839844.43,
+  "2026": -445684.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 32394160.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/poland/",
+ "window": "FY2025-FY2027"
+}

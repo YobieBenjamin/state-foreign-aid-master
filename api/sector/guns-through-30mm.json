@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26P0047",
+   "obligated_usd": 4893750.0,
+   "origin": "State award",
+   "recipient": "SPECIAL TACTICAL SERVICES LLC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $4,893,750 WITH A DELIVERY DATE OF 1/12/27 FOR M2 WEAPONS IN SUPPORT OF INL KYIV"
+  },
+  {
+   "award_id": "191NLE26P0049",
+   "obligated_usd": 3947320.2,
+   "origin": "State award",
+   "recipient": "GRIFFIN LOGISTICS LLC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $3,947,320"
+  },
+  {
+   "award_id": "191NLE26P0002",
+   "obligated_usd": 3742976.5,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "WEAPONS FOR INL HAITI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 12584046.7,
+  "2027": 0.0
+ },
+ "obligated_usd": 12584046.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/guns-through-30mm/",
+ "sector": "GUNS, THROUGH 30MM",
+ "window": "FY2025-FY2027"
+}

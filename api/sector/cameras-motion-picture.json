@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F7117",
+   "obligated_usd": 52577.21,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "BPA ---------- COMMENTS: APPROVAL FLOW EDIT: ISN PSC CONTRACTING SPECIALIST DELETED BY SUPPORT DESK AGENT - BEN R BRISENO ON TUE MAR 12 15:18:53 EDT 2024   REASON DELETED: INC17395"
+  },
+  {
+   "award_id": "19TH2525P0235",
+   "obligated_usd": 33593.79,
+   "origin": "State award",
+   "recipient": "PERFECT 10 COMPANY LIMITED",
+   "status": "ended",
+   "title": "TRAIL CAMERAS"
+  },
+  {
+   "award_id": "19C01525K0097",
+   "obligated_usd": 12065.08,
+   "origin": "State award",
+   "recipient": "ENSISTEMAS SAS",
+   "status": "ended",
+   "title": "48/ CAMERAS AND BINOCULARS DIJIN SIU /0925"
+  },
+  {
+   "award_id": "19PA1025P0255",
+   "obligated_usd": 11571.18,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA-CCTV UPGRADE FOR SIU (MATERIALS ONLY)"
+  },
+  {
+   "award_id": "19AQMM25P1163",
+   "obligated_usd": 10711.2,
+   "origin": "State award",
+   "recipient": "OPEN SYSTEMS TECHNOLOGIES CORPORATION",
+   "status": "ended",
+   "title": "PANAMA SECURITY CAMERAS"
+  },
+  {
+   "award_id": "191NLE22C0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "CCTV, ACCESS CONTROL AND ALARM SYSTEM FOR INL PANAMA"
+  },
+  {
+   "award_id": "19PM0723P0565",
+   "obligated_usd": -25900.0,
+   "origin": "State award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "INL - SURVEILLANCE CAMERAS AND ACCESS DEVICES"
+  },
+  {
+   "award_id": "19GE5024P0075",
+   "obligated_usd": -38461.15,
+   "origin": "State award",
+   "recipient": "STOPLAND LLC",
+   "status": "ended",
+   "title": "BODY-WORN CAMERAS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 56157.31,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 56157.31,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cameras-motion-picture/",
+ "sector": "CAMERAS, MOTION PICTURE",
+ "window": "FY2025-FY2027"
+}

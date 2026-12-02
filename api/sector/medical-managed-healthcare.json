@@ -1,0 +1,97 @@
+{
+ "awards": 34,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0007",
+   "obligated_usd": 3454659.06,
+   "origin": "State award",
+   "recipient": "METLIFE LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH AND LIFE INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0022",
+   "obligated_usd": 2984555.21,
+   "origin": "State award",
+   "recipient": "METLIFE LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH AND LIFE INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0345",
+   "obligated_usd": 1724821.49,
+   "origin": "State award",
+   "recipient": "BRITAM - COMPANHIA DE SEGUROS DE MOCAMBIQUE, S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0233",
+   "obligated_usd": 1009465.42,
+   "origin": "State award",
+   "recipient": "AWASH INSURANCE COMPANY S C",
+   "status": "ended",
+   "title": "ADDIS ABABA LE STAFF HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5024F0454",
+   "obligated_usd": 911761.77,
+   "origin": "State award",
+   "recipient": "FIDELITY LIFE MEDICAL AID SOCIETY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5026F0173",
+   "obligated_usd": 899350.05,
+   "origin": "State award",
+   "recipient": "AWASH INSURANCE COMPANY S C",
+   "status": "active",
+   "title": "ADDIS ABABA LE STAFF HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19SA7026F0297",
+   "obligated_usd": 600974.93,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q4 MEDICAL INSURANCE RIYADH APRIL 1 TO JUNE 30, 2026"
+  },
+  {
+   "award_id": "19SA7026F0009",
+   "obligated_usd": 596636.8,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q2 MEDICAL INSURANCE RIYADH - OCT 1, 2025 TO DEC"
+  },
+  {
+   "award_id": "19SA7026F0175",
+   "obligated_usd": 596636.8,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q3 MEDICAL INSURANCE RIYADH - JAN 1, 2026 TO MAR 31, 2026"
+  },
+  {
+   "award_id": "19PK3325F1667",
+   "obligated_usd": 439818.99,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7698439.34,
+  "2026": 6894376.35,
+  "2027": 0.0
+ },
+ "obligated_usd": 14592815.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/medical-managed-healthcare/",
+ "sector": "MEDICAL- MANAGED HEALTHCARE",
+ "window": "FY2025-FY2027"
+}

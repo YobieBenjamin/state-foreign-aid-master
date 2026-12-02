@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25F0025",
+   "obligated_usd": 659989.66,
+   "origin": "State award",
+   "recipient": "AGILENT TECHNOLOGIES INC",
+   "status": "ended",
+   "title": "INL GUATEMALA CHROMATOGRAPHS"
+  },
+  {
+   "award_id": "19CM8026F0018",
+   "obligated_usd": 35940.09,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS-PROG-DS-CONS MOBILE COMMUNICATION SERVICES NOV & DEC"
+  },
+  {
+   "award_id": "19DR8626P0432",
+   "obligated_usd": 18528.2,
+   "origin": "State award",
+   "recipient": "EAGLE SUPPLY SERVICES LLC",
+   "status": "ended",
+   "title": "INL - TACTICAL GEAR FOR DEA'S SIU"
+  },
+  {
+   "award_id": "19RP3825P1772",
+   "obligated_usd": 18462.5,
+   "origin": "State award",
+   "recipient": "OFFICE TREE LLC",
+   "status": "ended",
+   "title": "INL - VESSEL BOARDING OFFICER KITS"
+  },
+  {
+   "award_id": "19AQMM19P1608",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OSI FEDERAL TECHNOLOGIES INC",
+   "status": "ended",
+   "title": "THIS PR IS REQUIRED TO PURCHASE FORTIFY ON DEMAND 1-9 ASSESSMENT UNITS 1 YEAR SOFTWARE AS A SERVICE (PRICE PER UNIT)"
+  },
+  {
+   "award_id": "191NLE23P0081",
+   "obligated_usd": -0.89,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "INL HAS SUPPORTED THE UKRAINIAN NATIONAL POLICE SWAT TEAM (KORD), SINCE ITS INCEPTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 678452.16,
+  "2026": 54467.4,
+  "2027": 0.0
+ },
+ "obligated_usd": 732919.56,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combination-and-miscellaneous-instruments/",
+ "sector": "COMBINATION AND MISCELLANEOUS INSTRUMENTS",
+ "window": "FY2025-FY2027"
+}

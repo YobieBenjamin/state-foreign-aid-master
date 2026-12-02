@@ -1,0 +1,97 @@
+{
+ "awards": 26,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STZ20026GR0002",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "TO RESTORE AND PRESERVE THE NATIONAL MEMORIAL WING, ENSURING ITS STRUCTURAL INTEGRITY AND SAFEGUARDING ITS ICONIC DESIGN AND CULTURAL SIGNIFICANCE FOR FUTURE GENERATIONS"
+  },
+  {
+   "award_id": "19TZ2025P0164",
+   "obligated_usd": 191871.07,
+   "origin": "State award",
+   "recipient": "ASSEMBLE INSURANCE TANZANIA LIMITED",
+   "status": "ended",
+   "title": "LE HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19TZ2025P0207",
+   "obligated_usd": 184759.19,
+   "origin": "State award",
+   "recipient": "ASSEMBLE INSURANCE TANZANIA LIMITED",
+   "status": "ended",
+   "title": "LE HEALTH INSURANCE"
+  },
+  {
+   "award_id": "STZ20025GR0016",
+   "obligated_usd": 50627.39,
+   "origin": "State award",
+   "recipient": "HEALTH PROMOTION TANZANIA",
+   "status": "ended",
+   "title": "PROJECT TO BUILD CAPACITY ON ORGANIZATIONAL DEVELOPMENT AND MONITORING, EVALUATION, REPORTING AND LEARNING TO 7 BENEFICIARY LED ORGANIZATIONS"
+  },
+  {
+   "award_id": "STZ20025GR0013",
+   "obligated_usd": 38990.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PROJECT WILL ENHANCE HIV PREVENTION, TESTING, REDUCING STIGMA FOR PWUID WHILE EMPOWERING THEM THROUGH LOCAL CHICKEN FARMING IN MWANZA CITY COUNCIL"
+  },
+  {
+   "award_id": "STZ20025GR0015",
+   "obligated_usd": 38272.59,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO INCREASE PREP ACCESS AND TREATMENT LITERACY AMONG SEX WORKERS IN TUNDUMA TOWN COUNCIL"
+  },
+  {
+   "award_id": "STZ20025GR0009",
+   "obligated_usd": 38167.04,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO ENSURE POSITIVE IDENTIFIED YOUTH AND PLHIV ARE PROPERLY LINKED FOR CARE AND TREATMENT, ACTIVELY INVOLVED IN CARE AND SUPPORT SERVICES AND CLOSELY FOLLOWED UP TO"
+  },
+  {
+   "award_id": "STZ20025GR0014",
+   "obligated_usd": 37274.47,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO USE MULTIPLE STRATEGIES TO DELIVER HIV PREVENTION, TESTING, CARE AND TREATMENT SERVICES TO FEMALE BAR WORKERS SETTING IN NJOMBE TOWN"
+  },
+  {
+   "award_id": "STZ20025GR0011",
+   "obligated_usd": 35942.22,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO ENHANCE HIV TREATMENT ADHERENCE AND REDUCE STIGMA AND DISCRIMINATION FOR PRISON INMATES IN DODOMA"
+  },
+  {
+   "award_id": "STZ20025GR0017",
+   "obligated_usd": 28722.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO EMPOWER YOUTH IN MWANZA REGION TO ACTIVELY PARTICIPATE IN HIV PREVENTION, CARE, AND ADVOCACY EFFORTS, ULTIMATELY REDUCING THE SPREAD OF HIV AND IMPROVING THE WELLBEING OF YOUTH "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 681864.62,
+  "2026": 270021.67,
+  "2027": 0.0
+ },
+ "obligated_usd": 951886.29,
+ "office": "U.S. EMBASSY DAR ES SALAAM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dar-es-salaam/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 25,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "72051722CA00002",
+   "obligated_usd": 7433457.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PROVIDE DIRECT HIV SERVICES TO ATTAIN EPIDEMIC CONTROL AND SUSTAINED REDUCTION IN   HIV TRANSMISSION, MORBIDITY, AND MORTALITY AMONG FOCUS CLIENT"
+  },
+  {
+   "award_id": "72051723CA00001",
+   "obligated_usd": 6812065.0,
+   "origin": "Former USAID award",
+   "recipient": "ENTRENA SRL",
+   "status": "active",
+   "title": "THE PURPOSE IS TO INTEGRATE OPPORTUNITY YOUTH WITH STRONG LEVELS OF VULNERABILITY FROM POOR AND MARGINALIZED   NEIGHBORHOODS INTO THE OPPORTUNITIES PRODUCED BY ECONOMIC GROWTH AND "
+  },
+  {
+   "award_id": "72051722C00003",
+   "obligated_usd": 5387137.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES FOR THE JUSTICE AND SECURITY FOR ALL ACTIVITY IN THE DOMINICAN REPUBLIC"
+  },
+  {
+   "award_id": "72051723FA00001",
+   "obligated_usd": 1592803.0,
+   "origin": "Former USAID award",
+   "recipient": "CARIBBEAN BIODIVERSITY FUND",
+   "status": "active",
+   "title": "USAID'S SUSTAINABLE FINANCING FOR REGIONAL CONSERVATION ACTIVITY"
+  },
+  {
+   "award_id": "72051722CA00003",
+   "obligated_usd": 1377976.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THE GOAL OF THIS ACTIVITY IS TO IMPROVE HEALTH AND WELLBEING, SOCIOECONOMIC, AND EDUCATIONAL OUTCOMES OF   VULNERABLE CHILDREN, ADOLESCENTS, AND FAMILIES OF HAITIAN MIGRANTS AND TH"
+  },
+  {
+   "award_id": "72051723CA00002",
+   "obligated_usd": 1270542.0,
+   "origin": "Former USAID award",
+   "recipient": "FAUNA & FLORA INTERNATIONAL",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE ACTIVITY IS TO CONSERVE ILLEGALLY TRADED WILDLIFE FROM THE WIDER-CARIBBEAN REGION"
+  },
+  {
+   "award_id": "72051725FA00001",
+   "obligated_usd": 877838.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION REDDOM RURAL ECONOMIC DEVELOPMENT DOMINICANA",
+   "status": "ended",
+   "title": "PROMOTE A MORE SECURE AND INCLUSIVELY PROSPEROUS DOMINICAN REPUBLIC (DR) THAT ADVANCES LOCAL AND TRANSBOUNDARY RESILIENCE"
+  },
+  {
+   "award_id": "72052320C00001",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "NEW AWARD FOR IMPROVING EFFECTIVENESS OF STATE-LEVEL JUSTICE INSTITUTIONS IN MEXICO"
+  },
+  {
+   "award_id": "72051724S00001",
+   "obligated_usd": 481762.73,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "TO RECRUIT FOR A SENIOR HIV/AIDS CLINICAL ADVISOR"
+  },
+  {
+   "award_id": "72051722CA00001",
+   "obligated_usd": 384000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHRISTIAN AID",
+   "status": "ended",
+   "title": "USAID/DOMINICAN REPUBLIC’S COMMUNITIES LIVING PEACEFULLY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26823040.38,
+  "2026": 214244.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 27037284.38,
+ "office": "USAID/DOMINICAN REPUBLIC",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dominican-republic/",
+ "window": "FY2025-FY2027"
+}

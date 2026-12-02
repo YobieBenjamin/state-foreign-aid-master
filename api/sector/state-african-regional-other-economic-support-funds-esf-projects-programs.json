@@ -1,0 +1,97 @@
+{
+ "awards": 22,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGB50025GR0014",
+   "obligated_usd": 1249997.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "active",
+   "title": "THIS INITIATIVE WILL REVITALIZE CYBER LEGISLATION, STRENGTHEN CRITICAL INFRASTRUCTURE PROTECTION, AND ESTABLISH SUSTAINABLE CYBERSECURITY PRACTICES TO CREATE A SECURE AND RESILIENT"
+  },
+  {
+   "award_id": "SAQMIP22GR0249",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORTS THE FIGHT AGAINST ILLEGAL, UNREPORTED AND UNREGULATED (IUU) FISHING THROUGH SUPPORT FOR THE GROWING BLUE ECONOMY IN SADC INCLUDING COMBATTING AND PREVENTING CRIMES COMM"
+  },
+  {
+   "award_id": "SAQMIP23GR0256",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AFRICAN LEGAL SUPPORT FACILITY",
+   "status": "active",
+   "title": "TO SUPPORT TRANSACTION ADVISORY SERVICES AND CAPACITY-BUILDING TO AFRICAN GOVERNMENTS IN THEIR DEALINGS WITH NON-TRADITIONAL OFFICIAL LENDERS"
+  },
+  {
+   "award_id": "SAQMIP24CA0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTER FOR JOURNALISTS INC",
+   "status": "ended",
+   "title": "IMPLEMENT EAST AFRICA CONNECT: AN INVESTIGATIVE HUB FOR TRANSNATIONAL COLLABORATIVE JOURNALISM, A PROGRAM THAT WILL FOSTER AN ENABLING ENVIRONMENT FOR JOURNALISTS AND CIVIL SOCIETY"
+  },
+  {
+   "award_id": "SAQMIP24CA0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR ADVANCED DEFENSE STUDIES, INC. (THE)",
+   "status": "active",
+   "title": "SUPPORT FOR DEVELOPING THE BLUE ECONOMY AND COMBATTING ILLEGAL FISHING IN THE WESTERN INDIAN OCEAN"
+  },
+  {
+   "award_id": "SAQMIP24CA0049",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NATIONAL DEMOCRATIC INSTITUTE FOR INTERNATIONAL AFFAIRS",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO DEVELOP CAPACITY AND FOSTER A COLLABORATIVE NETWORK OF AN EMERGING GENERATION OF TANZANIAN LEADERS TO ADVANCE TANZANIA'S DEMOCRATIC GOVERNANCE"
+  },
+  {
+   "award_id": "SAQMIP24GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WILDAID, INC.",
+   "status": "ended",
+   "title": "PROVIDE CAPACITY-BUILDING TRAININGS AND SUPPORT TO CIVIL SOCIETY ORGANIZATIONS IN GABON TO IMPROVE THE EFFECTIVENESS AND REACH CITIZEN OUTREACH AND GOVERNMENT ADVOCACY CAMPAIGNS AN"
+  },
+  {
+   "award_id": "SBC40024GR0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GLOBAL IMPACT SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "TO OFFER SOLUTIONS WITH EDUCATION PROGRAMS GEARED TOWARDS SOCIAL IMPACT AND CIVIC LEADERS FOR THE DEVELOPMENT AND FURTHER USE OF THEIR INDIVIDUAL TALENTS SKILLS AND ABILITIES PROGR"
+  },
+  {
+   "award_id": "SCV10524GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OMCV",
+   "status": "ended",
+   "title": "ECONOMICALLY EMPOWER AND INCREASE EMPLOYMENT OPPORTUNITIES FOR FOR AT LEAST 300 INFORMAL WORKERS, WITH A PARTICULAR FOCUS ON DOMESTIC WORKERS, THROUGH TARGET CAPACITY BUILDING AND "
+  },
+  {
+   "award_id": "SDJ10024GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COMITE INTERNATIONAL POUR L'AIDE D'URGENCE ET LE DEVELOPPEMENT (CIAUD)",
+   "status": "ended",
+   "title": "THE PROJECT PROPOSES TO PLANT 1,000 TREES IN PUBLIC SCHOOLS AT THE SECONDARY AND HIGH SCHOOL LEVELS AND WILL RAISE THE AWARENESS OF ENVIRONMENTAL ISSUES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1190547.0,
+  "2026": -355213.21,
+  "2027": 0.0
+ },
+ "obligated_usd": 835333.79,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/state-african-regional-other-economic-support-funds-esf-projects-programs/",
+ "sector": "STATE/AFRICAN REGIONAL - OTHER ECONOMIC SUPPORT FUNDS (ESF) PROJECTS/PROGRAMS",
+ "window": "FY2025-FY2027"
+}

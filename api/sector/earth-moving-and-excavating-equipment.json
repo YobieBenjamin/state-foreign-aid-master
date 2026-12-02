@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0002",
+   "obligated_usd": 2995000.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "INL PROGRAMS SUPPORT TWO OF THE DEPARTMENT OF STATES' STRATEGIC GOALS: (1) TO REDUCE THE ENTRY OF ILLEGAL DRUGS INTO THE UNITED STATES AND (2) TO MINIMIZE THE IMPACT OF INTERNATION"
+  },
+  {
+   "award_id": "19AQMM25C0456",
+   "obligated_usd": 2737274.06,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "MULTI-ROLE EOD EQUIPMENT AND TRAINING - PERU"
+  },
+  {
+   "award_id": "191NLE23P0104",
+   "obligated_usd": -45289.0,
+   "origin": "State award",
+   "recipient": "U.S. PAN AMERICAN SOLUTIONS LLC",
+   "status": "ended",
+   "title": "INL HAS SUPPORTED THE UKRAINIAN NATIONAL POLICE SWAT TEAM (KORD), SINCE ITS INCEPTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8806215.06,
+  "2026": -3119230.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 5686985.06,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/earth-moving-and-excavating-equipment/",
+ "sector": "EARTH MOVING AND EXCAVATING EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0006",
+   "obligated_usd": 2066982.36,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "SUPPORT SERVICES FOR PASF"
+  },
+  {
+   "award_id": "19DR8625F0129",
+   "obligated_usd": 77100.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "INL-CLAN LAB SITE SAFETY AND TACTICAL TRAINING"
+  },
+  {
+   "award_id": "19MX9026P0062",
+   "obligated_usd": 52000.0,
+   "origin": "State award",
+   "recipient": "JOHN E. REID AND ASSOCIATES, INC.",
+   "status": "ended",
+   "title": "INL-MEX INVESTIGATIVE INTERVIEW & INTERROGATION TECHNIQUES_A"
+  },
+  {
+   "award_id": "72068824P00004",
+   "obligated_usd": 50000.0,
+   "origin": "Former USAID award",
+   "recipient": "WS INSIGHT MALI",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS FIRM FIXED PRICE PURCHASE ORDER IS TO PROVIDE PARTNER LIAISON SECURITY OPERATION SERVICES BETWEEN USAID MALI AND ITS IMPLEMENTING PARTNERS, BOTH CONTRACTORS AND"
+  },
+  {
+   "award_id": "19BH2025P0155",
+   "obligated_usd": 33805.16,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "ended",
+   "title": "AWARD_INLBMP: CELLEBRITE TRAINING 2025"
+  },
+  {
+   "award_id": "19GE5024F0626",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "SUPPORT SERVICES FOR PASF"
+  },
+  {
+   "award_id": "7200AA24C00104",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SUMMIT POINT RACEWAY ASSOCIATES, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE USAID/SEC/ISP WITH MULTIPLE TACTICAL EVASIVE AVDT COURSE"
+  },
+  {
+   "award_id": "72052024P00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ZEHIRUT LTDA",
+   "status": "ended",
+   "title": "TO DEVELOP AND PROVIDE A SECURITY, SAFETY, AWARENESS, AND PREPAREDNESS TRAINING TO SUPPORT THE PROGRAMMING AND ASSISTANCE EFFORTS OF USAID GUATEMALA IPS AND US GOVERNMENT STAFF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 160905.16,
+  "2026": 2118982.36,
+  "2027": 0.0
+ },
+ "obligated_usd": 2279887.52,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-security/",
+ "sector": "EDUCATION/TRAINING- SECURITY",
+ "window": "FY2025-FY2027"
+}

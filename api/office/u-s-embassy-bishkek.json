@@ -1,0 +1,97 @@
+{
+ "awards": 72,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SKG10023CA0003",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "DELIVER ENGLISH INSTRUCTION AND CURATE NETWORKING EVENTS TO DEVELOP A COHORT OF 1,080 ENERGY AND ENVIRONMENTAL PROFESSIONALS FROM C5 COUNTRIES WITH THE LANGUAGE SKILLS AND CONNECTI"
+  },
+  {
+   "award_id": "SKG10024CA0055",
+   "obligated_usd": 300000.0,
+   "origin": "State award",
+   "recipient": "SHKOLA ANGLISKOGO YAZYKA, OF",
+   "status": "active",
+   "title": "TO IMPLEMENT ENGLISH FOR YOUNG PROFESSIONALS PROGRAM IN SEVEN REGIONS OF KYRGYZSTAN 2024-2025"
+  },
+  {
+   "award_id": "SKG10021GR3081",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF CENTRAL ASIA",
+   "status": "ended",
+   "title": "TO PROVIDE SCHOLARSHIPS TO CENTRAL ASIAN STUDENTS FOR STUDYING AT THE AUCA MASTER'S IN TEACHING PROGRAM IN 2022-2023 AND 2023-2024 ACADEMIC YEARS"
+  },
+  {
+   "award_id": "SKG10022CA0084",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "ADMINISTER THE ACCESS MICROSCHOLARSHIP PROGRAM IV IN KYRGYZSTAN"
+  },
+  {
+   "award_id": "SKG10022GR0052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "ended",
+   "title": "TO SUPPORT THE ENGLISH LANGUAGE FELLOW PROGRAM IN KYRGYZSTAN"
+  },
+  {
+   "award_id": "SKG10022GR0073",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF CENTRAL ASIA",
+   "status": "ended",
+   "title": "TO PROVIDE 21 FULL SCHOLARSHIPS TO TEACHERS FROM CENTRAL ASIA TO EARN MASTERS OF ARTS IN TEACHING DEGREES FROM THE AMERICAN UNIVERSITY OF CENTRAL ASIA (2023-2025)"
+  },
+  {
+   "award_id": "SKG10023CA0049",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PUBLIC FOUNDATION FOR INNOVATION EDUCATION LINGUA",
+   "status": "ended",
+   "title": "TO IMPLEMENT ENGLISH FOR YOUNG PROFESSIONALS IN SEVEN REGIONS OF KYRGYZSTAN"
+  },
+  {
+   "award_id": "SKG10023CA0089",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SHKOLA ANGLISKOGO YAZYKA, OF",
+   "status": "ended",
+   "title": "TO IMPLEMENT THE ACCESS MICROSCHOLARSHIP PROGRAM IN CHOLPON-ATA (ISSYK-KUL OBLAST) AND ORLOVKA (CHUI OBLAST), EQUIPPING STUDENTS WITH ENGLISH LANGUAGE AND LEADERSHIP SKILLS"
+  },
+  {
+   "award_id": "SKG10023CA0110",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF CENTRAL ASIA",
+   "status": "ended",
+   "title": "DEVELOP A REGIONAL NETWORK OF CIVICALLY ENGAGED AND ENGLISH-SPEAKING YOUTH LEADERS ACROSS CENTRAL ASIA WHO WORK TO ADVANCE C5+1 PRIORITIES"
+  },
+  {
+   "award_id": "SKG10023GR0050",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF CENTRAL ASIA",
+   "status": "ended",
+   "title": "TO PROVIDE FULL SCHOLARSHIPS TO TEACHERS FROM CENTRAL ASIA TO EARN MASTERS OF ARTS IN TEACHING DEGREES FROM THE AMERICAN UNIVERSITY OF CENTRAL ASIA (2024-2026)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -272542.74,
+  "2026": -113003.45,
+  "2027": 0.0
+ },
+ "obligated_usd": -385546.19,
+ "office": "U.S. EMBASSY BISHKEK",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bishkek/",
+ "window": "FY2025-FY2027"
+}

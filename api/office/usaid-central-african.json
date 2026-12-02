@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "72060525LA00002",
+   "obligated_usd": 11900000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID GABON DEMOCRATIC FOUNDATIONS IS TO SUPPORT AN INCLUSIVE AND PARTICIPATORY TRANSITION TO DEMOCRATIC GOVERNANCE IN GABON"
+  },
+  {
+   "award_id": "72060525S00002",
+   "obligated_usd": 295566.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "HIRING OF A SENIOR DEVELOPMENT ADVISOR(GABON/CAROU)"
+  },
+  {
+   "award_id": "72060525S00001",
+   "obligated_usd": 250385.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRING OF A USPSC REGIONAL GENERAL DEVELOPMENT ADVISOR (REPUBLIC OF CONGO) FOR THE PROGRAM OFFICE"
+  },
+  {
+   "award_id": "72060525S00003",
+   "obligated_usd": 232366.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRING OF A US/TCN PSC PRIVATE SECTOR ENGAGEMENT ADVISOR FOR THE USAID/DRC WITHIN CARPE OFFICE"
+  },
+  {
+   "award_id": "72060523P00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "RUSSELL, DIANE",
+   "status": "ended",
+   "title": "PO FOR THE SERVICES OF A CARPE SENIOR SOCIAL ADVISOR"
+  },
+  {
+   "award_id": "72060523P00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DR. ALASTAIR MCNEILAGE",
+   "status": "ended",
+   "title": "PO FOR THE SERVICES OF A CARPE SENIOR STRATEGY ADVISOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12678317.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 12678317.0,
+ "office": "USAID/CENTRAL AFRICAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-central-african/",
+ "window": "FY2025-FY2027"
+}

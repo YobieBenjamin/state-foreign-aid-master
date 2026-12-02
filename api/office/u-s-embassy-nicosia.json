@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CY6026F0175",
+   "obligated_usd": 21039.81,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL  SEP-OCT 2026 - ESTIMATE"
+  },
+  {
+   "award_id": "19CY6025F0140",
+   "obligated_usd": 11211.65,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL - MAY 2025 - ESTIMATE"
+  },
+  {
+   "award_id": "19CY6025P0021",
+   "obligated_usd": 10344.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "M/POOL - INSURANCES FOR EMBASSY VEHICLES (SOUTH) FY 2025"
+  },
+  {
+   "award_id": "19CY6025P0027",
+   "obligated_usd": 9869.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "M/POOL-INSURANCE FOR EMBASSY VEHICLES NORTH F"
+  },
+  {
+   "award_id": "SCY60023GR0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CY.R.C. CYPRUS REFUGEE COUNCIL",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO OFFER SHORT-TERM PSYCHOLOGICAL SUPPORT, ENHANCE SELF CARE, AND FACILITATE ACCESS TO BASIC RIGHTS FOR VULNERABLE ASYLUM SEEKERS AND REFUGEES"
+  },
+  {
+   "award_id": "19CY6024F0213",
+   "obligated_usd": -6045.14,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL - SEP & OCT 2024 - ESTIMATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 27810.27,
+  "2026": 18610.09,
+  "2027": 0.0
+ },
+ "obligated_usd": 46420.36,
+ "office": "U.S. EMBASSY NICOSIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nicosia/",
+ "window": "FY2025-FY2027"
+}

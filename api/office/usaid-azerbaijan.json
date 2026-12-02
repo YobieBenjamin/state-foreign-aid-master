@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72011219C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "THE GOAL OF THE PRIVATE SECTOR ACTIVITY (PSA) IS TO UTILIZE A PARTNERSHIP AND CO-INVESTMENT APPROACH TO SUPPORT A MORE RESILIENT AZERBAIJAN ECONOMY AND IMPROVE THE BUSINESS ENABLIN"
+  },
+  {
+   "award_id": "72011220LA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FREEDOM HOUSE, INC.",
+   "status": "ended",
+   "title": "A2J IS A FOUR-YEAR ACTIVITY AIMING TO SUPPORT BROAD HUMAN RIGHTS AWARENESS AND ACTIVISM BY EXPANDING LEGAL SUPPORT TO VULNERABLE CITIZENS AS WELL AS SUPPORTING LEGAL DEFENSE FOR CI"
+  },
+  {
+   "award_id": "AID112IO1600003",
+   "obligated_usd": -2657.0,
+   "origin": "Former USAID award",
+   "recipient": "UNFPA",
+   "status": "ended",
+   "title": "COMBATTING GENDER BASED VIOLENCE ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -2657.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -2657.0,
+ "office": "USAID/AZERBAIJAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-azerbaijan/",
+ "window": "FY2025-FY2027"
+}

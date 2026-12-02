@@ -1,0 +1,97 @@
+{
+ "awards": 54,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MX9026P0060",
+   "obligated_usd": 268000.0,
+   "origin": "State award",
+   "recipient": "SMARTECH LLC",
+   "status": "ended",
+   "title": "WHP"
+  },
+  {
+   "award_id": "19MX9026P0059",
+   "obligated_usd": 165300.0,
+   "origin": "State award",
+   "recipient": "CUKOLICE LLC",
+   "status": "ended",
+   "title": "INL-MX-CD-IN41MX72-RESTRAINT DEVICES-HRIT CDMX_WHP"
+  },
+  {
+   "award_id": "19MX9026P0019",
+   "obligated_usd": 161050.0,
+   "origin": "State award",
+   "recipient": "CRISIS24 INC",
+   "status": "ended",
+   "title": "WHP"
+  },
+  {
+   "award_id": "19MX9026P0036",
+   "obligated_usd": 129058.9,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MXZV- IT EQUIPMENT UIN TASK FORCE WHP"
+  },
+  {
+   "award_id": "19MX9025P0056",
+   "obligated_usd": 116000.0,
+   "origin": "State award",
+   "recipient": "BEAVERFIT NORTH AMERICA LLC",
+   "status": "ended",
+   "title": "IN23MX66-PERFORMANCE LOCKER CONTAINER GYM_ AWARD"
+  },
+  {
+   "award_id": "19MX9025P0006",
+   "obligated_usd": 114590.0,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "AWARD INL-IN23MX66 MASKS AND RESPIRATORS FOR CN TRAINING"
+  },
+  {
+   "award_id": "19MX9026P0071",
+   "obligated_usd": 112756.76,
+   "origin": "State award",
+   "recipient": "NORMA ISABEL GUTIERREZ LOPEZ",
+   "status": "ended",
+   "title": "INL-MX_CD-FOR_TRAININGS SUPPLIES FORENSIC LABWHP"
+  },
+  {
+   "award_id": "19MX9026P0013",
+   "obligated_usd": 104606.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MX66- IT EQUIPMENT FOR OAXACA FGE"
+  },
+  {
+   "award_id": "19MX9025P0020",
+   "obligated_usd": 101233.06,
+   "origin": "State award",
+   "recipient": "WHITE BX PROJECT S.A.P.I. DE C.V.",
+   "status": "ended",
+   "title": "IN23MX66 - DESIGN AND CONTENT DEVELOPMENT SERVICES"
+  },
+  {
+   "award_id": "19MX9025P0071",
+   "obligated_usd": 92530.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "INL-MEX-IN23MXZV-TRAINING MATERIALS FOR SBU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 850180.61,
+  "2026": 1471504.15,
+  "2027": 104394.53
+ },
+ "obligated_usd": 2426079.29,
+ "office": "AMERICAN EMBASSY MEXICO - NAS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-mexico-nas/",
+ "window": "FY2025-FY2027"
+}

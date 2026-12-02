@@ -1,0 +1,99 @@
+{
+ "awards": 131,
+ "awards_covering_other_countries": 3,
+ "country": "Philippines",
+ "currently_funded": 15,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -19499543.27,
+ "former_usaid": 78,
+ "largest_awards": [
+  {
+   "award_id": "72049221F00002",
+   "obligated_usd": 12342063.4,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "ENERGY SECURE PHILIPPINES ACTIVITY"
+  },
+  {
+   "award_id": "SINLEC26LA0123",
+   "obligated_usd": 8999081.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO CONSTRUCT AN EXPANDED MARITIME PIER FOR THE PHILIPPINE COAST GUARD (PCG) IN BULILUYAN, PALAWAN, STRATEGICALLY LOCATED NEAR THE SOUTH CHINA SEA"
+  },
+  {
+   "award_id": "72049225CA00002",
+   "obligated_usd": 6480574.0,
+   "origin": "Former USAID award",
+   "recipient": "TROPICAL DISEASE FOUNDATION INC.",
+   "status": "active",
+   "title": "TUBERCULOSIS-FREE VISAYAS AND MINDANAO"
+  },
+  {
+   "award_id": "SAQMMA26CA0269",
+   "obligated_usd": 4933398.0,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "active",
+   "title": "TO COUNTER ONLINE FTO RECRUITMENT BY PROVIDING TECHNICAL ASSISTANCE TO LAW ENFORCEMENT ENTITIES IN SELECTED COUNTRIES ON HOW TO IDENTIFY, INVESTIGATE, AND PROSECUTE ONLINE FTO CASE"
+  },
+  {
+   "award_id": "SAQMMA26GR0049",
+   "obligated_usd": 4932500.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "TO ENABLE THE RESTORATION OF SHELTER, COMMUNITY INFRASTRUCTURE, AND LIVELIHOODS IN AREAS OF THE PHILIPPINES AFFECTED BY RECENT CATASTROPHIC AND COMPOUNDING IMPACTS OF TYPHOONS AND\n"
+  },
+  {
+   "award_id": "72049225CA00001",
+   "obligated_usd": 4739101.0,
+   "origin": "Former USAID award",
+   "recipient": "ATENEO DE MANILA UNIVERSITY INC",
+   "status": "active",
+   "title": "USAID/PHILIPPINES LOCAL HEALTH SYSTEMS EMPOWERMENT AND ACCESS TOWARDS UNIVERSAL HEALTHCARE (LEAD UHC)"
+  },
+  {
+   "award_id": "72049225CA00003",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE COOPERATIVE AGREEMENT AIMS TO IMPROVE FAMILY PLANNING AND ADOLESCENT REPRODUCTIVE HEALTH IN THE PHILIPPINES"
+  },
+  {
+   "award_id": "SPMWRA26GR0023",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "GOLDEN WEST HUMANITARIAN FOUNDATION",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $3,500,000 IN THE PHILIPPINES FOR 24 MONTHS"
+  },
+  {
+   "award_id": "SAQMIP22CA0319",
+   "obligated_usd": 2960030.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO BUILD PARTNER CAPACITY IN CRITICAL INFRASTRUCTURE TO RESIST CYBER THEFT, UPHOLD GLOBAL INFRASTRUCTURE NORMS, AND PROTECT THE SOVEREIGNTY OF SUPPLY CHAIN HUBS TO GUARANTEE AN OPE"
+  },
+  {
+   "award_id": "72049218CA00004",
+   "obligated_usd": 2014627.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF RHODE ISLAND",
+   "status": "active",
+   "title": "FISH RIGHT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32499280.15,
+  "2026": 39268756.49,
+  "2027": 0.0
+ },
+ "obligated_usd": 71768036.64,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/philippines/",
+ "window": "FY2025-FY2027"
+}

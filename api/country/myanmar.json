@@ -1,0 +1,99 @@
+{
+ "awards": 45,
+ "awards_covering_other_countries": 2,
+ "country": "Myanmar",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3678920.57,
+ "former_usaid": 35,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0313",
+   "obligated_usd": 5920000.0,
+   "origin": "State award",
+   "recipient": "SUN COMMUNITY HEALTH",
+   "status": "active",
+   "title": "THE GOAL IS TO SUSTAIN AND STRENGTHEN ESSENTIAL TB SERVICES IN MYANMAR, PREVENT SERVICE DISRUPTIONS, PROVIDE LOCALLY LED TB CARE, AND STRENGTHEN DIGITAL REPORTING AND SURVEILLANCE "
+  },
+  {
+   "award_id": "72048223F00001",
+   "obligated_usd": 3810000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE CADMUS GROUP LLC",
+   "status": "active",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "SGHSFA26GR0003",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "IN ALIGNMENT WITH AMERICA FIRST GLOBAL HEALTH STRATEGY (AFGHS), THE U"
+  },
+  {
+   "award_id": "72048222FA00004",
+   "obligated_usd": 2925211.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HIGH IMPACT MATERNAL, NEWBORN AND CHILD HEALTH (HI-MNCH) ACTIVITY"
+  },
+  {
+   "award_id": "720BHA25GR00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MYANMAR YAGI EMERGENCY RESPONSE (MYER)"
+  },
+  {
+   "award_id": "SINLEC26LA0137",
+   "obligated_usd": 1700000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "ENHANCING RESPONSE CAPACITIES IN COMBATING TRANSNATIONAL ORGANIZED CRIME, INCLUDING TRAFFICKING IN PERSONS AND CYBERCRIME, IN MYANMAR"
+  },
+  {
+   "award_id": "72048223FA00001",
+   "obligated_usd": 1300000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO IMPROVE ACCESS TO HIGH-QUALITY; PATIENT-CENTERED CARE FOR DRUG SUSCEPTIBLE   TUBERCULOSIS, DRUG-RESISTANT TB AND TB/HIV SERVICES IN BURMA"
+  },
+  {
+   "award_id": "720BHA23IO00147",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "HUMANITARIAN ASSISTANCE TO VULNERABLE AND CONFLICT-AFFECTED HOUSEHOLDS IN BURMA"
+  },
+  {
+   "award_id": "SAQMMA26GR0146",
+   "obligated_usd": 674789.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HIGH-IMPACT MATERNAL, NEWBORN AND CHILD HEALTH"
+  },
+  {
+   "award_id": "SINLEC25LA0166",
+   "obligated_usd": 542489.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "ENHANCE UNDERSTANDING OF ILLICIT NARCOTICS AND CYBERSCAM OPERATIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11186792.0,
+  "2026": 9748613.36,
+  "2027": 0.0
+ },
+ "obligated_usd": 20935405.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/myanmar/",
+ "window": "FY2025-FY2027"
+}

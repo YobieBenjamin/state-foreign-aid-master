@@ -1,0 +1,43 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 0,
+ "country": "South Korea",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -186757.69,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "720BHA23IO00067",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "A NEW AWARD TO STRENGTHEN DISASTER PREPAREDNESS AND RESPONSE CAPACITY AMONG FIRST RESPONDERS AND LOCAL RELIEF ORGANIZATIONS"
+  },
+  {
+   "award_id": "SAQMIP22CA0104",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NATIONAL COLLEGIATE INVENTORS & INNOVATORS ALLIANCE, INC.",
+   "status": "ended",
+   "title": "THE PROPOSED PROGRAMMING AIMS TO SUPPORT FEMALE S AND T INNOVATORS AND ENTREPRENEURS AS WELL AS S AND T FOCUSED ENTREPRENEURS WHOSE BUSINESS PRINCIPLES OR BUSINESS PRACTICES DIRECT"
+  },
+  {
+   "award_id": "SKS70024CA0050",
+   "obligated_usd": -186757.69,
+   "origin": "State award",
+   "recipient": "ASIA SOCIETY",
+   "status": "ended",
+   "title": "TO PROMOTE DIALOGUE AND STRENGTHEN THE RESILIENCE OF GOVERNMENTS AND NGOS IN THE INDO-PACIFIC REGION IN COUNTERING ECONOMIC COERCION THROUGH A MULTI-SECTORAL WORKSHOP"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -186757.69,
+  "2027": 0.0
+ },
+ "obligated_usd": -186757.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-korea/",
+ "window": "FY2025-FY2027"
+}

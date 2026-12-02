@@ -1,0 +1,97 @@
+{
+ "awards": 265,
+ "currently_funded": 35,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026C0049",
+   "obligated_usd": 19000000.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "IT INFRASTRUCTURE UPGRADE"
+  },
+  {
+   "award_id": "19GE5026F0053",
+   "obligated_usd": 9914660.45,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "MOTOROLA EQUIPMENT"
+  },
+  {
+   "award_id": "19GE5026F0282",
+   "obligated_usd": 9633212.0,
+   "origin": "State award",
+   "recipient": "GRAVOIS ALUMINUM BOATS LLC",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "19GE5026F0149",
+   "obligated_usd": 9516516.87,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "active",
+   "title": "SOFTWARE AI FACIAL RECOGNITION"
+  },
+  {
+   "award_id": "19GE5026C0050",
+   "obligated_usd": 8477760.0,
+   "origin": "State award",
+   "recipient": "SUSTAINABLE ATLANTIC FUELS, SOCIEDAD LIMITADA",
+   "status": "active",
+   "title": "JET FUEL"
+  },
+  {
+   "award_id": "19GE5026F7025",
+   "obligated_usd": 4205651.58,
+   "origin": "State award",
+   "recipient": "PRO-TELLIGENT, LLC",
+   "status": "active",
+   "title": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME"
+  },
+  {
+   "award_id": "19GE5025P0152",
+   "obligated_usd": 4016777.88,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "active",
+   "title": "INTERCEPTORS, INL"
+  },
+  {
+   "award_id": "19GE5026F0007",
+   "obligated_usd": 3454659.06,
+   "origin": "State award",
+   "recipient": "METLIFE LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH AND LIFE INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0022",
+   "obligated_usd": 2984555.21,
+   "origin": "State award",
+   "recipient": "METLIFE LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH AND LIFE INSURANCE"
+  },
+  {
+   "award_id": "19GE5026F0050",
+   "obligated_usd": 2865600.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "IT AUTOMATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 34100094.24,
+  "2026": 92972052.95,
+  "2027": 2208667.8
+ },
+ "obligated_usd": 129280814.99,
+ "office": "ACQUISITIONS - RPSO FRANKFURT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-rpso-frankfurt/",
+ "window": "FY2025-FY2027"
+}

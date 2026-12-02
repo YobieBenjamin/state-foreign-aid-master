@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19EC7525P0133",
+   "obligated_usd": 13046.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR14924305: WALK-THROUGH METAL DETECTORS FOR PORTOVIEJO CRIMINAL COURT"
+  },
+  {
+   "award_id": "19PM0725P0457",
+   "obligated_usd": 11501.18,
+   "origin": "State award",
+   "recipient": "CABLE & WIRELESS PANAMA S.A.",
+   "status": "ended",
+   "title": "NEC SWITCHBOARD PHONE LINES"
+  },
+  {
+   "award_id": "19H08025K0476",
+   "obligated_usd": 893.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL WAREHOUSE CCTV AND ALARM SYSTEM"
+  },
+  {
+   "award_id": "19PM0724P0654",
+   "obligated_usd": -2456.17,
+   "origin": "State award",
+   "recipient": "CABLE & WIRELESS PANAMA S.A.",
+   "status": "ended",
+   "title": "NEC SWITCHBOARD PHONE LINES"
+  },
+  {
+   "award_id": "19PM0723P0729",
+   "obligated_usd": -7387.83,
+   "origin": "State award",
+   "recipient": "CABLE & WIRELESS PANAMA S.A.",
+   "status": "ended",
+   "title": "TRSU - EMBASSY PHONE LINES WITH C&W"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17423.56,
+  "2026": -1826.14,
+  "2027": 0.0
+ },
+ "obligated_usd": 15597.42,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-alarm-signal-and-security-detection-systems/",
+ "sector": "EQUIPMENT AND MATERIALS TESTING- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+ "window": "FY2025-FY2027"
+}

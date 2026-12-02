@@ -1,0 +1,97 @@
+{
+ "awards": 25,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "72016523C00001",
+   "obligated_usd": 3737533.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN NATIONAL-LEVEL SYSTEMS TO REDUCE INSTITUTIONAL VULNERABILITIES TO CORRUPTION AND FOR THE GOVERNMENT AND OTHER ANTI- CORRUPTION ENTITIE"
+  },
+  {
+   "award_id": "72016523CA00003",
+   "obligated_usd": 2381606.0,
+   "origin": "Former USAID award",
+   "recipient": "IMPROVING ECONOMIES FOR STRONGER COMMUNITIES",
+   "status": "active",
+   "title": "YOUTH ACTIVELY CREATE OPPORTUNITIES (YACO)"
+  },
+  {
+   "award_id": "72016525F00001",
+   "obligated_usd": 227382.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THIS HYBRID MID-TERM PERFORMANCE EVALUATION AIMS TO INFORM DECISION-MAKING REGARDING POTENTIAL ADJUSTMENTS TO THE APPROACH AND ITS IMPLEMENTATION FOR THE REMAINDER OF THE PERIOD OF"
+  },
+  {
+   "award_id": "72016524S00001",
+   "obligated_usd": 660.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONDUCT A RESIDENT HIRE OF U"
+  },
+  {
+   "award_id": "72016521C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INTERNATIONAL DEVELOPMENT USA, LTD.",
+   "status": "ended",
+   "title": "ACTIVITY WILL WORK WITH LOCAL AND CENTRAL GOVERNMENTS TO ENHANCE THE QUALITY OF MUNICIPAL TAX AND FEE COLLECTION SYSTEMS, INCREASE CAPACITY TO ACCESS EXTERNAL RESOURCES FROM THE NA"
+  },
+  {
+   "award_id": "72016521CA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "ended",
+   "title": "COOPERATIVE AGREEMENT AIMED AT INCREASING YOUTH RESILIENCE TO DISINFORMATION CAMPAIGNS AND POLITICAL MANIPULATION BY ENHANCING THEIR MEDIA LITERACY AND CRITICAL THINKING SKILLS"
+  },
+  {
+   "award_id": "72016521FA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "EVROPSKO DVIZENJE VO REPUBLIKA MAKEDONIJA SKOPJE",
+   "status": "ended",
+   "title": "NATIONAL CONVENTION FOR EUROPEAN INTEGRATION OF THE NORTH MACEDONIA"
+  },
+  {
+   "award_id": "72016521P00001",
+   "obligated_usd": -3618.17,
+   "origin": "Former USAID award",
+   "recipient": "INDAGO D.O.O.E.L.",
+   "status": "ended",
+   "title": "CONTRACT THE SERVICES OF A LOCALLY REGISTERED RESEARCH AND POLLING ORGANIZATION TO CONDUCT NATIONAL ANNUAL PUBLIC OPINION SURVEYS OF CITIZENS ON ISSUES CONCERNING DEMOCRATIC INSTIT"
+  },
+  {
+   "award_id": "72016522IO00001",
+   "obligated_usd": -10172.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "SUPPORT FOR AFGHANS TEMPORARILY IN NORTH MACEDONIA"
+  },
+  {
+   "award_id": "72016521S00001",
+   "obligated_usd": -15646.26,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE SENIOR DOC ADVISOR REPORTS TO THE COUNTRY REPRESENTATIVE (CR)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1579396.7,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1579396.7,
+ "office": "USAID/MACEDONIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-macedonia/",
+ "window": "FY2025-FY2027"
+}

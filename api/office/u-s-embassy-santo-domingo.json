@@ -1,0 +1,97 @@
+{
+ "awards": 32,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19DR8626P1750",
+   "obligated_usd": 243205.68,
+   "origin": "State award",
+   "recipient": "SAFEWARE INC",
+   "status": "ended",
+   "title": "PROTECTION EQUIPMENT CLAN LAB TEAM"
+  },
+  {
+   "award_id": "19DR8626P0651",
+   "obligated_usd": 148790.0,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "INL- HANDHELD SCANNERS FOR DOMINICAN CUSTOMS"
+  },
+  {
+   "award_id": "19DR8626P1859",
+   "obligated_usd": 113244.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA - BALLISTIC VESTS"
+  },
+  {
+   "award_id": "19DR8625F0129",
+   "obligated_usd": 77100.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "INL-CLAN LAB SITE SAFETY AND TACTICAL TRAINING"
+  },
+  {
+   "award_id": "19DR8626P1564",
+   "obligated_usd": 67980.0,
+   "origin": "State award",
+   "recipient": "PC VISION INC",
+   "status": "ended",
+   "title": "CYBER SECURITY SOFTWARE"
+  },
+  {
+   "award_id": "19DR8625P0298",
+   "obligated_usd": 57531.96,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "COMMUNICATION AND NAVIGATION EQUIPMENT"
+  },
+  {
+   "award_id": "19DR8625F0168",
+   "obligated_usd": 54800.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "CLAN LAB BASIC (TRAINING)"
+  },
+  {
+   "award_id": "19DR8625F0167",
+   "obligated_usd": 46300.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "CLAN LAB BASIC (TRAINING)"
+  },
+  {
+   "award_id": "19DR8625P1456",
+   "obligated_usd": 41151.0,
+   "origin": "State award",
+   "recipient": "POINT BLANK ENTERPRISES, INC",
+   "status": "ended",
+   "title": "BODY ARMOR FOR MARSHALLS' VETTED UNIT"
+  },
+  {
+   "award_id": "19DR8626P1832",
+   "obligated_usd": 22044.64,
+   "origin": "State award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "INL - PHONES FOR STAFF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 313870.28,
+  "2026": 589407.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 903277.65,
+ "office": "U.S. EMBASSY SANTO DOMINGO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-santo-domingo/",
+ "window": "FY2025-FY2027"
+}

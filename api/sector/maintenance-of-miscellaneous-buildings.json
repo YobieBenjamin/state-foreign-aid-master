@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8026F0097",
+   "obligated_usd": 34904.59,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TASK ORDER #1 19CS8026D0002 - OIJ INCINERATOR REPAIRS"
+  },
+  {
+   "award_id": "19CS8024P1199",
+   "obligated_usd": 2782.99,
+   "origin": "State award",
+   "recipient": "PISCINAS Y SPAS JIREH SOCIEDAD DE RESPOSABILIDAD LIMITADA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026D0002",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19AQMM19C0023",
+   "obligated_usd": -7360.48,
+   "origin": "State award",
+   "recipient": "DARKO CONSTRUCTIONS SAE",
+   "status": "ended",
+   "title": "EGYPT SITE INFRASTRUCTURE AND MPS WARRANTIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -4577.49,
+  "2026": 34904.59,
+  "2027": 0.0
+ },
+ "obligated_usd": 30327.1,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-miscellaneous-buildings/",
+ "sector": "MAINTENANCE OF MISCELLANEOUS BUILDINGS",
+ "window": "FY2025-FY2027"
+}

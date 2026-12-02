@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "72064124IO00005",
+   "obligated_usd": 7200000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID/GHANA SCHOOL FEEDING ACTIVITY IS TO PROVIDE SCHOOL MEALS TO STUDENTS IN LCPS PARTICIPATING IN THE APIL ACTIVITY IN NORTHERN GHANA"
+  },
+  {
+   "award_id": "72064121CA00001",
+   "obligated_usd": 3064685.0,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL COMMUNITIES, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTION IS TO TRANSFER FUNDS TO THE RECIPIENT ORGANIZATION TO IMPLEMENT THE ENHANCING WASH ACTIVITY"
+  },
+  {
+   "award_id": "72064123CA00011",
+   "obligated_usd": 1457264.0,
+   "origin": "Former USAID award",
+   "recipient": "TOTAL FAMILY HEALTH ORGANISATION",
+   "status": "ended",
+   "title": "SAID/GHANA ENVISIONS PROVIDING ASSISTANCE TO A FIVE (5) YEAR ACTIVITY TO STRENGTHEN GHANA’S TOTAL MARKET APPROACH TO FAMILY PLANNING (FP) WITH AN EMPHASIS ON FP SOCIAL MARKETING AN"
+  },
+  {
+   "award_id": "72064125S00001",
+   "obligated_usd": 384311.18,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THIS REQUEST IS TO SOLICIT USPSC_TCN GLOBAL HEALTH SECURITY ADVISOR"
+  },
+  {
+   "award_id": "72064125S00002",
+   "obligated_usd": 241319.12,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC OFFSHORE PERSONAL CONTRACT FOR SENIOR DEMOCRACY, RIGHTS AND GOVERNANCE ADVISOR"
+  },
+  {
+   "award_id": "72064125P00009",
+   "obligated_usd": 143732.34,
+   "origin": "Former USAID award",
+   "recipient": "ALIGNMENT, LLC",
+   "status": "ended",
+   "title": "PURCHASE REQUEST FOR CAREER SERVICES CONSULTANCY TRAINING"
+  },
+  {
+   "award_id": "72064125P00007",
+   "obligated_usd": 59075.66,
+   "origin": "Former USAID award",
+   "recipient": "ALIGNMENT, LLC",
+   "status": "ended",
+   "title": "PURCHASE REQUEST FOR CAREER SERVICES CONSULTANCY TRAINING"
+  },
+  {
+   "award_id": "72062422FA00003",
+   "obligated_usd": 46140.0,
+   "origin": "Former USAID award",
+   "recipient": "INSTITUTE OF TEACHER EDUCATION AND DEVELOPMENT",
+   "status": "active",
+   "title": "INSTITUTE OF TEACHER EDUCATION AND DEVELOPMENT-TRANSFORMING INTO A MEMBERSHIP-BASED ORGANIZATION TO IMPACT EDUCATORS AND MARGINALIZED YOUTH ACROSS WEST AFRICA"
+  },
+  {
+   "award_id": "72064125P00006",
+   "obligated_usd": 34400.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HOTEL CONFERENCE PACKAGE AND SPACE FOR A TWO DAY NON RESIDENTIAL USAID WA AND GHANA CTAP EVENT SESSION FOR 199 PARTICIPANTS FROM JUNE 5 AND 9, 2025, SERVICES INCLUDE"
+  },
+  {
+   "award_id": "72064125P00002",
+   "obligated_usd": 19000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IP TRAINIG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12496971.1,
+  "2026": -1.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 12496970.1,
+ "office": "USAID/GHANA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ghana/",
+ "window": "FY2025-FY2027"
+}

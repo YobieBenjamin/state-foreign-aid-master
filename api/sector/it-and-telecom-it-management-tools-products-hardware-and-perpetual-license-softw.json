@@ -1,0 +1,97 @@
+{
+ "awards": 44,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0062",
+   "obligated_usd": 983669.4,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "ended",
+   "title": "INL KYIV - CROSSLINK LICENSES"
+  },
+  {
+   "award_id": "72066823P00012",
+   "obligated_usd": 561600.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "RESIDENTIAL COMPOUND WIRELESS CONNECTIVITY - PROVIDE ROBUST AND DEDICATED FIBER-BASED HIGH QUALITY INTERNET SERVICE TO THE USG RESIDENTIAL COMPOUND"
+  },
+  {
+   "award_id": "19AQMM24P0989",
+   "obligated_usd": 456142.92,
+   "origin": "State award",
+   "recipient": "GOVPLACE, LLC",
+   "status": "ended",
+   "title": "---------- COMMENTS: APPROVED ON BEHALF OF THE DEPARTMENT CIO   MILLERD FOR MTGARRETT  ASSET ALIGNMENT: OKAY PSC: OKAY UII ALIGNMENT REVIEWED - INV - CONSULAR ENTERPRISE INFRASTRUC"
+  },
+  {
+   "award_id": "19TH2026P2141",
+   "obligated_usd": 328959.95,
+   "origin": "State award",
+   "recipient": "CHAIYAGARN CONSULTING COMPANY LIMITED",
+   "status": "ended",
+   "title": "03161209142, 03161309174 ILEA - LAPTOP AND WORKSTATION REPLACEMENT (26Q0062)"
+  },
+  {
+   "award_id": "72066822P00020",
+   "obligated_usd": 155475.0,
+   "origin": "Former USAID award",
+   "recipient": "4G TELECOM LTD",
+   "status": "active",
+   "title": "INTERNET SERVICE PROVIDER (ISP) INTERNET LINK (FIBER) TO THE USG EMBASSY"
+  },
+  {
+   "award_id": "72066823C00001",
+   "obligated_usd": 138461.0,
+   "origin": "Former USAID award",
+   "recipient": "INFO GAIN CONSULTING LLC",
+   "status": "ended",
+   "title": "RC CABLING"
+  },
+  {
+   "award_id": "19C01525P0114",
+   "obligated_usd": 133834.8,
+   "origin": "State award",
+   "recipient": "UNIQUE TECHNOLOGY SYSTEMS LLC",
+   "status": "ended",
+   "title": "35/41 BLOCKCHAIN LICENSES FOR DEA AND DHS VETTED UNITS/0825"
+  },
+  {
+   "award_id": "7200AA21C00078",
+   "obligated_usd": 126536.0,
+   "origin": "Former USAID award",
+   "recipient": "GOVERNMENT RETIREMENT & BENEFITS, INC.",
+   "status": "active",
+   "title": "THE HUMAN CAPITAL SERVICE CENTER (HCSC)/EMPLOYEES SERVICES AND BENEFITS (ESB) PROVIDES RETIREMENT AND BENEFITS COUNSELING, ANNUITY AND BENEFITS ESTIMATES, AND OTHER SERVICES IN SUP"
+  },
+  {
+   "award_id": "72001G22C00004",
+   "obligated_usd": 115607.89,
+   "origin": "Former USAID award",
+   "recipient": "RIGHTSTAR INC",
+   "status": "active",
+   "title": "FOOTPRINTS APPLICATION AND LICENSE"
+  },
+  {
+   "award_id": "19GT5025P1121",
+   "obligated_usd": 102500.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "ended",
+   "title": "INL-G MRI JSR UFED 04 GETAC LICENSE RENEWAL -CICANG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2860411.65,
+  "2026": 668948.14,
+  "2027": 0.0
+ },
+ "obligated_usd": 3529359.79,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-tools-products-hardware-and-perpetual-license-softw/",
+ "sector": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

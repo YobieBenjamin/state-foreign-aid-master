@@ -1,0 +1,91 @@
+{
+ "awards": 9,
+ "awards_covering_other_countries": 0,
+ "country": "Netherlands",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2716.4,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA25AC0033",
+   "obligated_usd": 20745000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CY 2025 OPCW ASSESSED CONTRIBUTION PAID WITH FY 2025 FUNDING"
+  },
+  {
+   "award_id": "SBOIOA26AC0027",
+   "obligated_usd": 20523999.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CY 2026 OPCW ASSESSED CONTRIBUTION PAID WITH FY 2026 FUNDING"
+  },
+  {
+   "award_id": "SEUACE25VC0002",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE L EUROPE",
+   "status": "ended",
+   "title": "THIS CONTRIBUTION IS FOR THE ACTIVITIES AND PRIORITIES OF THE REGISTER OF DAMAGE IN SUPPORT OF DOCUMENTATION AND COLLECTION OF EVIDENCE AND CLAIMS, LOSS AND/OR INJURY  CAUSED BY TH"
+  },
+  {
+   "award_id": "SLMAQM21CA3402",
+   "obligated_usd": 493250.0,
+   "origin": "State award",
+   "recipient": "STICHTING T.M.C. ASSER INSTITUUT",
+   "status": "ended",
+   "title": "TO SUPPORT THE GLOBAL COUNTERTERRORISM FORUM (GCTF)"
+  },
+  {
+   "award_id": "SBOIOA26AC0036",
+   "obligated_usd": 325347.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2025 - 2026 FOR THE HAGUE CONFERENCE ON PRIVATE INTERNATIONAL LAW (HCOPIL OR HCCH)"
+  },
+  {
+   "award_id": "SBOIOA25AC0016",
+   "obligated_usd": 302098.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2024 - 2025 FOR THE HAGUE CONFERENCE ON PRIVATE INTERNATIONAL LAW (HCOPIL OR HCCH)"
+  },
+  {
+   "award_id": "SBOIOA26AC0039",
+   "obligated_usd": 147429.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR INTERNATIONAL BUREAU OF PERMANENT COURT OF ARBITRATION (IBPCA)"
+  },
+  {
+   "award_id": "SBOIOA25AC0035",
+   "obligated_usd": 143390.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2025 FOR INTERNATIONAL BUREAU OF PERMANENT COURT OF ARBITRATION (IBPCA)"
+  },
+  {
+   "award_id": "SLMAQM21GR3432",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "STICHTING GLOBAL FORUM ON CYBER EXPERTISE",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO PROVIDE PLATFORMS FOR CYBER POLICYMAKERS, PRACTITIONERS AND EXPERTS FROM DIFFERENT COUNTRIES AND REGIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1938738.91,
+  "2026": 41741774.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 43680513.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/netherlands/",
+ "window": "FY2025-FY2027"
+}

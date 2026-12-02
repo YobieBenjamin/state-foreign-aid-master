@@ -1,0 +1,97 @@
+{
+ "awards": 100,
+ "currently_funded": 20,
+ "data_date": "2026-12-02",
+ "former_usaid": 77,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0149",
+   "obligated_usd": 9516516.87,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "active",
+   "title": "SOFTWARE AI FACIAL RECOGNITION"
+  },
+  {
+   "award_id": "72MC1025N00006",
+   "obligated_usd": 6056695.26,
+   "origin": "Former USAID award",
+   "recipient": "V3GATE, LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW AWARD FOR THE ORACLE ENTERPRISE UNLIMITED LICENSE AGREEMENT (ULA) BUNDLES AND SUPPORT"
+  },
+  {
+   "award_id": "72MC1022N00004",
+   "obligated_usd": 4502104.21,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW CONTRACT FOR THE CDWG MICROSOFT ELA FOLLOW-ON"
+  },
+  {
+   "award_id": "72MC1023C00001",
+   "obligated_usd": 4240840.21,
+   "origin": "Former USAID award",
+   "recipient": "WOLFTEK MISSION GROUP, LLC",
+   "status": "active",
+   "title": "CISCO SMARTNET RENEWAL"
+  },
+  {
+   "award_id": "191NLE24F0027",
+   "obligated_usd": 3599307.61,
+   "origin": "State award",
+   "recipient": "CGI FEDERAL INC.",
+   "status": "active",
+   "title": "MS DYNAMIC DEVELOPMENT IMAC: PROCURING PROFESSIONAL SERVICES FOR IMPLEMENTING THE FOLLOWING INTEGRATED PRODUCT TEAMS (IPTS) SOLUTIONS: INTERAGENCY AGREEMENTS (IAA) LETTERS OF AGREE"
+  },
+  {
+   "award_id": "72MC1024C00005",
+   "obligated_usd": 3380656.34,
+   "origin": "Former USAID award",
+   "recipient": "KAIVA TECH, LLC",
+   "status": "active",
+   "title": "PALO ALTO EA SUBS SUPPORT HARDWARE THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW ENTERPRISE AGREEMENT AWARD FOR PALO ALTO OM ANNUAL SUBSCRIPTION SUPPORT LICENSES AND HARDWARE C"
+  },
+  {
+   "award_id": "72MC1022M00004",
+   "obligated_usd": 3273563.29,
+   "origin": "Former USAID award",
+   "recipient": "UNISON SOFTWARE INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS FOR THE GLAAS (PRISM) LICENSE RENEWAL (JAN 2022 - DEC 2026)"
+  },
+  {
+   "award_id": "191NLE25C0050",
+   "obligated_usd": 1248695.0,
+   "origin": "State award",
+   "recipient": "DILIGENT ESECURITY INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "CONTRACT IN THE AMOUNT $521,437"
+  },
+  {
+   "award_id": "191NLE26P0031",
+   "obligated_usd": 1124593.0,
+   "origin": "State award",
+   "recipient": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
+   "status": "active",
+   "title": "CHAINALYSIS SOFTWARE LICENSES"
+  },
+  {
+   "award_id": "72MC1023N00006",
+   "obligated_usd": 889836.65,
+   "origin": "Former USAID award",
+   "recipient": "V3GATE, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROCURE SALESFORCE LICENSES FOR THE PERIOD OF JUNE 1, 2023 TO MARCH 31, 2024 VIA THE DOS BPA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26827800.87,
+  "2026": 17523899.97,
+  "2027": 0.0
+ },
+ "obligated_usd": 44351700.84,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-application-development-software-perpetual-license-software/",
+ "sector": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

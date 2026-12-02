@@ -1,0 +1,99 @@
+{
+ "awards": 129,
+ "awards_covering_other_countries": 2,
+ "country": "Moldova",
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -15021043.95,
+ "former_usaid": 41,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP23GR0411",
+   "obligated_usd": 35000000.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "STRENGTHENING CYBERSECURITY CAPABILITIES AND BUILDING SUSTAINABLE LOCAL KNOWLEDGE TO COUNTER AND WITHSTAND CYBER-ATTACKS ACROSS EUROPE, EURASIA, AND CENTRAL ASIA"
+  },
+  {
+   "award_id": "72011722C00002",
+   "obligated_usd": 10105411.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "RCRA'S GOAL IS TO STIMULATE A SUSTAINABLE AND INCLUSIVE RECOVERY FROM THE REGIONAL CRISIS CAUSED BY THE RUSSIAN INVASION OF UKRAINE, BY ACCELERATING THE TRANSFORMATIVE, CLIMATE-RES"
+  },
+  {
+   "award_id": "72011718CA00002",
+   "obligated_usd": 6609658.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "ended",
+   "title": "COMUNITATEA MEA"
+  },
+  {
+   "award_id": "7200AA23F00003",
+   "obligated_usd": 5800000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/OTI MOLDOVA INITIAL FUNDING REQ"
+  },
+  {
+   "award_id": "72011721C00001",
+   "obligated_usd": 5271838.63,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE FUTURE TECHNOLOGIES ACTIVITY (FTA) WILL ENHANCE THE COMPETITIVENESS OF THE MOLDOVAN TRANSFORMATIVE SECTORS, INCLUDING LIGHT MANUFACTURING, INFORMATION AND COMMUNICATION TECHNOL"
+  },
+  {
+   "award_id": "72011722C00001",
+   "obligated_usd": 4950000.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "active",
+   "title": "MISRA GOAL IS TO STIMULATE A SUSTAINABLE AND INCLUSIVE RECOVERY FROM THE REGIONAL CRISIS, IMPROVE THE INSTITUTIONAL, BUSINESS, AND TRADE ENABLING ENVIRONMENT IN MOLDOVA BY SUPPORTI"
+  },
+  {
+   "award_id": "SPRMCO25VC0018",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "WORLD HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "TO SUPPORT THE WHO UKRAINE SITUATION REGIONAL REFUGEE RESPONSE PLAN"
+  },
+  {
+   "award_id": "SPRMCO24VC0067",
+   "obligated_usd": 3050000.0,
+   "origin": "State award",
+   "recipient": "UNFPA",
+   "status": "ended",
+   "title": "TO SUPPORT REFUGEES FROM UKRAINE ACROSS EUROPE"
+  },
+  {
+   "award_id": "72011723F00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS TASK ORDER 3 (TO3) IS TO SUPPORT THE MOLDOVAN GOVERNMENT EFFORTS TO IMPLEMENT JUSTICE REFORM AND PROMOTE ITS ANTI-CORRUPTION COMMITMENTS"
+  },
+  {
+   "award_id": "191NLE23F0047",
+   "obligated_usd": 2825723.89,
+   "origin": "State award",
+   "recipient": "GLOBAL SOLUTIONS VENTURES, LLC",
+   "status": "ended",
+   "title": "MOLDOVA PRE-VETTING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 50207154.23,
+  "2026": 30533563.25,
+  "2027": 0.0
+ },
+ "obligated_usd": 80740717.48,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/moldova/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19DR8626P1750",
+   "obligated_usd": 243205.68,
+   "origin": "State award",
+   "recipient": "SAFEWARE INC",
+   "status": "ended",
+   "title": "PROTECTION EQUIPMENT CLAN LAB TEAM"
+  },
+  {
+   "award_id": "19C01526P0112",
+   "obligated_usd": 194519.0,
+   "origin": "State award",
+   "recipient": "LASER SHOT, INC.",
+   "status": "ended",
+   "title": "37/ESCIG/MARKSMANSHIP-SHOOTING TRAINING SIMULATOR/0926"
+  },
+  {
+   "award_id": "19TH2025P0281",
+   "obligated_usd": 113455.92,
+   "origin": "State award",
+   "recipient": "SAMYAK SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "03161225001-PRECURSOR CHEMICAL TESTING_DEA/INL"
+  },
+  {
+   "award_id": "19C01524P0297",
+   "obligated_usd": 10800.0,
+   "origin": "State award",
+   "recipient": "DNR USA GROUP LLC",
+   "status": "ended",
+   "title": "45/JINEN/MOTION PLATFORM SYSTEM FOR RIVERINE TRAINING/1024"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 124255.92,
+  "2026": 437724.68,
+  "2027": 0.0
+ },
+ "obligated_usd": 561980.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/operation-training-devices/",
+ "sector": "OPERATION TRAINING DEVICES",
+ "window": "FY2025-FY2027"
+}

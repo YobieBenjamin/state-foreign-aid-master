@@ -1,0 +1,97 @@
+{
+ "awards": 126,
+ "currently_funded": 57,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SIS70025GR0016",
+   "obligated_usd": 1656885.0,
+   "origin": "State award",
+   "recipient": "THE WILLIAM FOXWELL ALBRIGHT INSTITUTE OF ARCHAEOLOGICAL RESEARCH IN JERUSALEM",
+   "status": "active",
+   "title": "ADVANCE THE PRESERVATION AND PROTECTION OF THE CULTURAL HERITAGE IN ISRAEL VIA PROJECTS THAT IMPROVE THE STATES OF CONSERVATION OF ARCHEOLOGICAL SITES, HISTORIC SITES AND ARCHIVES "
+  },
+  {
+   "award_id": "SJO10025GR0007",
+   "obligated_usd": 1600000.0,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CENTER OF RESEARCH, INCORPORATED",
+   "status": "active",
+   "title": "ADVANCING PRESERVATION AND PROTECTION OF CULTURAL HERITAGE IN THE HOLY LAND: THE PALACE AND PORT AT KALLIRHOE ON THE DEAD SEA"
+  },
+  {
+   "award_id": "SNP40026GR0006",
+   "obligated_usd": 442161.0,
+   "origin": "State award",
+   "recipient": "RESILIENCE LABS",
+   "status": "active",
+   "title": "STRUCTURAL RENOVATION OF THE HERITAGE PEDESTRIAN BRIDGE AT THE PASHUPATINATH TEMPLE COMPLEX"
+  },
+  {
+   "award_id": "SLE20026GR0008",
+   "obligated_usd": 436827.0,
+   "origin": "State award",
+   "recipient": "BEIT EL BARAKA",
+   "status": "active",
+   "title": "PRESERVING CHHIM'S ROMAN TEMPLE, BYZANTINE BASILICA AND ARCHAEOLOGICAL HERITAGE WHILE REVITALIZING ITS OLIVE OIL TRADITION TO DRIVE SUSTAINABLE RURAL ECONOMIC GROWTH AND SHOWCASE U"
+  },
+  {
+   "award_id": "SJO10026GR0003",
+   "obligated_usd": 410522.0,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CENTER OF RESEARCH, INCORPORATED",
+   "status": "active",
+   "title": "CONSERVATION OF THE ROMAN IMPERIAL (2ND-CENTURY A"
+  },
+  {
+   "award_id": "SIS50026CA0013",
+   "obligated_usd": 391834.0,
+   "origin": "State award",
+   "recipient": "ASSOCIAZIONE PRO TERRA SANCTA ETS",
+   "status": "active",
+   "title": "TO PROTECT AND PRESERVE THE HISTORICAL, ARTISTIC, AND ARCHAEOLOGICAL HERITAGE OF CHRISTIANITY IN THE CITY OF TAYBEH THROUGH THE CONTINUATION OF THE CONSERVATION AND REHABILITATION "
+  },
+  {
+   "award_id": "SSY40026GR0004",
+   "obligated_usd": 379890.0,
+   "origin": "State award",
+   "recipient": "HERITAGE FOR PEACE (PATRIMONIO POR LA PAZ)",
+   "status": "active",
+   "title": "ASSESS, DOCUMENT, AND DESIGN A STRATEGIC ROADMAP FOR PRESERVING SYRIA 'S CULTURAL HERITAGE IN THE CONTEXT OF POST-CONFLICT RECOVERY AND NATIONAL REBUILDING"
+  },
+  {
+   "award_id": "STU15026GR0004",
+   "obligated_usd": 375000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE SECOND PHASE OF CRITICAL STABILIZATION INTERVENTIONS AND FURTHER PROGRESS ON THE RECONSTRUCTION AND REHABILITATION TO ANTIOCH'S GREEK ORTHODOX CHURCH, DEDICATED TO S"
+  },
+  {
+   "award_id": "SAL60026GR0014",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "CULTURAL HERITAGE WITHOUT BORDERS ALBANIA",
+   "status": "active",
+   "title": "THE DRINO VALLEY MONASTERIES CULTURAL ROUTES: DEVELOPING AN ECONOMICALLY SUSTAINABLE MODEL FOR HERITAGE PRESERVATION ? PHASE II"
+  },
+  {
+   "award_id": "SCB60026GR0011",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE \"FOUNDATIONS OF FREEDOM: WORLD MONUMENTS FUND AND THE PHNOM BAKHENG TEMPLE CONSERVATION PROJECT\" AS PART OF AFCP FREEDOM 250 SPECIAL EDITION GRANT PROGRAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1519383.85,
+  "2026": 10708585.85,
+  "2027": 0.0
+ },
+ "obligated_usd": 12227969.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/u-s-ambassadors-fund-for-cultural-preservation/",
+ "sector": "U.S. AMBASSADORS FUND FOR CULTURAL PRESERVATION",
+ "window": "FY2025-FY2027"
+}

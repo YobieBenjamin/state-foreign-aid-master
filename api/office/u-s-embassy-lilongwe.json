@@ -1,0 +1,97 @@
+{
+ "awards": 43,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19M16025F0026",
+   "obligated_usd": 108056.2,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE FOR STATE"
+  },
+  {
+   "award_id": "19M16025F0032",
+   "obligated_usd": 104859.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE FOR USAID- DEC 2024 TO MARCH 2025 (TASK ORDER)"
+  },
+  {
+   "award_id": "19M16025P1501",
+   "obligated_usd": 55474.42,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH COLLECTION"
+  },
+  {
+   "award_id": "19M16025F0034",
+   "obligated_usd": 49950.0,
+   "origin": "State award",
+   "recipient": "AGS (LILONGWE) LIMITED",
+   "status": "ended",
+   "title": "SAMUEL KOUAME - PACK OUT TO WASHINGTON DC, USA AND LOME TOGO"
+  },
+  {
+   "award_id": "19M16026P0929",
+   "obligated_usd": 27458.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HIPPO VIEW LODGE CONFERENCE SPACE RESERVATION-PEPFAR"
+  },
+  {
+   "award_id": "19M16025F0043",
+   "obligated_usd": 26935.0,
+   "origin": "State award",
+   "recipient": "AGS (LILONGWE) LIMITED",
+   "status": "ended",
+   "title": "BPA FOR UAB AND HHE LINDA ARMSTRONG - USAID"
+  },
+  {
+   "award_id": "19M16025F0006",
+   "obligated_usd": 26680.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BETTINA BOATENG PACK OUT TO MADAGASCAR"
+  },
+  {
+   "award_id": "19M16025P1103",
+   "obligated_usd": 25160.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "JOSEPHINE KITONGO REPATRIATION PACK OUT TO KAMPALA, UGANDA"
+  },
+  {
+   "award_id": "19M16025F0042",
+   "obligated_usd": 23900.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ALPHA CHAPENDAMA PACK-OUT TO LUSAKA, ZAMBIA"
+  },
+  {
+   "award_id": "19M16025P0109",
+   "obligated_usd": 23483.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "VXP-949 MOTOROLA RADIOS - USAID"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 488368.69,
+  "2026": -2988.18,
+  "2027": 0.0
+ },
+ "obligated_usd": 485380.51,
+ "office": "U.S. EMBASSY LILONGWE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lilongwe/",
+ "window": "FY2025-FY2027"
+}

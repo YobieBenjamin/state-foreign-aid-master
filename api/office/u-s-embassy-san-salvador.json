@@ -1,0 +1,97 @@
+{
+ "awards": 99,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19ES6025P0006",
+   "obligated_usd": 248362.68,
+   "origin": "State award",
+   "recipient": "TECHNOLOGY AND SERVICES SOLUTIONS S.A. DE C.V.",
+   "status": "ended",
+   "title": "BUILDING REMODEL"
+  },
+  {
+   "award_id": "SES60026GR0006",
+   "obligated_usd": 224586.0,
+   "origin": "State award",
+   "recipient": "FUNDACION NACIONAL DE ARQUEOLOGIA DE EL SALVADOR",
+   "status": "active",
+   "title": "CONSERVE PREVIOUSLY EXCAVATED ARCHAEOLOGICAL STRUCTURES AT CIHUATAN, CREATE THE FIRST SALVADORAN SITE GUIDEBOOK, AND INSTALL INTERPRETATIVE SIGNAGE TO ENHANCE VISITOR EXPERIENCE AN"
+  },
+  {
+   "award_id": "19ES6026P0695",
+   "obligated_usd": 172000.0,
+   "origin": "State award",
+   "recipient": "MSAB INCORPORATED",
+   "status": "ended",
+   "title": "INL ES - CE - XRY MOBILE FORENSIC SOFTWARE FOR CIF"
+  },
+  {
+   "award_id": "19ES6026P0781",
+   "obligated_usd": 160419.58,
+   "origin": "State award",
+   "recipient": "TECH CITY S.A. DE C.V.",
+   "status": "active",
+   "title": "BUILDING MAINTENANCE"
+  },
+  {
+   "award_id": "19ES6026P0552",
+   "obligated_usd": 107913.55,
+   "origin": "State award",
+   "recipient": "TECHNOLOGY AND SERVICES SOLUTIONS S.A. DE C.V.",
+   "status": "ended",
+   "title": "CAMERA SYSTEM"
+  },
+  {
+   "award_id": "19ES6024P0047",
+   "obligated_usd": 103050.0,
+   "origin": "State award",
+   "recipient": "TECH CITY S.A. DE C.V.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19ES6025F0157",
+   "obligated_usd": 98907.0,
+   "origin": "State award",
+   "recipient": "TELEMOVIL EL SALVADOR, S.A. DE C.V.",
+   "status": "ended",
+   "title": "CELLPHONE SERVICE"
+  },
+  {
+   "award_id": "19ES6025P0634",
+   "obligated_usd": 92925.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - KOPEAN SEDAN F/ SIU REPLACE PR# PR15199972"
+  },
+  {
+   "award_id": "19ES6025P0602",
+   "obligated_usd": 84136.41,
+   "origin": "State award",
+   "recipient": "NEGOCIOS, INVERSIONES Y TECNOLOGIA,S.A. DE C.V.",
+   "status": "ended",
+   "title": "ION SCANNER FOR PNC DAN"
+  },
+  {
+   "award_id": "19ES6025P0603",
+   "obligated_usd": 84136.41,
+   "origin": "State award",
+   "recipient": "NEGOCIOS, INVERSIONES Y TECNOLOGIA,S.A. DE C.V.",
+   "status": "ended",
+   "title": "ION SCANNER DEVICES F/SIU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1274769.73,
+  "2026": 1241005.2,
+  "2027": 96415.4
+ },
+ "obligated_usd": 2612190.33,
+ "office": "U.S. EMBASSY SAN SALVADOR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-san-salvador/",
+ "window": "FY2025-FY2027"
+}

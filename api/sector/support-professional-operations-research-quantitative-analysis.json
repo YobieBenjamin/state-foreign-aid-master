@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA23C00091",
+   "obligated_usd": 2259987.32,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "EPIC IDEAS"
+  },
+  {
+   "award_id": "19EC7525P0106",
+   "obligated_usd": 16000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR14948757: SUITABILITY ASSESSMENT METHODOLOGY FOR JUSTICE"
+  },
+  {
+   "award_id": "19EC7524P0798",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ANTI-CORRUPTION INVESTIGATIVE JOURNALIST PROJECT"
+  },
+  {
+   "award_id": "7200AA22F50027",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "ended",
+   "title": "DATA SEED BUY IN AND LICENSES"
+  },
+  {
+   "award_id": "72038324P00009",
+   "obligated_usd": -6737.5,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID SRI LANKA-MALDIVES OUTREACH SUPPORT ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2269249.82,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2269249.82,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-operations-research-quantitative-analysis/",
+ "sector": "SUPPORT- PROFESSIONAL: OPERATIONS RESEARCH/QUANTITATIVE ANALYSIS",
+ "window": "FY2025-FY2027"
+}

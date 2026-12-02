@@ -1,0 +1,97 @@
+{
+ "awards": 359,
+ "currently_funded": 40,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25GR0022",
+   "obligated_usd": 315860780.03,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT NED WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "SAQMMA26GR0011",
+   "obligated_usd": 315000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT THE NED 'S WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "SAQMMA26CA0036",
+   "obligated_usd": 250500000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "DELIVER COST-EFFECTIVE, HIGH-QUALITY INTEGRATED HEALTH SERVICES THROUGH STRENGTHENED COMMUNITY AND FACILITY-BASED HEALTH WORKERS USING FAITH- AND COMMUNITY-BASED PLATFORMS, WITH A "
+  },
+  {
+   "award_id": "SAQMIP26CA0007",
+   "obligated_usd": 150000000.0,
+   "origin": "State award",
+   "recipient": "ZIPLINE INTERNATIONAL INC",
+   "status": "active",
+   "title": "ENHANCE AND EXPAND RECIPIENT 'S AUTONOMOUS DRONE DELIVERY NETWORK ACROSS UP TO FIVE STRATEGICALLY SELECTED AFRICAN COUNTRIES"
+  },
+  {
+   "award_id": "SAQMIP26GR0017",
+   "obligated_usd": 128339677.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "TO FUND THE PURCHASE OF LENACAPAVIR FOR PREP THROUGH WAMBO"
+  },
+  {
+   "award_id": "SAQMIP23GR0411",
+   "obligated_usd": 35000000.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "STRENGTHENING CYBERSECURITY CAPABILITIES AND BUILDING SUSTAINABLE LOCAL KNOWLEDGE TO COUNTER AND WITHSTAND CYBER-ATTACKS ACROSS EUROPE, EURASIA, AND CENTRAL ASIA"
+  },
+  {
+   "award_id": "SAQMIP24CA5419",
+   "obligated_usd": 24190000.0,
+   "origin": "State award",
+   "recipient": "CQR INC.",
+   "status": "active",
+   "title": "THE CLOUD GLOBAL PROGRAM IS DESIGNED TO INCREASE PARTNERS' CYBER RESILIENCY, WITH A FOCUS ON UPGRADING ITS DATA SERVICES AND CLOUD-BASED BACK-UPS"
+  },
+  {
+   "award_id": "SAQMIP25GR0021",
+   "obligated_usd": 16500000.0,
+   "origin": "State award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "TO SUSTAIN THE ANNUAL OPERATIONS AND PROGRAMS OF THE ASIA FOUNDATION"
+  },
+  {
+   "award_id": "SAQMMA26GR0033",
+   "obligated_usd": 13000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FINANCIAL SUPPORT FOR THE RECONSTRUCTION OF THE REPUBLIC OF THE MARSHALL ISLANDS ' PARLIAMENT BUILDING, IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT"
+  },
+  {
+   "award_id": "SAQMIP23CA0170",
+   "obligated_usd": 9866798.21,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO TRAIN AND EQUIP AN INTERAGENCY NATIONAL OPERATIONS CENTER TO COORDINATE MULTI-AGENCY CRISIS RESPONSE TO TERRORIST ATTACKS AND OTHER DISASTERS IN MOGADISHU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 344561725.9,
+  "2026": 932110294.04,
+  "2027": 0.0
+ },
+ "obligated_usd": 1276672019.94,
+ "office": "OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division/",
+ "window": "FY2025-FY2027"
+}

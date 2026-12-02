@@ -1,0 +1,97 @@
+{
+ "awards": 63,
+ "currently_funded": 32,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SINTOA26VC0001",
+   "obligated_usd": 156055000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "FY 2026 REGULAR IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS CHILDREN'S FUND UNICEF"
+  },
+  {
+   "award_id": "SISNEX26VC0002",
+   "obligated_usd": 74314716.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NONPROLIFERATION, ANTI-TERRORISM, DEMINING, AND RELATED PROGRAMS (NADR) FUNDING PLEDGED AS THE 2025 U"
+  },
+  {
+   "award_id": "SINTOA26VC0013",
+   "obligated_usd": 57577500.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS OCHA"
+  },
+  {
+   "award_id": "SISNEX26VC0011",
+   "obligated_usd": 51000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "NADR VOLUNTARY CONTRIBUTION TO IAEA FOR CHORNOBYL PROJECT"
+  },
+  {
+   "award_id": "SINTOA24VC0051",
+   "obligated_usd": 48835353.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR THE MULTILATERAL FUND FOR THE IMPLEMENTATION OF THE MONTREAL PROTOCOL MLF"
+  },
+  {
+   "award_id": "SINTOA26VC0022",
+   "obligated_usd": 36405000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE MULTILATERAL FUND FOR THE IMPLEMENTATION OF THE MONTREAL PROTOCOL"
+  },
+  {
+   "award_id": "SINTOA24VC0086",
+   "obligated_usd": 21862512.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR UN RESIDENT COORDINATOR RC PROGRAM"
+  },
+  {
+   "award_id": "SINTOA26VC0012",
+   "obligated_usd": 20722500.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR UN RESIDENT COORDINATOR RC PROGRAM"
+  },
+  {
+   "award_id": "SISNEX26VC0005",
+   "obligated_usd": 14701000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SINTOA24VC0088",
+   "obligated_usd": 12000000.0,
+   "origin": "State award",
+   "recipient": "UN WOMEN",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS ENTITY FOR GENDER EQUALITY AND THE EMPOWERMENT OF WOMEN UN WOMEN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 115340000.0,
+  "2026": 451667994.0,
+  "2027": -15000.0
+ },
+ "obligated_usd": 566992994.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/voluntary-contributions-to-international-organizations/",
+ "sector": "VOLUNTARY CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS",
+ "window": "FY2025-FY2027"
+}

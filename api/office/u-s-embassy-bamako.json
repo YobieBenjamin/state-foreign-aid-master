@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19ML2026P0757",
+   "obligated_usd": 53953.73,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR16198785: OFFICE SPACE RENOVATION WORKS AT POINT G"
+  },
+  {
+   "award_id": "19ML2025P0188",
+   "obligated_usd": 19942.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICASS SPARE PARTS REQUEST FOR OFFICIAL VEHICLES"
+  },
+  {
+   "award_id": "19ML2025P0380",
+   "obligated_usd": 19092.63,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICASS GASOLINE FOR OFFICIAL VEHICLES"
+  },
+  {
+   "award_id": "19ML2025P0659",
+   "obligated_usd": 15044.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MARIAMA BRITEL SWIFT HHE SHIPPING TO RABAT - MOROCCO"
+  },
+  {
+   "award_id": "19ML2025P0656",
+   "obligated_usd": 12145.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15413655: USAID: MOHAMED ZAHAR HHE SHIPPING TO CABO NEGRO"
+  },
+  {
+   "award_id": "19ML2023D0004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "PR11227006: XEROX COPIERS REPAIR AND MAINTENANCE"
+  },
+  {
+   "award_id": "19ML2027A0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "LE STAFF MEDICAL BENEFIT POLYCLINIQUE NOTRE SANTE"
+  },
+  {
+   "award_id": "SML20022GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+   "status": "ended",
+   "title": "TO MAKE MANUSCRIPTS ACCESSIBLE TO COMMUNITIES BEYOND TIMBUKTU, HELP RAISE THE PUBLIC AWARENESS AND REINFORCE SHARED MALIAN IDENTITY, WHICH IS ESSENTIAL TO U"
+  },
+  {
+   "award_id": "SML20024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION POUR LE DEVELOPPEMENT ET LA PAIX AU NORD DU MALI",
+   "status": "ended",
+   "title": "THIS PROGRAM AIMS TO CREATE A SECURE AND SUSTAINABLE WATER SOURCE FOR THE 2,400 RESIDENTS OF AL-OURCHE THAT WILL PROVIDE SUFFICIENT QUANTITY AND QUALITY OF WATER TO MEET THEIR NEED"
+  },
+  {
+   "award_id": "SML20024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AFRICA MASKENT",
+   "status": "ended",
+   "title": "KOURSALE WATER AND IRRIGATION PROJECT (KOULIKORO REGION) AIMS TO ENSURE A RELIABLE WATER SUPPLY AND EFFICIENT IRRIGATION SYSTEM FOR YEAR-ROUND AGRICULTURAL PRODUCTION IN KOURSALE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 106003.93,
+  "2026": 14174.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 120178.66,
+ "office": "U.S. EMBASSY BAMAKO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bamako/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19PM0726F0143",
+   "obligated_usd": 46083.32,
+   "origin": "State award",
+   "recipient": "AMERICAN BEDDING MFG., LLC",
+   "status": "ended",
+   "title": "BED FRAMES & MATTRESSES"
+  },
+  {
+   "award_id": "19AQMA26F0208",
+   "obligated_usd": 41638.53,
+   "origin": "State award",
+   "recipient": "ETHAN ALLEN RETAIL, INC.",
+   "status": "ended",
+   "title": "FURNITURE FOR ONE RESIDENCE - INL BUY-IN"
+  },
+  {
+   "award_id": "19AQMA26F0650",
+   "obligated_usd": 40746.67,
+   "origin": "State award",
+   "recipient": "ETHAN ALLEN RETAIL, INC.",
+   "status": "ended",
+   "title": "RESIDENTIAL FURNITURE FROM DEPARTMENT BPA"
+  },
+  {
+   "award_id": "19AQMA25F0520",
+   "obligated_usd": 11914.2,
+   "origin": "State award",
+   "recipient": "ETHAN ALLEN RETAIL, INC.",
+   "status": "ended",
+   "title": "RESIDENTIAL FURNITURE FROM DEPARTMENT BPA"
+  },
+  {
+   "award_id": "19CS8024P0697",
+   "obligated_usd": 715.92,
+   "origin": "State award",
+   "recipient": "MUEBLES METALICOS ALVARADO SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "191NLE20P0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TOP BODY ARMOR, LLC USA",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER FOR BUNK BEDS AND RELATED DORMITORY ACCESSORIES FOR $540,506"
+  },
+  {
+   "award_id": "19AQMA25F0149",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ETHAN ALLEN RETAIL, INC.",
+   "status": "ended",
+   "title": "RESIDENTIAL FURNITURE FROM DEPARTMENT BPA"
+  },
+  {
+   "award_id": "19AQMA25F0150",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ETHAN ALLEN RETAIL, INC.",
+   "status": "ended",
+   "title": "RESIDENTIAL FURNITURE FROM DEPARTMENT BPA"
+  },
+  {
+   "award_id": "72062024P00084",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "OSTYN - NEWMAN, INC.",
+   "status": "ended",
+   "title": "MISSION DIRECTOR'S RESIDENCE NEW FURNITURE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12630.12,
+  "2026": 128468.52,
+  "2027": 0.0
+ },
+ "obligated_usd": 141098.64,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/household-furniture/",
+ "sector": "HOUSEHOLD FURNITURE",
+ "window": "FY2025-FY2027"
+}

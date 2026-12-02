@@ -1,0 +1,43 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 0,
+ "country": "Slovenia",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -461125.38,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSI60024GR0026",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SLOVENSKA TISKOVNA AGENCIJA",
+   "status": "ended",
+   "title": "THE GOAL OF THE PROJECT IS TO SENSITIZE PEOPLE TO DISINFORMATION, TO EMPOWER THEM TO BOTH IDENTIFY AND FIGHT DISINFORMATION, AND TO IMPROVE POLITICAL DISCOURSE"
+  },
+  {
+   "award_id": "SSI60024GR0023",
+   "obligated_usd": -18000.0,
+   "origin": "State award",
+   "recipient": "DRUZTVO PARADA PONOSA",
+   "status": "ended",
+   "title": "\"BUILDING BRIDGES: EMPOWERING LGBTIQ+ REFUGEES AND ASYLUM SEEKERS IN SLOVENIA\" - THE PROJECT WILL ADDRESS THE LACK OF SPECIALIZED SERVICES FOR LGBTIQ+ REFUGEES AND ASYLUM SEEKERS I"
+  },
+  {
+   "award_id": "SINLEC24GR5337",
+   "obligated_usd": -443125.38,
+   "origin": "State award",
+   "recipient": "REGIONALNI DIALOG, ZAVOD ZA ORGANIZACIJO PRIREDITEV IN RAZISKOVANJE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE AWARD IS TO CARRY OUT A PROJECT TO ESTABLISH REGIONAL STANDARDS ON JUDICIAL INDEPENDENCE IN CENTRAL ASIA THROUGH THE ENFORCEMENT OF MERIT-BASED SYSTEMS FOR SELEC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -18000.0,
+  "2026": -443125.38,
+  "2027": 0.0
+ },
+ "obligated_usd": -461125.38,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/slovenia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM19F0024",
+   "obligated_usd": 9646447.75,
+   "origin": "State award",
+   "recipient": "TATITLEK TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "FACILITIES MAINTENANCE FOR STATE ANNEX 1"
+  },
+  {
+   "award_id": "19PE5025C0009",
+   "obligated_usd": 32912.91,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL PD&S CIVIL AND ELECTRIC ENGINEERING FOR REINSTALLATION OF MAIN ELECTRIC CABINET AND CONCRETE COLUMNS THAT SUPPORT MAIN ENTRANCE DOORS"
+  },
+  {
+   "award_id": "19GE5026P0105",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CHASE-KFOURY-CONTRACTING, LLC",
+   "status": "active",
+   "title": "DESIGN BUILD SERVICES"
+  },
+  {
+   "award_id": "72067423P00192",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAINTAIN AND SERVICE GARDEN, LANDSCAPING & IRRIGATION SERVICES FOR THE USAID COMPOUND"
+  },
+  {
+   "award_id": "72067424P00126",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "KEYSTONE TECH",
+   "status": "ended",
+   "title": "PRETORIA BATHROOMS UPGRADES FOR SISONKE BUILDING"
+  },
+  {
+   "award_id": "SAQMMA17F1480",
+   "obligated_usd": -0.01,
+   "origin": "State award",
+   "recipient": "SEMPERSERVE LLC",
+   "status": "ended",
+   "title": "FUNDING OPTION YEAR 1 FOR SEMPERSERVE SECURITY ESCORT SERVICES SAQMMA16D0100/SAQMMA16F2446-OPT YR 1  JONES, PETE W - CONTRACTING OFFICER, A/LM/AQM/IP JONES, SHAY E - COR  IGF::OT::"
+  },
+  {
+   "award_id": "72061224P00012",
+   "obligated_usd": -64.0,
+   "origin": "Former USAID award",
+   "recipient": "FORTIUS GROUP LIMITED",
+   "status": "ended",
+   "title": "CONVERSION OF OLD ELEVATOR ROOM INTO A USABLE OFFICE SPACE FOR USAID/MALAWI"
+  },
+  {
+   "award_id": "72061224P00010",
+   "obligated_usd": -218.02,
+   "origin": "Former USAID award",
+   "recipient": "FORTIUS GROUP LIMITED",
+   "status": "ended",
+   "title": "CONVERSION OF SEG BALCONY INTO A USABLE OFFICE SPACE FOR USAID/MALAWI"
+  },
+  {
+   "award_id": "72061221P00020",
+   "obligated_usd": -1580.83,
+   "origin": "Former USAID award",
+   "recipient": "CHARITON CONSTRUCTION",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALLATION OF ALUMINIUM OFFICE PARTITIONS AT USAID MALAWI  OFFICES IN NICO BUILDING"
+  },
+  {
+   "award_id": "72067424P00115",
+   "obligated_usd": -3061.11,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "WATERPROOFING THE UBUNYE BUILDING BALCONIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6725808.18,
+  "2026": 2828121.29,
+  "2027": 0.0
+ },
+ "obligated_usd": 9553929.47,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-office-buildings/",
+ "sector": "MAINTENANCE OF OFFICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

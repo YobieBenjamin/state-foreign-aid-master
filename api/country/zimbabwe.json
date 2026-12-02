@@ -1,0 +1,99 @@
+{
+ "awards": 71,
+ "awards_covering_other_countries": 2,
+ "country": "Zimbabwe",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -807711.2,
+ "former_usaid": 49,
+ "largest_awards": [
+  {
+   "award_id": "72061323CA00008",
+   "obligated_usd": 1800000.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES ZIMBABWE",
+   "status": "active",
+   "title": "THE GOAL OF THE ACTIVITY IS TO CONTRIBUTE TO INCREASE ACCESS TO MODERN CONTRACEPTION AND REDUCE THE GAP IN UNMET NEED  THROUGH INCREASED ACCESS TO COMPREHENSIVE, VOLUNTARY FAMILY P"
+  },
+  {
+   "award_id": "SPMWRA20GR0055",
+   "obligated_usd": 1152480.72,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $2,250,000 IN NADR CWD ZIMBABWE BILAT"
+  },
+  {
+   "award_id": "19GE5025F0408",
+   "obligated_usd": 1107346.44,
+   "origin": "State award",
+   "recipient": "FIDELITY LIFE MEDICAL AID SOCIETY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "SPMWRA20GR0063",
+   "obligated_usd": 937275.0,
+   "origin": "State award",
+   "recipient": "ANTI-PERSOONSMIJNEN ONTMIJNENDE PRODUCTONTWIKKELING",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $750,000 IN FY20/21 NADR-CWD ZIMBABWE BILATERAL FUNDS"
+  },
+  {
+   "award_id": "72061320F00003",
+   "obligated_usd": 923001.0,
+   "origin": "Former USAID award",
+   "recipient": "ECODIT LLC",
+   "status": "ended",
+   "title": "THE RESILIENCE ANCHORS ACTIVITY WILL SPUR ECONOMIC OPPORTUNITIES WITHIN VULNERABLE COMMUNITIES TO IMPROVE THEIR ABILITY TO COPE WITH AND RECOVER FROM SHOCKS WHILE CONSERVING THE NA"
+  },
+  {
+   "award_id": "19GE5024F0454",
+   "obligated_usd": 911761.77,
+   "origin": "State award",
+   "recipient": "FIDELITY LIFE MEDICAL AID SOCIETY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "72061320C00001",
+   "obligated_usd": 838009.92,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "FEED THE FUTURE ZIMBABWE - FOSTERING AGRIBUSINESS FOR RESILIENT MARKETS (FARM)"
+  },
+  {
+   "award_id": "72061323CA00009",
+   "obligated_usd": 488989.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "active",
+   "title": "FTF NON TIMBER FOREST PRODUCT (NTFP) GLOBAL DEVELOPMENT ALLIANCE (GDA) ACTIVITY"
+  },
+  {
+   "award_id": "720BHA24GR00114",
+   "obligated_usd": 238252.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "2024 NEW CNFA INLAND FREIGHT"
+  },
+  {
+   "award_id": "720BHA24GR00107",
+   "obligated_usd": 100391.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "2024 NEW AWARD FOR CNFA OCEAN FREIGHT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8210106.5,
+  "2026": 240386.31,
+  "2027": 0.0
+ },
+ "obligated_usd": 8450492.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zimbabwe/",
+ "window": "FY2025-FY2027"
+}

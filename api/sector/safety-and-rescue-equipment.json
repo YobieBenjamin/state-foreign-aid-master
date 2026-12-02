@@ -1,0 +1,97 @@
+{
+ "awards": 16,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0044",
+   "obligated_usd": 4082681.84,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "EQUIPMENT INDIVIDUAL TACTICAL GEAR MSS"
+  },
+  {
+   "award_id": "191NLE25P0034",
+   "obligated_usd": 2400000.0,
+   "origin": "State award",
+   "recipient": "JUST-IN-TIME DEVELOPMENT LLC",
+   "status": "ended",
+   "title": "HNP EQUIPMENT GOGGLES, ROPES ETC"
+  },
+  {
+   "award_id": "191NLE25P0055",
+   "obligated_usd": 678144.45,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "EQUIPMENT INDIVIDUAL TACTICAL GEAR MSS"
+  },
+  {
+   "award_id": "191NLE25P0045",
+   "obligated_usd": 249995.0,
+   "origin": "State award",
+   "recipient": "CAFHE, LLC",
+   "status": "ended",
+   "title": "BALLISTIC LAB MICROSCOPE"
+  },
+  {
+   "award_id": "19TT1025P0135",
+   "obligated_usd": 46800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ARMADILLO RIOT SHIELDS"
+  },
+  {
+   "award_id": "19MX9026P0027",
+   "obligated_usd": 44327.9,
+   "origin": "State award",
+   "recipient": "BLUE WATER SALES LLC",
+   "status": "ended",
+   "title": "INL/ WHP"
+  },
+  {
+   "award_id": "19C01526P0137",
+   "obligated_usd": 42757.64,
+   "origin": "State award",
+   "recipient": "RED ORANGE NORTH AMERICA INC.",
+   "status": "ended",
+   "title": "HEAVY DUTY CUTTING MACHINE INSPECTION"
+  },
+  {
+   "award_id": "19MD7025P0051",
+   "obligated_usd": 27695.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE EQUIPMENT FOR TETRA TOWERS"
+  },
+  {
+   "award_id": "191NLE22P0086",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "PLATE CARRIERS"
+  },
+  {
+   "award_id": "19PK3326P1601",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "METAL AND IED DETECTOR FOR BALOCHISTAN POLICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7484353.97,
+  "2026": 87085.54,
+  "2027": 0.0
+ },
+ "obligated_usd": 7571439.51,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/safety-and-rescue-equipment/",
+ "sector": "SAFETY AND RESCUE EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

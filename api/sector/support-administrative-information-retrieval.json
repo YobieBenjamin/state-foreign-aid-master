@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19EC7525P0774",
+   "obligated_usd": 55479.34,
+   "origin": "State award",
+   "recipient": "CELLEBRITE FEDERAL SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "PR15408953-DEA-CELLEBRITE YEARLY SUBSCRIPTION AND INSEYET UPGRADE KIT"
+  },
+  {
+   "award_id": "19UP3026P0104",
+   "obligated_usd": 38831.36,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PR15715559: INL: BIGDATAPEOPLE 2 SOFTWARE SUBSCRIPTION FOR NABU, 01/15/26-01/14/27"
+  },
+  {
+   "award_id": "19AQMM24F1708",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JANE'S GROUP UK LIMITED",
+   "status": "ended",
+   "title": "JANES FEDLINK SUBSCRIPTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 55479.34,
+  "2026": 38831.36,
+  "2027": 0.0
+ },
+ "obligated_usd": 94310.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-information-retrieval/",
+ "sector": "SUPPORT- ADMINISTRATIVE: INFORMATION RETRIEVAL",
+ "window": "FY2025-FY2027"
+}

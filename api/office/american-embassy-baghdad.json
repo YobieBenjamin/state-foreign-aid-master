@@ -1,0 +1,97 @@
+{
+ "awards": 89,
+ "currently_funded": 26,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SIZ10023GR0017",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT THE IRAQI ALUMNI ASSOCIATION DEVELOPMENT PROGRAM"
+  },
+  {
+   "award_id": "SIZ10026GR0016",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "active",
+   "title": "FUND A FOUR-WEEK U"
+  },
+  {
+   "award_id": "SIZ10026GR0017",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT THE U"
+  },
+  {
+   "award_id": "SIZ10026GR0019",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT THE IRAQI YOUNG LEADERS EXCHANGE PROGRAM (IYLEP) ? HIGH SCHOOL, BUILDING LEADERSHIP, CIVIC ENGAGEMENT, AND COMMUNICATION SKILLS AMONG IRAQI HIGH SCHOOL STUDENTS AND AD"
+  },
+  {
+   "award_id": "SIZ10026GR0023",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "BAGHDAD FOUNDATION FOR BUSINESS MANAGEMENT",
+   "status": "active",
+   "title": "TO SUPPORT THE \"BUILDING THE BUSINESS MINDSET IN RURAL IRAQ (ANBAR)\" PROJECT, TO PREPARE 60 IRAQI YOUTH FROM ANBAR PROVINCE FOR ENTRY-LEVEL JOBS IN THE PRIVATE SECTOR"
+  },
+  {
+   "award_id": "SIZ10026GR0029",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "active",
+   "title": "TO IMPLEMENT THE U"
+  },
+  {
+   "award_id": "SIZ10026GR0033",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT THE ENGLISH FOR CAREER PATHWAYS (ECP) PROGRAM, STRENGTHENING ENGLISH LANGUAGE TEACHING IN IRAQ AND PREPARING HCED-SPONSORED STUDENTS AND INSTRUCTORS TO ENGAGE WITH U"
+  },
+  {
+   "award_id": "SIZ10026GR0035",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "active",
+   "title": "TO STRENGTHEN IRAQI UNIVERSITIES' CAPACITY TO PREPARE AN AI-READY WORKFORCE ALIGNED WITH U"
+  },
+  {
+   "award_id": "SIZ10026GR0012",
+   "obligated_usd": 469000.0,
+   "origin": "State award",
+   "recipient": "AL-BAHAA ORGANIZATION FOR DEVELOPMENT OF INFORMATION TECHNOLOGY AND PUBLIC SERVICES",
+   "status": "active",
+   "title": "ESTABLISH AND OPERATE THREE NEW AMERICAN SPACES IN UNDERSERVED IRAQI GOVERNORATES TO EXPAND U"
+  },
+  {
+   "award_id": "SIZ10026GR0018",
+   "obligated_usd": 435800.0,
+   "origin": "State award",
+   "recipient": "AL-BAHAA ORGANIZATION FOR DEVELOPMENT OF INFORMATION TECHNOLOGY AND PUBLIC SERVICES",
+   "status": "active",
+   "title": "TO FUND THE 24-MONTH 'MEET AMERICAN EXPERTS' SPEAKER EXCHANGE PROGRAM, CONNECTING IRAQI ENTREPRENEURS, STUDENTS, AND PROFESSIONALS WITH U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -4703754.76,
+  "2026": 6110219.58,
+  "2027": 0.0
+ },
+ "obligated_usd": 1406464.82,
+ "office": "AMERICAN EMBASSY BAGHDAD",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-baghdad/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24F00008",
+   "obligated_usd": 44433199.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "TO ESTABLISH A NEW CONTRACT FOR FEWS NET'S NEW DECISION SUPPORT TEAM"
+  },
+  {
+   "award_id": "7200AA22M00009",
+   "obligated_usd": 3693768.9,
+   "origin": "Former USAID award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "REGIONAL DISASTER ASSISTANCE PROGRAM RECOMPETE"
+  },
+  {
+   "award_id": "7200AA23F00001",
+   "obligated_usd": 3085349.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISTITION IS TO ESTABLISH A NEW TO FOR FEWS NET PILLAR 3 LIVELIHOOD BASELINE ACTIVITIES"
+  },
+  {
+   "award_id": "19CG5024P0867",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HR: CPU PAYMENT FROM 09/1/2024 TO 08/31/2025"
+  },
+  {
+   "award_id": "7200AA19D00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "unknown",
+   "title": "THE GOAL OF FAMINE EARLY WARNING SYSTEMS NETWORK (FEWS NET) 7 IS TO SUSTAINABLY PREVENT FOOD INSECURITY AND FAMINE"
+  },
+  {
+   "award_id": "7200AA19D00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "unknown",
+   "title": "THE GOAL OF FAMINE EARLY WARNING SYSTEMS NETWORK (FEWS NET) 7 IS TO SUSTAINABLY PREVENT FOOD INSECURITY AND FAMINE"
+  },
+  {
+   "award_id": "7200AA21C00053",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SSG-ADVISORS LLC",
+   "status": "ended",
+   "title": "RFP 720OAA21R00028 TO SUPPORT MAINSTREAMING PRIVATE SECTOR ENGAGEMENT IN HUMANITARIAN PROGRAMMING (MAPS-H)"
+  },
+  {
+   "award_id": "7200AA21M00011",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "PROVIDE THIRD-PARTY MONITORING FOR HUMANITARIAN PROGRAMMING IN VENEZUELA"
+  },
+  {
+   "award_id": "7200AA23F00013",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "FEWS NET TASK ORDER FOR STRATEGIC PLANNING AND ACTIVITY DESIGN SUPPORT PROJECT"
+  },
+  {
+   "award_id": "7200AA23M00016",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "SYRIA HUMANITARIAN MONITORING PROJECT III BASE AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 40776336.59,
+  "2026": 10402729.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 51179065.59,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-emergency-response-disaster-planning-preparedness-support/",
+ "sector": "SUPPORT- PROFESSIONAL: EMERGENCY RESPONSE/DISASTER PLANNING/PREPAREDNESS SUPPORT",
+ "window": "FY2025-FY2027"
+}

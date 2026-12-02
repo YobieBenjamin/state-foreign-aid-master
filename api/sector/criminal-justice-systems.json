@@ -1,0 +1,97 @@
+{
+ "awards": 505,
+ "currently_funded": 29,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SINLEC22CA0122",
+   "obligated_usd": 15160000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "COOPERATIVE AGREEMENT TO THE NATIONAL CENTER FOR STATE COURTS FOR THE PROJECT ENTITLED MEXICO TRAVEL AND LOGISTICS TRAINING FOR TRAVEL SUPPORT"
+  },
+  {
+   "award_id": "SINLEC24CA5007",
+   "obligated_usd": 9912179.43,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS FOR THE RECIPIENT TO PROVIDE OVERALL SUPPORT FOR PROGRAMMATIC, LOGISTICAL, AND ADMINISTRATIVE ASSISTANCE WITH THE INL SECTION COLOMBIA'S OPERATIONAL AN"
+  },
+  {
+   "award_id": "SINLEC26LA0123",
+   "obligated_usd": 8999081.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO CONSTRUCT AN EXPANDED MARITIME PIER FOR THE PHILIPPINE COAST GUARD (PCG) IN BULILUYAN, PALAWAN, STRATEGICALLY LOCATED NEAR THE SOUTH CHINA SEA"
+  },
+  {
+   "award_id": "SINLEC26LA0146",
+   "obligated_usd": 8279118.82,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "IO LOA FOR THE MODULAR PRISON - STRENGTHENING HAITI'S CORRECTIONAL CAPACITY THROUGH MODULAR DETENTION INFRASTRUCTURE"
+  },
+  {
+   "award_id": "SINLEC26LA0099",
+   "obligated_usd": 5863157.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "TO STRENGTHEN COLOMBIA 'S CAPACITY TO COMBAT ILLEGAL MIGRANT SMUGGLING BY BUILDING INSTITUTIONAL EXPERTISE, DISRUPTING CRIMINAL NETWORKS, AND ENHANCING CROSS-BORDER AND INTER-AGENC"
+  },
+  {
+   "award_id": "SINLEC26LA0124",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "STRENGTHEN THE SECURITY OF TUNISIA 'S HIGH-RISK PRISONS AND COURTS AND REINFORCE THE CORRECTION AND REHABILITATION INTERVENTION GROUP (GIPR)"
+  },
+  {
+   "award_id": "SINLEC25CA0188",
+   "obligated_usd": 4056721.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE SHERIFF OF MIAMI DADE COUNTY",
+   "status": "active",
+   "title": "MDSO WILL CARRY OUT A PROJECT FOR A FULL-SERVICE, U"
+  },
+  {
+   "award_id": "SINLEC25GR0113",
+   "obligated_usd": 3240000.0,
+   "origin": "State award",
+   "recipient": "STRATEGIC CAPACITY GROUP, INC",
+   "status": "active",
+   "title": "PROMOTING CRIMINAL JUSTICE SECTOR INSTITUTIONS AND COMBAT TRANSNATIONAL ORGANIZED CRIME, GANGS, AND CORRUPTION ACROSS SELECT COUNTRIES PARTICIPATING IN THE CARIBBEAN BASIN SECURITY"
+  },
+  {
+   "award_id": "SINLEC26LA0115",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "THIS PROJECT SUPPORTS ENP 'S EFFORTS TO DISMANTLE FTOS/TCOS AND ENHANCES LOCAL AND NATIONAL GOVERNMENT SECURITY COORDINATION"
+  },
+  {
+   "award_id": "SINLEC25LA0055",
+   "obligated_usd": 2800332.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "STRENGTHEN THE INSTITUTIONAL AND PROFESSIONAL CAPACITY OF THE POLICE TO PROVIDE RELIABLE AND EFFECTIVE SERVICES TO THE COMMUNITY AND REBUILD PUBLIC TRUST IN THE LAW ENFORCEMENT SYS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 20719050.55,
+  "2026": 18809392.8,
+  "2027": 501224.5
+ },
+ "obligated_usd": 40029667.85,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/criminal-justice-systems/",
+ "sector": "CRIMINAL JUSTICE SYSTEMS",
+ "window": "FY2025-FY2027"
+}

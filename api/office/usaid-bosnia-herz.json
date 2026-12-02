@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 19,
+ "largest_awards": [
+  {
+   "award_id": "72016825S00002",
+   "obligated_usd": 76270.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RH USPSC TECHNICAL WRITER/EDITOR, GS-1083-12"
+  },
+  {
+   "award_id": "72016825P00001",
+   "obligated_usd": 22016.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "A STRUCTURED TRAINING PROGRAM FOR USAID/BIH STAFF THAT FACILITATES CAREER DEVELOPMENT AND JOB SEARCH READINESS"
+  },
+  {
+   "award_id": "72016820C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MILLENNIUM PARTNERS CONSULTING LLC",
+   "status": "ended",
+   "title": "1"
+  },
+  {
+   "award_id": "72016820C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INSTITUT ZA RAZVOJ MLADIH KULT",
+   "status": "ended",
+   "title": "COMPETITIVE CONTRACT INSPIRE - HUMAN RIGHTS ACTIVITY"
+  },
+  {
+   "award_id": "72016820S00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC CONTRACT RENEWAL FOR H"
+  },
+  {
+   "award_id": "72016822C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FINANCIAL MARKETS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE ACTIVITY PURPOSE IS TO CATALYZE THE SOCIAL AND ECONOMIC POTENTIAL OF BIH DIASPORA"
+  },
+  {
+   "award_id": "72016822F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH DRG JV, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE ACTIVITY IS TO STRENGTHEN THE PERFORMANCE OF SELECTED MUNICIPALITIES TO BETTER PLAN FOR AND MANAGE MUNICIPAL SERVICES AND DEVELOPMENT"
+  },
+  {
+   "award_id": "72016822FA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FONDEN FOR ENTREPRENORSKAB",
+   "status": "ended",
+   "title": "THE SPECIFIC PURPOSE OF THE ENTREPRENEURSHIP EDUCATION IN GREENLAND ACTIVITY WILL BE TO DEVELOP AND DISSEMINATE   ENTREPRENEURSHIP EDUCATION IN A NATIONAL CONTEXT, AND THEREBY CONT"
+  },
+  {
+   "award_id": "72016822S00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC SENIOR DEVELOPMENT OUTREACH AND COMMUNICATIONS (DOC) ADVISER, GS-1035-14"
+  },
+  {
+   "award_id": "72016823C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "ended",
+   "title": "SUPPORT TO ELECTORAL INTEGRITY IN BIH ACTIVITY AIMS TO IMPROVE THE INTEGRITY OF ELECTIONS IN BOSNIA AND HERZEGOVINA (BIH)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -5315661.65,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -5315661.65,
+ "office": "USAID/BOSNIA/HERZ",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-bosnia-herz/",
+ "window": "FY2025-FY2027"
+}

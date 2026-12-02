@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Latvia",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -141936.58,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SLG75024GR0055",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NGO TEV",
+   "status": "ended",
+   "title": "TO PROVIDE SOCIAL MENTORS AND PSYCHOLOGICAL AND MEDICAL SERVICES TO UNDERSERVED REFUGEES AND ASYLUM SEEKERS IN LATVIA"
+  },
+  {
+   "award_id": "SLG75024GR0065",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RIGAS JURIDISKAS AUGSTSKOLAS FONDS",
+   "status": "ended",
+   "title": "SUPPORT IMPLEMENTATION OF THE TRAINING PROGRAM \"DEVELOPMENT COOPERATION PARTNERSHIP (DCP): INTENSIVE PROGRAM IN EUROPEAN LAW AND ECONOMICS FOR EUROPEAN NEIGHBORHOOD POLICY COUNTRIE"
+  },
+  {
+   "award_id": "SLG75023GR0036",
+   "obligated_usd": -20126.67,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE LATVIAN LANGUAGE TRAINING, SOCIAL INTEGRATION COURSES, AND MENTOR PROGRAM FOR UKRAINIAN REFUGEES"
+  },
+  {
+   "award_id": "SLG75023GR0034",
+   "obligated_usd": -23692.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORT REFUGEES FROM UKRAINE IN LATVIA BY PROVIDING LEGAL COUNSELLING AND PSYCHOLOGICAL ASSISTANCE TO REFUGEES IN REGIONS VIA MOBILE MOVABLE TRAILERS, AND RENOVATING DAYCARE AC"
+  },
+  {
+   "award_id": "SLG75023GR0031",
+   "obligated_usd": -37124.0,
+   "origin": "State award",
+   "recipient": "NGO SHELTER SAFE HOUSE (DROSA MAJA)",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES RESIDING IN LATVIA BY PROVIDING PSYCHO-SOCIAL ASSISTANCE IN TARGETED GROUPS"
+  },
+  {
+   "award_id": "SLG75023GR0032",
+   "obligated_usd": -60993.88,
+   "origin": "State award",
+   "recipient": "NGO TEV",
+   "status": "ended",
+   "title": "TO PROVIDE CONTINUOUS, SUSTAINABLE AND SOCIALLY INCLUSIVE SUPPORT SYSTEM FOR UKRAINIAN REFUGEES AND THEIR CHILDREN IN LATVIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -141936.58,
+  "2027": 0.0
+ },
+ "obligated_usd": -141936.58,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/latvia/",
+ "window": "FY2025-FY2027"
+}

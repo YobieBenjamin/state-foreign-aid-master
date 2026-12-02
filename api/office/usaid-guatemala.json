@@ -1,0 +1,97 @@
+{
+ "awards": 66,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 66,
+ "largest_awards": [
+  {
+   "award_id": "72052021IO00001",
+   "obligated_usd": 9370000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "ADDRESSING THE ROOT CAUSES OF IRREGULAR MIGRATION IN GUATEMALA PROJECT"
+  },
+  {
+   "award_id": "72052023CA00003",
+   "obligated_usd": 8571007.0,
+   "origin": "Former USAID award",
+   "recipient": "ASOCIACION PANAMERICANA DE MERCADEO SOCIAL",
+   "status": "active",
+   "title": "HIV PREVENTION, CARE AND TREATMENT ACTIVITY"
+  },
+  {
+   "award_id": "AID520A1700006",
+   "obligated_usd": 6666764.0,
+   "origin": "Former USAID award",
+   "recipient": "AGROPECUARIA POPOYAN, S.A.",
+   "status": "active",
+   "title": "CA TO IMPLEMENT FOMENTING AGRICULTURE INCOMES & RESILIENCE IN GUATEMALA"
+  },
+  {
+   "award_id": "72052024CA00004",
+   "obligated_usd": 5428000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION CRISALIDA INTERNACIONAL",
+   "status": "active",
+   "title": "1"
+  },
+  {
+   "award_id": "72052023CA00002",
+   "obligated_usd": 5404000.0,
+   "origin": "Former USAID award",
+   "recipient": "RAINFOREST ALLIANCE, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE PROSPEROUS AND RESILIENT LANDSCAPES (PRL) ACTIVITY IS TO REDUCE  GUATEMALA’S LAND-BASED GREENHOUSE GAS EMISSIONS AND INCREASE CARBON SEQUESTRATION  FROM LAND USE"
+  },
+  {
+   "award_id": "72052018CA00003",
+   "obligated_usd": 4470000.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/COMMUNITIES BUILDING PEACE TOGETHER (CBPT) PROJECT"
+  },
+  {
+   "award_id": "72052024F00001",
+   "obligated_usd": 4450000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "ended",
+   "title": "USAID/GUATEMALA SMART AND SECURE CITIES PROJECT"
+  },
+  {
+   "award_id": "72052024C00001",
+   "obligated_usd": 4300000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "PREVENTION AND RESPONSE TO GENDER BASED VIOLENCE (GBV) PROJECT"
+  },
+  {
+   "award_id": "72052024CA00003",
+   "obligated_usd": 3850000.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN BAR ASSOCIATION",
+   "status": "ended",
+   "title": "HUMAN RIGHTS FOR ALL"
+  },
+  {
+   "award_id": "72052022C00008",
+   "obligated_usd": 2783500.0,
+   "origin": "Former USAID award",
+   "recipient": "OLGOONIK WORLDWIDE SERVICES LLC",
+   "status": "active",
+   "title": "PROVIDE TECHNICAL SUPPORT AND CONSULTANT SERVICES TO USAID/GUATEMALA, THE GOVERNMENT OF GUATEMALA (GOG), AND NON-GOVERNMENTAL ORGANIZATIONS (NGOS), IN SUPPORT OF U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 56750819.79,
+  "2026": 668883.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 57419702.79,
+ "office": "USAID/GUATEMALA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-guatemala/",
+ "window": "FY2025-FY2027"
+}

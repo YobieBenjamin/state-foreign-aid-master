@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "7200AA19CA00003",
+   "obligated_usd": 13459185.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THIS ACTION IS TO PROMOTE THE LOCAL PARTNER INITIATIVE"
+  },
+  {
+   "award_id": "720BHA23GR00277",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE FOOD ASSISTANCE, NUTRITION, PROTECTION, AND WASH ASSISTANCE TO VULNERABLE POPULATIONS IN SELECTED LOCATIONS"
+  },
+  {
+   "award_id": "72068722IO00001",
+   "obligated_usd": 2400000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "USAID RINDRA PROGRAM FOR THE PROVISION OF ASSISTANCE TO THE IMPLEMENTER IN SUPPORTING THE GOVERNMENT OF MADAGASCAR TO ACHIEVE ENHANCED ACCOUNTABILITY AND EFFECTIVENESS TO THE MALAG"
+  },
+  {
+   "award_id": "7200AA19CA00015",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THIS AWARD IS TO MEET CRUCIAL HEALTH FOALS EQUITABLY AND SUSTAINABLY COUNTRIES REQUIRE ENHANCED PARTICIPATION OF CAPABLE PARTNERS TO INCREASE DEMAND FOR AND DELIVER QUALITY, HIGH-I"
+  },
+  {
+   "award_id": "7200AA23CA00027",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD RESOURCES INSTITUTE",
+   "status": "active",
+   "title": "THE NATURE CRIME CONSORTIUM: A CONVERGENCE-ORIENTED APPROACH (NC)"
+  },
+  {
+   "award_id": "72062423CA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "GFM3",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO SUPPORT A RECIPIENT, AN IVORIAN ENTITY CALLED GENERATION FEMME DU 3IEME MILLENAIRE (GFM3), SEEKING TO IMPROVE HEALTH, ECONOMIC STATUS, EDUCATION"
+  },
+  {
+   "award_id": "720BHA24FA00015",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PROFAMIL HAITI",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL HEALTH AND PROTECTION SERVICES TO COMMUNITIES IN HAITI"
+  },
+  {
+   "award_id": "720BHA24IO00051",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO REFUGEES AND AVOID PIPELINE BREAK IN FEBRUARY 2024 IN KENYA"
+  },
+  {
+   "award_id": "720BHA24FA00025",
+   "obligated_usd": -22174.0,
+   "origin": "Former USAID award",
+   "recipient": "RESOURCE & POLICY EXCHANGE",
+   "status": "ended",
+   "title": "THIS REQ IS FOR A NEW FY 2024 TITLE II IFRP FAA GRANT AWARD TO THE RESOURCE AND POLICY EXCHANGE (RPX), IN THE AMOUNT OF $221,740"
+  },
+  {
+   "award_id": "AID294G1600002",
+   "obligated_usd": -88889.0,
+   "origin": "Former USAID award",
+   "recipient": "BARD COLLEGE",
+   "status": "ended",
+   "title": "ACCESS TO SUCCESS II"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14784599.52,
+  "2026": 797545.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 15582144.52,
+ "office": "USAID M",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m/",
+ "window": "FY2025-FY2027"
+}

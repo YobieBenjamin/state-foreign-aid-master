@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SUSMAF26CA0002",
+   "obligated_usd": 235000.0,
+   "origin": "State award",
+   "recipient": "ADDIS ABABA UNIVERSITY",
+   "status": "active",
+   "title": "THE PURPOSE IS TO PRESERVE AND RENOVATE THE JOHN F"
+  },
+  {
+   "award_id": "19ET1026P0765",
+   "obligated_usd": 37342.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "MEDIA PROCESSOR - LC200 CAPTURE VISION SYSTEM"
+  },
+  {
+   "award_id": "19ET1025F0143",
+   "obligated_usd": 35914.18,
+   "origin": "State award",
+   "recipient": "THE UNITED INSURANCE COMPANY SC",
+   "status": "ended",
+   "title": "GLI AMENDMENT"
+  },
+  {
+   "award_id": "SET10022GR0032",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO QUANTIFY THE CARBON COST OF THE CONVERSION OF WETLANDS TO AGRICULTURAL LANDS, USE THESE RESULTS TO ADVOCATE FOR IMPROVED WETLANDS MANAGEMENT, ENHANCE FOOD SECURITY FOR LOCAL COM"
+  },
+  {
+   "award_id": "SET10024GR0014",
+   "obligated_usd": -549.2,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO IMPROVE THE LIVES OF 100 REFUGEE COMMUNITY MEMBERS INCLUDING WOMEN AND CHILDREN AT THE ALEMWACH REFUGEE CAMP IN DABAT WOREDA"
+  },
+  {
+   "award_id": "SET10024GR0020",
+   "obligated_usd": -2100.0,
+   "origin": "State award",
+   "recipient": "BEZA COMMUNITY DEVELOPMENT ASSOCIATION",
+   "status": "ended",
+   "title": "TO PROVIDE ACCESS TO SAFE WATER SOURCE FOR SEMI-RURAL COMMUNITIES IN ABOSSA TOWN THROUGH CONSTRUCTION OF TWO HAND PUMP MID OR SHALLOW WELLS, IMPROVING SANITATION PRACTICES AND REDU"
+  },
+  {
+   "award_id": "SET10024GR0023",
+   "obligated_usd": -2800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO ECONOMICALLY EMPOWER 40 WOMEN WHO ARE CARETAKERS OF DISABLED FAMILY MEMBERS AFFECTED BY THE NORTHERN ETHIOPIA CONFLICT IN MEKELLE, TIGRAY REGION"
+  },
+  {
+   "award_id": "SET10024GR0024",
+   "obligated_usd": -2800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO REDUCE URBAN POVERTY BY DIVERSIFYING FOOD SOURCES THROUGH ESTABLISHING SUSTAINABLE URBAN AGRICULTURE INITIATIVES IN YEKA SUB CITY WOREDA 12 IN ADDIS ABABA"
+  },
+  {
+   "award_id": "SET10024GR0025",
+   "obligated_usd": -2800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO CREATE INCOME GENERATION OPPORTUNITIES FOR 46 VULNERABLE WOMEN AND THEIR 105 FAMILY MEMBERS THROUGH ENGAGING THEM IN TRADITIONAL HANDICRAFT MAKING IN THE KOSHE AREA OF ADDIS MAI"
+  },
+  {
+   "award_id": "SET10024GR0021",
+   "obligated_usd": -3081.0,
+   "origin": "State award",
+   "recipient": "GREEN INITIATIVE ETHIOPIA DEVELOPMENT ASSOCIATION",
+   "status": "ended",
+   "title": "TO CONTRIBUTE TO THE PROTECTION OF THE ENVIRONMENT THROUGH BETTER SOLID WASTE MANAGEMENT AND IMPROVED HEALTH AND LIVELIHOOD OF RESIDENTS OF TILTE AND HOGANE WACHO KEBELES IN TABOR "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17814.68,
+  "2026": -105447.12,
+  "2027": 0.0
+ },
+ "obligated_usd": -87632.44,
+ "office": "U.S. EMBASSY ADDIS ABABA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-addis-ababa/",
+ "window": "FY2025-FY2027"
+}

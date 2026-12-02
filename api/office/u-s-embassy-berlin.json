@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGE21026GR0003",
+   "obligated_usd": 234826.0,
+   "origin": "State award",
+   "recipient": "ALLIIERTEN MUSEUM E.V.",
+   "status": "active",
+   "title": "AFCP - CONSERVE AND INTERPRET THE CHECKPOINT CHARLIE GUARDHOUSE, THE CROSSING POINT BETWEEN WEST AND EAST BERLIN DURING THE COLD WAR, TO EDUCATE VISITORS ABOUT THE COLD WAR AND THE"
+  },
+  {
+   "award_id": "19GE2124P0543",
+   "obligated_usd": 78647.82,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RAINGUTTER CLEANING CONTRACT"
+  },
+  {
+   "award_id": "SGT50025IN0018",
+   "obligated_usd": 24000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SGT50025IN0022",
+   "obligated_usd": 24000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19GE2124P0726",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "F/CARE:   CSA FOOD/BEVERAGE SERVICES"
+  },
+  {
+   "award_id": "SGT50025IN0020",
+   "obligated_usd": 18000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SGT50025IN0021",
+   "obligated_usd": 18000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SGH10024GR0041",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "COMPLETION OF CHPS CENTER AGOTIME-ADEDOME"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 149661.47,
+  "2026": 267812.35,
+  "2027": 0.0
+ },
+ "obligated_usd": 417473.82,
+ "office": "U.S. EMBASSY BERLIN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin/",
+ "window": "FY2025-FY2027"
+}

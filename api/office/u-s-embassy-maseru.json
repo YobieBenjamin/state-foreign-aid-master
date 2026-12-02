@@ -1,0 +1,97 @@
+{
+ "awards": 32,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19LT6025P0314",
+   "obligated_usd": 50303.51,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY MASERU"
+  },
+  {
+   "award_id": "19LT6026P0154",
+   "obligated_usd": 45912.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY 7/1/26-12/31/26"
+  },
+  {
+   "award_id": "19LT6025P0210",
+   "obligated_usd": 35473.68,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR 07/01/25 -08/31/25"
+  },
+  {
+   "award_id": "19LT6026P0018",
+   "obligated_usd": 34598.93,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY 12/1/25-01/31/26"
+  },
+  {
+   "award_id": "19LT6025P0180",
+   "obligated_usd": 18877.87,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR JUNE 2025"
+  },
+  {
+   "award_id": "19LT6026P0046",
+   "obligated_usd": 18352.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY FOR FEBRUARY 2026"
+  },
+  {
+   "award_id": "19LT6025P0159",
+   "obligated_usd": 18326.75,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR MAY 2025"
+  },
+  {
+   "award_id": "19LT6026P0075",
+   "obligated_usd": 18238.15,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY FOR FEBRUARY 2026"
+  },
+  {
+   "award_id": "19LT6026P0103",
+   "obligated_usd": 17086.88,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY FOR APRIL 2026"
+  },
+  {
+   "award_id": "19LT6026P0115",
+   "obligated_usd": 15201.05,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELECOMMUNICATION SERVICES FOR US EMBASSY 5/1/26-06/30//26"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 135399.99,
+  "2026": 116191.09,
+  "2027": 0.0
+ },
+ "obligated_usd": 251591.08,
+ "office": "U.S. EMBASSY MASERU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-maseru/",
+ "window": "FY2025-FY2027"
+}

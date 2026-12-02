@@ -1,0 +1,97 @@
+{
+ "awards": 55,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMK80024CA0062",
+   "obligated_usd": 154000.0,
+   "origin": "State award",
+   "recipient": "MLADINSKI OBRAZOVEN FORUM SKOPJE",
+   "status": "active",
+   "title": "SUSTAIN AND SUPPORT THE FOUR AMERICAN CORNERS IN NORTH MACEDONIA LOCATED IN BITOLA, SKOPJE, STIP, AND STRUGA"
+  },
+  {
+   "award_id": "19MK8025F0354",
+   "obligated_usd": 53508.02,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15311778: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - MAY 2025"
+  },
+  {
+   "award_id": "19MK8025F0304",
+   "obligated_usd": 52494.89,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15242701: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - APRIL 2025"
+  },
+  {
+   "award_id": "19MK8025F0226",
+   "obligated_usd": 50263.29,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15117439: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - MARCH 2025"
+  },
+  {
+   "award_id": "19MK8025F0062",
+   "obligated_usd": 47065.93,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR14958414: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - NOVEMBER 2024"
+  },
+  {
+   "award_id": "19MK8025F0075",
+   "obligated_usd": 47051.98,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR14969611: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - DECEMBER 2024"
+  },
+  {
+   "award_id": "19MK8025F0170",
+   "obligated_usd": 46717.77,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15062189: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - JANUARY 2025"
+  },
+  {
+   "award_id": "19MK8025F0225",
+   "obligated_usd": 46015.83,
+   "origin": "State award",
+   "recipient": "EUROLINK A.D.",
+   "status": "ended",
+   "title": "PR15117436: SUPPLEMENTAL HEALTH INSURANCE LE STAFF - FEBRUARY 2025"
+  },
+  {
+   "award_id": "19MK8025P0049",
+   "obligated_usd": 39074.24,
+   "origin": "State award",
+   "recipient": "KONGRESEN SERVISEN CENTAR D.O.O.E.L",
+   "status": "ended",
+   "title": "PR14932733: IN41MK02 JUDGES CONFERENCE IN OHRID DEC 5-6, 2024"
+  },
+  {
+   "award_id": "19MK8025P0016",
+   "obligated_usd": 21322.26,
+   "origin": "State award",
+   "recipient": "KONGRESEN SERVISEN CENTAR D.O.O.E.L",
+   "status": "ended",
+   "title": "PR12889999: INL PROJECT IN13MK07-EVENT ORGANIZER-PRISON TRAINING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -168220.45,
+  "2026": -181461.51,
+  "2027": 0.0
+ },
+ "obligated_usd": -349681.96,
+ "office": "U.S. EMBASSY SKOPJE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-skopje/",
+ "window": "FY2025-FY2027"
+}

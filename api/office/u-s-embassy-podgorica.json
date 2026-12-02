@@ -1,0 +1,97 @@
+{
+ "awards": 37,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MJ1925F0080",
+   "obligated_usd": 10582.87,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICES, 1 SEPTEMBER 2025-30 NOVEMBER2025"
+  },
+  {
+   "award_id": "19MJ1925F0063",
+   "obligated_usd": 10421.52,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICES, 1 JUNE 2025-31 AUGUST 2025"
+  },
+  {
+   "award_id": "19MJ1926F0008",
+   "obligated_usd": 10330.76,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICE DEC1, 2025- FEB 28, 2026"
+  },
+  {
+   "award_id": "SMJ19022GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OPSTINA KOTOR",
+   "status": "active",
+   "title": "TO UNDERTAKE RESTORATION OF UNESCO PROTECTED CITY WALLS ABOVE THE SOUTHERN CITY GATE, ALONG WITH ONE OF ITS ARTILLERY POINTS, ST"
+  },
+  {
+   "award_id": "SMJ19023GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NOVA - CENTAR ZA FEMINISTICKU KULTURU",
+   "status": "ended",
+   "title": "TO INFLUENCE ATTITUDES OF MONTENEGRIN HIGH SCHOOL GIRLS TOWARDS POLITICAL PARTICIPATION OF WOMEN THROUGH PEER EDUCATION AND SOCIAL MEDIA CAMPAIGN"
+  },
+  {
+   "award_id": "SMJ19023GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE ASSOCIATION OF WOMEN JUDGES OF MONTENEGRO",
+   "status": "ended",
+   "title": "TO ASSIST THE ESTABLISHMENT AND DEVELOPMENT OF THE FIRST ASSOCIATION OF WOMEN JUDGES IN MONTENEGRO, SO IT BECOMES A SELF-SUSTAINABLE ORGANIZATION"
+  },
+  {
+   "award_id": "SMJ19023GR0037",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CRNOGORSKA ASOCIJACIJA ZA UNAPREDJENJE ZDRAVLJA - CAUZ",
+   "status": "ended",
+   "title": "TO ADDRESS INCREASED PEER VIOLENCE IN THE GYMNASIUM SLOBODAN SKEROVIC THROUGH A SERIES OF ACTIVITIES INVOLVING HIGH SCHOOL STUDENTS AND THEIR TEACHERS"
+  },
+  {
+   "award_id": "SMJ19024CA0060",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "ended",
+   "title": "TO PROVIDE A SEMESTER-LONG, NON-DEGREE EXCHANGE EXPERIENCE AT DIVERSE U"
+  },
+  {
+   "award_id": "SMJ19024GR0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INFOMONT DOO",
+   "status": "ended",
+   "title": "TO CONTRIBUTE TO MONTENEGRO'S EURO-ATLANTIC INTEGRATION EFFORTS BY ENHANCING FACT-BASED REPORTING, ACCOUNTABLE AND PROFESSIONAL JOURNALISM, THEREBY ADHERING TO DEMOCRATIC PRINCIPLE"
+  },
+  {
+   "award_id": "SMJ19024GR0075",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTSKI SAVEZ CRNE GORE",
+   "status": "ended",
+   "title": "TO REDUCE THE ABILITY OF MALIGN INFORMATION INFLUENCE ACTIVITIES TO DESTABILIZE DEMOCRATIC PROCESSES AND INSTITUTIONS IN MONTENEGRO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -210098.23,
+  "2026": -590918.53,
+  "2027": 0.0
+ },
+ "obligated_usd": -801016.76,
+ "office": "U.S. EMBASSY PODGORICA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-podgorica/",
+ "window": "FY2025-FY2027"
+}

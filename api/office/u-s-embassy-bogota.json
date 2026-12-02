@@ -1,0 +1,97 @@
+{
+ "awards": 16,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C02026F0315",
+   "obligated_usd": 545155.83,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
+   "status": "ended",
+   "title": "PR15795550: INL HEALTH INSURANCE 03/29/2026-05/28/2026"
+  },
+  {
+   "award_id": "19C02025F0746",
+   "obligated_usd": 420307.46,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
+   "status": "ended",
+   "title": "INL HEALTH INSURANCE 04/20/2025-03/28/2026"
+  },
+  {
+   "award_id": "19C02026F1060",
+   "obligated_usd": 314844.15,
+   "origin": "State award",
+   "recipient": "TECNILIMPIO S A S TECNICOS EN LIMPIEZA Y MANTENIMIENTO",
+   "status": "ended",
+   "title": "PR16153304: TASK ORDER JANITORIAL CONTRACT 19C02025D0003 SEPT/"
+  },
+  {
+   "award_id": "19C02025F1267",
+   "obligated_usd": 229722.08,
+   "origin": "State award",
+   "recipient": "TECNILIMPIO S A S TECNICOS EN LIMPIEZA Y MANTENIMIENTO",
+   "status": "ended",
+   "title": "PR15582370: TASKORDER JANITORIAL CONTRACT19C02025D0003 SEPT1/2"
+  },
+  {
+   "award_id": "SCO20026GR0033",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS PROJECT WILL PRESERVE AND DIGITIZE THE ROTHER?BATUTA MUSICAL COLLECTION OF THE NATIONAL LIBRARY OF COLOMBIA, A UNIQUE ARCHIVE OF MORE THAN 5,000 EARLY 20TH-CENTURY MUSICAL SCO"
+  },
+  {
+   "award_id": "19C02022C0001",
+   "obligated_usd": 63720.78,
+   "origin": "State award",
+   "recipient": "COMUNICACION CELULAR S A COMCEL S A",
+   "status": "ended",
+   "title": "PR10471334: ISC NEW INTERNET AND VPN CONTRACT 04/01/22 - 03/31/23"
+  },
+  {
+   "award_id": "19C02025F0643",
+   "obligated_usd": 28676.54,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
+   "status": "ended",
+   "title": "INL EMPLOYEES HEALTH INSURANCE 03/29/2025-04/19/2025"
+  },
+  {
+   "award_id": "19C02025F1218",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "E BROKER AGENCIA DE SEGUROS LTDA",
+   "status": "ended",
+   "title": "19C02025F1218 INL SOAT RENEW FROM SEP 2025 TO AUG 2026 WITH E-BROKER"
+  },
+  {
+   "award_id": "SCO15021LA3005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "ended",
+   "title": "STRENGTHENING AGO CAPACITIES TO DISRUPT MONEY-LAUNDERING, TERRORIST FINANCING AND IMPROVE NON-CONVICTION BASED ASSET FORFEITURE PROCEDURES"
+  },
+  {
+   "award_id": "SCO20022GR0081",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTRO COLOMBO AMERICANO DE MEDELLIN",
+   "status": "ended",
+   "title": "TO IMPLEMENT A COHORT OF MLK PROGRAM 2024 - 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 640431.48,
+  "2026": 972999.58,
+  "2027": 0.0
+ },
+ "obligated_usd": 1613431.06,
+ "office": "U.S. EMBASSY BOGOTA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bogota/",
+ "window": "FY2025-FY2027"
+}

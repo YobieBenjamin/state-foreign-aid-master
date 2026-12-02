@@ -1,0 +1,99 @@
+{
+ "awards": 49,
+ "awards_covering_other_countries": 0,
+ "country": "Malaysia",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2299187.04,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SSJTIP25GR0006",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "IJM WILL STRENGTHEN THE PUBLIC JUSTICE SYSTEM BY EQUIPPING GOVERNMENT AND NONGOVERNMENT ACTORS TO CONDUCT VICTIM SCREENING IDENTIFICATION AND REFERRAL AND TO PROVIDE PROTECTION SER"
+  },
+  {
+   "award_id": "SSJTIP25GR0007",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "IOM WILL IMPROVE THE CAPACITY OF SERVICE PROVIDERS SHELTERS AND LAW ENFORCEMENT TO SUPPORT A MORE ROBUST NATIONAL ANTI TRAFFICKING RESPONSE WHILE PROVIDING COMPREHENSIVE SUPPORT TO"
+  },
+  {
+   "award_id": "SAQMMA26CA0470",
+   "obligated_usd": 2466699.56,
+   "origin": "State award",
+   "recipient": "THE UNIVERSITY OF WOLLONGONG",
+   "status": "active",
+   "title": "THE LEGAL COMPETENCY PROGRAM WILL STRENGTHEN THE LEGAL CAPACITY AND PROFICIENCY OF GOVERNMENT OFFICIALS FROM SOUTHEAST ASIAN AND PACIFIC ISLANDS COUNTRIES CONCERNING THE PRINCIPLES"
+  },
+  {
+   "award_id": "SAQMMA26CA0289",
+   "obligated_usd": 1547265.0,
+   "origin": "State award",
+   "recipient": "1NTEGER LLC",
+   "status": "active",
+   "title": "STRENGTHEN NATIONAL EXPORT CONTROL IMPLEMENTATION, AND THE INVESTIGATIVE, ANALYTICAL AND ENFORCEMENT CAPACITY OF PARTNER GOVERNMENT AGENCIES TO IDENTIFY AND TAKE ACTION AGAINST DIV"
+  },
+  {
+   "award_id": "SAQMIP24CA5126",
+   "obligated_usd": 983540.0,
+   "origin": "State award",
+   "recipient": "MOTIVE INTERNATIONAL, LLC",
+   "status": "active",
+   "title": "SUPPORT PARTNER BUY-IN TO AND ADOPTION OF NATIONAL SECURITY-FOCUSED FDI SCREENING MECHANISMS THAT ALIGN WITH OECD BEST PRACTICES, WHICH WOULD HELP MITIGATE RISK OF FOREIGN ACTOR EX"
+  },
+  {
+   "award_id": "SINLEC25LA0175",
+   "obligated_usd": 522247.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "STRENGTHEN MALAYSIAN MARITIME LAW ENFORCEMENT AGENCIES ' EFFECTIVENESS IN INVESTIGATIONS OF COMPLEX MARITIME CRIMES AND PROSECUTION SKILLS AND FURTHER HARMONIZE TRAINING AMONG MALA"
+  },
+  {
+   "award_id": "72048625IO00001",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "USAID/BHA RESPONSE TO DECLARATION FOR HUMANITARIAN NEED FOR FLOODING IN MALAYSIA"
+  },
+  {
+   "award_id": "19MY3025F0443",
+   "obligated_usd": 78313.8,
+   "origin": "State award",
+   "recipient": "GENERALI LIFE INSURANCE MALAYSIA BERHAD",
+   "status": "ended",
+   "title": "GENERALI - LIFE INSURANCE FOR LE STAFF, BASE YEAR FY25"
+  },
+  {
+   "award_id": "19MY3025P0594",
+   "obligated_usd": 36508.95,
+   "origin": "State award",
+   "recipient": "SHANGRI-LA HOTEL LIMITED",
+   "status": "ended",
+   "title": "EXBS - MEETING PACKAGE FOR 13TH SG JOINT INDUSTRY OUTREACH"
+  },
+  {
+   "award_id": "19MY3025P0099",
+   "obligated_usd": 21890.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-LODING AND MEALS FOR ELA (8"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5863424.56,
+  "2026": 2701824.56,
+  "2027": 0.0
+ },
+ "obligated_usd": 8565249.12,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malaysia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP24CA5419",
+   "obligated_usd": 24190000.0,
+   "origin": "State award",
+   "recipient": "CQR INC.",
+   "status": "active",
+   "title": "THE CLOUD GLOBAL PROGRAM IS DESIGNED TO INCREASE PARTNERS' CYBER RESILIENCY, WITH A FOCUS ON UPGRADING ITS DATA SERVICES AND CLOUD-BASED BACK-UPS"
+  },
+  {
+   "award_id": "SAQMMA26GR0004",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "ARRANGEMENT OF DELEGATED COOPERATION WITH AUSTRALIA FOR THE PURPOSES OF COMPLETING THE SECURE AND TRUSTED UNDERSEA CABLE CONNECTION TO THE ISLAND OF TUVALU"
+  },
+  {
+   "award_id": "SAQMIP24CA5363",
+   "obligated_usd": 8996257.82,
+   "origin": "State award",
+   "recipient": "AMERICAN NATIONAL STANDARDS INSTITUTE INCORPORATED",
+   "status": "active",
+   "title": "THE GLOBAL ICT AND CET STANDARDS PROGRAM AIMS TO SUPPORT AN INTERNATIONAL STANDARDS DEVELOPMENT PROCESS GROUNDED IN TRANSPARENCY, PRIVATE SECTOR LEADERSHIP AND PUBLIC SECTOR SUPPOR"
+  },
+  {
+   "award_id": "SAQMMA26CA0448",
+   "obligated_usd": 8820372.59,
+   "origin": "State award",
+   "recipient": "DEVELOPMENT GATEWAY INC",
+   "status": "active",
+   "title": "THE FUELING AI INNOVATION AND ADOPTION PROGRAM (FAIIA) ADDRESSES FOUNDATIONAL BARRIERS TO AI DEPLOYMENT AND ADOPTION ABROAD"
+  },
+  {
+   "award_id": "SAQMMA26CA0480",
+   "obligated_usd": 6493425.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "PROJECT RISE DELIVERS A FLEXIBLE PORTFOLIO OF ACTIVITIES?RANGING FROM ASSESSMENTS AND TECHNICAL ADVISORY SUPPORT TO PILOTS, TRUSTED TECHNOLOGY PROCUREMENT AND DEPLOYMENT, AND INSTI"
+  },
+  {
+   "award_id": "SAQMIP23CA0290",
+   "obligated_usd": 5698997.67,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO PROVIDE CYBERSECURITY ASSISTANCE TO COSTA RICA"
+  },
+  {
+   "award_id": "SAQMIP24CA5367",
+   "obligated_usd": 2250000.0,
+   "origin": "State award",
+   "recipient": "FPF EDUCATION AND INNOVATION FOUNDATION",
+   "status": "active",
+   "title": "TO INCREASE THE CAPACITY OF PARTNER COUNTRIES TO DEVELOP, ADOPT, AND IMPLEMENT LEGAL FRAMEWORKS THAT PROTECT INDIVIDUAL DATA PRIVACY WHILE EDUCATING KEY STAKEHOLDERS AND ENABLING T"
+  },
+  {
+   "award_id": "SAQMMA26CA0241",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "U.S. TELECOMMUNICATIONS TRAINING INSTITUTE, INC.",
+   "status": "active",
+   "title": "TO SUPPORT FOREIGN PARTNERS IN DEVELOPING ROBUST ICT POLICIES THAT COUNTER CHINESE COMMUNIST PARTY MARKET MANIPULATION, SECURE TRUSTED SUPPLY CHAINS, ADVANCE U"
+  },
+  {
+   "award_id": "SAQMIP24CA5366",
+   "obligated_usd": 999234.09,
+   "origin": "State award",
+   "recipient": "INFORMATION TECHNOLOGY AND INNOVATION FOUNDATION",
+   "status": "active",
+   "title": "TO BUILD A COHESIVE GROUP OF LEADERS WORKING ON ISSUES IN CYBERSPACE WHO ARE COMMITTED TO THE UN-AFFIRMED FRAMEWORK OF RESPONSIBLE STATE BEHAVIOR"
+  },
+  {
+   "award_id": "SAQMIP25CA0056",
+   "obligated_usd": 972904.26,
+   "origin": "State award",
+   "recipient": "THE ROYAL UNITED SERVICES INSTITUTE FOR DEFENCE AND SECURITY STUDIES",
+   "status": "active",
+   "title": "TO INCREASE THE CAPACITY OF COUNTRIES TO DEVELOP EFFECTIVE REGULATIONS PREVENTING THE PROLIFERATION AND MISUSE OF COMMERCIAL SPYWARE\nIN ALIGNMENT WITH INTERNATIONAL BEST PRACTICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2250000.0,
+  "2026": 67198287.17,
+  "2027": 0.0
+ },
+ "obligated_usd": 69448287.17,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cyberspace-and-digital-policy/",
+ "sector": "CYBERSPACE AND DIGITAL POLICY",
+ "window": "FY2025-FY2027"
+}

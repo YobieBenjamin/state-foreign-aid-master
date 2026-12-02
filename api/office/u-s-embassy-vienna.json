@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAU91025GR0004",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (AEECA) IN 2025 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91026GR0004",
+   "obligated_usd": 10407818.39,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (NSIP/FIELD OPERATIONS) IN 2026 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91026AC0003",
+   "obligated_usd": 7933841.93,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF 1ST BILL (DCP) IN 2026 OSCE UNIFIED BUDGET - ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91025AC0003",
+   "obligated_usd": 7572294.78,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF 1ST BILL (DCP) IN 2025 OSCE UNIFIED BUDGET - ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91026AC0001",
+   "obligated_usd": 590500.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PAYMENT OF 2025-2026 OSCE PARLIAMENTARY ASSEMBLY BILL - EUR 502,895"
+  },
+  {
+   "award_id": "SAU91025AC0001",
+   "obligated_usd": 517914.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PAYMENT OF 2024-2025 OSCE PARLIAMENTARY ASSEMBLY BILL - EUR 502,895"
+  },
+  {
+   "award_id": "SAU91022VC0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "PROJECT #1102456 MITIGATING CLIMATE CHANGE THREATS TO CRITICAL ENERGY INFRASTRUCTURE"
+  },
+  {
+   "award_id": "SAU91023VC0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "EXTRA-BUDGETARY PROJECT FUNDING FOR 1102456 - OSCE MITIGATING CLIMATE CHANGE THREATS TO CRITICAL ENERGY INFRASTRUCTURE $500,000 - OSCE OPERATING UNIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 23090209.3,
+  "2026": 18932160.32,
+  "2027": 0.0
+ },
+ "obligated_usd": 42022369.62,
+ "office": "U.S. EMBASSY VIENNA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-vienna/",
+ "window": "FY2025-FY2027"
+}

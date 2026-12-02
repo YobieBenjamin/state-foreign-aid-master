@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 14,
+ "largest_awards": [
+  {
+   "award_id": "72016925CA00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESEARCH AND EXCHANGES BOARD INC.",
+   "status": "active",
+   "title": "THIS PROGRAM DESCRIPTION (PD) DESCRIBES THE OBJECTIVE OF THE U"
+  },
+  {
+   "award_id": "72016922C00002",
+   "obligated_usd": 2851480.08,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "SERBIA IMPROVING PUBLIC PROCUREMENT PROJECT"
+  },
+  {
+   "award_id": "72016922CA00003",
+   "obligated_usd": 1771140.0,
+   "origin": "Former USAID award",
+   "recipient": "PARTNERSGLOBAL",
+   "status": "active",
+   "title": "CIVIL SOCIETY RESILIENCE STRENGTHENING (CSRS) ACTIVITY WILL HELP IMPROVE CIVIL SOCIETY ORGANIZATIONS’ ABILITY TO RESPOND TO SHRINKING CIVIC SPACE AND IMPROVE THE ENABLING ENVIRONME"
+  },
+  {
+   "award_id": "72016923CA00002",
+   "obligated_usd": 1295000.0,
+   "origin": "Former USAID award",
+   "recipient": "CRTA",
+   "status": "active",
+   "title": "THROUGH THE ELECTIONS INTEGRITY ACTIVITY (EIA), USAID/SERBIA SEEKS TO SUPPORT A LOCAL ORGANIZATION OR A COALITION OF LOCAL ORGANIZATIONS TO CONDUCT ELECTION OBSERVATION OF NATIONAL"
+  },
+  {
+   "award_id": "72016919LA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "¿POLITICAL PROCESS STRENGTHENING ACTIVITY¿ IN SERBIA WILL BE A 2 (TWO) YEAR ACTIVITY WITH THE TOTAL ESTIMATED AMOUNT OF $3,500,000 AND THE MAIN GOAL IS TO STRENGTHEN POLITICAL ACTO"
+  },
+  {
+   "award_id": "72016923CA00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "TRAG FOUNDATION",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN SERBIA’S CIVIC ACTIVISM AND INCREASE CITIZEN ENGAGEMENT IN COMMUNITY DEVELOPMENT AND REFORM PROCESSES"
+  },
+  {
+   "award_id": "72016923GR00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MEDIA DEVELOPMENT INVESTMENT FUND, INC.",
+   "status": "active",
+   "title": "USAID/SERBIA AIMS TO SUPPORT THE ESTABLISHMENT OF AN INVESTMENT VEHICLE (THE FUND) THAT WILL FOCUS ON FINANCING INNOVATIVE PRODUCTS AND SERVICES IN THE MEDIA, INFORMATION, AND COMM"
+  },
+  {
+   "award_id": "72016922FA00001",
+   "obligated_usd": 499986.0,
+   "origin": "Former USAID award",
+   "recipient": "GRUPA IZADJI",
+   "status": "ended",
+   "title": "THIS ACTIVITY AIMS TO ADVANCE DIVERSITY, EQUITY AND INCLUSION IN SERBIA’S WORKPLACES AND BUSINESS COMMUNITIES, BY PROMOTING ECONOMIC EMPOWERMENT OF AND OPPORTUNITY FOR LGBTQI+ PEOP"
+  },
+  {
+   "award_id": "72016925S00001",
+   "obligated_usd": 20000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC PSCO SHORT-TERM - TO COVER THE GAP UNTIL THE NEW USDH ARRIVE"
+  },
+  {
+   "award_id": "72016921S00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC DOC POSITION - NEW CONTRACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12186782.25,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 12186782.25,
+ "office": "USAID/SERBIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-serbia/",
+ "window": "FY2025-FY2027"
+}

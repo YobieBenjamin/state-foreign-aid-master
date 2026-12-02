@@ -1,0 +1,99 @@
+{
+ "awards": 18,
+ "awards_covering_other_countries": 1,
+ "country": "Qatar",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -53510056.4,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM23F0766",
+   "obligated_usd": 526387828.23,
+   "origin": "State award",
+   "recipient": "XATOR LLC",
+   "status": "ended",
+   "title": "CARE LOGISTICAL SUPPORT SERVICES - CLSS"
+  },
+  {
+   "award_id": "19AQMM23F0993",
+   "obligated_usd": 40591622.63,
+   "origin": "State award",
+   "recipient": "V2X SYSTEMS LLC",
+   "status": "active",
+   "title": "COMMUNITY ORDER SERVICE SECTION-COS3 IN DOHA, QATAR"
+  },
+  {
+   "award_id": "19AQMM24F1859",
+   "obligated_usd": 20974104.59,
+   "origin": "State award",
+   "recipient": "V2X SYSTEMS LLC",
+   "status": "active",
+   "title": "BASE YEAR FOR CONTRACTOR SERVICES TO PROVIDE ALL-INCLUSIVE MEDICAL SUPPORT SERVICES (MSS-D) FOR THE CARE PLATFORM IN DOHA, QATAR"
+  },
+  {
+   "award_id": "19AQMM23F1234",
+   "obligated_usd": 19953039.79,
+   "origin": "State award",
+   "recipient": "ATLAS ADVISORS LLC",
+   "status": "active",
+   "title": "LINGUIST SERVICES IN DOHA, QATAR & TIRANA, ALBANIA"
+  },
+  {
+   "award_id": "19AQMM23F1738",
+   "obligated_usd": 443657.22,
+   "origin": "State award",
+   "recipient": "BABYLON TELECOMMUNICATIONS, INC",
+   "status": "ended",
+   "title": "CAS VOICE AND DATA SERVICES"
+  },
+  {
+   "award_id": "19AQMM25F0263",
+   "obligated_usd": 24783.12,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "ended",
+   "title": "R408: PRESSURE MOLDING EQUIPMENT DESTRUCTION"
+  },
+  {
+   "award_id": "SQA10026IN0036",
+   "obligated_usd": 10300.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SQA10026IN0046",
+   "obligated_usd": 4600.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAQMIP23GR0072",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AMENDMENT IS BUDGET REALIGNMENT TO REDUCE THE COST UNDER PERSONNEL LINE ITEM AND INCREASE THE ODC LINE ITEM IN THE BUDGET"
+  },
+  {
+   "award_id": "SPRMCO23VC0312",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THIS AWARD FUNDS DIRECT ASSISTANCE TO AND COUNSELING FOR GUESTS AT CAMP AS SALIYAH (CAS) TRANSIT CENTER IN DOHA, QATAR, FROM THEIR ARRIVAL AT THE TRANSIT CENTER UP UNTIL THEIR DEPA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 545795825.05,
+  "2026": 38810610.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 584606435.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/qatar/",
+ "window": "FY2025-FY2027"
+}

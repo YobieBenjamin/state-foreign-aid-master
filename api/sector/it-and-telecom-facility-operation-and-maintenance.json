@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA17F1780",
+   "obligated_usd": 11889901.56,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "active",
+   "title": "IT SERVICES   IGF::CL::IGF"
+  },
+  {
+   "award_id": "72048620P00095",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF MAINTENANCE SERVICE FOR LIEBERT RDU-A G2 AND CRAC FOR RDMA SERVER ROOM"
+  },
+  {
+   "award_id": "72048620P00120",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PURCHASE OF MAINTENANCE SERVICE AGREEMENT APC UPS SYSTEM"
+  },
+  {
+   "award_id": "SAQMMA15D0080",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "unknown",
+   "title": "INFORMATION TECHNOLOGY SERVICES FOR INL/A WORLDWIDE AVIAITON PROGRAM  IGF::OT::IGF"
+  },
+  {
+   "award_id": "72048620P00116",
+   "obligated_usd": -462.65,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE SERVICE AGREEMENT POWERWARE UPS SYSTEM"
+  },
+  {
+   "award_id": "72048620P00100",
+   "obligated_usd": -4937.04,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF MAINTENANCE SERVICE FOR AUDIO VISUAL - RDMA CONFERENCE ROOMS - RFQ011/2020"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4626651.92,
+  "2026": 7257849.95,
+  "2027": 0.0
+ },
+ "obligated_usd": 11884501.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-facility-operation-and-maintenance/",
+ "sector": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
+ "window": "FY2025-FY2027"
+}

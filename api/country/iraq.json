@@ -1,0 +1,99 @@
+{
+ "awards": 211,
+ "awards_covering_other_countries": 3,
+ "country": "Iraq",
+ "currently_funded": 37,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -26705065.13,
+ "former_usaid": 31,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24VC0309",
+   "obligated_usd": 19040000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "IMPROVING IDP RETURN, LOCAL INTEGRATION, AND SETTLEMENT IN NEW LOCATIONS"
+  },
+  {
+   "award_id": "72026725IO00001",
+   "obligated_usd": 13000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THE PROGRAM SUPPORTS VICTIMS AND SURVIVORS OF CONFLICTS AND VIOLENCE IN IRAQ"
+  },
+  {
+   "award_id": "SPMWRA26GR0020",
+   "obligated_usd": 10057111.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $10,057,111 IN IRAQ FOR 14 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA24GR0050",
+   "obligated_usd": 9892189.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,705,000 IN THE KURDISTAN REGION OF IRAQ"
+  },
+  {
+   "award_id": "SPMWRA24GR0055",
+   "obligated_usd": 9450894.0,
+   "origin": "State award",
+   "recipient": "NORSK FOLKEHJELP",
+   "status": "ended",
+   "title": "NEW AWARD INCREMENTALLY FUNDING $2,146,380 (TOTAL AWARD $4,000,000) IN SOUTHERN IRAQ"
+  },
+  {
+   "award_id": "SSJTIP25GR0009",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "SEED",
+   "status": "active",
+   "title": "THIS PROGRAM WILL PROTECT VICTIMS OF TRAFFICKING AND THOSE AT RISK THROUGH STRENGTHENED IDENTIFICATION OF VICTIMS AND IMPROVED ACCESS TO JUSTICE AND SERVICES"
+  },
+  {
+   "award_id": "SAQMMA26CA0268",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO PROTECT AMERICAN ECONOMIC INTERESTS, PERSONNEL, AND NATIONAL SECURITY BY SUPPORTING THE GOVERNMENT OF IRAQ 'S (GOI) CAPABILITIES TO COUNTER UNMANNED AIRCRAFT SYSTEMS (C-UAS) THR"
+  },
+  {
+   "award_id": "SAQMMA26CA0277",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "TAG INTERNATIONAL DEVELOPMENT LIMITED",
+   "status": "active",
+   "title": "TO STRENGTHEN IRAQ 'S ABILITY TO INVESTIGATE AND RESPOND TO TERRORIST ATTACKS AND INCURSIONS ALONG THE IRAQ-SYRIA BORDER DURING A CRITICAL PERIOD OF REGIONAL TRANSITION"
+  },
+  {
+   "award_id": "72026718IO00002",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "SUPPORT FOR RETURNS TO NINEWA PLAIN AND WEST NINEWA"
+  },
+  {
+   "award_id": "72026718CA00001",
+   "obligated_usd": 4184679.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "ENABLING DURABLE SOLUTIONS FOR THE NINEWA PLAIN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60657305.75,
+  "2026": 30536410.71,
+  "2027": -580820.25
+ },
+ "obligated_usd": 90612896.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/iraq/",
+ "window": "FY2025-FY2027"
+}

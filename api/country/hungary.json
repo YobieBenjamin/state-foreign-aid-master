@@ -1,0 +1,91 @@
+{
+ "awards": 10,
+ "awards_covering_other_countries": 1,
+ "country": "Hungary",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -7498.52,
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24S00014",
+   "obligated_usd": 227525.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEW PSC TO SERVE AS A SR"
+  },
+  {
+   "award_id": "7200AA24S00159",
+   "obligated_usd": 83044.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "DEPUTY REGIONAL DIRECTOR"
+  },
+  {
+   "award_id": "720BHA22S00134",
+   "obligated_usd": 58394.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PROGRAM OFFICER (BUDAPEST HUNGARY), FARO, YR 1"
+  },
+  {
+   "award_id": "720FDA20S00099",
+   "obligated_usd": 56374.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PROGRAM OFFICER - ASIA, LATIN AMERICA, EUROPE, AND MIDDLE EAST (ALE) RESPONSE DIVISION, YR"
+  },
+  {
+   "award_id": "19AQMM19F2142",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OBXTEK INC",
+   "status": "ended",
+   "title": "HUNGARY ADVISORY SERVICES"
+  },
+  {
+   "award_id": "SHU20022GR0025",
+   "obligated_usd": -532.02,
+   "origin": "State award",
+   "recipient": "MENEDEK -MIGRANSOKAT SEGITO EGYESULET",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP IN SUPPORTING THE EDUCATIONAL INTEGRATION OF REFUGEE AND OTHER MIGRANT CHILDREN INTO THE HUNGARIAN PUBLIC SCHOOL SYSTEM"
+  },
+  {
+   "award_id": "SHU20021GR3021",
+   "obligated_usd": -806.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPERLASER PROJECT FOR THE BALKAN - PROVIDING ACCESS TO ELI FOR SCIENTISTS IN SERBIA, MONTENEGRO, NORTH MACEDONIA, KOSOVO AND BOSNIA-HERZEGOVINA"
+  },
+  {
+   "award_id": "SHU20023GR0037",
+   "obligated_usd": -933.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP IN SUPPORTING LGBTQI+ REFUGEES WHO HAVE FLED UKRAINE TO HUNGARY SINCE RUSSIA'S FULL-SCALE INVASION AS WELL AS LGBTQI+ REFUGEES AND ASYLUM SEEKERS COMING TO HUNG"
+  },
+  {
+   "award_id": "SHU20024GR0061",
+   "obligated_usd": -5227.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP FOR REFUGEES BY SUPPORTING  AN ENGAGING SUMMER CAMP FOR 130 UKRAINIAN REFUGEE CHILDREN IN SUMMER 2024 AND IN THE SECOND STEP, UREC WILL BOLSTER THEIR EDUCATION "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 423065.48,
+  "2026": -5227.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 417838.48,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/hungary/",
+ "window": "FY2025-FY2027"
+}

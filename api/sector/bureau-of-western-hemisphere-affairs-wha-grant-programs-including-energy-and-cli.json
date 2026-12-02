@@ -1,0 +1,97 @@
+{
+ "awards": 45,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SLMAQM22GR0027",
+   "obligated_usd": 6412250.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS GRANT IS PROMOTE AND PROTECT HUMAN RIGHTS THROUGHOUT THE WESTERN HEMISPHERE REGION"
+  },
+  {
+   "award_id": "SAQMIP25CA0062",
+   "obligated_usd": 5918000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "THIS PROJECT SEEKS TO EXPAND PARAGUAY 'S RURAL INTERNET CONNECTIVITY, BUILD INSTITUTIONAL CAPACITY TO DELIVER SECURE ACCESS TO INFORMATION AND COMMUNICATIONS TECHNOLOGIES (ICTS), A"
+  },
+  {
+   "award_id": "SAQMIP25CA0047",
+   "obligated_usd": 3860799.76,
+   "origin": "State award",
+   "recipient": "WILDLIFE HABITAT COUNCIL, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO INCREASE CAPACITIES AND SELF-SUSTAINMENT OF MICRO, SMALL, AND MEDIUM-SIZED ENTERPRISES IN LATIN AMERICA AND CARIBBEAN THROUGH SMALL GRANT PROJECTS A"
+  },
+  {
+   "award_id": "SAQMIP23CA0368",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "SUPPORT MIGRANTS AND HELP BUILD SUSTAINABLE COMMUNITIES IN PANAMA AND COSTA RICA THROUGH SMALL BUSINESS DEVELOPMENT CENTERS AND BY CREATING EMPLOYMENT OPPORTUNITIES"
+  },
+  {
+   "award_id": "SAQMIP23GR0376",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTRO DE PROMOCION DE LA MICRO Y PEQUENA EMPRESA EN CENTROAMERICA",
+   "status": "ended",
+   "title": "TO EMPOWER WOMEN ENTREPRENEURS"
+  },
+  {
+   "award_id": "SAQMIP24CA5077",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE UNIVERSITY OF TEXAS AT SAN ANTONIO",
+   "status": "active",
+   "title": "STRENGTHEN THE SBDCS IN CENTRAL AMERICA SO THESE SBDCS ARE BETTER ABLE TO ENHANCE LOCAL ECONOMIES, ENCOURAGE GREATER MSME DEVELOPMENT, AND SUPPORT INITIATIVES WHILE PROMOTING INCLU"
+  },
+  {
+   "award_id": "SAQMR24CA0055",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "DISMANTLE SYSTEMIC BARRIERS IN THE CARIBBEAN BY COMBINING RESILIENT LIVELIHOOD STRATEGIES FOCUSED ON WOMEN'S ECONOMIC EMPOWERMENT WITH A CBO CAPACITY BUILDING APPROACH TO HELP WOME"
+  },
+  {
+   "award_id": "SBH20023GR0194",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RET INTERNATIONAL",
+   "status": "ended",
+   "title": "TO RAISE AWARENESS AND PROVIDE A GUIDEBOOK ON IDENTIFICATION, ASSESSMENT AND RESPONSE TO HUMAN TRAFFICKING IN THE HEALTH CARE SETTING"
+  },
+  {
+   "award_id": "SBH20023GR0196",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VIRGINIA EMERGENCY SERVICES ASSISTANCE PROGRAM FOR BELIZE",
+   "status": "ended",
+   "title": "EXPAND PRE-HOSPITAL EMERGENCY CARE SYSTEM FOR RESIDENTS IN THE NORTHERN DISTRICTS OF ORANGE WALK AND COROZAL UTILIZING EXISTING RESOURCES, AND CREATE AN INFRASTRUCTURE THAT ENGAGES"
+  },
+  {
+   "award_id": "SBH20023GR0197",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PROMOTING EMPOWERMENT THROUGH AWARENESS FOR LESBIAN AND BISEXUAL WOMEN (PETAL)",
+   "status": "ended",
+   "title": "STRENGTHEN CAPACITY OF COMMUNITY WOMEN'S GROUPS AND INDIVIDUALS OF DIVERSE GROUPS TO INFLUENCE ANTI-CORRUPTION REFORM THROUGH ENGAGEMENT AND MONITORING OF GOVERNMENT SERVICES DELIV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9932550.85,
+  "2026": -457080.13,
+  "2027": 0.0
+ },
+ "obligated_usd": 9475470.72,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-western-hemisphere-affairs-wha-grant-programs-including-energy-and-cli/",
+ "sector": "BUREAU OF WESTERN HEMISPHERE AFFAIRS (WHA) GRANT PROGRAMS (INCLUDING ENERGY AND CLIMATE PARTNERSHIP FOR THE AMERICAS)",
+ "window": "FY2025-FY2027"
+}

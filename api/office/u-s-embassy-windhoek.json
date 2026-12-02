@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19WA8026F0027",
+   "obligated_usd": 172888.64,
+   "origin": "State award",
+   "recipient": "MOBILE TELECOMMUNICATIONS LIMITED",
+   "status": "active",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19WA8025F0162",
+   "obligated_usd": 159919.68,
+   "origin": "State award",
+   "recipient": "MOBILE TELECOMMUNICATIONS LIMITED",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19WA8024F0422",
+   "obligated_usd": 95.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "SWA80024GR0035",
+   "obligated_usd": -4203.25,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE UISIB PRIMARY SCHOOL IN HARDAP, NAMIBIA AND THE SURROUNDING COMMUNITY LACK ACCESS BASIC NECESSITIES FUNDS WILL FUNDS WOULD BE USED TO REPLACE THE STOLEN PUMP, REHABILITATE THE "
+  },
+  {
+   "award_id": "SWA80024GR0033",
+   "obligated_usd": -6950.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE COMMUNITY OF YETUNA, WOULD USE FUNDS TO IRRIGATE A GARDEN PLOT FOR POTATOES"
+  },
+  {
+   "award_id": "SWA80024GR0034",
+   "obligated_usd": -6950.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE ORUTANDJA HORTICULTURE PROJECT WILL LEVERAGE AN EXISTING SOLAR POWERED BOREHOLE BY LAYING PVC PIPE TO DELIVER WATER TO ORUTANDJA ALLOWING THE COMMUNITY TO PLANT A ONE HECTARE C"
+  },
+  {
+   "award_id": "19WA8024P0685",
+   "obligated_usd": -9465.07,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONFERENCE FACILITY"
+  },
+  {
+   "award_id": "SWA80024GR0036",
+   "obligated_usd": -13900.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FUNDS WILL ESTABLISH A SOLAR-POWERED IRRIGATION SYSTEM AND ENABLE THE CONSTRUCTION OF AN ELEPHANT-PROOF ENCLOSURE AS WELL AS A SMALL TRAINING CENTER AND TOILET FOR AGRICULTURE"
+  },
+  {
+   "award_id": "19WA8024P0582",
+   "obligated_usd": -14630.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ADVERTISMENT"
+  },
+  {
+   "award_id": "SWA80024GR0025",
+   "obligated_usd": -50000.0,
+   "origin": "State award",
+   "recipient": "SEED SYSTEMS GROUP, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE IS TO DEVELOP AND IMPLEMENT A COMPREHENSIVE NATIONAL SEED SYSTEMS STRATEGY FOR NAMIBIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 131716.6,
+  "2026": 95088.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 226805.24,
+ "office": "U.S. EMBASSY WINDHOEK",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-windhoek/",
+ "window": "FY2025-FY2027"
+}

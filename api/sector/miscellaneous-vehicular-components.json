@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19CS8025P0412",
+   "obligated_usd": 92311.74,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "72066825P00013",
+   "obligated_usd": 13686.07,
+   "origin": "Former USAID award",
+   "recipient": "SQUARE ONE ARMORING SERVICES CO.",
+   "status": "ended",
+   "title": "PROCUREMENT OF ARMORED VEHICLE (AV) PARTS FOR MAINTENANCE FROM A SOLE VENDOR"
+  },
+  {
+   "award_id": "19AQMM22F3759",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "NIGER ARMORED PERSONNEL CARRIERS/TRAINING/EQUIP"
+  },
+  {
+   "award_id": "72066824P00061",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "OKI GENERAL TRADING FZCO",
+   "status": "ended",
+   "title": "3122: REQUEST FOR OFFICE CHAIRS AND ASHTRAYS"
+  },
+  {
+   "award_id": "72066824P00083",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SUMMIT POINT RACEWAY ASSOCIATES, INC.",
+   "status": "ended",
+   "title": "TO PROCURE/PREPARE OR RISE FUNDS FOR FIVE USAID DRIVERS FOR ARMORED VEHICLE TRAINING SUMMIT POINT IN THE USA"
+  },
+  {
+   "award_id": "72066824P00084",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "OKI GENERAL TRADING FZCO",
+   "status": "ended",
+   "title": "PROCURE AUTO PARTS AND SUPPLIES FOR VEHICLES MAINTENANCE"
+  },
+  {
+   "award_id": "72066824P00071",
+   "obligated_usd": -672.31,
+   "origin": "Former USAID award",
+   "recipient": "TRUEBELL MARKETING & TRADING. LLC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF TIRES AND BATTERIES"
+  },
+  {
+   "award_id": "19GE5024P0049",
+   "obligated_usd": -16847.5,
+   "origin": "State award",
+   "recipient": "AUTO DEPOT COMPANY FOR CAR SPARE PARTS AND CAR MAINTENANCE",
+   "status": "ended",
+   "title": "SUPPLY AND DELIVERY OF LIGHT ARMORED VEHICLE SPARE PARTS FOR INL JERUSALEM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 105997.81,
+  "2026": -16847.5,
+  "2027": -672.31
+ },
+ "obligated_usd": 88478.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-vehicular-components/",
+ "sector": "MISCELLANEOUS VEHICULAR COMPONENTS",
+ "window": "FY2025-FY2027"
+}

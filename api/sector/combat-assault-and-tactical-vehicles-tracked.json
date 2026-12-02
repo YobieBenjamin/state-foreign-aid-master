@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0282",
+   "obligated_usd": 9633212.0,
+   "origin": "State award",
+   "recipient": "GRAVOIS ALUMINUM BOATS LLC",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "19GE5024P0079",
+   "obligated_usd": 231587.28,
+   "origin": "State award",
+   "recipient": "TACTICAL & SURVIVAL SPECIALTIES, LLC",
+   "status": "ended",
+   "title": "INL XKS LE - NARCOTIC DETECTION EQUIPMENT FOR KOSOVO POLICE"
+  },
+  {
+   "award_id": "19ES6023P0865",
+   "obligated_usd": -30976.0,
+   "origin": "State award",
+   "recipient": "EQUIPOS DE REFRIGERACION M Y R SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "TACTICAL EQUIPMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 231587.28,
+  "2026": 9602236.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 9833823.28,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combat-assault-and-tactical-vehicles-tracked/",
+ "sector": "COMBAT, ASSAULT, AND TACTICAL VEHICLES, TRACKED",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191D3225F0053",
+   "obligated_usd": 7319.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15066926"
+  },
+  {
+   "award_id": "191D3226P0126",
+   "obligated_usd": 6934.4,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSES DEC 2025"
+  },
+  {
+   "award_id": "191D3225P1694",
+   "obligated_usd": 6861.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSE OCT 2025"
+  },
+  {
+   "award_id": "191D3226P0237",
+   "obligated_usd": 6694.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSE JAN 2026"
+  },
+  {
+   "award_id": "191D3225F0117",
+   "obligated_usd": 6307.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3225F0087",
+   "obligated_usd": 6172.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3225F0110",
+   "obligated_usd": 5790.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3225F0106",
+   "obligated_usd": 4571.83,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3224P2830",
+   "obligated_usd": -4662.47,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12872034"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 72115.63,
+  "2026": -26126.66,
+  "2027": 0.0
+ },
+ "obligated_usd": 45988.97,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/gases-compressed-and-liquefied/",
+ "sector": "GASES: COMPRESSED AND LIQUEFIED",
+ "window": "FY2025-FY2027"
+}

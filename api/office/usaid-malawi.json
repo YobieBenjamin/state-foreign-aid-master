@@ -1,0 +1,97 @@
+{
+ "awards": 114,
+ "currently_funded": 12,
+ "data_date": "2026-12-02",
+ "former_usaid": 114,
+ "largest_awards": [
+  {
+   "award_id": "72061221CA00010",
+   "obligated_usd": 14168820.0,
+   "origin": "Former USAID award",
+   "recipient": "PARTNERS IN HOPE",
+   "status": "ended",
+   "title": "THE GOAL OF THE CORE ACTIVITY IS TO REDUCE NEW HIV INFECTIONS AND HIV MORBIDITY AND MORTALITY RATES IN MALAWI THROUGH INCREASING ACCESS TO AND UTILIZATION OF HIGH-QUALITY, COMPREHE"
+  },
+  {
+   "award_id": "72061221CA00011",
+   "obligated_usd": 12935795.0,
+   "origin": "Former USAID award",
+   "recipient": "BAYLOR COLLEGE OF MEDICINE CHILDRENS FOUNDATION MALAWI",
+   "status": "ended",
+   "title": "THE GOAL OF THE CORE ACTIVITY IS TO REDUCE NEW HIV INFECTIONS AND HIV MORBIDITY AND MORTALITY RATES IN MALAWI THROUGH INCREASING ACCESS TO AND UTILIZATION OF HIGH-QUALITY, COMPREHE"
+  },
+  {
+   "award_id": "72061224CA00003",
+   "obligated_usd": 12005291.0,
+   "origin": "Former USAID award",
+   "recipient": "PROJECT HOPE NAMIBIA",
+   "status": "active",
+   "title": "ANA NDI ACHINYAMATA PATSOGOLO A NEW ORPHAN AND VULNERABLE CHILDREN ACTIVITY TO PREVENT NEW HIV INFECTIONS AND   IMPROVE THE HEALTH, WELL-BEING, AND PROTECTION OF CHILDREN, ADOLESCE"
+  },
+  {
+   "award_id": "72061222N00001",
+   "obligated_usd": 9372250.97,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE NEXT GENERATION EARLY GRADE READING (NEXTGEN) ACTIVITY WILL SOLIDIFY AND BUILD ON THE CONTRIBUTIONS MADE TO DATE AS PART OF THE IMPLEMENTATION OF MALAWI NATIONAL READING PROGRA"
+  },
+  {
+   "award_id": "72061223CA00001",
+   "obligated_usd": 7800067.0,
+   "origin": "Former USAID award",
+   "recipient": "MICHIGAN STATE UNIVERSITY",
+   "status": "active",
+   "title": "TRANSFORMING HIGHER EDUCATION SYSTEMS ACTIVITY IN MALAWI"
+  },
+  {
+   "award_id": "72061223CA00003",
+   "obligated_usd": 6627089.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "INVESTING IN DIVERSIFIED AGRICULTURE-LED GROWTH POLES FOR INCLUSIVE, SUSTAINABLE AND RESILIENT WEALTH CREATION (GROWTH POLES) ACTIVITY"
+  },
+  {
+   "award_id": "72061222CA00005",
+   "obligated_usd": 5454699.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "MOVING INTEGRATED, QUALITY MATERNAL, NEWBORN, CHILD HEALTH AND FAMILY PLANNING AND REPRODUCTIVE HEALTH (MNCH/FP/RH) SERVICES TO SCALE (MOMENTUM) COMPONENT 1 ACTIVITY"
+  },
+  {
+   "award_id": "72061223FA00001",
+   "obligated_usd": 5344911.0,
+   "origin": "Former USAID award",
+   "recipient": "PYXUS AGRICULTURE LIMITED",
+   "status": "active",
+   "title": "THE OVERALL GOAL OF THIS PROJECT IS TO ADVANCE A MORE INCLUSIVE, DIVERSIFIED, AND RESILIENT PRIVATE SECTOR THAT DRIVES SUSTAINABLE WEALTH CREATION WHICH WILL BE ACHIEVED THROUGH FI"
+  },
+  {
+   "award_id": "72061222CA00001",
+   "obligated_usd": 4420000.0,
+   "origin": "Former USAID award",
+   "recipient": "FLORIDA STATE UNIVERSITY",
+   "status": "active",
+   "title": "STRENGTHENING TEACHER EDUCATION AND PRACTICE ACTIVITY IN MALAWI (STEP) THE OBJECTIVE OF THE STRENGTHENING TEACHER EDUCATION AND PRACTICE (STEP) ACTIVITY IS TO STRENGTHEN THE HIGHER"
+  },
+  {
+   "award_id": "72061219C00005",
+   "obligated_usd": 2877758.51,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "MODERN COOKING FOR HEALTHY FORESTS (TIPHIKE MWA MAKONO) ACTIVITY TO PROMOTE SUSTAINABLE FOREST MANAGEMENT OF SELECTED LANDSCAPES AND PROMOTE SUSTAINABLE ENERGY OPTIONS IN MALAWI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 76702268.01,
+  "2026": 18245273.44,
+  "2027": 0.0
+ },
+ "obligated_usd": 94947541.45,
+ "office": "USAID/MALAWI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-malawi/",
+ "window": "FY2025-FY2027"
+}

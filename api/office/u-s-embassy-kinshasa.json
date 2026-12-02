@@ -1,0 +1,97 @@
+{
+ "awards": 30,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CG5025F0126",
+   "obligated_usd": 1320229.62,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "HR: GMC HEALTH INSURANCE FOR STATE - APRIL 1 - SEP 30, 2025"
+  },
+  {
+   "award_id": "19CG5025F0034",
+   "obligated_usd": 581090.82,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "HR:GMC HEALTH INSURANCE STATE - JAN 1, 2025 - MARCH 31, 2025"
+  },
+  {
+   "award_id": "19CG5025F0098",
+   "obligated_usd": 503171.76,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "HR:USAID - GMC HEALTH INSURANCE - APRIL 1 - SEP 30, 2025"
+  },
+  {
+   "award_id": "19CG5025F0258",
+   "obligated_usd": 468219.68,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "GMC HEALTH INSURANCE FOR STATE - SEPT 30 - NOV 30, 2025"
+  },
+  {
+   "award_id": "19CG5026F0048",
+   "obligated_usd": 448503.74,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "STATE-GMC HEALTH INSURANCE - FEB 1 - MARCH 31, 2026"
+  },
+  {
+   "award_id": "19CG5026F0023",
+   "obligated_usd": 412261.64,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "GMC HEALTH INSURANCE FOR STATE - DEC 2025 & JAN 2026"
+  },
+  {
+   "award_id": "19CG5026F0085",
+   "obligated_usd": 360427.4,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "STATE-GMC HEALTH INSURANCE - APR 1 - MAY 31, 2026"
+  },
+  {
+   "award_id": "19CG5025F0036",
+   "obligated_usd": 231961.14,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "HR: GMC HEALTH INSURANCE AID- JAN 1, 2025 - MARCH 31, 2025"
+  },
+  {
+   "award_id": "19CG5025P0136",
+   "obligated_usd": 109664.93,
+   "origin": "State award",
+   "recipient": "AIRTEL CONGO RDC SA",
+   "status": "ended",
+   "title": "DT-CE: AIRTEL POSTPAID SERVICE FOR AGENCIES -DEC"
+  },
+  {
+   "award_id": "19CG5026F0096",
+   "obligated_usd": 82001.1,
+   "origin": "State award",
+   "recipient": "LISUNGI SA",
+   "status": "ended",
+   "title": "FA - GMC HEALTH INSURANCE - MAY 1 - SEP 30, 2026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3418933.07,
+  "2026": 1499701.7,
+  "2027": 0.0
+ },
+ "obligated_usd": 4918634.77,
+ "office": "U.S.EMBASSY KINSHASA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kinshasa/",
+ "window": "FY2025-FY2027"
+}

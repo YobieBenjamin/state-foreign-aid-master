@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP24CA0028",
+   "obligated_usd": 9866798.0,
+   "origin": "State award",
+   "recipient": "ARIZONA STATE UNIVERSITY",
+   "status": "active",
+   "title": "BOLSTER SEMICONDUCTOR ASSEMBLY, TESTING, AND PACKAGING CAPABILITIES IN ITSI PARTNER COUNTRIES THROUGH REGULATORY REFORM AND WORKFORCE DEVELOPMENT INITIATIVES"
+  },
+  {
+   "award_id": "SAQMIP24CA5384",
+   "obligated_usd": 986500.0,
+   "origin": "State award",
+   "recipient": "IOS PARTNERS, INC.",
+   "status": "active",
+   "title": "?THE PURPOSE OF THE SISTER PORTS PROGRAM IS TO STRENGTHEN THE CAPACITY OF FOREIGN PORT STAKEHOLDERS AND GOVERNMENT OFFICIALS TO SAFEGUARD SEAPORTS FROM MALIGN ECONOMIC ACTIVITY"
+  },
+  {
+   "award_id": "SAQMIP22CA0378",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BUDGET PARTNERSHIP-SBA SMALL 7A TERM",
+   "status": "ended",
+   "title": "SUPPORT THE OPEN BUDGET SURVEY IN ENHANCING FISCAL TRANSPARENCY REFORMS IN 15 COUNTRIES BY CREATING AND STRENGTHENING THE ENABLING CONDITIONS FOR FISCAL TRANSPARENCY AND ACCOUNTABI"
+  },
+  {
+   "award_id": "SAQMIP24GR0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ORGANIS COOPERATION DEVELOPP ECONOMIQUE",
+   "status": "active",
+   "title": "CONDUCT A REVIEW OF SEVEN TARGET COUNTRIES' SEMICONDUCTOR INDUSTRY ECOSYSTEMS"
+  },
+  {
+   "award_id": "SMI60022GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO INCREASE PUBLIC OVERSIGHT OF STATE OWNED ENTITIES DEBT IN ORDER TO PROMOTE EFFICIENT MANAGEMENT OF STATE OWNED ENTITIES FINANCES AND REDUCE IRRESPONSIBLE AND POSSIBLE CORRUPT AC"
+  },
+  {
+   "award_id": "SMO55524GR0068",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PROJECT IS TO PROVIDE AN OPPORTUNITY TO HELP THE GOA MEET THE CORE REQUIREMENTS OF FISCAL TRANSPARENCY AND EXPAND ACTIVITIES TO INCREASE CSO PARTICIPATION IN TH"
+  },
+  {
+   "award_id": "STI40024CA0066",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "ended",
+   "title": "STRENGTHENING FISCAL TRANSPARENCY AND THE IMPLEMENTATION OF THE EXTRACTIVE INDUSTRIES TRANSPARENCY INITIATIVE (EITI) STANDARD IN TAJIKISTAN"
+  },
+  {
+   "award_id": "SBH20022GR0085",
+   "obligated_usd": -0.1,
+   "origin": "State award",
+   "recipient": "LOVE FOUNDATION",
+   "status": "ended",
+   "title": "THE LOVE FOUNDATION WILL BOLSTER THE INDEPENDENCE OF THE OFFICE OF THE AUDITOR GENERAL INCREASE FISCAL TRANSPARENCY AND ACCOUNTABILITY SYSTEMS IN BELIZE"
+  },
+  {
+   "award_id": "SGH10022GR0049",
+   "obligated_usd": -100.2,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENOVATE BUILDING AND RE-ROOF SEREBUOSO SCHOOL CLASSROOMS IN STATE OF DISREPAIR; DESK PROCUREMENT"
+  },
+  {
+   "award_id": "SGH10020GR0057",
+   "obligated_usd": -2000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONSTRUCTION OF THEATER AND XRAY ROOM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -224850.3,
+  "2026": 10723018.71,
+  "2027": 0.0
+ },
+ "obligated_usd": 10498168.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/economic-statecraft/",
+ "sector": "ECONOMIC STATECRAFT",
+ "window": "FY2025-FY2027"
+}

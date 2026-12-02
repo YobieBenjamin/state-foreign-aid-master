@@ -1,0 +1,99 @@
+{
+ "awards": 103,
+ "awards_covering_other_countries": 2,
+ "country": "Panama",
+ "currently_funded": 13,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -16426611.04,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0270",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "EXPAND ACCESS TO CLEAN WATER AND IMPROVES SCHOOL INFRASTRUCTURE IN UP TO 50 COMMUNITIES ACROSS STRATEGICALLY IMPORTANT PANAMANIAN PROVINCES, INCLUDING COLON, WORKING THROUGH PUBLIC"
+  },
+  {
+   "award_id": "SINLEC26CA0111",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE SPECIALIZED CAPACITY-BUILDING TRAINING, TRAVEL COORDINATION, AND LOGISTICAL SUPPORT TO ADVANCE INL OBJECTIVES IN PANAMA"
+  },
+  {
+   "award_id": "SAGOOS26GR0205",
+   "obligated_usd": 3724695.36,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19AQMM25F1265",
+   "obligated_usd": 2839194.92,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "active",
+   "title": "INL WHP ADVISORY AND ASSISTANCE SERVICES -PANAMA TASK ORDER"
+  },
+  {
+   "award_id": "SPRMCO24CA0281",
+   "obligated_usd": 2816890.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "PADF WILL PROVIDE LIFE-SAVING HUMANITARIAN AND PROTECTION ASSISTANCE TO PRM'S POPULATIONS OF CONCERN INCLUDING ASYLUM SEEKERS, REFUGEES, STATELESS PERSONS, AND VULNERABLE MIGRANTS,"
+  },
+  {
+   "award_id": "19AQMM26C0641",
+   "obligated_usd": 2799500.0,
+   "origin": "State award",
+   "recipient": "DKW CONSULTING LLC",
+   "status": "active",
+   "title": "DELL SERVERS EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMM24C0046",
+   "obligated_usd": 1439495.94,
+   "origin": "State award",
+   "recipient": "FRAMACO-BOZDEMIR JOINT VENTURE LLC",
+   "status": "active",
+   "title": "PANAMA COMMUNICATIONS NETWORK"
+  },
+  {
+   "award_id": "SAQMMA26CA0308",
+   "obligated_usd": 740009.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "STRENGTHENS CRISIS PREPAREDNESS, MANAGEMENT, AND RESPONSE CAPABILITIES AMONG MID-TO-SENIOR PANAMANIAN AUTHORITIES RESPONSIBLE FOR CANAL OPERATIONS, INCLUDING TABLETOP EXERCISES AND"
+  },
+  {
+   "award_id": "19AQMM19F0283",
+   "obligated_usd": 454262.96,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "ended",
+   "title": "AWARDS THE PANAMA TASK ORDER UNDER THE NEW CARSI IDIQ"
+  },
+  {
+   "award_id": "19AQMM25C0677",
+   "obligated_usd": 444027.07,
+   "origin": "State award",
+   "recipient": "JESS MAR CONSTRUCTORES, S.A.",
+   "status": "ended",
+   "title": "COLON FREE ZONE CIVIL WORKS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1601386.44,
+  "2026": 13079743.78,
+  "2027": 0.0
+ },
+ "obligated_usd": 14681130.22,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/panama/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0009",
+   "obligated_usd": 723382.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "INL KYIV ANTI DRONE SYSTEMS"
+  },
+  {
+   "award_id": "72051425P00003",
+   "obligated_usd": 24179.45,
+   "origin": "Former USAID award",
+   "recipient": "IATOMIC SAS",
+   "status": "ended",
+   "title": "AN AI-BASED CHATBOT THAT SUPPORTS THE INVIAS CCPT PROGRAM SEEKS TO BRING TO SCALE THE PROGRAM'S IMPACT ACROSS COLOMBIA"
+  },
+  {
+   "award_id": "19AQMM25F0221",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "NEW AWS  HOST SITE IN SUPPORT OF PEPFAR ACTIVITIES"
+  },
+  {
+   "award_id": "7200AA24C00075",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TYLER FEDERAL, LLC",
+   "status": "ended",
+   "title": "TYLER FEDERAL NEW CONTRACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 747561.45,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 747561.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-platform-as-a-service-database-mainframe-middleware/",
+ "sector": "IT AND TELECOM - PLATFORM AS A SERVICE: DATABASE, MAINFRAME, MIDDLEWARE",
+ "window": "FY2025-FY2027"
+}

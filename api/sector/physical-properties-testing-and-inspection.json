@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25C0033",
+   "obligated_usd": 3087755.0,
+   "origin": "State award",
+   "recipient": "VIKEN DETECTION CORPORATION",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $2,019,100"
+  },
+  {
+   "award_id": "191NLE26P0036",
+   "obligated_usd": 898473.0,
+   "origin": "State award",
+   "recipient": "ALPHA OMEGA GROUP LOGISTICS LLC",
+   "status": "ended",
+   "title": "INL BOGOTA AI FUSION CENTER"
+  },
+  {
+   "award_id": "191NLE26F0021",
+   "obligated_usd": 241972.5,
+   "origin": "State award",
+   "recipient": "RZ SERVICE GROUP LLC",
+   "status": "ended",
+   "title": "INL COLOMBIA HANDHELD CAMERAS"
+  },
+  {
+   "award_id": "19GT5026C0013",
+   "obligated_usd": 88857.3,
+   "origin": "State award",
+   "recipient": "AANTILIA LLC",
+   "status": "ended",
+   "title": "GUATEMALA INL-G MRI RM&LI TWO FUME EXTRACTION HOODS INACIF"
+  },
+  {
+   "award_id": "19LA9025P0050",
+   "obligated_usd": 21000.0,
+   "origin": "State award",
+   "recipient": "A&A HARRIS ENTERPRISES",
+   "status": "ended",
+   "title": "INL: CONTRABAND DETECTOR TRAINING FOR GOL"
+  },
+  {
+   "award_id": "19AQMM21F0435",
+   "obligated_usd": 20833.34,
+   "origin": "State award",
+   "recipient": "LEIDOS, INC.",
+   "status": "ended",
+   "title": "VACIS IP6500 FULLSCAN INTEGRATED CARGO INSPECTION SYSTEM"
+  },
+  {
+   "award_id": "191NLE22P0038",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LEIDOS, INC.",
+   "status": "active",
+   "title": "MOBILE SCANNER VACIS M6500"
+  },
+  {
+   "award_id": "SAQMMA17C0138",
+   "obligated_usd": -239418.1,
+   "origin": "State award",
+   "recipient": "AMERICAN SCIENCE & ENGINEERING INC",
+   "status": "ended",
+   "title": "HIGH INTENSITY SCANNER CONTRACT - SUEZ CANAL AND QOSTAL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1821515.24,
+  "2026": 2297957.8,
+  "2027": 0.0
+ },
+ "obligated_usd": 4119473.04,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/physical-properties-testing-and-inspection/",
+ "sector": "PHYSICAL PROPERTIES TESTING AND INSPECTION",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 0,
+ "country": "Gambia",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72068525CA00001",
+   "obligated_usd": 2580000.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE GAMBIA PRESIDENT'S MALARIA INITIATIVE (PMI)"
+  },
+  {
+   "award_id": "SINLEC25LA0179",
+   "obligated_usd": 930000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "ended",
+   "title": "THROUGH THIS PROJECT, UNODC WILL SUPPORT NEAR-TERM FORENSICS NEEDS IN THE GAMBIA, WHILE HELPING THE GAMBIA DEVELOP A FORMAL RELATIONSHIP WITH A REGIONAL FORENSICS CHAMPION (POTENTI"
+  },
+  {
+   "award_id": "72068523S00002",
+   "obligated_usd": 136564.91,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD OF THE GAMBIA PROGRAM MANAGER"
+  },
+  {
+   "award_id": "720BHA24IO00015",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE FINANCIAL SUPPORT TO IFRC FOR A PROGRAM ENTITLED “OPERATIONAL AND UNIFIED PLANS MAURITANIA, GAMBIA, TOGO, BENIN, LIBERIA, AND SIERRA LEONE” "
+  },
+  {
+   "award_id": "SAQMIP24GR0051",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FREEDOM HOUSE, INC.",
+   "status": "ended",
+   "title": "FREEDOM HOUSE PROPOSES TO STRENGTHEN GAMBIAN CIVIL SOCIETY AND ITS CONSTITUENCIES FOR THE PROMOTION OF TRANSPARENT AND ACCOUNTABLE GOVERNANCE IN THE GAMBIA"
+  },
+  {
+   "award_id": "SAQMIP24GR0052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GAMBIA PARTICIPATES",
+   "status": "ended",
+   "title": "STRENGTHENING THE CAPACITY OF CIVIL SOCIETY ORGANIZATIONS TO PROMOTE ACCOUNTABLE GOVERNANCE IN THE GAMBIA"
+  },
+  {
+   "award_id": "SGA10024GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVISION OF A BOREHOLE WITH TEN (10) STAND TAPS"
+  },
+  {
+   "award_id": "SGA10024GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FENCING OF WOMEN GARDEN"
+  },
+  {
+   "award_id": "SGA10024GR0029",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENHANCING EASY ACCESS TO PRIMARY HEALTH CARE SERVICE TO THE RESIDENCE OF THREE CLUSTER COMMUNITIES IN TUMANA"
+  },
+  {
+   "award_id": "SGA10024GR0030",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL OF WARD TOILET AND SHOWER FACILITIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3646564.91,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 3646564.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/gambia/",
+ "window": "FY2025-FY2027"
+}

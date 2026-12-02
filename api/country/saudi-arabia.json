@@ -1,0 +1,99 @@
+{
+ "awards": 14,
+ "awards_covering_other_countries": 0,
+ "country": "Saudi Arabia",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -45981.94,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19SA7026F0297",
+   "obligated_usd": 600974.93,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q4 MEDICAL INSURANCE RIYADH APRIL 1 TO JUNE 30, 2026"
+  },
+  {
+   "award_id": "19SA7026F0009",
+   "obligated_usd": 596636.8,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q2 MEDICAL INSURANCE RIYADH - OCT 1, 2025 TO DEC"
+  },
+  {
+   "award_id": "19SA7026F0175",
+   "obligated_usd": 596636.8,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q3 MEDICAL INSURANCE RIYADH - JAN 1, 2026 TO MAR 31, 2026"
+  },
+  {
+   "award_id": "19SA7026F0007",
+   "obligated_usd": 39471.1,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q2 LIFE INSURANCE RIYADH OCTOBER 1 2025 DECEMBER 31 2025"
+  },
+  {
+   "award_id": "19SA7026F0178",
+   "obligated_usd": 39471.1,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q3 LIFE INSURANCE RIYADH JAN 1, 2026 TO MARCH 31, 2026"
+  },
+  {
+   "award_id": "19SA7026F0293",
+   "obligated_usd": 39470.83,
+   "origin": "State award",
+   "recipient": "MALATH COOPERATIVE INSURANCE AND REINSURANCE COMPANY",
+   "status": "ended",
+   "title": "Q4 LIFE INSURANCE RIYADH APRIL 1, 2026 TO JUNE 30, 2026"
+  },
+  {
+   "award_id": "SSA70017GR005",
+   "obligated_usd": -254.93,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SSA70017GR006",
+   "obligated_usd": -273.07,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SSA70018GR0006",
+   "obligated_usd": -1070.4,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SSA70017IN0035",
+   "obligated_usd": -1301.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -45981.94,
+  "2026": 1912661.56,
+  "2027": 0.0
+ },
+ "obligated_usd": 1866679.62,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/saudi-arabia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 55,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPE50026GR0010",
+   "obligated_usd": 245000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "CONSERVING ARCHAEOLOGICAL COLLECTIONS AND ARCHIVES AT THE TRUJILLO NATIONAL UNIVERSITY MUSEUM, FORMERLY PART OF PERU'S FIRST ARCHAEOLOGICAL RESEARCH INSTITUTE FOUNDED BY U"
+  },
+  {
+   "award_id": "19PE5025P1111",
+   "obligated_usd": 183100.0,
+   "origin": "State award",
+   "recipient": "GRUPO PANA SA",
+   "status": "ended",
+   "title": "INL POLICE - VEHICLES FOR TCIU (HSI)"
+  },
+  {
+   "award_id": "SPE50026GR0003",
+   "obligated_usd": 170846.0,
+   "origin": "State award",
+   "recipient": "CENTRO DE ESTUDIOS REGIONALES ANDINOS BARTOLOME DE LAS CASAS",
+   "status": "active",
+   "title": "SAFEGUARD THE ANDEAN PHOTOGRAPHY ARCHIVE  FOUNDED IN 1988 BY U"
+  },
+  {
+   "award_id": "19PE5026P0106",
+   "obligated_usd": 130000.0,
+   "origin": "State award",
+   "recipient": "INT80.IO, LLC",
+   "status": "ended",
+   "title": "DEA[AIP RA INL FUNDS]CASE MANAGEMENT SOFTWARE JWIP"
+  },
+  {
+   "award_id": "19PE5026P1324",
+   "obligated_usd": 129000.0,
+   "origin": "State award",
+   "recipient": "NEXT LEVEL COLLEGE ADMISSIONS EDUCATION CONSULTING LLC",
+   "status": "ended",
+   "title": "DEA[AIP RA INL FUNDS]LAPTOPS FOR JWIP CONST [GS GRAYSON]"
+  },
+  {
+   "award_id": "19PE5026F0181",
+   "obligated_usd": 99955.99,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "active",
+   "title": "SUBSCRIPTION TO CELLEBRITE INSEYETS"
+  },
+  {
+   "award_id": "19PE5026C0009",
+   "obligated_usd": 90860.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MAINTENANCE & INFRASTRUCTURE IMPROVEMENTS @G8 INL FACILITIES"
+  },
+  {
+   "award_id": "19PE5026F0262",
+   "obligated_usd": 86588.18,
+   "origin": "State award",
+   "recipient": "SKYDIO, INC",
+   "status": "active",
+   "title": "DHS/HSI - SKYDIO X10D (TCIU)"
+  },
+  {
+   "award_id": "19PE5025C0007",
+   "obligated_usd": 79190.0,
+   "origin": "State award",
+   "recipient": "SITA INFORMATION NETWORKING COMPUTING USA INC",
+   "status": "ended",
+   "title": "INLPORTS SITA PASSENGER INFO EXCHANGE SERVICE API AND PNR-SUNAT"
+  },
+  {
+   "award_id": "19PE5025P0234",
+   "obligated_usd": 75462.56,
+   "origin": "State award",
+   "recipient": "OFI ESPACIOS SAC",
+   "status": "ended",
+   "title": "INL PORTS- FURNITURE AND AC SYSTEM FOR MIGRACIONES ACADEMY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 564036.67,
+  "2026": 1291421.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 1855458.53,
+ "office": "U.S.EMBASSY LIMA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lima/",
+ "window": "FY2025-FY2027"
+}

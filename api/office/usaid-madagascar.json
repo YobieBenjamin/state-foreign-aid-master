@@ -1,0 +1,97 @@
+{
+ "awards": 46,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 46,
+ "largest_awards": [
+  {
+   "award_id": "72068723CA00001",
+   "obligated_usd": 1454964.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "FOUNDATIONAL SKILLS FOR A BETTER FUTURE OR USAID LOVA"
+  },
+  {
+   "award_id": "72068725CA00001",
+   "obligated_usd": 930000.0,
+   "origin": "Former USAID award",
+   "recipient": "C I P MAEECHA",
+   "status": "active",
+   "title": "YOUTH EMPLOYMENT DEVELOPMENT THROUGH ENERGY FOR SUSTAINABLE GROWTH WITH MAEECHA IN COMOROS"
+  },
+  {
+   "award_id": "72068725S00002",
+   "obligated_usd": 214294.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE A USPSC DOC ADVISOR AT GS-14 LEVEL"
+  },
+  {
+   "award_id": "72068724S00001",
+   "obligated_usd": 207396.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE SENIOR DIGITAL HEALTH ADVISOR SERVES AS AN EXPERT ADVISOR AND TECHNICAL AUTHORITYIN HPN OFFICE, USAID/MADAGASCAR, ON COMPLEX AND PRECEDENT-SETTING PROGRAMMATIC AND POLICY ISSUE"
+  },
+  {
+   "award_id": "72068721S00001",
+   "obligated_usd": 205933.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RECRUITMENT OF PMI ADVISOR FOR FIVE YEARS AT GRADE GS14"
+  },
+  {
+   "award_id": "72068725S00003",
+   "obligated_usd": 173735.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRING A SIX-MONTH USPSC CONTRACTING OFFICER IN USAID MADAGASCAR"
+  },
+  {
+   "award_id": "72068724S00004",
+   "obligated_usd": 138934.92,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC SENIOR DEVELOPMENT ADVISOR WITH USAID MADAGASCAR"
+  },
+  {
+   "award_id": "72068724S00002",
+   "obligated_usd": 114629.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT WITH A USPSC WATER & SANITATION ADVISOR, GS-13 WITH USAID/MADAGASCAR"
+  },
+  {
+   "award_id": "72068723S00002",
+   "obligated_usd": 105224.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "EO14042 HIRE A USPSC SENIOR GENERAL DEVELOPMENT ADVISOR, GS-15, AT USAID MADAGASCAR"
+  },
+  {
+   "award_id": "72068725S00001",
+   "obligated_usd": 46878.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE SENIOR HEALTH ADVISOR WILL SERVE AS ACTING DIRECTOR OF THE HEALTH, POPULATION, AND NUTRITION OFFICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2959673.67,
+  "2026": 47770.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 3007444.59,
+ "office": "USAID/MADAGASCAR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-madagascar/",
+ "window": "FY2025-FY2027"
+}

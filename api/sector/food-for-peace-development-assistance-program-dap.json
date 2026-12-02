@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 24,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0194",
+   "obligated_usd": 15167177.33,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "720BHA23CA00038",
+   "obligated_usd": 14832823.0,
+   "origin": "Former USAID award",
+   "recipient": "ADVENTIST DEVELOPMENT AND RELIEF AGENCY INTERNATIONAL",
+   "status": "active",
+   "title": "TO PROVIDE RESILIENCE AND FOOD SECURITY ASSISTANCE TO BENEFICIARIES IN DRC"
+  },
+  {
+   "award_id": "SFEXFA26CA0191",
+   "obligated_usd": 9344000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "FIVE-YEAR HAITI RESILIENCE AND FOOD SECURITY ACTIVITY TO HELP IMPROVE AND SUSTAIN VULNERABLE POPULATIONS' FOOD AND NUTRITION SECURITY IN THE NORTH EAST AND SOUTH DEPARTMENTS"
+  },
+  {
+   "award_id": "SFEXFA24CA0121",
+   "obligated_usd": 7824191.02,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SFEXFA26CA0189",
+   "obligated_usd": 6521476.4,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "$12,766,302 IN FY 2021 CT-X FUNDING FOR FY20 ETHIOPIA RFA NEW RFSA AWARD TO CRS/ETHIOPIA"
+  },
+  {
+   "award_id": "SFEXFA26CA0193",
+   "obligated_usd": 5399658.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE RESILIENCE AND FOOD SECURITY ACTIVITIES IN DRC"
+  },
+  {
+   "award_id": "720BHA21CA00033",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOOD FOR THE HUNGRY, INC.",
+   "status": "active",
+   "title": "BHA RFSA"
+  },
+  {
+   "award_id": "720BHA21CA00036",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "BHA RFSA"
+  },
+  {
+   "award_id": "720BHA22CA00057",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "ended",
+   "title": "AWARDING AGENCY:  U"
+  },
+  {
+   "award_id": "720BHA23GR00144",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL MULTISECTORAL ASSISTANCE FOR CONFLICT-AFFECTED POPULATION IN SUDAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5520578.0,
+  "2026": 6383441.75,
+  "2027": 0.0
+ },
+ "obligated_usd": 11904019.75,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-for-peace-development-assistance-program-dap/",
+ "sector": "FOOD FOR PEACE DEVELOPMENT ASSISTANCE PROGRAM (DAP)",
+ "window": "FY2025-FY2027"
+}

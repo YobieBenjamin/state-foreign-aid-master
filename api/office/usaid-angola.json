@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "72065425FA00001",
+   "obligated_usd": 800000.0,
+   "origin": "Former USAID award",
+   "recipient": "GOTEBORGS UNIVERSITET",
+   "status": "active",
+   "title": "LOCAL WORKS-ROAD TRAFFIC INJURIES (RTIS) IN ANGOLA"
+  },
+  {
+   "award_id": "72065424S00001",
+   "obligated_usd": 150823.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS FOR THE PEPFAR COORDINATOR POSITION SOLICITATION IN ANGOLA"
+  },
+  {
+   "award_id": "72065421CA00001",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "ADPP - AJUDA DE DESENVOLVIMENTO DE POVO PARA POVO",
+   "status": "ended",
+   "title": "STRENGTHENING MUNICIPAL EDUCATION SYSTEM TO ENSURE QUALITY EDUCATION FOR ALL CHILDREN (PROJECT SMS)"
+  },
+  {
+   "award_id": "72065425P00001",
+   "obligated_usd": 40761.79,
+   "origin": "Former USAID award",
+   "recipient": "BEAN GROUP GLOBAL LLC",
+   "status": "ended",
+   "title": "FACILITATION SERVICES FOR THE USAID/ANGOLA OFF-SITE RETREAT"
+  },
+  {
+   "award_id": "72065424S00002",
+   "obligated_usd": 30000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO CREATE A PERSONAL SERVICES CONTRACT FOR 12 MONTHS FOR SENIOR MALARIA ADVISOR AT MISSION ANGOLA"
+  },
+  {
+   "award_id": "72065422GR00001",
+   "obligated_usd": -7352.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "TO OBLIGATE THE AMOUNT OF  $100,000 OF DISASTER EMERGENCY FUNDS IN RESPONSE TO THE CONSEQUENCES OF THE SEVERE DROUGHT IN SOUTHERN ANGOLA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1114232.79,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1114232.79,
+ "office": "USAID/ANGOLA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-angola/",
+ "window": "FY2025-FY2027"
+}

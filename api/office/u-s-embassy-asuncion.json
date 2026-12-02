@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19PA1025P0278",
+   "obligated_usd": 149995.0,
+   "origin": "State award",
+   "recipient": "COMPTIA, INC.",
+   "status": "ended",
+   "title": "NA"
+  },
+  {
+   "award_id": "19PA1025P0089",
+   "obligated_usd": 63021.0,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "DEA - CARAHSOFT - CELLEBRITE PREMIUM LICENSE RENEWAL"
+  },
+  {
+   "award_id": "19PA1026P0134",
+   "obligated_usd": 44268.92,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE INSEYETS 2026-2027 LICENSES - SIU-DEA"
+  },
+  {
+   "award_id": "19PA1025P0255",
+   "obligated_usd": 11571.18,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA-CCTV UPGRADE FOR SIU (MATERIALS ONLY)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 224587.18,
+  "2026": 44268.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 268856.1,
+ "office": "U.S. EMBASSY ASUNCION",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-asuncion/",
+ "window": "FY2025-FY2027"
+}

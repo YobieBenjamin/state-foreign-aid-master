@@ -1,0 +1,97 @@
+{
+ "awards": 106,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 53,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24N00001",
+   "obligated_usd": 43928778.38,
+   "origin": "Former USAID award",
+   "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+   "status": "active",
+   "title": "THE TASK ORDER IS AWARDED FOR THE IMPLEMENTATION OF THE USAID/BHA PROGRAM ENTITLED BUREAU FOR HUMANITARIAN ASSISTANCE SUPPORT CONTRACT (BHASC)"
+  },
+  {
+   "award_id": "7200AA24M00001",
+   "obligated_usd": 33473020.67,
+   "origin": "Former USAID award",
+   "recipient": "ZEMITEK LLC",
+   "status": "active",
+   "title": "THIS PROCUREMENT IS FOR COMMERCIAL NON-PERSONAL (ISC) SERVICES FOR THE OFFICE OF ADMINISTRATOR (A/AID) AND ASSOCIATE OFFICES (ES, DEIA, OCE, GC, POL, BRM/PLR, DRG, AND IPI) U"
+  },
+  {
+   "award_id": "19AQMM24F1556",
+   "obligated_usd": 6849965.51,
+   "origin": "State award",
+   "recipient": "COMPETITIVE INNOVATIONS LLC",
+   "status": "active",
+   "title": "DRL GP - PROFESSIONAL SERVICES"
+  },
+  {
+   "award_id": "19AQMM24F2270",
+   "obligated_usd": 5329896.61,
+   "origin": "State award",
+   "recipient": "CONTRACTING RESOURCES GROUP INC",
+   "status": "active",
+   "title": "DRL-GP PROFESSIONAL SERVICES GROUP III"
+  },
+  {
+   "award_id": "19AQMM24F1897",
+   "obligated_usd": 4866099.9,
+   "origin": "State award",
+   "recipient": "CONTRACTING RESOURCES GROUP INC",
+   "status": "active",
+   "title": "DRL GP - PROFESSIONAL SERVICES"
+  },
+  {
+   "award_id": "19AQMM22F4233",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN INSTITUTE IN TAIWAN",
+   "status": "active",
+   "title": "AIT GCTF TO"
+  },
+  {
+   "award_id": "19AQMM23F0200",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ INFORMATION MANAGEMENT, LLC",
+   "status": "ended",
+   "title": "REQUIREMENT FOR PROGRAM SUPPORT SERVICES AT THE ILEA FACILITY IN ROSWELL, NM"
+  },
+  {
+   "award_id": "19AQMM26F0862",
+   "obligated_usd": 1967535.0,
+   "origin": "State award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "ADVANCED MANAGEMENT, ANALYTICS, AND MODERNIZATION SUPPORT"
+  },
+  {
+   "award_id": "191NLE26F7025",
+   "obligated_usd": 365726.38,
+   "origin": "State award",
+   "recipient": "MAKWA GLOBAL SECURITY SOLUTIONS, LLC",
+   "status": "active",
+   "title": "NEW BPA CALL IN THE AMOUNT OF $365,726"
+  },
+  {
+   "award_id": "19AQMM23F7057",
+   "obligated_usd": 142452.0,
+   "origin": "State award",
+   "recipient": "THE MIL CORPORATION",
+   "status": "ended",
+   "title": "CONTRACTOR SUPPORT STAFF FOR PRM IOM TRAVEL LOAN PROGRAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 48238693.85,
+  "2026": 49002442.51,
+  "2027": 261.5
+ },
+ "obligated_usd": 97241397.86,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-other/",
+ "sector": "SUPPORT- ADMINISTRATIVE: OTHER",
+ "window": "FY2025-FY2027"
+}

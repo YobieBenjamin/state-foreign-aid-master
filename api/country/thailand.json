@@ -1,0 +1,99 @@
+{
+ "awards": 153,
+ "awards_covering_other_countries": 5,
+ "country": "Thailand",
+ "currently_funded": 12,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -6248034.23,
+ "former_usaid": 63,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25GR0021",
+   "obligated_usd": 16500000.0,
+   "origin": "State award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "TO SUSTAIN THE ANNUAL OPERATIONS AND PROGRAMS OF THE ASIA FOUNDATION"
+  },
+  {
+   "award_id": "SPRMCO24CA0355",
+   "obligated_usd": 10213596.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "72048622F00001",
+   "obligated_usd": 9309832.25,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID/RDMA SOUTHEAST ASIA'S SMART POWER PROGRAM"
+  },
+  {
+   "award_id": "SOESCI25GR0007",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "CCAC WILL ADDRESS SHORT LIVED CLIMATE POLLUTANTS (SLCPS) INCLUDING METHANE, THE FASTEST WAY TO LIMIT NEAR TERM GLOBAL WARMING"
+  },
+  {
+   "award_id": "SPRMCO24CA0121",
+   "obligated_usd": 5406456.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "TO ENSURE ACCESS TO ESSENTIAL FOOD AND FUEL ASSISTANCE FOR DISPLACED PEOPLE FROM MYANMAR WHILE WORKING IN PARTNERSHIP WITH DISPLACED COMMUNITIES TO BUILD CAPACITIES AND STRENGTHENI"
+  },
+  {
+   "award_id": "SFEXFA26CA0127",
+   "obligated_usd": 3825000.0,
+   "origin": "State award",
+   "recipient": "ISSARA INSTITUTE INC.",
+   "status": "active",
+   "title": "DOCUMENT LABOR ABUSES IN SUPPLY CHAINS AND REDUCES FORCED LABOR IN U"
+  },
+  {
+   "award_id": "SPRMCO24CA0124",
+   "obligated_usd": 3609661.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "EMPOWER PEOPLE TO SECURE LONG LASTING IMPROVEMENTS IN THEIR HEALTH, SOCIAL AND ECONOMIC WELLBEING, WHILE NEWLY DISPLACED PEOPLE ON BOTH SIDES OF THE BORDER RECEIVE CRITICAL EMERGEN"
+  },
+  {
+   "award_id": "AID486LA1700001",
+   "obligated_usd": 2732000.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "USAID THAILAND COUNTER TRAFFICKING IN PERSONS (USAID THAILAND CTIP)"
+  },
+  {
+   "award_id": "SSJTIP24CA0009",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "DISRUPT TIP FOR FC IN CYBER SCAM OPERATIONS IN SEA BY RAISING PUBLIC AWARENESS, BY EQUIPPING PRIVATE SECTOR COMPANIES TO IDENTIFY AND RESPOND TO USE OF THEIR SYSTEMS TO PROMULGATE "
+  },
+  {
+   "award_id": "SSJTIP24CA0010",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO ASSIST LAW ENFORCEMENT IN THAILAND, CAMBODIA, AND VIETNAM TO PROPERLY IDENTIFY VOTS VERSUS THOSE WHO ARE COMPLICIT IN TIP FOR FORCED CRIMINALITY OFFENCES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 58968866.81,
+  "2026": 11960048.41,
+  "2027": -65699.19
+ },
+ "obligated_usd": 70863216.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/thailand/",
+ "window": "FY2025-FY2027"
+}

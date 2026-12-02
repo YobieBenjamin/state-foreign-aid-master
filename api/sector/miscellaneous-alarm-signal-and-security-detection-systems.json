@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0447",
+   "obligated_usd": 1237664.45,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "active",
+   "title": "LEBANON PRISON COMMAND & CONTROL CENTER UPGRADE"
+  },
+  {
+   "award_id": "191NLE24F0042",
+   "obligated_usd": 999942.0,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $6,499,413"
+  },
+  {
+   "award_id": "19GE5025F0500",
+   "obligated_usd": 514481.11,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "PROCUREMENT OF FULL-BODY SECURITY SCANNERS FOR ROUMIEH CENTRAL PRISON, LEBANON ON BEHALF OF INL BEIRUT"
+  },
+  {
+   "award_id": "19AQMM22F2359",
+   "obligated_usd": 181869.94,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "active",
+   "title": "SERBIA - TWO (2) MOBILE NON-INTRUSIVE INSPECTION SYSTEMS, TRAINING, INSTALLATION, PROGRAM MANAGEMENT SUPPORT, AND EXTENDED WARRANTY PERIODS"
+  },
+  {
+   "award_id": "191NLE26P0045",
+   "obligated_usd": 171870.45,
+   "origin": "State award",
+   "recipient": "MEDINASK LLC",
+   "status": "ended",
+   "title": "INL COLOMBIA SPARE PARTS FOR DRUG TRACER"
+  },
+  {
+   "award_id": "19DR8626P0651",
+   "obligated_usd": 148790.0,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "INL- HANDHELD SCANNERS FOR DOMINICAN CUSTOMS"
+  },
+  {
+   "award_id": "19PM0725P0047",
+   "obligated_usd": 147500.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL POLYGRAPH TRAINING CENTER S.A.",
+   "status": "ended",
+   "title": "POLYGRAPH EQUIPMENT AND ACCESSORIES"
+  },
+  {
+   "award_id": "19AR2026P0785",
+   "obligated_usd": 67075.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "19GT5027P0011",
+   "obligated_usd": 28900.0,
+   "origin": "State award",
+   "recipient": "OWYHEE GROUP COMPANIES",
+   "status": "ended",
+   "title": "INL - G - MRI VU - HAWKS SCOUT LIGHTS PRO"
+  },
+  {
+   "award_id": "19H08026K0476",
+   "obligated_usd": 15799.0,
+   "origin": "State award",
+   "recipient": "A&A HARRIS ENTERPRISES",
+   "status": "ended",
+   "title": "INL-PCN-CY26-HN01-CN-08 CT-40 CONTRABAND TEAM INSPECTION KIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1432501.23,
+  "2026": 1664232.67,
+  "2027": 28900.0
+ },
+ "obligated_usd": 3125633.9,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-alarm-signal-and-security-detection-systems/",
+ "sector": "MISCELLANEOUS ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+ "window": "FY2025-FY2027"
+}

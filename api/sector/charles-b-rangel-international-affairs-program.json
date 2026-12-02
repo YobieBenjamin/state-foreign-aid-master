@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP24CA5025",
+   "obligated_usd": 5562520.0,
+   "origin": "State award",
+   "recipient": "HOWARD UNIVERSITY",
+   "status": "active",
+   "title": "TO RECRUIT DIVERSE TALENT FOR THE USG FOREIGN SERVICE"
+  },
+  {
+   "award_id": "SAQMIP23CA0045",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HOWARD UNIVERSITY",
+   "status": "active",
+   "title": "TO RECRUIT AND DEVELOP NEW TALENT FOR THE DEPARTMENT OF STATE  FOREIGN SERVICE"
+  },
+  {
+   "award_id": "SLMAQM21CA3114",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HOWARD UNIVERSITY",
+   "status": "ended",
+   "title": "DIVERSITY RECRUITMENT PROGRAM TO INCREASE THE REPRESENTATION OF  DIVERSE GROUPS IN THE FOREIGN SERVICE"
+  },
+  {
+   "award_id": "SLMAQM22CA0074",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HOWARD UNIVERSITY",
+   "status": "ended",
+   "title": "TO INCREASE THE REPRESENTATION OF  DIVERSE GROUPS IN THE FOREIGN SERVICE"
+  },
+  {
+   "award_id": "SLY80024IN0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLMAQM20CA2106",
+   "obligated_usd": -348369.71,
+   "origin": "State award",
+   "recipient": "HOWARD UNIVERSITY",
+   "status": "ended",
+   "title": "RECRUITMENT PROGRAM TO INCREASE THE REPRESENTATION OF DIVERSE GROUPS IN THE FOREIGN SERVICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5562520.0,
+  "2026": -348369.71,
+  "2027": 0.0
+ },
+ "obligated_usd": 5214150.29,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/charles-b-rangel-international-affairs-program/",
+ "sector": "CHARLES B. RANGEL INTERNATIONAL AFFAIRS PROGRAM",
+ "window": "FY2025-FY2027"
+}

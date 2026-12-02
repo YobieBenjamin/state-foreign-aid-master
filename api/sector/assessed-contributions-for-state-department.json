@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0054",
+   "obligated_usd": 218803713.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MISSION IN THE REPUBLIC OF SOUTH SUDAN (UNMISS)"
+  },
+  {
+   "award_id": "SBOIOA26AC0009",
+   "obligated_usd": 213996214.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS ORGANIZATION STABILIZATION MISSION IN THE DEMOCRATIC REPUBLIC OF THE CONGO (MONUSCO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0010",
+   "obligated_usd": 139620372.0,
+   "origin": "State award",
+   "recipient": "JPMORGAN CHASE BANK NA",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM FORCE IN LEBANON (UNIFIL)"
+  },
+  {
+   "award_id": "SBOIOA26AC0012",
+   "obligated_usd": 113480208.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MULTIDIMENSIONAL INTEGRATED STABILIZATION MISSION IN THE CENTRAL AFRICAN REPUBLIC (MINUSCA)"
+  },
+  {
+   "award_id": "SBOIOA26AC0052",
+   "obligated_usd": 105459505.0,
+   "origin": "State award",
+   "recipient": "JPMORGAN CHASE BANK NA",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM FORCE IN LEBANON (UNIFIL)"
+  },
+  {
+   "award_id": "SBOIOA26AC0045",
+   "obligated_usd": 105137165.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS ORGANIZATION STABILIZATION MISSION IN THE DEMOCRATIC REPUBLIC OF THE CONGO (MONUSCO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0044",
+   "obligated_usd": 102649625.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS SUPPORT OFFICE IN HAITI (UNSOH)"
+  },
+  {
+   "award_id": "SBOIOA26AC0019",
+   "obligated_usd": 100774634.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MISSION IN THE REPUBLIC OF SOUTH SUDAN (UNMISS)"
+  },
+  {
+   "award_id": "SBOIOA26AC0047",
+   "obligated_usd": 99044124.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MULTIDIMENSIONAL INTEGRATED STABILIZATION MISSION IN THE CENTRAL AFRICAN REPUBLIC (MINUSCA)"
+  },
+  {
+   "award_id": "SBOIOA26AC0018",
+   "obligated_usd": 67832175.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS SUPPORT OFFICE IN HAITI (UNSOH)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 312006.0,
+  "2026": 1360672281.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1360984287.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/assessed-contributions-for-state-department/",
+ "sector": "ASSESSED CONTRIBUTIONS FOR STATE DEPARTMENT",
+ "window": "FY2025-FY2027"
+}

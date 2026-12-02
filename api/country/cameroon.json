@@ -1,0 +1,99 @@
+{
+ "awards": 77,
+ "awards_covering_other_countries": 0,
+ "country": "Cameroon",
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -21339220.09,
+ "former_usaid": 19,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26VC0034",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "UNHCR 2026 GLOBAL APPEAL FOR ITS OPERATIONS IN THE REPUBLIC OF CAMEROON, IN SUPPORT OF THIRD COUNTRY NATIONAL ARRANGEMENT (TCNA) NEGOTIATIONS"
+  },
+  {
+   "award_id": "72062422CA00001",
+   "obligated_usd": 2856482.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THE PROGRAM IS TO INCORPORATE A DIVERSE TECHNICAL ASSISTANCE APPROACH"
+  },
+  {
+   "award_id": "72062423CA00003",
+   "obligated_usd": 2347113.0,
+   "origin": "Former USAID award",
+   "recipient": "LA CONFERENCE EPISCOPALE NATIONAL DU CAMEROUN",
+   "status": "active",
+   "title": "THE PROPOSED CONSOLIDATING SYSTEMS AND SERVICES FOR THE MANAGEMENT OF ORPHANS AND VULNERABLE CHILDREN (OVC) IN CAMEROON (COSMO) IS A FIVE-YEAR PROJECT TO BE IMPLEMENTED ACROSS 68 H"
+  },
+  {
+   "award_id": "72062422CA00005",
+   "obligated_usd": 1842110.0,
+   "origin": "Former USAID award",
+   "recipient": "CARE AND HEALTH PROGRAM",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO SUPPORT A RECIPIENT, A CAMEROONIAN ENTITY CALLED CARE AND HEALTH PROGRAM (CHP), SEEKING TO STRENGTHEN COMMUNITY OWNERSHIP AND PARTICIPATION IN L"
+  },
+  {
+   "award_id": "72062423CA00006",
+   "obligated_usd": 1687592.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSO. CAMEROUN POUR LE MARKETING SOCIAL",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO SUPPORT A RECIPIENT, A CAMEROONIAN ENTITY, SEEKING TO STRENGTHEN THE CAPACITY OF THE CAMEROONIAN GOVERNMENT AND LOCAL STAKEHOLDERS TO LEAD AND P"
+  },
+  {
+   "award_id": "720BHA24GR00063",
+   "obligated_usd": 1556250.0,
+   "origin": "Former USAID award",
+   "recipient": "ACTION CONTRE LA FAIM",
+   "status": "ended",
+   "title": "FY24 IDA EMERGENCY ASSISTANCE AND RAPID RESPONSE TO IMPROVE ACCESS TO HEALTH, NUTRITION, PROTECTION AND WASH SERVICES IN THE FAR NORTH REGION OF CAMEROON"
+  },
+  {
+   "award_id": "72062424CA00004",
+   "obligated_usd": 850000.0,
+   "origin": "Former USAID award",
+   "recipient": "REACH OUT CAMEROON",
+   "status": "active",
+   "title": "THIS ACTIVITY IS A COOPERATIVE AGREEMENT AWARDED THROUGH COMPETITION RESTRICTED TO LOCAL ENTITIES"
+  },
+  {
+   "award_id": "720BHA24GR00239",
+   "obligated_usd": 650000.0,
+   "origin": "Former USAID award",
+   "recipient": "NORWEGIAN REFUGEE COUNCIL (NRC) - STIFTELSEN FLYKTNINGHJELPEN",
+   "status": "ended",
+   "title": "NEW IDA AWARD OF $1,250,000 WHICH WILL PROVIDE FINANCIAL SUPPORT TO NORWEGIAN REFUGEE COUNCIL (NRC) FOR A PROGRAM AIMED AT REDUCING THE SUFFERINGS OF INTERNALLY DISPLACED PERSONS ("
+  },
+  {
+   "award_id": "720BHA23GR00120",
+   "obligated_usd": 526500.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL MEDICAL CORPS",
+   "status": "ended",
+   "title": "EMERGENCY HEALTH AND NUTRITION ACTIVITIES IN CAMEROON"
+  },
+  {
+   "award_id": "72062423S00009",
+   "obligated_usd": 211753.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SOLICITATION FOR SUPPLY CHAIN AND GOVERNANCE ADVISOR FOR CAMEROON"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17317927.48,
+  "2026": 14408206.27,
+  "2027": 0.0
+ },
+ "obligated_usd": 31726133.75,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cameroon/",
+ "window": "FY2025-FY2027"
+}

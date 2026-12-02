@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BG3026P0122",
+   "obligated_usd": 36226.19,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT: GP CELLPHONE SERVICES CONTRACT JAN 1 TO MARCH 31, 2026"
+  },
+  {
+   "award_id": "19BG3026P0439",
+   "obligated_usd": 36226.19,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT:GP CELLPHONE SERVICES CONTRACT - APRIL 1 TO JUNE 30, 2026"
+  },
+  {
+   "award_id": "19BG3026P0795",
+   "obligated_usd": 36226.19,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT: GP CELLPHONE SERVICES CONTRACT EXT"
+  },
+  {
+   "award_id": "19BG3025P0665",
+   "obligated_usd": 29000.0,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT:GP CELL SERV"
+  },
+  {
+   "award_id": "19BG3025P0973",
+   "obligated_usd": 28528.46,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "GP CELLPHONE SERVICES - JULY TO SEPT 25"
+  },
+  {
+   "award_id": "19BG3025P1219",
+   "obligated_usd": 28528.46,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT: GP CELLPHONE SERVICES CONTRACT EXTENSION FOR 3 MONTHS"
+  },
+  {
+   "award_id": "19BG3025P0368",
+   "obligated_usd": 19471.07,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DTC: GP CELLPHONE SERVICES CONTRACT EXTENSION"
+  },
+  {
+   "award_id": "19BG3025P0135",
+   "obligated_usd": 17082.35,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DTC: GP CELLPHONE SERVICES CONTRACT EXTENSION - DEC 1, 24 TO JAN 31, 25"
+  },
+  {
+   "award_id": "19BG3025F0213",
+   "obligated_usd": 14395.95,
+   "origin": "State award",
+   "recipient": "AMERICAN LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "LIFE INSURANCE SERVICE"
+  },
+  {
+   "award_id": "19BG3025F0029",
+   "obligated_usd": 14074.28,
+   "origin": "State award",
+   "recipient": "AMERICAN LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "LES GROUP LIFE INSURANCE SERVICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 48449.57,
+  "2026": 108678.57,
+  "2027": 0.0
+ },
+ "obligated_usd": 157128.14,
+ "office": "U.S. EMBASSY DHAKA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dhaka/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F1367",
+   "obligated_usd": 1543001.25,
+   "origin": "State award",
+   "recipient": "STANDARD AERO LIMITED",
+   "status": "ended",
+   "title": "PANAMA TWIN PACK PCE TA0048"
+  },
+  {
+   "award_id": "19AQMM23F3120",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MINT TURBINES LLC",
+   "status": "ended",
+   "title": "PERU T53 ENG LE-20774Z REPAIR"
+  },
+  {
+   "award_id": "191NLE22P0080",
+   "obligated_usd": -0.01,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "BOAT ENGINES AND COMPONENTS"
+  },
+  {
+   "award_id": "19AQMM24F0006",
+   "obligated_usd": -20204.9,
+   "origin": "State award",
+   "recipient": "MINT TURBINES LLC",
+   "status": "ended",
+   "title": "PANAMA T53 ENGINE LE-09556Z"
+  },
+  {
+   "award_id": "19AQMM24F0135",
+   "obligated_usd": -156440.73,
+   "origin": "State award",
+   "recipient": "STANDARD AERO LIMITED",
+   "status": "ended",
+   "title": "COSTA RICA UH-1ST, TWINPAC PT6T-3B ENGINE S/N: TA0073"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1366355.62,
+  "2026": -0.01,
+  "2027": 0.0
+ },
+ "obligated_usd": 1366355.61,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-engines-turbines-and-components/",
+ "sector": "MAINT/REPAIR/REBUILD OF EQUIPMENT- ENGINES, TURBINES, AND COMPONENTS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026C0024",
+   "obligated_usd": 625590.02,
+   "origin": "State award",
+   "recipient": "HERON CONSULTORES INGHERCON S. A.",
+   "status": "ended",
+   "title": "DELIVERY AND INSTALLATION OF ACCOMODATION CONTAINERS IN GUAYAQUIL, ECUADOR"
+  },
+  {
+   "award_id": "19ML2026P0757",
+   "obligated_usd": 53953.73,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR16198785: OFFICE SPACE RENOVATION WORKS AT POINT G"
+  },
+  {
+   "award_id": "19PE5025C0003",
+   "obligated_usd": 17022.75,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-PD&S ELECTRIC WIRING FOR ELECTRIC VEHICLES AT INL LOG"
+  },
+  {
+   "award_id": "72065622D00010",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "unknown",
+   "title": "USAID MISSION CONSTRUCTION SERVICES - IDIQ # 2: CENTRAL REGION - DFSMO"
+  },
+  {
+   "award_id": "72065622D00014",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "unknown",
+   "title": "USAID MISSION CONSTRUCTION SERVICES - DFSMO"
+  },
+  {
+   "award_id": "72065623F00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "ended",
+   "title": "THE AUTHORIZED AGENT IS REQUESTED TO ISSUE AN INCREMENTAL FUNDING INTO THE MISSION CONSTRUCTION IDIQ MECHANISM # 72065622D00013- SS CONSTRUCOES MOCAMBIQUE,LDA; # 72065622D00014: CM"
+  },
+  {
+   "award_id": "72065624F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SS CONSTRUCOES MOÇAMBIQUE LDA",
+   "status": "ended",
+   "title": "THIS TASK ORDER IS FOR THE CONSTRUCTION OF THE USAID MISSION DIRECTOR RESIDENCE IN MAPUTO"
+  },
+  {
+   "award_id": "SAQMMA16C0193",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "EQUIPOS DE CONSTRUCCION S.A. DE C.V.",
+   "status": "ended",
+   "title": "RENOVATION IN COMAYAGUA,HONDURAS IGF::OT::IGF"
+  },
+  {
+   "award_id": "SAQMMA16C0197",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TECHNIQUE INDUSTRIE AGRICULTURE S A",
+   "status": "ended",
+   "title": "REPLACE DOORS AND WINDOWS IGF::OT::IGF"
+  },
+  {
+   "award_id": "19C01523P0174",
+   "obligated_usd": -57484.34,
+   "origin": "State award",
+   "recipient": "ASIA TRADING GROUP SAS",
+   "status": "ended",
+   "title": "43/HANGAR INSTALLATION FOR CNP-ERAD/0323"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -40461.59,
+  "2026": 679543.75,
+  "2027": 0.0
+ },
+ "obligated_usd": 639082.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-miscellaneous-buildings/",
+ "sector": "CONSTRUCTION OF MISCELLANEOUS BUILDINGS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 54,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 54,
+ "largest_awards": [
+  {
+   "award_id": "72049722N00001",
+   "obligated_usd": 7990000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "USAID INDONESIA URBAN RESILIENT WATER, SANITATION, AND HYGIENE (IUWASH) TANGGUH ACTIVITY"
+  },
+  {
+   "award_id": "72049721F00001",
+   "obligated_usd": 7253133.47,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "SINAR"
+  },
+  {
+   "award_id": "72049721C00001",
+   "obligated_usd": 5503491.55,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "TERRESTRIAL ACTIVITY WILL ADVANCE INDONESIA'S OWN DEVELOPMENT GOALS TO BECOME SELF-RELIANT IN PROTECTING NATURAL RESOURCES WHILE BALANCING BIODIVERSITY CONSERVATION, REDUCTION OF G"
+  },
+  {
+   "award_id": "72049722CA00005",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "YAYASAN KEANEKARAGAMAN HAYATI INDONESIA",
+   "status": "active",
+   "title": "COOPERATIVE AGREEMENT AWARD FOR EFFECTIVE MARINE CONSERVATION OR KONSERVASI LAUT EFEKTIF (KOLEKTIF) ACTIVITY"
+  },
+  {
+   "award_id": "72049722CA00001",
+   "obligated_usd": 2339659.0,
+   "origin": "Former USAID award",
+   "recipient": "KEMITRAAN BAGI PEMBARUAN TATA PEMERINTAHAN",
+   "status": "active",
+   "title": "DRG-INTEGRITAS WILL SUPPORT THE GOVERNMENT OF INDONESIA IN ITS CORRUPTION PREVENTION EFFORTS THROUGH STRENGTHENING A CULTURE OF INTEGRITY FOR BOTH THE PUBLIC AND PRIVATE SECTORS"
+  },
+  {
+   "award_id": "72049720M00001",
+   "obligated_usd": 1625450.0,
+   "origin": "Former USAID award",
+   "recipient": "PANAGORA GROUP INC.",
+   "status": "ended",
+   "title": "USAID/INDONESIA MEL PLATFORM"
+  },
+  {
+   "award_id": "72049723CA00001",
+   "obligated_usd": 1568009.0,
+   "origin": "Former USAID award",
+   "recipient": "PT. OLAM INDONESIA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS COOPERATIVE AGREEMENT IS TO PROVIDE SUPPORT IN PROMOTING MARKET-BASED SOLUTIONS THAT IMPROVE SMALLHOLDER FARMER LIVELIHOODS, REDUCE VULNERABILITY TO CLIMATE CHA"
+  },
+  {
+   "award_id": "72049721IO00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "THE UNICEF GRANT WILL FOCUS ON ASSISTING WITH THE COVID RESPONSE, DEPLOYMENT OF VACCINES TO REACH OVER 180 MILLION PEOPLE, AND MITIGATE THE PANDEMIC’S IMPACT ON INDIVIDUALS, HOUSEH"
+  },
+  {
+   "award_id": "72049720CA00002",
+   "obligated_usd": 1250000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "ended",
+   "title": "MEDIA EMPOWERMENT FOR DEMOCRATIC INTEGRITY AND ACCOUNTABILITY (MEDIA) ACTIVITY WILL INCREASE THE AVAILABILITY OF AND ACCESS TO QUALITY INFORMATION TOWARDS STRENGTHENING DEMOCRATIC "
+  },
+  {
+   "award_id": "72049722CA00006",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "YAYASAN PROJECT HOPE",
+   "status": "active",
+   "title": "HEALTH COMMUNICATION CAMPAIGN FOR TB PREVENTIVE TREATMENT (TPT) IN INDONESIA (TB-LON 3)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 37449678.05,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 37449678.05,
+ "office": "USAID/INDONESIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-indonesia/",
+ "window": "FY2025-FY2027"
+}

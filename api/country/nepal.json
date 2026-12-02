@@ -1,0 +1,99 @@
+{
+ "awards": 99,
+ "awards_covering_other_countries": 1,
+ "country": "Nepal",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -20808461.36,
+ "former_usaid": 64,
+ "largest_awards": [
+  {
+   "award_id": "72036723N00002",
+   "obligated_usd": 6006446.24,
+   "origin": "Former USAID award",
+   "recipient": "BIXAL SOLUTIONS INCORPORATED",
+   "status": "ended",
+   "title": "THIS ACTIVITY WILL PRIMARILY BE MANAGED BY THE PPD OFFICE"
+  },
+  {
+   "award_id": "72036722N00001",
+   "obligated_usd": 5600000.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "FISCAL FEDERALISM REMAINS ONE OF THE MOST IMPORTANT DECENTRALIZATION REFORMS IN NEPAL"
+  },
+  {
+   "award_id": "72036721C00001",
+   "obligated_usd": 4742077.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE GOAL OF THE KAWAS (THE ACTIVITY) IS TO CREATE HEALTHY, RESILIENT, AND WATER SECURE COMMUNITIES AT THE WATERSHED LEVEL THROUGH STRENGTHENED WATER AND SANITATION GOVERNANCE THAT "
+  },
+  {
+   "award_id": "72036722C00001",
+   "obligated_usd": 4263684.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "THE GOAL IS TO INCREASE THE COMPETITIVENESS OF NEPALI ENTERPRISES"
+  },
+  {
+   "award_id": "72036723C00003",
+   "obligated_usd": 3111260.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "ended",
+   "title": "USAID AGRICULTURAL INPUTS - THE OVERALL GOAL OF THIS ACTIVITY IS TO IMPROVE THE PRODUCTIVITY, COMPETITIVENESS, INCLUSIVITY, AND RESILIENCE OF THE AGRICULTURE SECTOR IN NEPAL"
+  },
+  {
+   "award_id": "72036722LA00001",
+   "obligated_usd": 2892086.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THE CIVIL SOCIETY AND MEDIA IN ADVANCING PUBLIC INTEREST"
+  },
+  {
+   "award_id": "72036725FA00004",
+   "obligated_usd": 1498528.0,
+   "origin": "Former USAID award",
+   "recipient": "SUPPORT ACTIVITIES FOR POOR PRODUCERS OF NEPAL",
+   "status": "active",
+   "title": "THE ACTIVITY AIMS TO CREATE STRATEGIES THAT ENSURE LONG-TERM SUSTAINABILITY AND IMPROVE THE LIVELIHOODS AND WELL-BEING OF PEOPLE IN THE TARGETED MUNICIPALITIES"
+  },
+  {
+   "award_id": "72036723F00001",
+   "obligated_usd": 1087155.92,
+   "origin": "Former USAID award",
+   "recipient": "BIZSOLUTIONS 360 INC.",
+   "status": "ended",
+   "title": "USAID NEPAL ENGINEERING SERVICES SERVES TO SUPPORT USAID/NEPAL TECHNICAL OFFICES IN THE PROVISION OF ENGINEERING SERVICES, PROVIDING OVERSIGHT ON OTHER CONSTRUCTION AWARDS"
+  },
+  {
+   "award_id": "72036719F00003",
+   "obligated_usd": 702491.71,
+   "origin": "Former USAID award",
+   "recipient": "MACRO VANTAGE LEVANT DMCC",
+   "status": "ended",
+   "title": "THIS IS AN UN-FUNDED GLAAS ACTION TO ISSUE THE SOLICITATION FOR CONSTRUCTION OF EDUCATION AND HEALTH FACILITIES IN SINDHULI DISTRICT"
+  },
+  {
+   "award_id": "SNP40026GR0006",
+   "obligated_usd": 442161.0,
+   "origin": "State award",
+   "recipient": "RESILIENCE LABS",
+   "status": "active",
+   "title": "STRUCTURAL RENOVATION OF THE HERITAGE PEDESTRIAN BRIDGE AT THE PASHUPATINATH TEMPLE COMPLEX"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14956965.11,
+  "2026": -837539.66,
+  "2027": 0.0
+ },
+ "obligated_usd": 14119425.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nepal/",
+ "window": "FY2025-FY2027"
+}

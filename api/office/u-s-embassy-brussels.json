@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BE2025F1148",
+   "obligated_usd": 49322.58,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2025-08-01 TO 2025-11-30 - DOS"
+  },
+  {
+   "award_id": "19BE2026F1090",
+   "obligated_usd": 46026.45,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2026-08-01 TO 2026-11-30 - DOS"
+  },
+  {
+   "award_id": "19BE2025F0750",
+   "obligated_usd": 38957.06,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "MOBILE SERVICES - 2025-05-01 TO 2025-07-31 - DOS"
+  },
+  {
+   "award_id": "19BE2025F0153",
+   "obligated_usd": 38830.88,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2024-12-01 TO 2025-01-31 - DOS"
+  },
+  {
+   "award_id": "19BE2026F0230",
+   "obligated_usd": 25172.21,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2026-02-01 TO 2026-03-31 - DOS"
+  },
+  {
+   "award_id": "19BE2026F0071",
+   "obligated_usd": 24937.62,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2025-12-03 TO 2026-01-31 - DOS"
+  },
+  {
+   "award_id": "19BE2026F0476",
+   "obligated_usd": 24238.16,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "MOBILE - 2026-04-01 TO 2026-05-31"
+  },
+  {
+   "award_id": "19BE2026F0753",
+   "obligated_usd": 23140.93,
+   "origin": "State award",
+   "recipient": "PROXIMUS SA",
+   "status": "ended",
+   "title": "PROXIMUS MOBILE - 2026-06-01 TO 2026-07-31 - DOS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 127110.52,
+  "2026": 143515.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 270625.89,
+ "office": "U.S. EMBASSY BRUSSELS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brussels/",
+ "window": "FY2025-FY2027"
+}

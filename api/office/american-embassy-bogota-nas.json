@@ -1,0 +1,97 @@
+{
+ "awards": 225,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0092",
+   "obligated_usd": 349624.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "38/ DEA-SIU MIDSIZE VEHICLES FOR CNP-DIRAN-ANTINARCOTIC/1026"
+  },
+  {
+   "award_id": "19C01526P0094",
+   "obligated_usd": 349624.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "38/DEA-ARMOREDSOFT06-VEHICLESCNP-DIJIN-CRIMINALINVESTIG/1026"
+  },
+  {
+   "award_id": "19C01526P0149",
+   "obligated_usd": 345980.33,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "19C01526P0041",
+   "obligated_usd": 334190.37,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "ended",
+   "title": "ISR/DIRAN / COMMON OPERATING PICTURE-COP MAINTENANCE /JOFOC/"
+  },
+  {
+   "award_id": "19C01526P0108",
+   "obligated_usd": 304520.1,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "45/2318 COMPUTER FOR DIRAN/1026"
+  },
+  {
+   "award_id": "19C01526P0051",
+   "obligated_usd": 286621.83,
+   "origin": "State award",
+   "recipient": "MEDCORE S.A.S",
+   "status": "ended",
+   "title": "46/RSE/K9 LABORATORY/TEST/EQUIPMENTS/DICAR/0726"
+  },
+  {
+   "award_id": "19C01526P0114",
+   "obligated_usd": 263541.0,
+   "origin": "State award",
+   "recipient": "GEM SUPPLIES LLC",
+   "status": "ended",
+   "title": "45/RSE/DICAR-DIRAN K9 SANTA MARTA VET WELFARE TOOLS/0926"
+  },
+  {
+   "award_id": "19C01526P0104",
+   "obligated_usd": 263240.99,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "43/ISR/CUAS-LAB DRONES & PARTS/0926"
+  },
+  {
+   "award_id": "19C01527P0005",
+   "obligated_usd": 255218.0,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "active",
+   "title": "43/UAS ISR DIGITAL MICROSCOPE AND EQUIPMENT/1226"
+  },
+  {
+   "award_id": "19C01526P0091",
+   "obligated_usd": 250120.0,
+   "origin": "State award",
+   "recipient": "GORDON THOMAS HONEYWELL GOVERNMENTAL AFFAIRS, LLC",
+   "status": "ended",
+   "title": "41/JOFOC/CRIMINAL DNA LAW SUPPORT/0726"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3695459.93,
+  "2026": 9769600.79,
+  "2027": 1617348.54
+ },
+ "obligated_usd": 15082409.26,
+ "office": "AMERICAN EMBASSY BOGOTA - NAS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-bogota-nas/",
+ "window": "FY2025-FY2027"
+}

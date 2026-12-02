@@ -1,0 +1,741 @@
+# State Foreign Aid Explorer
+
+> Free, open database of the foreign-aid awards funded or administered by the U.S. Department of State, including
+> the former USAID awards State took over, built from the USAspending.gov award archive and linked to the USAID
+> Project Master Database. Data of 2026-12-02.
+
+## Key figures (generated from the data)
+
+- Awards: 14,844; currently funded: 1,779; former USAID awards: 6,028
+- Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
+- Pages: 165 countries, 2 agencies, 267 awarding offices, 265 program areas
+
+## How to cite
+
+Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-02), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
+Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/).
+
+## Read before quoting a number
+
+- Amounts are obligations in nominal U.S. dollars from USAspending.gov, in the window shown.
+- Country totals add only awards for that country alone; awards that cover several countries are listed and counted on each country page but are not in its total.
+
+## Pages and JSON (static, no JavaScript needed)
+
+- Hub: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/   ·  machine index: https://yobiebenjamin.github.io/state-foreign-aid-master/api/index.json
+- country: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/<country>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/country/<country>.json
+- agency: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/<agency>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/agency/<agency>.json
+- office: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/<office>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/office/<office>.json
+- program area: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/<sector>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/sector/<sector>.json
+- methodology: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/methodology.json
+- Full data: https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.csv.gz, https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.parquet, https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_by_country.csv
+- Sitemap: https://yobiebenjamin.github.io/state-foreign-aid-master/sitemap.xml
+- Interactive app (search, filters): https://yobiebenjamin.github.io/state-foreign-aid-master/
+
+## All pages
+
+- U.S. foreign aid after USAID, award by award: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/
+- Agencies: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/
+- Foreign-aid awards administered by Department of State (USAID record): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state-usaid-record/
+- Foreign-aid awards administered by Department of State: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state/
+- Countries: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/
+- State Department foreign aid in Afghanistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/afghanistan/
+- State Department foreign aid in Albania: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/albania/
+- State Department foreign aid in Algeria: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/algeria/
+- State Department foreign aid in Angola: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/angola/
+- State Department foreign aid in Argentina: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/argentina/
+- State Department foreign aid in Armenia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/armenia/
+- State Department foreign aid in Australia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/australia/
+- State Department foreign aid in Austria: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/austria/
+- State Department foreign aid in Azerbaijan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/azerbaijan/
+- State Department foreign aid in Bahamas: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bahamas/
+- State Department foreign aid in Bahrain: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bahrain/
+- State Department foreign aid in Bangladesh: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bangladesh/
+- State Department foreign aid in Barbados: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/barbados/
+- State Department foreign aid in Belarus: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/belarus/
+- State Department foreign aid in Belgium: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/belgium/
+- State Department foreign aid in Belize: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/belize/
+- State Department foreign aid in Benin: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/benin/
+- State Department foreign aid in Bolivia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bolivia/
+- State Department foreign aid in Bosnia and Herzegovina: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bosnia-and-herzegovina/
+- State Department foreign aid in Botswana: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/botswana/
+- State Department foreign aid in Brazil: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/brazil/
+- State Department foreign aid in Bulgaria: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bulgaria/
+- State Department foreign aid in Burkina Faso: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/burkina-faso/
+- State Department foreign aid in Burundi: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/burundi/
+- State Department foreign aid in Côte d'Ivoire: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/c-te-d-ivoire/
+- State Department foreign aid in Cabo Verde: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cabo-verde/
+- State Department foreign aid in Cambodia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cambodia/
+- State Department foreign aid in Cameroon: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cameroon/
+- State Department foreign aid in Canada: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/canada/
+- State Department foreign aid in Central African Republic: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/central-african-republic/
+- State Department foreign aid in Chad: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/chad/
+- State Department foreign aid in Chile: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/chile/
+- State Department foreign aid in China: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/china/
+- State Department foreign aid in Colombia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/colombia/
+- State Department foreign aid in Comoros: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/comoros/
+- State Department foreign aid in Congo Republic: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/congo-republic/
+- State Department foreign aid in Costa Rica: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/costa-rica/
+- State Department foreign aid in Croatia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/croatia/
+- State Department foreign aid in Cuba: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cuba/
+- State Department foreign aid in Cyprus: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cyprus/
+- State Department foreign aid in Czechia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/czechia/
+- State Department foreign aid in Denmark: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/denmark/
+- State Department foreign aid in Djibouti: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/djibouti/
+- State Department foreign aid in Dominican Republic: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/dominican-republic/
+- State Department foreign aid in DR Congo: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/dr-congo/
+- State Department foreign aid in Ecuador: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ecuador/
+- State Department foreign aid in Egypt: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/egypt/
+- State Department foreign aid in El Salvador: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/el-salvador/
+- State Department foreign aid in Equatorial Guinea: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/equatorial-guinea/
+- State Department foreign aid in Estonia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/estonia/
+- State Department foreign aid in Eswatini: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/eswatini/
+- State Department foreign aid in Ethiopia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ethiopia/
+- State Department foreign aid in Fiji: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/fiji/
+- State Department foreign aid in France: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/france/
+- State Department foreign aid in Gabon: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/gabon/
+- State Department foreign aid in Gambia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/gambia/
+- State Department foreign aid in Georgia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/georgia/
+- State Department foreign aid in Germany: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/germany/
+- State Department foreign aid in Ghana: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ghana/
+- State Department foreign aid in Greece: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/greece/
+- State Department foreign aid in Guatemala: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guatemala/
+- State Department foreign aid in Guinea-Bissau: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guinea-bissau/
+- State Department foreign aid in Guinea: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guinea/
+- State Department foreign aid in Guyana: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guyana/
+- State Department foreign aid in Haiti: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/haiti/
+- State Department foreign aid in Honduras: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/honduras/
+- State Department foreign aid in Hungary: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/hungary/
+- State Department foreign aid in India: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/india/
+- State Department foreign aid in Indonesia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/indonesia/
+- State Department foreign aid in Iraq: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/iraq/
+- State Department foreign aid in Ireland: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ireland/
+- State Department foreign aid in Israel: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/israel/
+- State Department foreign aid in Italy: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/italy/
+- State Department foreign aid in Jamaica: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/jamaica/
+- State Department foreign aid in Jordan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/jordan/
+- State Department foreign aid in Kazakhstan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kazakhstan/
+- State Department foreign aid in Kenya: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kenya/
+- State Department foreign aid in Kosovo: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kosovo/
+- State Department foreign aid in Kyrgyzstan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kyrgyzstan/
+- State Department foreign aid in Laos: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/laos/
+- State Department foreign aid in Latvia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/latvia/
+- State Department foreign aid in Lebanon: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lebanon/
+- State Department foreign aid in Lesotho: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lesotho/
+- State Department foreign aid in Liberia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/liberia/
+- State Department foreign aid in Libya: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/libya/
+- State Department foreign aid in Lithuania: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lithuania/
+- State Department foreign aid in Madagascar: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/madagascar/
+- State Department foreign aid in Malawi: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malawi/
+- State Department foreign aid in Malaysia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malaysia/
+- State Department foreign aid in Maldives: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/maldives/
+- State Department foreign aid in Mali: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mali/
+- State Department foreign aid in Malta: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malta/
+- State Department foreign aid in Mauritania: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mauritania/
+- State Department foreign aid in Mauritius: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mauritius/
+- State Department foreign aid in Mexico: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mexico/
+- State Department foreign aid in Moldova: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/moldova/
+- State Department foreign aid in Mongolia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mongolia/
+- State Department foreign aid in Montenegro: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/montenegro/
+- State Department foreign aid in Morocco: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/morocco/
+- State Department foreign aid in Mozambique: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mozambique/
+- State Department foreign aid in Myanmar: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/myanmar/
+- State Department foreign aid in Namibia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/namibia/
+- State Department foreign aid in Nepal: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nepal/
+- State Department foreign aid in Netherlands: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/netherlands/
+- State Department foreign aid in New Zealand: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/new-zealand/
+- State Department foreign aid in Nicaragua: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nicaragua/
+- State Department foreign aid in Niger: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/niger/
+- State Department foreign aid in Nigeria: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nigeria/
+- State Department foreign aid in North Macedonia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/north-macedonia/
+- State Department foreign aid in Norway: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/norway/
+- State Department foreign aid in Oman: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/oman/
+- State Department foreign aid in Pakistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/pakistan/
+- State Department foreign aid in Palau: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palau/
+- State Department foreign aid in Palestine: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palestine/
+- State Department foreign aid in Panama: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/panama/
+- State Department foreign aid in Papua New Guinea: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/papua-new-guinea/
+- State Department foreign aid in Paraguay: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/paraguay/
+- State Department foreign aid in Peru: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/peru/
+- State Department foreign aid in Philippines: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/philippines/
+- State Department foreign aid in Poland: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/poland/
+- State Department foreign aid in Qatar: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/qatar/
+- State Department foreign aid in Romania: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/romania/
+- State Department foreign aid in Rwanda: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/rwanda/
+- State Department foreign aid in Saudi Arabia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/saudi-arabia/
+- State Department foreign aid in Senegal: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/senegal/
+- State Department foreign aid in Serbia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/serbia/
+- State Department foreign aid in Sierra Leone: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sierra-leone/
+- State Department foreign aid in Singapore: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/singapore/
+- State Department foreign aid in Slovakia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/slovakia/
+- State Department foreign aid in Slovenia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/slovenia/
+- State Department foreign aid in Solomon Islands: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/solomon-islands/
+- State Department foreign aid in Somalia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/somalia/
+- State Department foreign aid in South Africa: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-africa/
+- State Department foreign aid in South Korea: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-korea/
+- State Department foreign aid in South Sudan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-sudan/
+- State Department foreign aid in Spain: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/spain/
+- State Department foreign aid in Sri Lanka: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sri-lanka/
+- State Department foreign aid in Sudan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sudan/
+- State Department foreign aid in Suriname: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/suriname/
+- State Department foreign aid in Switzerland: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/switzerland/
+- State Department foreign aid in Syria: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/syria/
+- State Department foreign aid in Türkiye: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/t-rkiye/
+- State Department foreign aid in Taiwan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/taiwan/
+- State Department foreign aid in Tajikistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tajikistan/
+- State Department foreign aid in Tanzania: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tanzania/
+- State Department foreign aid in Thailand: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/thailand/
+- State Department foreign aid in Timor-Leste: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/timor-leste/
+- State Department foreign aid in Togo: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/togo/
+- State Department foreign aid in Trinidad and Tobago: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/trinidad-and-tobago/
+- State Department foreign aid in Tunisia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tunisia/
+- State Department foreign aid in Turkmenistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/turkmenistan/
+- State Department foreign aid in Tuvalu: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tuvalu/
+- State Department foreign aid in Uganda: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/uganda/
+- State Department foreign aid in Ukraine: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ukraine/
+- State Department foreign aid in United Arab Emirates: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-arab-emirates/
+- State Department foreign aid in United Kingdom: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-kingdom/
+- State Department foreign aid in United States: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-states/
+- State Department foreign aid in Uruguay: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/uruguay/
+- State Department foreign aid in Uzbekistan: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/uzbekistan/
+- State Department foreign aid in Vanuatu: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/vanuatu/
+- State Department foreign aid in Venezuela: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/venezuela/
+- State Department foreign aid in Vietnam: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/vietnam/
+- State Department foreign aid in Yemen: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/yemen/
+- State Department foreign aid in Zambia: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zambia/
+- State Department foreign aid in Zimbabwe: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zimbabwe/
+- Methodology: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/
+- Offices: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/
+- Foreign-aid awards of the office ACQUISITIONS - AQM ARIBA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-ariba/
+- Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|ACQUISITIONS – AQM MOMENTUM RFMS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-acquisitions-aqm-momentum-rfms/
+- Foreign-aid awards of the office ACQUISITIONS – AQM MOMENTUM RFMS|ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms-acquisitions-aqm-momentum/
+- Foreign-aid awards of the office ACQUISITIONS – AQM MOMENTUM RFMS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms/
+- Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-m-oaa/
+- Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM|USAID/SOUTH SUDAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-south-sudan/
+- Foreign-aid awards of the office ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum/
+- Foreign-aid awards of the office ACQUISITIONS - INL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-inl/
+- Foreign-aid awards of the office ACQUISITIONS - OVERSEAS SCHOOLS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-overseas-schools/
+- Foreign-aid awards of the office ACQUISITIONS - RPSO FRANKFURT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-rpso-frankfurt/
+- Foreign-aid awards of the office AMER EMBASSY NAIROBI - USAID/KENYA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/amer-embassy-nairobi-usaid-kenya/
+- Foreign-aid awards of the office AMERICAN CONSULATE GENERAL  ALMATY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-consulate-general-almaty/
+- Foreign-aid awards of the office AMERICAN CONSULATE ISTANBUL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-consulate-istanbul/
+- Foreign-aid awards of the office AMERICAN EMBASSY ATHENS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-athens/
+- Foreign-aid awards of the office AMERICAN EMBASSY BAGHDAD: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-baghdad/
+- Foreign-aid awards of the office AMERICAN EMBASSY BOGOTA - NAS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-bogota-nas/
+- Foreign-aid awards of the office AMERICAN EMBASSY BRIDGETOWN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-bridgetown/
+- Foreign-aid awards of the office AMERICAN EMBASSY CHIANG MAI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-chiang-mai/
+- Foreign-aid awards of the office AMERICAN EMBASSY MEXICO - NAS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-mexico-nas/
+- Foreign-aid awards of the office AMERICAN EMBASSY-NAIROBI/USAID/KEA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-nairobi-usaid-kea/
+- Foreign-aid awards of the office AMERICAN EMBASSY NAIROBI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-nairobi/
+- Foreign-aid awards of the office AMERICAN EMBASSY PORT-AU-PRINCE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-port-au-prince/
+- Foreign-aid awards of the office AMERICAN EMBASSY TEL AVIV: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-tel-aviv/
+- Foreign-aid awards of the office AMERICAN INSTITUTE IN TAIWAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-institute-in-taiwan/
+- Foreign-aid awards of the office BUREAU FOR DEMOCRACY, HUMAN RIGHTS, AND GOVERNANCE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-democracy-human-rights-and-governance/
+- Foreign-aid awards of the office BUREAU FOR HUMANITARIAN ASSISTANCE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-humanitarian-assistance/
+- Foreign-aid awards of the office BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-inclusive-growth-partnership-and-innovation/
+- Foreign-aid awards of the office BUREAU FOR PLANNING, LEARNING, AND RESOURCE MANAGEMENT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-planning-learning-and-resource-management/
+- Foreign-aid awards of the office BUREAU FOR RESILIENCE, ENVIRONMENT, AND FOOD SECURITY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-resilience-environment-and-food-security/
+- Foreign-aid awards of the office BUREAU OF AFRICAN AFFAIRS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-african-affairs/
+- Foreign-aid awards of the office BUREAU OF ARMS CONTROL AND NONPROLIFERATION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-arms-control-and-nonproliferation/
+- Foreign-aid awards of the office BUREAU OF ARMS CONTROL, VERIFICATI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-arms-control-verificati/
+- Foreign-aid awards of the office BUREAU OF EAST ASIAN AND PACIFIC: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-east-asian-and-pacific/
+- Foreign-aid awards of the office BUREAU OF EUROPEAN AND EURASIAN AFF: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-european-and-eurasian-aff/
+- Foreign-aid awards of the office BUREAU OF INTERNATIONAL ORGANIZATIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-international-organizatio/
+- Foreign-aid awards of the office BUREAU OF INTERNATIONAL SECURITY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-international-security/
+- Foreign-aid awards of the office BUREAU OF NEAR EASTERN AFFAIRS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-near-eastern-affairs/
+- Foreign-aid awards of the office BUREAU OF OCEANS  INTL ENVIRONMEN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-oceans-intl-environmen/
+- Foreign-aid awards of the office BUREAU OF POLITICAL-MILITARY AFF: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-political-military-aff/
+- Foreign-aid awards of the office BUREAU OF POPULATION, REFUGEES AND: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-population-refugees-and/
+- Foreign-aid awards of the office CPS OFFICE OF TRANSITION INITIATIVES: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/cps-office-of-transition-initiatives/
+- Foreign-aid awards of the office DEPT OF STATE, GSO OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/dept-of-state-gso-office/
+- Foreign-aid awards of the office F EXECUTIVE OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/f-executive-office/
+- Foreign-aid awards of the office GLOBAL ACQUISITIONS FA MGMT FA OPS|OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops-office-of-acquisitions-management-internation/
+- Foreign-aid awards of the office GLOBAL ACQUISITIONS FA MGMT FA OPS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops/
+- Foreign-aid awards of the office OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division/
+- Foreign-aid awards of the office Office of the Nonproliferation and Disarmament Fund: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-the-nonproliferation-and-disarmament-fund/
+- Foreign-aid awards of the office OFFICE TO MONITOR TRAFKG IN PERSONS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-to-monitor-trafkg-in-persons/
+- Foreign-aid awards of the office REGIONAL SUPPORT CENTER – AMMAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/regional-support-center-amman/
+- Foreign-aid awards of the office U.S. EMBASSY ABIDJAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-abidjan/
+- Foreign-aid awards of the office U.S EMBASSY ABU DHABI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-abu-dhabi/
+- Foreign-aid awards of the office U.S. EMBASSY ACCRA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-accra/
+- Foreign-aid awards of the office U.S. EMBASSY ADDIS ABABA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-addis-ababa/
+- Foreign-aid awards of the office U.S. EMBASSY ALGIERS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-algiers/
+- Foreign-aid awards of the office U.S. EMBASSY AMMAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-amman/
+- Foreign-aid awards of the office U.S. EMBASSY ANKARA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ankara/
+- Foreign-aid awards of the office U.S. EMBASSY ANTANANARIVO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-antananarivo/
+- Foreign-aid awards of the office U.S. EMBASSY ASHGABAT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ashgabat/
+- Foreign-aid awards of the office U.S. EMBASSY ASUNCION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-asuncion/
+- Foreign-aid awards of the office U.S. EMBASSY BAKU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-baku/
+- Foreign-aid awards of the office U.S. EMBASSY BAMAKO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bamako/
+- Foreign-aid awards of the office U.S. EMBASSY BANJUL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-banjul/
+- Foreign-aid awards of the office U.S. EMBASSY BEIRUT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-beirut/
+- Foreign-aid awards of the office U.S.  EMBASSY BELGRADE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belgrade/
+- Foreign-aid awards of the office U.S.EMBASSY BELMOPAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belmopan/
+- Foreign-aid awards of the office U.S. EMBASSY BERLIN|U.S. EMBASSY ACCRA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin-u-s-embassy-accra/
+- Foreign-aid awards of the office U.S. EMBASSY BERLIN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin/
+- Foreign-aid awards of the office U.S. EMBASSY BISHKEK: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bishkek/
+- Foreign-aid awards of the office U.S. EMBASSY BOGOTA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bogota/
+- Foreign-aid awards of the office U.S.  EMBASSY BRASILIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brasilia/
+- Foreign-aid awards of the office U.S. EMBASSY BRATISLAVA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bratislava/
+- Foreign-aid awards of the office U.S. EMBASSY BRAZZAVILLE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brazzaville/
+- Foreign-aid awards of the office U.S. EMBASSY BRUSSELS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-brussels/
+- Foreign-aid awards of the office U.S. EMBASSY BUDAPEST: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-budapest/
+- Foreign-aid awards of the office U.S. EMBASSY BUENOS AIRES: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-buenos-aires/
+- Foreign-aid awards of the office U.S.  EMBASSY BUJUMBURA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bujumbura/
+- Foreign-aid awards of the office U.S.  EMBASSY CAIRO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-cairo/
+- Foreign-aid awards of the office U.S. EMBASSY CARACAS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-caracas/
+- Foreign-aid awards of the office U.S. EMBASSY CHISINAU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-chisinau/
+- Foreign-aid awards of the office U.S. EMBASSY COLOMBO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-colombo/
+- Foreign-aid awards of the office U.S. EMBASSY CONAKRY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-conakry/
+- Foreign-aid awards of the office U.S. EMBASSY COTONOU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-cotonou/
+- Foreign-aid awards of the office U.S. EMBASSY DAKAR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dakar/
+- Foreign-aid awards of the office U.S. EMBASSY DAMASCUS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-damascus/
+- Foreign-aid awards of the office U.S. EMBASSY DAR ES SALAAM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dar-es-salaam/
+- Foreign-aid awards of the office U.S. EMBASSY DHAKA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dhaka/
+- Foreign-aid awards of the office U.S. EMBASSY DILI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dili/
+- Foreign-aid awards of the office U.S. EMBASSY DJIBOUTI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-djibouti/
+- Foreign-aid awards of the office U.S. EMBASSY DOHA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-doha/
+- Foreign-aid awards of the office U.S. EMBASSY DUSHANBE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dushanbe/
+- Foreign-aid awards of the office U.S. EMBASSY FREETOWN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-freetown/
+- Foreign-aid awards of the office U.S. EMBASSY GABORONE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-gaborone/
+- Foreign-aid awards of the office U.S.EMBASSY GUATEMALA CITY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-guatemala-city/
+- Foreign-aid awards of the office U.S. EMBASSY HANOI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-hanoi/
+- Foreign-aid awards of the office U.S. EMBASSY HARARE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-harare/
+- Foreign-aid awards of the office U.S. EMBASSY ISLAMABAD: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-islamabad/
+- Foreign-aid awards of the office U.S. EMBASSY JAKARTA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-jakarta/
+- Foreign-aid awards of the office U.S. EMBASSY JERUSALEM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-jerusalem/
+- Foreign-aid awards of the office U.S. EMBASSY JUBA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-juba/
+- Foreign-aid awards of the office U.S. EMBASSY KAMPALA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kampala/
+- Foreign-aid awards of the office U.S. EMBASSY KATHMANDU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kathmandu/
+- Foreign-aid awards of the office U.S. EMBASSY KIGALI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kigali/
+- Foreign-aid awards of the office U.S. EMBASSY KINGSTON: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kingston/
+- Foreign-aid awards of the office U.S.EMBASSY KINSHASA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kinshasa/
+- Foreign-aid awards of the office U.S. EMBASSY KUALA LUMPUR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kuala-lumpur/
+- Foreign-aid awards of the office U.S. EMBASSY KYIV: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kyiv/
+- Foreign-aid awards of the office U.S. EMBASSY LA PAZ: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-la-paz/
+- Foreign-aid awards of the office U.S. EMBASSY LIBREVILLE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-libreville/
+- Foreign-aid awards of the office U.S. EMBASSY LILONGWE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lilongwe/
+- Foreign-aid awards of the office U.S.EMBASSY LIMA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lima/
+- Foreign-aid awards of the office U.S. EMBASSY LOME: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lome/
+- Foreign-aid awards of the office U.S. EMBASSY LUANDA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-luanda/
+- Foreign-aid awards of the office U.S. EMBASSY LUSAKA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lusaka/
+- Foreign-aid awards of the office U.S. EMBASSY MANAGUA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-managua/
+- Foreign-aid awards of the office U.S. EMBASSY MANAMA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-manama/
+- Foreign-aid awards of the office U.S. EMBASSY MANILA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-manila/
+- Foreign-aid awards of the office U.S. EMBASSY MAPUTO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-maputo/
+- Foreign-aid awards of the office U.S. EMBASSY MASERU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-maseru/
+- Foreign-aid awards of the office U.S. EMBASSY MBABANE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-mbabane/
+- Foreign-aid awards of the office U.S. EMBASSY MEXICO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-mexico/
+- Foreign-aid awards of the office U.S. EMBASSY MONROVIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-monrovia/
+- Foreign-aid awards of the office U.S. EMBASSY MONTEVIDEO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-montevideo/
+- Foreign-aid awards of the office U.S. EMBASSY MUSCAT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-muscat/
+- Foreign-aid awards of the office U.S. EMBASSY NASSAU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nassau/
+- Foreign-aid awards of the office U.S. EMBASSY NDJAMENA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ndjamena/
+- Foreign-aid awards of the office U.S.  EMBASSY NEW DELHI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-new-delhi/
+- Foreign-aid awards of the office U.S. EMBASSY NIAMEY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-niamey/
+- Foreign-aid awards of the office U.S. EMBASSY NICOSIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nicosia/
+- Foreign-aid awards of the office U.S. EMBASSY NOUAKCHOTT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nouakchott/
+- Foreign-aid awards of the office U.S. EMBASSY NUR-SULTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nur-sultan/
+- Foreign-aid awards of the office U.S. EMBASSY OUAGADOUGOU: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ouagadougou/
+- Foreign-aid awards of the office U.S. EMBASSY PANAMA CITY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-panama-city/
+- Foreign-aid awards of the office U.S. EMBASSY PARAMARIBO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-paramaribo/
+- Foreign-aid awards of the office U.S. EMBASSY PODGORICA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-podgorica/
+- Foreign-aid awards of the office U.S. EMBASSY PORT LOUIS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-louis/
+- Foreign-aid awards of the office U.S. EMBASSY PORT MORESBY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-moresby/
+- Foreign-aid awards of the office U.S. EMBASSY PORT OF SPAIN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-of-spain/
+- Foreign-aid awards of the office U.S. EMBASSY PRAGUE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-prague/
+- Foreign-aid awards of the office U.S. EMBASSY PRAIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-praia/
+- Foreign-aid awards of the office U.S. EMBASSY PRETORIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-pretoria/
+- Foreign-aid awards of the office U.S. EMBASSY PRISTINA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-pristina/
+- Foreign-aid awards of the office U.S. EMBASSY QUITO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-quito/
+- Foreign-aid awards of the office U.S. EMBASSY RABAT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-rabat/
+- Foreign-aid awards of the office U.S. EMBASSY RIGA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-riga/
+- Foreign-aid awards of the office U.S. EMBASSY RIYADH: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-riyadh/
+- Foreign-aid awards of the office U.S. EMBASSY ROME: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-rome/
+- Foreign-aid awards of the office U.S. EMBASSY SAN JOSE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-san-jose/
+- Foreign-aid awards of the office U.S. EMBASSY SAN SALVADOR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-san-salvador/
+- Foreign-aid awards of the office U.S.EMBASSY SANAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-sanaa/
+- Foreign-aid awards of the office U.S. EMBASSY SANTO DOMINGO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-santo-domingo/
+- Foreign-aid awards of the office U.S. EMBASSY SARAJEVO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-sarajevo/
+- Foreign-aid awards of the office U.S. EMBASSY SKOPJE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-skopje/
+- Foreign-aid awards of the office U.S. EMBASSY SOFIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-sofia/
+- Foreign-aid awards of the office U.S. EMBASSY SUVA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-suva/
+- Foreign-aid awards of the office U.S. EMBASSY TALLINN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tallinn/
+- Foreign-aid awards of the office U.S. EMBASSY TASHKENT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tashkent/
+- Foreign-aid awards of the office U.S. EMBASSY TBILISI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tbilisi/
+- Foreign-aid awards of the office U.S. EMBASSY TEGUCIGALPA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tegucigalpa/
+- Foreign-aid awards of the office U.S. EMBASSY TIRANA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tirana/
+- Foreign-aid awards of the office U.S. EMBASSY TUNIS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tunis/
+- Foreign-aid awards of the office U.S. EMBASSY ULAANBAATAR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ulaanbaatar/
+- Foreign-aid awards of the office U.S. EMBASSY VIENNA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-vienna/
+- Foreign-aid awards of the office U.S. EMBASSY VIENTIANE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-vientiane/
+- Foreign-aid awards of the office U.S. EMBASSY VILNIUS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-vilnius/
+- Foreign-aid awards of the office U.S. EMBASSY WARSAW: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-warsaw/
+- Foreign-aid awards of the office U.S. EMBASSY WINDHOEK: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-windhoek/
+- Foreign-aid awards of the office U.S. EMBASSY YAOUNDE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-yaounde/
+- Foreign-aid awards of the office U.S. EMBASSY YEREVAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-yerevan/
+- Foreign-aid awards of the office U.S. EMBASSY ZAGREB: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-zagreb/
+- Foreign-aid awards of the office US EMBASSY BANGKOK: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/us-embassy-bangkok/
+- Foreign-aid awards of the office US LIAISON OFFICE TRIPOLI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/us-liaison-office-tripoli/
+- Foreign-aid awards of the office USAID/AFGHANISTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-afghanistan/
+- Foreign-aid awards of the office USAID AFRICA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-africa/
+- Foreign-aid awards of the office USAID/ANGOLA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-angola/
+- Foreign-aid awards of the office USAID/ARMENIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-armenia/
+- Foreign-aid awards of the office USAID ASIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-asia/
+- Foreign-aid awards of the office USAID/AZERBAIJAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-azerbaijan/
+- Foreign-aid awards of the office USAID/BANGLADESH: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-bangladesh/
+- Foreign-aid awards of the office USAID/BARBADOS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-barbados/
+- Foreign-aid awards of the office USAID/BELARUS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-belarus/
+- Foreign-aid awards of the office USAID/BENIN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-benin/
+- Foreign-aid awards of the office USAID/BOSNIA/HERZ: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-bosnia-herz/
+- Foreign-aid awards of the office USAID/BOTSWANA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-botswana/
+- Foreign-aid awards of the office USAID/BURMA-U.S. EMBASSY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-burma-u-s-embassy/
+- Foreign-aid awards of the office USAID/BURUNDI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-burundi/
+- Foreign-aid awards of the office USAID/CAMBODIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-cambodia/
+- Foreign-aid awards of the office USAID/CAUCASUS/GEORGIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-caucasus-georgia/
+- Foreign-aid awards of the office USAID/CENTRAL AFRICAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-central-african/
+- Foreign-aid awards of the office USAID/CENTRAL ASIA/KAZAKHSTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-central-asia-kazakhstan/
+- Foreign-aid awards of the office USAID/COLOMBIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-colombia/
+- Foreign-aid awards of the office USAID DCHA/ASHA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-asha/
+- Foreign-aid awards of the office USAID DCHA/DG: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-dg/
+- Foreign-aid awards of the office USAID DCHA/FFP: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-ffp/
+- Foreign-aid awards of the office USAID DCHA/OFDA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-ofda/
+- Foreign-aid awards of the office USAID DCHA/OTI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-oti/
+- Foreign-aid awards of the office USAID/DEMOCRATIC REPUBLIC OF CONGO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-democratic-republic-of-congo/
+- Foreign-aid awards of the office USAID/DIJBOUTI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dijbouti/
+- Foreign-aid awards of the office USAID/DOMINICAN REPUBLIC: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dominican-republic/
+- Foreign-aid awards of the office USAID/ECUADOR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ecuador/
+- Foreign-aid awards of the office USAID/EGYPT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-egypt/
+- Foreign-aid awards of the office USAID/EL SALVADOR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-el-salvador/
+- Foreign-aid awards of the office USAID/ETHIOPIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ethiopia/
+- Foreign-aid awards of the office USAID GH: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-gh/
+- Foreign-aid awards of the office USAID/GHANA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ghana/
+- Foreign-aid awards of the office USAID/GUATEMALA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-guatemala/
+- Foreign-aid awards of the office USAID/GUINEA/SIERRA LEONE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-guinea-sierra-leone/
+- Foreign-aid awards of the office USAID/HAITI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-haiti/
+- Foreign-aid awards of the office USAID/HONDURAS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-honduras/
+- Foreign-aid awards of the office USAID/ INDIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-india/
+- Foreign-aid awards of the office USAID/INDONESIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-indonesia/
+- Foreign-aid awards of the office USAID/IRAQ: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-iraq/
+- Foreign-aid awards of the office USAID/JAMAICA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-jamaica/
+- Foreign-aid awards of the office USAID/JORDAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-jordan/
+- Foreign-aid awards of the office USAID/KOSOVO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-kosovo/
+- Foreign-aid awards of the office USAID/LEBANON: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-lebanon/
+- Foreign-aid awards of the office USAID/LIBERIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-liberia/
+- Foreign-aid awards of the office USAID/LIBYA GIESSENER STR 30: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-libya-giessener-str-30/
+- Foreign-aid awards of the office USAID M/CIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-cio/
+- Foreign-aid awards of the office USAID M/OAA|ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/
+- Foreign-aid awards of the office USAID M/OAA|BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-bureau-for-inclusive-growth-partnership-and-innovation/
+- Foreign-aid awards of the office USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa/
+- Foreign-aid awards of the office USAID M|USAID M/CIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-cio/
+- Foreign-aid awards of the office USAID M|USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-oaa/
+- Foreign-aid awards of the office USAID M: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m/
+- Foreign-aid awards of the office USAID/MACEDONIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-macedonia/
+- Foreign-aid awards of the office USAID/MADAGASCAR: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-madagascar/
+- Foreign-aid awards of the office USAID/MALAWI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-malawi/
+- Foreign-aid awards of the office USAID/MALI: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mali/
+- Foreign-aid awards of the office USAID/MERP (MID EAST REG PRO FRANK): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-merp-mid-east-reg-pro-frank/
+- Foreign-aid awards of the office USAID/MEXICO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mexico/
+- Foreign-aid awards of the office USAID/MOLDOVA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-moldova/
+- Foreign-aid awards of the office USAID/MOROCO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-moroco/
+- Foreign-aid awards of the office USAID/MOZAMBIQUE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mozambique/
+- Foreign-aid awards of the office USAID/NAMIBIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-namibia/
+- Foreign-aid awards of the office USAID/NEPAL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-nepal/
+- Foreign-aid awards of the office USAID/NICARAGUA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-nicaragua/
+- Foreign-aid awards of the office USAID/NIGER: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-niger/
+- Foreign-aid awards of the office USAID/NIGERIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-nigeria/
+- Foreign-aid awards of the office USAID OIG: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-oig/
+- Foreign-aid awards of the office USAID/PAKISTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-pakistan/
+- Foreign-aid awards of the office USAID/PARAGUAY: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-paraguay/
+- Foreign-aid awards of the office USAID/PERU AV. LA ENCALADA,: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-peru-av-la-encalada/
+- Foreign-aid awards of the office USAID/PHILIPPINES: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-philippines/
+- Foreign-aid awards of the office USAID/RDMA/THAILAND: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rdma-thailand/
+- Foreign-aid awards of the office USAID/RWANDA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rwanda/
+- Foreign-aid awards of the office USAID SEC: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sec/
+- Foreign-aid awards of the office USAID/SENEGAL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-senegal/
+- Foreign-aid awards of the office USAID/SERBIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-serbia/
+- Foreign-aid awards of the office USAID/SIERRA LEONE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sierra-leone/
+- Foreign-aid awards of the office USAID/SOMALIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-somalia/
+- Foreign-aid awards of the office USAID/SOUTH AFRICA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-south-africa/
+- Foreign-aid awards of the office USAID/SOUTH SUDAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-south-sudan/
+- Foreign-aid awards of the office USAID/SRI LANKA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sri-lanka/
+- Foreign-aid awards of the office USAID/SUDAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sudan/
+- Foreign-aid awards of the office USAID/SYRIA GIESSENER STR 31: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-syria-giessener-str-31/
+- Foreign-aid awards of the office USAID/TAJIKISTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-tajikistan/
+- Foreign-aid awards of the office USAID/TANZANIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-tanzania/
+- Foreign-aid awards of the office USAID/TIMOR-LESTE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-timor-leste/
+- Foreign-aid awards of the office USAID/UGANDA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-uganda/
+- Foreign-aid awards of the office USAID/UKRAINE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ukraine/
+- Foreign-aid awards of the office USAID/UZBEKISTAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-uzbekistan/
+- Foreign-aid awards of the office USAID/VIETNAM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-vietnam/
+- Foreign-aid awards of the office USAID/WEST AFRICA REGIONAL: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-west-africa-regional/
+- Foreign-aid awards of the office USAID/WEST BANK GAZA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-west-bank-gaza/
+- Foreign-aid awards of the office USAID/YEMEN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-yemen/
+- Foreign-aid awards of the office USAID/ZAMBIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-zambia/
+- Foreign-aid awards of the office USAID/ZIMBABWE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-zimbabwe/
+- Program areas: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/
+- State Department foreign aid: AIR CONDITIONING EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/air-conditioning-equipment/
+- State Department foreign aid: AIRCRAFT, FIXED WING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/aircraft-fixed-wing/
+- State Department foreign aid: AIRCRAFT, ROTARY WING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/aircraft-rotary-wing/
+- State Department foreign aid: AMMUNITION, THROUGH 30MM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/ammunition-through-30mm/
+- State Department foreign aid: ANTENNAS, WAVEGUIDES, AND RELATED EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/antennas-waveguides-and-related-equipment/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- CONSTRUCTION: HOSPITALS AND INFIRMARIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-hospitals-and-infirmaries/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- CONSTRUCTION: MAINTENANCE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-maintenance-buildings/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- CONSTRUCTION: MISCELLANEOUS BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-miscellaneous-buildings/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- CONSTRUCTION: OFFICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-office-buildings/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- CONSTRUCTION: OTHER ADMINISTRATIVE FACILITIES/SERVICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-other-administrative-facilities-service-b/
+- State Department foreign aid: ARCHITECT AND ENGINEERING- GENERAL: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-general-other/
+- State Department foreign aid: ARMAMENT TRAINING DEVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/armament-training-devices/
+- State Department foreign aid: ARMOR, PERSONAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/armor-personal/
+- State Department foreign aid: ASSESSED CONTRIBUTIONS FOR STATE DEPARTMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/assessed-contributions-for-state-department/
+- State Department foreign aid: ASSESSED CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/assessed-contributions-to-international-organizations/
+- State Department foreign aid: ATHLETIC AND SPORTING EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/athletic-and-sporting-equipment/
+- State Department foreign aid: BADGES AND INSIGNIA (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/badges-and-insignia/
+- State Department foreign aid: BEVERAGES, NONALCOHOLIC (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/beverages-nonalcoholic/
+- State Department foreign aid: BUILDING COMPONENTS, PREFABRICATED (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/building-components-prefabricated/
+- State Department foreign aid: BUREAU OF NEAR EASTERN AFFAIRS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-near-eastern-affairs/
+- State Department foreign aid: BUREAU OF SOUTH AND CENTRAL ASIAN AFFAIRS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-south-and-central-asian-affairs/
+- State Department foreign aid: BUREAU OF WESTERN HEMISPHERE AFFAIRS ASSISTANCE COORDINATION (WHA/AC) GRANT PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-western-hemisphere-affairs-assistance-coordination-wha-ac-grant-progra/
+- State Department foreign aid: BUREAU OF WESTERN HEMISPHERE AFFAIRS (WHA) GRANT PROGRAMS (INCLUDING ENERGY AND CLIMATE PARTNERSHIP FOR THE AMERICAS) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-western-hemisphere-affairs-wha-grant-programs-including-energy-and-cli/
+- State Department foreign aid: CABLE, CORD, AND WIRE ASSEMBLIES: COMMUNICATION EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cable-cord-and-wire-assemblies-communication-equipment/
+- State Department foreign aid: CAMERAS, MOTION PICTURE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cameras-motion-picture/
+- State Department foreign aid: CHARLES B. RANGEL INTERNATIONAL AFFAIRS PROGRAM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/charles-b-rangel-international-affairs-program/
+- State Department foreign aid: CHEMICAL ANALYSIS INSTRUMENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/chemical-analysis-instruments/
+- State Department foreign aid: CLEANING AND POLISHING COMPOUNDS AND PREPARATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cleaning-and-polishing-compounds-and-preparations/
+- State Department foreign aid: CLERICAL MEDICAL SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/clerical-medical-support/
+- State Department foreign aid: CLOTHING, SPECIAL PURPOSE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/clothing-special-purpose/
+- State Department foreign aid: COMBAT, ASSAULT, AND TACTICAL VEHICLES, TRACKED (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combat-assault-and-tactical-vehicles-tracked/
+- State Department foreign aid: COMBAT, ASSAULT, AND TACTICAL VEHICLES, WHEELED (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combat-assault-and-tactical-vehicles-wheeled/
+- State Department foreign aid: COMBINATION AND MISCELLANEOUS INSTRUMENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/combination-and-miscellaneous-instruments/
+- State Department foreign aid: COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/communications-security-equipment-and-components/
+- State Department foreign aid: CONFLICT AND STABILIZATION OPERATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/conflict-and-stabilization-operations/
+- State Department foreign aid: CONSTRUCTION OF MISCELLANEOUS BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-miscellaneous-buildings/
+- State Department foreign aid: CONSTRUCTION OF OFFICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-office-buildings/
+- State Department foreign aid: CONSTRUCTION OF OTHER INDUSTRIAL BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-other-industrial-buildings/
+- State Department foreign aid: CONSTRUCTION OF OTHER RESIDENTIAL BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-other-residential-buildings/
+- State Department foreign aid: CONSTRUCTION OF SCHOOLS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-schools/
+- State Department foreign aid: CONSTRUCTION OF WATER SUPPLY FACILITIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-water-supply-facilities/
+- State Department foreign aid: CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS- CIO (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/contributions-to-international-organizations-cio/
+- State Department foreign aid: CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS FOR OVERSEAS ASSISTANCE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/contributions-to-international-organizations-for-overseas-assistance/
+- State Department foreign aid: COUNTER NARCOTICS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/counter-narcotics/
+- State Department foreign aid: CRIMINAL JUSTICE SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/criminal-justice-systems/
+- State Department foreign aid: CYBER CAPACITY BUILDING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cyber-capacity-building/
+- State Department foreign aid: CYBERSPACE AND DIGITAL POLICY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cyberspace-and-digital-policy/
+- State Department foreign aid: DIESEL ENGINES AND COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/diesel-engines-and-components/
+- State Department foreign aid: EARTH MOVING AND EXCAVATING EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/earth-moving-and-excavating-equipment/
+- State Department foreign aid: EAST ASIA AND PACIFIC GRANTS PROGRAM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/east-asia-and-pacific-grants-program/
+- State Department foreign aid: ECONOMIC STATECRAFT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/economic-statecraft/
+- State Department foreign aid: EDUCATION, TRAINING, EMPLOYMENT, & SOCIAL SVCS R&D SVCS; EDUCATION SVCS R&D; BASIC RESEARCH (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-employment-and-social-svcs-r-and-d-svcs-education-svcs-r-and/
+- State Department foreign aid: EDUCATION/TRAINING- GENERAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-general/
+- State Department foreign aid: EDUCATION/TRAINING- INFORMATION TECHNOLOGY/TELECOMMUNICATIONS TRAINING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-information-technology-telecommunications-training/
+- State Department foreign aid: EDUCATION/TRAINING- OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-other/
+- State Department foreign aid: EDUCATION/TRAINING- SCIENTIFIC/MANAGEMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-scientific-management/
+- State Department foreign aid: EDUCATION/TRAINING- SECURITY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-security/
+- State Department foreign aid: EDUCATION/TRAINING- TRAINING/CURRICULUM DEVELOPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-training-curriculum-development/
+- State Department foreign aid: EDUCATION/TRAINING- TUITION/REGISTRATION/MEMBERSHIP FEES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-tuition-registration-membership-fees/
+- State Department foreign aid: EDUCATION/TRAINING- VOCATIONAL/TECHNICAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-vocational-technical/
+- State Department foreign aid: ENERGY GOVERNANCE AND REFORM PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/energy-governance-and-reform-programs/
+- State Department foreign aid: ENVIRONMENTAL AND SCIENTIFIC PARTNERSHIPS AND PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/environmental-and-scientific-partnerships-and-programs/
+- State Department foreign aid: EQUIPMENT AND MATERIALS TESTING- ADP EQUIPMENT/SOFTWARE/SUPPLIES/SUPPORT EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-adp-equipment-software-supplies-support-equipmen/
+- State Department foreign aid: EQUIPMENT AND MATERIALS TESTING- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-alarm-signal-and-security-detection-systems/
+- State Department foreign aid: EQUIPMENT AND MATERIALS TESTING- MISCELLANEOUS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-miscellaneous/
+- State Department foreign aid: EQUIPMENT AND MATERIALS TESTING- TRAINING AIDS AND DEVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-training-aids-and-devices/
+- State Department foreign aid: EUR-OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/eur-other/
+- State Department foreign aid: EXPORT CONTROLS AND BORDER SECURITY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/export-controls-and-border-security/
+- State Department foreign aid: FOOD FOR PEACE DEVELOPMENT ASSISTANCE PROGRAM (DAP) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-for-peace-development-assistance-program-dap/
+- State Department foreign aid: FOOD FOR PEACE EMERGENCY PROGRAM (EP) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-for-peace-emergency-program-ep/
+- State Department foreign aid: FOOD, OILS AND FATS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-oils-and-fats/
+- State Department foreign aid: FUEL OILS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/fuel-oils/
+- State Department foreign aid: GAMES, TOYS, AND WHEELED GOODS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/games-toys-and-wheeled-goods/
+- State Department foreign aid: GAS TURBINES AND JET ENGINES, AIRCRAFT, PRIME MOVING; AND COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/gas-turbines-and-jet-engines-aircraft-prime-moving-and-components/
+- State Department foreign aid: GASES: COMPRESSED AND LIQUEFIED (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/gases-compressed-and-liquefied/
+- State Department foreign aid: GENERATORS AND GENERATOR SETS, ELECTRICAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/generators-and-generator-sets-electrical/
+- State Department foreign aid: GLOBAL COUNTERTERRORISM PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-counterterrorism-programs/
+- State Department foreign aid: GLOBAL DEVELOPMENT ALLIANCE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-development-alliance/
+- State Department foreign aid: GLOBAL HEALTH SECURITY AND TRANSITION OF LIFE-SAVING SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-health-security-and-transition-of-life-saving-services/
+- State Department foreign aid: GUNS, THROUGH 30MM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/guns-through-30mm/
+- State Department foreign aid: HARDWARE, COMMERCIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hardware-commercial/
+- State Department foreign aid: HAZARD-DETECTING INSTRUMENTS AND APPARATUS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazard-detecting-instruments-and-apparatus/
+- State Department foreign aid: HAZARDOUS MATERIAL SPILL CONTAINMENT AND CLEAN-UP EQUIPMENT AND MATERIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazardous-material-spill-containment-and-clean-up-equipment-and-material/
+- State Department foreign aid: HEALTH R&D SERVICES; HEALTH CARE SERVICES; BASIC RESEARCH (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/health-r-and-d-services-health-care-services-basic-research/
+- State Department foreign aid: HOUSEHOLD FURNITURE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/household-furniture/
+- State Department foreign aid: HOUSEKEEPING- CUSTODIAL JANITORIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-custodial-janitorial/
+- State Department foreign aid: HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-facilities-operations-support/
+- State Department foreign aid: HOUSEKEEPING- FOOD (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-food/
+- State Department foreign aid: HOUSEKEEPING- GUARD (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-guard/
+- State Department foreign aid: HOUSEKEEPING- LANDSCAPING/GROUNDSKEEPING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-landscaping-groundskeeping/
+- State Department foreign aid: HOUSEKEEPING- OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-other/
+- State Department foreign aid: HOUSEKEEPING- TRASH/GARBAGE COLLECTION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-trash-garbage-collection/
+- State Department foreign aid: HOUSEKEEPING- WAREHOUSING/STORAGE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-warehousing-storage/
+- State Department foreign aid: IMAGING EQUIPMENT AND SUPPLIES: MEDICAL, DENTAL, VETERINARY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/imaging-equipment-and-supplies-medical-dental-veterinary/
+- State Department foreign aid: IN VITRO DIAGNOSTIC SUBSTANCES, REAGENTS, TEST KITS AND SETS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/in-vitro-diagnostic-substances-reagents-test-kits-and-sets/
+- State Department foreign aid: INDIVIDUAL EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/individual-equipment/
+- State Department foreign aid: INSTALLATION OF EQUIPMENT- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-alarm-signal-and-security-detection-systems/
+- State Department foreign aid: INSTALLATION OF EQUIPMENT- ELECTRIC WIRE AND POWER DISTRIBUTION EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electric-wire-and-power-distribution-equipment/
+- State Department foreign aid: INSTALLATION OF EQUIPMENT- ELECTRICAL AND ELECTRONIC EQUIPMENT COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electrical-and-electronic-equipment-components/
+- State Department foreign aid: INSTALLATION OF EQUIPMENT- FURNITURE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-furniture/
+- State Department foreign aid: INTERNATIONAL DISASTER AND HUMANITARIAN RESPONSE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-disaster-and-humanitarian-response/
+- State Department foreign aid: INTERNATIONAL FISHERIES COMMISSIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-fisheries-commissions/
+- State Department foreign aid: INTERNATIONAL PROGRAMS TO COMBAT HUMAN TRAFFICKING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-programs-to-combat-human-trafficking/
+- State Department foreign aid: INTERNATIONAL PROGRAMS TO SUPPORT DEMOCRACY, HUMAN RIGHTS AND LABOR (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-programs-to-support-democracy-human-rights-and-labor/
+- State Department foreign aid: IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-application-development-software-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-software-as-a-servic/
+- State Department foreign aid: IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-support-services-lab/
+- State Department foreign aid: IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-software-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-as-a-service-mainframe-servers/
+- State Department foreign aid: IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-mainframe-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-servers-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM- CYBER SECURITY AND DATA BACKUP (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-cyber-security-and-data-backup/
+- State Department foreign aid: IT AND TELECOM - DATA CENTER AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-as-a-service/
+- State Department foreign aid: IT AND TELECOM - DATA CENTER PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-products-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM - DATA CENTER SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-support-services-labor/
+- State Department foreign aid: IT AND TELECOM - END USER: HELP DESK;TIER 1-2,WORKSPACE,PRINT,OUTPUT,PRODUCTIVITY TOOLS (HW/PERP SW) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-end-user-help-desk-tier-1-2-workspace-print-output-productivity-t-x/
+- State Department foreign aid: IT AND TELECOM - END USER: HELP DESK; TIER 1-2, WORKSPACE, PRINT, OUTPUT, PRODUCTIVITY TOOLS (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-end-user-help-desk-tier-1-2-workspace-print-output-productivity-t/
+- State Department foreign aid: IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-facility-operation-and-maintenance/
+- State Department foreign aid: IT AND TELECOM - HIGH PERFORMANCE COMPUTE (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-high-performance-compute-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-integrated-hardware-software-services-solutions-predominantly-ser/
+- State Department foreign aid: IT AND TELECOM - IT MANAGEMENT AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-as-a-service/
+- State Department foreign aid: IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-support-services-labor/
+- State Department foreign aid: IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-tools-products-hardware-and-perpetual-license-softw/
+- State Department foreign aid: IT AND TELECOM - MOBILE DEVICE AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-as-a-service/
+- State Department foreign aid: IT AND TELECOM - MOBILE DEVICE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-products-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM - MOBILE DEVICE SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-support-services-labor/
+- State Department foreign aid: IT AND TELECOM - NETWORK AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-as-a-service/
+- State Department foreign aid: IT AND TELECOM - NETWORK: DIGITAL NETWORK PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-digital-network-products-hardware-and-perpetual-license-s/
+- State Department foreign aid: IT AND TELECOM - NETWORK: SATELLITE AND RF COMMUNICATIONS PRODUCTS (HW, PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-satellite-and-rf-communications-products-hw-perpetual-lic/
+- State Department foreign aid: IT AND TELECOM - NETWORK: SATELLITE COMMUNICATIONS AND TELECOM ACCESS SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-satellite-communications-and-telecom-access-services/
+- State Department foreign aid: IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-support-services-labor/
+- State Department foreign aid: IT AND TELECOM - PLATFORM AS A SERVICE: DATABASE, MAINFRAME, MIDDLEWARE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-platform-as-a-service-database-mainframe-middleware/
+- State Department foreign aid: IT AND TELECOM - PLATFORM PRODUCTS: DATABASE, MAINFRAME, MIDDLEWARE (HW, PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-platform-products-database-mainframe-middleware-hw-perpetual-lice/
+- State Department foreign aid: IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-as-a-service/
+- State Department foreign aid: IT AND TELECOM - SECURITY AND COMPLIANCE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-products-hardware-and-perpetual-license-s/
+- State Department foreign aid: IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-support-services-labor/
+- State Department foreign aid: IT AND TELECOM - SERVICE DELIVERY MANAGEMENT (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-service-delivery-management-hardware-and-perpetual-license-softwa/
+- State Department foreign aid: IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-service-delivery-support-services-itsm-operations-center-project/
+- State Department foreign aid: IT AND TELECOM - STORAGE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-storage-products-hardware-and-perpetual-license-software/
+- State Department foreign aid: IT AND TELECOM- WEB-BASED SUBSCRIPTION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-web-based-subscription/
+- State Department foreign aid: LABORATORY EQUIPMENT AND SUPPLIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/laboratory-equipment-and-supplies/
+- State Department foreign aid: LEASE OR RENTAL OF EQUIPMENT- GROUND EFFECT VEHICLES, MOTOR VEHICLES, TRAILERS, AND CYCLES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-ground-effect-vehicles-motor-vehicles-trailers-and/
+- State Department foreign aid: LEASE OR RENTAL OF EQUIPMENT- MISCELLANEOUS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-miscellaneous/
+- State Department foreign aid: LEASE OR RENTAL OF EQUIPMENT- OFFICE MACHINES, TEXT PROCESSING SYSTEMS, AND VISIBLE RECORD EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-office-machines-text-processing-systems-and-visible/
+- State Department foreign aid: LEASE/RENTAL OF CONFERENCE SPACE AND FACILITIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-rental-of-conference-space-and-facilities/
+- State Department foreign aid: LIVE ANIMALS, NOT RAISED FOR FOOD (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/live-animals-not-raised-for-food/
+- State Department foreign aid: MAINT/REPAIR/REBUILD OF EQUIPMENT- AIRCRAFT AND AIRFRAME STRUCTURAL COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-aircraft-and-airframe-structural-components/
+- State Department foreign aid: MAINT/REPAIR/REBUILD OF EQUIPMENT- ENGINES, TURBINES, AND COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-engines-turbines-and-components/
+- State Department foreign aid: MAINT/REPAIR/REBUILD OF EQUIPMENT- SHIP AND MARINE EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-ship-and-marine-equipment/
+- State Department foreign aid: MAINTENANCE OF MISCELLANEOUS BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-miscellaneous-buildings/
+- State Department foreign aid: MAINTENANCE OF OFFICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-office-buildings/
+- State Department foreign aid: MAINTENANCE OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-other-administrative-facilities-and-service-buildings/
+- State Department foreign aid: MAINTENANCE OF RESTORATION OF REAL PROPERTY (PUBLIC OR PRIVATE) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-restoration-of-real-property-public-or-private/
+- State Department foreign aid: MEDICAL AND SURGICAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/medical-and-surgical-instruments-equipment-and-supplies/
+- State Department foreign aid: MEDICAL- MANAGED HEALTHCARE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/medical-managed-healthcare/
+- State Department foreign aid: MIDDLE EAST PARTNERSHIP INITIATIVE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/middle-east-partnership-initiative/
+- State Department foreign aid: MISCELLANEOUS ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-alarm-signal-and-security-detection-systems/
+- State Department foreign aid: MISCELLANEOUS COMMUNICATION EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-communication-equipment/
+- State Department foreign aid: MISCELLANEOUS CONSTRUCTION MATERIALS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-construction-materials/
+- State Department foreign aid: MISCELLANEOUS ELECTRICAL AND ELECTRONIC COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-electrical-and-electronic-components/
+- State Department foreign aid: MISCELLANEOUS ENGINES AND COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-engines-and-components/
+- State Department foreign aid: MISCELLANEOUS FURNITURE AND FIXTURES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-furniture-and-fixtures/
+- State Department foreign aid: MISCELLANEOUS HOUSEHOLD AND COMMERCIAL FURNISHINGS AND APPLIANCES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-household-and-commercial-furnishings-and-appliances/
+- State Department foreign aid: MISCELLANEOUS MACHINE TOOLS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-machine-tools/
+- State Department foreign aid: MISCELLANEOUS SHIP AND MARINE EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-ship-and-marine-equipment/
+- State Department foreign aid: MISCELLANEOUS SPECIAL INDUSTRY MACHINERY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-special-industry-machinery/
+- State Department foreign aid: MISCELLANEOUS VEHICULAR COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-vehicular-components/
+- State Department foreign aid: MISCELLANEOUS WEAPONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-weapons/
+- State Department foreign aid: MOTORCYCLES, MOTOR SCOOTERS, AND BICYCLES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/motorcycles-motor-scooters-and-bicycles/
+- State Department foreign aid: NEWSPAPERS AND PERIODICALS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/newspapers-and-periodicals/
+- State Department foreign aid: NIGHT VISION EQUIPMENT, EMITTED AND REFLECTED RADIATION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/night-vision-equipment-emitted-and-reflected-radiation/
+- State Department foreign aid: OFFICE DEVICES AND ACCESSORIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-devices-and-accessories/
+- State Department foreign aid: OFFICE FURNITURE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-furniture/
+- State Department foreign aid: OFFICE OF GLOBAL WOMEN'S ISSUES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-of-global-women-s-issues/
+- State Department foreign aid: OFFICE SUPPLIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-supplies/
+- State Department foreign aid: OPERATION TRAINING DEVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/operation-training-devices/
+- State Department foreign aid: OTHER ENVIRONMENTAL SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/other-environmental-services/
+- State Department foreign aid: OTHER QC/TEST/INSPECT- BOOKS, MAPS, AND OTHER PUBLICATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/other-qc-test-inspect-books-maps-and-other-publications/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAM FOR MIDDLE EAST AND NORTH AFRICA PROGRAM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-program-for-middle-east-and-north-africa-program/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAM FOR SOUTH ASIA (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-program-for-south-asia/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR AFRICA (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-africa/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR EAST ASIA (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-east-asia/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR STRATEGIC GLOBAL PRIORITIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-strategic-global-priorities/
+- State Department foreign aid: OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR WESTERN HEMISPHERE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-western-hemisphere/
+- State Department foreign aid: PASSENGER MOTOR VEHICLES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/passenger-motor-vehicles/
+- State Department foreign aid: PHYSICAL PROPERTIES TESTING AND INSPECTION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/physical-properties-testing-and-inspection/
+- State Department foreign aid: PREFABRICATED AND PORTABLE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/prefabricated-and-portable-buildings/
+- State Department foreign aid: PRINTING, DUPLICATING, AND BOOKBINDING EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/printing-duplicating-and-bookbinding-equipment/
+- State Department foreign aid: PROGRAM FOR STUDY OF EASTERN EUROPE AND THE INDEPENDENT STATES OF THE FORMER SOVIET UNION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/program-for-study-of-eastern-europe-and-the-independent-states-of-the-former-sov/
+- State Department foreign aid: PURCHASE OF PARKING FACILITIES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/purchase-of-parking-facilities/
+- State Department foreign aid: R&D- AGRICULTURE: OTHER (ADVANCED DEVELOPMENT) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/r-and-d-agriculture-other-advanced-development/
+- State Department foreign aid: R&D- MEDICAL: HEALTH SERVICES (MANAGEMENT/SUPPORT) (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/r-and-d-medical-health-services-management-support/
+- State Department foreign aid: RADAR EQUIPMENT, EXCEPT AIRBORNE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/radar-equipment-except-airborne/
+- State Department foreign aid: RADIO NAVIGATION EQUIPMENT, EXCEPT AIRBORNE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/radio-navigation-equipment-except-airborne/
+- State Department foreign aid: RECREATIONAL AND GYMNASTIC EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/recreational-and-gymnastic-equipment/
+- State Department foreign aid: REFRIGERATION AND AIR CONDITIONING COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/refrigeration-and-air-conditioning-components/
+- State Department foreign aid: REPAIR OR ALTERATION OF OFFICE BUILDINGS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/repair-or-alteration-of-office-buildings/
+- State Department foreign aid: REPLENISHABLE FIELD MEDICAL SETS, KITS, AND OUTFITS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/replenishable-field-medical-sets-kits-and-outfits/
+- State Department foreign aid: RESETTLEMENT SUPPORT CENTERS (RSCS) FOR U.S. REFUGEE RESETTLEMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/resettlement-support-centers-rscs-for-u-s-refugee-resettlement/
+- State Department foreign aid: SAFETY AND RESCUE EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/safety-and-rescue-equipment/
+- State Department foreign aid: SHIP AND BOAT PROPULSION COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/ship-and-boat-propulsion-components/
+- State Department foreign aid: SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-health-insurance-programs/
+- State Department foreign aid: SOCIAL- GOVERNMENT INSURANCE PROGRAMS: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-insurance-programs-other/
+- State Department foreign aid: SOCIAL- GOVERNMENT LIFE INSURANCE PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-life-insurance-programs/
+- State Department foreign aid: SOCIAL- NON-GOVERNMENT INSURANCE PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-non-government-insurance-programs/
+- State Department foreign aid: SOCIAL- OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-other/
+- State Department foreign aid: SOCIAL- RECREATIONAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-recreational/
+- State Department foreign aid: SPECIAL DIETARY FOODS AND FOOD SPECIALTY PREPARATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-dietary-foods-and-food-specialty-preparations/
+- State Department foreign aid: SPECIAL SERVICE VESSELS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-service-vessels/
+- State Department foreign aid: SPECIAL STUDIES/ANALYSIS- ACCOUNTING/FINANCIAL MANAGEMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-studies-analysis-accounting-financial-management/
+- State Department foreign aid: SPECIAL STUDIES/ANALYSIS- OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-studies-analysis-other/
+- State Department foreign aid: SPECIALIZED SHIPPING AND STORAGE CONTAINERS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/specialized-shipping-and-storage-containers/
+- State Department foreign aid: STATE/AFRICAN REGIONAL - OTHER ECONOMIC SUPPORT FUNDS (ESF) PROJECTS/PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/state-african-regional-other-economic-support-funds-esf-projects-programs/
+- State Department foreign aid: STATIONERY AND RECORD FORMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/stationery-and-record-forms/
+- State Department foreign aid: SUPPORT- ADMINISTRATIVE: BACKGROUND INVESTIGATION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-background-investigation/
+- State Department foreign aid: SUPPORT - ADMINISTRATIVE: ELECTRONIC RECORDS MANAGEMENT SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-electronic-records-management-services/
+- State Department foreign aid: SUPPORT- ADMINISTRATIVE: INFORMATION RETRIEVAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-information-retrieval/
+- State Department foreign aid: SUPPORT- ADMINISTRATIVE: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-other/
+- State Department foreign aid: SUPPORT - ADMINISTRATIVE: PHYSICAL RECORDS MANAGEMENT SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-physical-records-management-services/
+- State Department foreign aid: SUPPORT- ADMINISTRATIVE: TRANSLATION AND INTERPRETING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-translation-and-interpreting/
+- State Department foreign aid: SUPPORT- MANAGEMENT: ACCOUNTING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-accounting/
+- State Department foreign aid: SUPPORT- MANAGEMENT: AUDITING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-auditing/
+- State Department foreign aid: SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-contract-procurement-acquisition-support/
+- State Department foreign aid: SUPPORT- MANAGEMENT: DATA COLLECTION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-data-collection/
+- State Department foreign aid: SUPPORT- MANAGEMENT: FINANCIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-financial/
+- State Department foreign aid: SUPPORT- MANAGEMENT: LOGISTICS SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-logistics-support/
+- State Department foreign aid: SUPPORT- MANAGEMENT: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-other/
+- State Department foreign aid: SUPPORT- MANAGEMENT: PUBLIC RELATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-public-relations/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: COMMUNICATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-communications/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: EMERGENCY RESPONSE/DISASTER PLANNING/PREPAREDNESS SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-emergency-response-disaster-planning-preparedness-support/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-engineering-technical/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: HUMAN RESOURCES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-human-resources/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: INTELLIGENCE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-intelligence/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: LEGAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-legal/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: OPERATIONS RESEARCH/QUANTITATIVE ANALYSIS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-operations-research-quantitative-analysis/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-other/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-personal-services-contracts/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-physical-security-and-badging/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: POLICY REVIEW/DEVELOPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-policy-review-development/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-program-evaluation-review-development/
+- State Department foreign aid: SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-program-management-support/
+- State Department foreign aid: SWITCHES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/switches/
+- State Department foreign aid: TACTICAL SETS, KITS, AND OUTFITS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/tactical-sets-kits-and-outfits/
+- State Department foreign aid: TECHNICAL REPRESENTATIVE- MISCELLANEOUS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/technical-representative-miscellaneous/
+- State Department foreign aid: TELEPHONE AND TELEGRAPH EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/telephone-and-telegraph-equipment/
+- State Department foreign aid: TENTS AND TARPAULINS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/tents-and-tarpaulins/
+- State Department foreign aid: THE U.S. PRESIDENT'S EMERGENCY PLAN FOR AIDS RELIEF PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/the-u-s-president-s-emergency-plan-for-aids-relief-programs/
+- State Department foreign aid: TRAINING AIDS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/training-aids/
+- State Department foreign aid: TRANS-NATIONAL CRIME (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/trans-national-crime/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- MOTOR POOL AND PACKING/CRATING: MOTOR POOL OPERATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-motor-pool-and-packing-crating-motor-pool-opera/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- MOTOR POOL AND PACKING/CRATING: PACKING/CRATING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-motor-pool-and-packing-crating-packing-crating/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- OTHER: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-other-other/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- RELOCATION: RELOCATION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-relocation-relocation/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: AIR FREIGHT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-transportation-air-freight/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: AIR PASSENGER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-air-passenger/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-lodging-hotel-motel/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: PASSENGER AIR CHARTER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-passenger-air-charte/
+- State Department foreign aid: TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: TAXICAB (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-taxicab/
+- State Department foreign aid: U.S. AMBASSADORS FUND FOR CULTURAL PRESERVATION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/u-s-ambassadors-fund-for-cultural-preservation/
+- State Department foreign aid: U.S. REFUGEE ADMISSIONS PROGRAM (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/u-s-refugee-admissions-program/
+- State Department foreign aid: UNMANNED AIRCRAFT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/unmanned-aircraft/
+- State Department foreign aid: USAID FOREIGN ASSISTANCE FOR PROGRAMS OVERSEAS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/usaid-foreign-assistance-for-programs-overseas/
+- State Department foreign aid: VIDEO RECORDING AND REPRODUCING EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/video-recording-and-reproducing-equipment/
+- State Department foreign aid: VOLUNTARY CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/voluntary-contributions-to-international-organizations/
+- State Department foreign aid: WEAPONS REMOVAL AND ABATEMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/weapons-removal-and-abatement/

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72067323CA00002",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "PROJECT HOPE NAMIBIA",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS COOPERATIVE AGREEMENT IS TO AVERT NEW INFECTIONS FOR CHILDREN AND YOUTH AND IMPROVE TREATMENT OUTCOMES FOR HIV POSITIVE CHILDREN AND ADOLESCENTS BY INCREASING A"
+  },
+  {
+   "award_id": "72067324P00016",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "VIDEO PRODUCTION FOR USAID/NAMIBIA"
+  },
+  {
+   "award_id": "72067325P00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LEGAL SERVICES FOR USAID/NAMIBIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2000000.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2000000.0,
+ "office": "USAID/NAMIBIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-namibia/",
+ "window": "FY2025-FY2027"
+}

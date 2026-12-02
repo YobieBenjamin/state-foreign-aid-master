@@ -1,0 +1,99 @@
+{
+ "awards": 47,
+ "awards_covering_other_countries": 0,
+ "country": "Azerbaijan",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -450989.85,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0005",
+   "obligated_usd": 348067.55,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "19GE5025F0422",
+   "obligated_usd": 118443.81,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "19GE5025F0118",
+   "obligated_usd": 107339.28,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "19GE5024F0528",
+   "obligated_usd": 104875.36,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "19GE5025F0273",
+   "obligated_usd": 101053.8,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "SAJ20023GR0037",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "MERIDIAN INTERNATIONAL CENTER",
+   "status": "active",
+   "title": "THE PROGRAM IS DESIGNED TO BRING OFFLINE AND ONLINE U"
+  },
+  {
+   "award_id": "19GE5026F0415",
+   "obligated_usd": 38679.93,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "SAJ20024GR0059",
+   "obligated_usd": 11530.0,
+   "origin": "State award",
+   "recipient": "SUSTAINERA CONSULTING SERVICES LLC",
+   "status": "ended",
+   "title": "ASSISTING PAS BAKU STAFF WITH DATA ANALYSIS AND REPORTING OF THE PROJECTS FUNDED AND IMPLEMENTED IN 2023-2024 AND 2024-2025"
+  },
+  {
+   "award_id": "SAJ20024IN0080",
+   "obligated_usd": 10000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19GE5025F0239",
+   "obligated_usd": 324.87,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "HEALTH INSURANCE BAKU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 471650.24,
+  "2026": -16167.01,
+  "2027": 0.0
+ },
+ "obligated_usd": 455483.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/azerbaijan/",
+ "window": "FY2025-FY2027"
+}

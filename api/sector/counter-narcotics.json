@@ -1,0 +1,97 @@
+{
+ "awards": 126,
+ "currently_funded": 20,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SINLEC26LA0160",
+   "obligated_usd": 6600000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DISRUPT THE ILLICIT MANUFACTURE AND TRAFFICKING OF SYNTHETIC DRUGS AND CHEMICALS THROUGH SECURE INFORMATION EXCHANGE AND INTELLIGENCE-LED INVESTIGATIONS; INCLUDES PRE4 AND GRIDS7 "
+  },
+  {
+   "award_id": "SINLEC25LA0177",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO TRAIN SOUTH ASIAN MARITIME LAW ENFORCEMENT TO INTERDICT VESSELS AT SEA AND ENHANCE MARITIME DOMAIN AWARENESS"
+  },
+  {
+   "award_id": "SINLEC26LA0129",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE COOPERATION DOUANIERE - CUSTOMS CO-OPERATION COUNCIL",
+   "status": "active",
+   "title": "REDUCE THE FLOW OF SYNTHETIC DRUGS TOWARD THE UNITED STATES"
+  },
+  {
+   "award_id": "SINLEC25LA0143",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO SUPPORT GABON 'S EFFORTS TO COMBAT IUU FISHING AND SECURE ITS MARITIME DOMAIN THROUGH ENHANCED PATROL CAPACITY AND OPERATIONAL TRAINING"
+  },
+  {
+   "award_id": "SINLEC24CA5317",
+   "obligated_usd": 3972846.76,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL SOCIETY OF SUBSTANCE USE PREVENTION AND TREATMENT PROFESSIONALS",
+   "status": "active",
+   "title": "TO PROMOTE COOPERATION AMONG THE DRUG DEMAND REDUCTION WORKFORCE, INCLUDING PROFESSIONALS, VOLUNTEERS, AND ACADEMICS THROUGH ONLINE NETWORKS AND TO PROVIDE TRAINING, SHARING OF BES"
+  },
+  {
+   "award_id": "SINLEC25LA0157",
+   "obligated_usd": 3942359.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "EQUIP U"
+  },
+  {
+   "award_id": "SINLEC25LA0176",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO PROVIDE EQUIPMENT AND TRAINING TO SOUTH ASIAN LAW ENFORCEMENT TO IDENTIFY SYNTHETIC DRUGS AND PRECURSORS IN AIR AND SEA CARGO"
+  },
+  {
+   "award_id": "SINLEC26CA0125",
+   "obligated_usd": 2766000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE COMPREHENSIVE AND EFFICIENT TRAVEL AND LOGISTICS COORDINATION IN SUPPORT OF INL COSTA RICA 'S PRIORITIES TO ADDRESS TRANSNATIONAL CRIME, NARCOTICS TRAFFICKING, AND CORRUPTI"
+  },
+  {
+   "award_id": "SINLEC25LA0162",
+   "obligated_usd": 2400000.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "THIS AWARD SUPPORTS A COUNTERNARCOTICS PROJECT INTENDED TO INTERDICT THE ILLICIT FLOW OF SYNTHETIC DRUGS INTO THE UNITED STATES"
+  },
+  {
+   "award_id": "SINLEC24CA5025",
+   "obligated_usd": 2268444.44,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "FACILITATE THAT INL LIMA ACHIEVES ITS PERU PARTNERS' CAPACITY-BUILDING PROJECTS THROUGH EFFICIENT LOGISTICAL AND ADMINISTRATIVE CUSTOMIZED SUPPORT SERVICES THAT PRIORITIZE INL PROG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 19069372.02,
+  "2026": 7310031.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 26379403.71,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/counter-narcotics/",
+ "sector": "COUNTER NARCOTICS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 39,
+ "awards_covering_other_countries": 0,
+ "country": "Eswatini",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -178369.37,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "19WZ6026P0197",
+   "obligated_usd": 85209260.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT MTN PACKAGE SERVICE FOR THE EMBASSY STAFF"
+  },
+  {
+   "award_id": "72067424FA00005",
+   "obligated_usd": 845500.0,
+   "origin": "Former USAID award",
+   "recipient": "NATIONAL EMERGENCY RESPONSE COUNCIL",
+   "status": "active",
+   "title": "THE PURPOSE OF THE ENHANCING MULTI-SECTORAL HIV IMPLEMENTATION AND COORDINATION IN ESWATINI ACTIVITY IS TO SUPPORT THE LOCALLY LED COORDINATION, MANAGEMENT, AND IMPLEMENTATION OF C"
+  },
+  {
+   "award_id": "72067421FA00005",
+   "obligated_usd": 234382.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION SWAZILAND",
+   "status": "ended",
+   "title": "THIS ACTIVITY WILL INCLUDE A MIX OF EVIDENCE-BASED INTERVENTIONS AIMED AT REDUCING THE RISK OF HIV AND MITIGATING ITS IMPACT AMONG ORPHANED AND VULNERABLE CHILDREN (OVC) (0-17 YEAR"
+  },
+  {
+   "award_id": "72067424S00002",
+   "obligated_usd": 163752.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TCNPSC AS SENIOR MANAGEMENT AND OPERATIONS IN ESWATINI"
+  },
+  {
+   "award_id": "72067424S00003",
+   "obligated_usd": 163000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEGA GEBREYESUS HSS/DIGITAL HEALTH TEAM LEAD- ESWATINI"
+  },
+  {
+   "award_id": "72067423S00014",
+   "obligated_usd": 111000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PEPFAR COORDINATOR CONTRACT  ALL OTHE TERMS AND CONDITIONS REMAIN THE SAME"
+  },
+  {
+   "award_id": "72067420S00011",
+   "obligated_usd": 95112.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT - PEPFAR COUNTRY DIRECTOR"
+  },
+  {
+   "award_id": "72067424P00061",
+   "obligated_usd": 2329.29,
+   "origin": "Former USAID award",
+   "recipient": "JENNY INTERNET SWAZILAND (PROPRIETARY) LIMITED",
+   "status": "ended",
+   "title": "INTERNET SERVICE PROVIDER (ISP) FOR ESWATINI"
+  },
+  {
+   "award_id": "7200AA23C00043",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AVENIR HEALTH FOR DEVELOPMENT LLC",
+   "status": "active",
+   "title": "AFS WILL ACHIEVE EFFICIENCY AND SUSTAINABILITY OF THE HIV/AIDS RESPONSE BY STRENGTHENING CAPACITIES FOR GENERATING, ANALYZING, AND USING HIV/AIDS FINANCING AND RELATED HEALTH PROGR"
+  },
+  {
+   "award_id": "72067420S00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR PMS PUBLIC HEALTH SPECIALIST"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1615075.29,
+  "2026": 85030891.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 86645966.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/eswatini/",
+ "window": "FY2025-FY2027"
+}

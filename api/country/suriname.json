@@ -1,0 +1,83 @@
+{
+ "awards": 8,
+ "awards_covering_other_countries": 0,
+ "country": "Suriname",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1177374.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72053825IO00001",
+   "obligated_usd": 307625.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "SURINAME 2025 ELECTIONS SUPPORT ACTIVITY"
+  },
+  {
+   "award_id": "19GE5025F0469",
+   "obligated_usd": 183269.06,
+   "origin": "State award",
+   "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
+   "status": "ended",
+   "title": "FIRST OPTION YEAR HEALTH INSURANCE FOR LE STAFF AT U"
+  },
+  {
+   "award_id": "191NLE25F0023",
+   "obligated_usd": 171296.84,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "THIS DO IS FOR THE PROCUREMENT OF POLICE EQUIPMENT ON BEHALF OF INL SURINAME"
+  },
+  {
+   "award_id": "19NS5025P0481",
+   "obligated_usd": 18944.99,
+   "origin": "State award",
+   "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
+   "status": "ended",
+   "title": "SOR INSURANCE"
+  },
+  {
+   "award_id": "19NS5025P0601",
+   "obligated_usd": 14580.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - COMPUTERS (IOS OPERATING SYSTEMS)"
+  },
+  {
+   "award_id": "19NS5025P0056",
+   "obligated_usd": 13560.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - SAFETY BOOTS"
+  },
+  {
+   "award_id": "19NS5024C0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LE HEALTH INSURANCE CONTRACT"
+  },
+  {
+   "award_id": "SPRMCO24VC0127",
+   "obligated_usd": -1177374.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "PROVIDE A RANGE OF SERVICES FOR ELIGIBLE AFGHANS, FROM IN-KIND SUPPORT TO CASH-BASED ASSISTANCE TO FACILITATE RELOCATION FOR AFGHANS EVACUATED BY THE UNITED STATES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 696649.23,
+  "2026": -1164747.34,
+  "2027": 0.0
+ },
+ "obligated_usd": -468098.11,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/suriname/",
+ "window": "FY2025-FY2027"
+}

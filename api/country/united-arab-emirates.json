@@ -1,0 +1,99 @@
+{
+ "awards": 25,
+ "awards_covering_other_countries": 1,
+ "country": "United Arab Emirates",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1277114.93,
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24C00006",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "APL CEVA GOVERNMENT LOGISTICS",
+   "status": "ended",
+   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN DUBAI, UAE"
+  },
+  {
+   "award_id": "7200AA25C00005",
+   "obligated_usd": 108077.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN PRESIDENT LINES, LLC",
+   "status": "ended",
+   "title": "OCEAN TRANSPORTATION OF 325 NMT OF HEB FOR WFP SOUTH SUDAN"
+  },
+  {
+   "award_id": "7200AA25C00001",
+   "obligated_usd": 81763.97,
+   "origin": "Former USAID award",
+   "recipient": "CEVA AIR & OCEAN USA INC",
+   "status": "ended",
+   "title": "TRANSPORT OF OF NFIS FROM PAKISTAN TO MIAMI, DUBAI TO SUBANG, BRISBANE, PORT MORSEBY"
+  },
+  {
+   "award_id": "19SS3025P0055",
+   "obligated_usd": 48668.0,
+   "origin": "State award",
+   "recipient": "GEEBEE GARMENTS FZE",
+   "status": "ended",
+   "title": "JUBA - MGT_ASSORTED CARTRIDGES/TONERS FOR OPENET PRINTERS"
+  },
+  {
+   "award_id": "19GT5027P0006",
+   "obligated_usd": 31815.67,
+   "origin": "State award",
+   "recipient": "AMBICION TRADING FZ-LLC",
+   "status": "ended",
+   "title": "INL G - MRI VU UNILAT -UME - IPHONE 17 PRO 512GB"
+  },
+  {
+   "award_id": "19TZ2025P0804",
+   "obligated_usd": 23576.0,
+   "origin": "State award",
+   "recipient": "SILVER STAR OFFICE EQUIPMENT TRADING CO LLC",
+   "status": "ended",
+   "title": "SMART PHONE REPLENISHMENT"
+  },
+  {
+   "award_id": "19TZ2026P0588",
+   "obligated_usd": 16375.32,
+   "origin": "State award",
+   "recipient": "SILVER STAR OFFICE EQUIPMENT TRADING CO LLC",
+   "status": "ended",
+   "title": "FOREIGN ASSISTANCE/PEPFAR: SMART PHONES FOR NEW STAFF"
+  },
+  {
+   "award_id": "19SS3025P0072",
+   "obligated_usd": 16264.9,
+   "origin": "State award",
+   "recipient": "O.K.I GENERAL TRADING (L.L.C)",
+   "status": "ended",
+   "title": "JUBA - MGT_CLEANING SUPPLIES"
+  },
+  {
+   "award_id": "7200AA24C00043",
+   "obligated_usd": 13800.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS OCEAN SERVICES LLC",
+   "status": "ended",
+   "title": "TRANSPORT OF BLANKETS FROM LAHORE, PAKISTAN TO DUBAI, UAE"
+  },
+  {
+   "award_id": "19T14024P0837",
+   "obligated_usd": 11300.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: ALL-IN-ONE COMPUTERS AND COLOR PRINTERS FOR MIA AND DCA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -143548.07,
+  "2026": 957047.95,
+  "2027": 31815.67
+ },
+ "obligated_usd": 845315.55,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-arab-emirates/",
+ "window": "FY2025-FY2027"
+}

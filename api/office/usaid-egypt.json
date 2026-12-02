@@ -1,0 +1,97 @@
+{
+ "awards": 67,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 67,
+ "largest_awards": [
+  {
+   "award_id": "AID263A1700002",
+   "obligated_usd": 16243870.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "UNIVERSITY CENTERS FOR CAREER DEVELOPMENT (UCCD)"
+  },
+  {
+   "award_id": "72026323CA00001",
+   "obligated_usd": 15348225.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID EGYPTIAN PIONEERS ACTIVITY IS TO BUILD A MORE INCLUSIVE AND CAPABLE WORKFORCE THAT ELEVATES SECTORS CRITICAL TO EGYPT'S ECONOMIC GROWTH"
+  },
+  {
+   "award_id": "72026322CA00005",
+   "obligated_usd": 12250991.0,
+   "origin": "Former USAID award",
+   "recipient": "PATHFINDER INTERNATIONAL",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PROMOTE WOMEN'S ACCESS TO ECONOMIC OPPORTUNITIES"
+  },
+  {
+   "award_id": "72026321C00003",
+   "obligated_usd": 9998378.0,
+   "origin": "Former USAID award",
+   "recipient": "MTC INTERNATIONAL DEVELOPMENT HOLDING COMPANY, LLC",
+   "status": "ended",
+   "title": "THE WORKFORCE ACTIVITY WILL TRANSFORM THE TECHNICAL EDUCATION AND VOCATIONAL TRAINING (TVET) SYSTEM TO PRODUCE THE SKILLS NEEDED FOR A GLOBALLY COMPETITIVE EGYPTIAN MARKET, THEREBY"
+  },
+  {
+   "award_id": "72026322CA00004",
+   "obligated_usd": 9653342.0,
+   "origin": "Former USAID award",
+   "recipient": "EDUCATION DEVELOPMENT CENTER, INC.",
+   "status": "active",
+   "title": "IMPROVE THE QUALITY AND RELEVANCE OF TEACHER PREPARATION IN EGYPTIAN PUBLIC UNIVERSITIES SO THAT CURRENT AND FUTURE PRIMARY SCHOOL TEACHERS HAVE ENHANCED SKILLS TO INCREASE STUDENT"
+  },
+  {
+   "award_id": "72026322CA00006",
+   "obligated_usd": 9500000.0,
+   "origin": "Former USAID award",
+   "recipient": "PATHFINDER INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THE OSRA ACTIVITY IS TO IMPROVE FAMILY HEALTH OUTCOMES BY REINFORCING THE NATIONAL FAMILY PLANNING AND REPRODUCTIVE HEALTH (FP/RH) PROGRAM IN PARTNERSHIP WITH THE MI"
+  },
+  {
+   "award_id": "72026320CA00002",
+   "obligated_usd": 9492369.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "A TOTAL OF 700 STUDENTS WILL RECEIVE SCHOLARSHIPS IN VARIOUS MAJORS THAT CONTRIBUTE TO EGYPT¿S DEVELOPMENT"
+  },
+  {
+   "award_id": "72026318C00004",
+   "obligated_usd": 8810672.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT ASSOCIATES INTERNATIONAL INC.",
+   "status": "ended",
+   "title": "THIS PROJECT WILL EMPLOY A MARKET-DRIVEN SYSTEMS APPROACH TO IMPROVE THE COMPETITIVENESS OF HORTICULTURE PRODUCERS AND RELATED DOWN-STREAM BUSINESSES AND FOOD PROCESSORS BY BUILDIN"
+  },
+  {
+   "award_id": "72026322CA00002",
+   "obligated_usd": 8200000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "BUSINESS EGYPT"
+  },
+  {
+   "award_id": "72026320F00012",
+   "obligated_usd": 3367882.24,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "ECONOMIC GOVERNANCE ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 127608310.43,
+  "2026": -591095.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 127017215.43,
+ "office": "USAID/EGYPT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-egypt/",
+ "window": "FY2025-FY2027"
+}

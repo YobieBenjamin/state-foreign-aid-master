@@ -1,0 +1,99 @@
+{
+ "awards": 43,
+ "awards_covering_other_countries": 0,
+ "country": "Libya",
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -614970.16,
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25CA0055",
+   "obligated_usd": 5214602.87,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "active",
+   "title": "TO SUPPORT COMMUNITY ENGAGEMENT, ESTABLISH COMMUNICATION CHANNELS IN BORDER COMMUNITIES, AND IMPROVE BORDER SECURITY CAPABILITIES OF LIBYAN LAW ENFORCEMENT UNITS"
+  },
+  {
+   "award_id": "SPMWRA23GR0022",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "FREE FIELDS FOUNDATION",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $1,700,000"
+  },
+  {
+   "award_id": "SPMWRA19GR0039",
+   "obligated_usd": 1700000.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD INCREMENTALLY FUNDING $757,088 (OUT OF $800K); $415,610 IN FY18/19 NADR CWD OCO AND $341,478 IN RRF FUNDS FOR LIBYA"
+  },
+  {
+   "award_id": "SPMWRA20GR0068",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "ended",
+   "title": "NEW AWARD FOR $500,000 IN FY19/20 FUNDING FOR HMA IN LIBYA"
+  },
+  {
+   "award_id": "SPMWRA23GR0039",
+   "obligated_usd": 1050000.0,
+   "origin": "State award",
+   "recipient": "FOLKEKIRKENS NØDHJÆLP",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $950,000"
+  },
+  {
+   "award_id": "SPMWRA26GR0015",
+   "obligated_usd": 850000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $5,850,000 FOR WSS IN LIBYA FOR 22 MONTHS"
+  },
+  {
+   "award_id": "72067024N00001",
+   "obligated_usd": 701887.38,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ENHANCED PARTNERSHIPS FOR INSTITUTIONAL CAPACITY (EPIC)"
+  },
+  {
+   "award_id": "720BHA24IO00240",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE RECIPIENT’S PROPOSAL OR APPEAL ENTITLED, “EMERGENCY NUTRITION RESPONSE TO SUDANESE REFUGEES IN LIBYA,” AND DATED JUNE 28, 2024 IS ATTACHED HERETO AS THE PROGRAM DESCRIPTION (AT"
+  },
+  {
+   "award_id": "19AQMM25F1802",
+   "obligated_usd": 247178.18,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE  ATA LY24TACMEDTTT0102 LIBYA TACMED    THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "SLY80026GR0012",
+   "obligated_usd": 106000.0,
+   "origin": "State award",
+   "recipient": "SOLIYA INC",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10112595.01,
+  "2026": 5343032.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 15455627.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/libya/",
+ "window": "FY2025-FY2027"
+}

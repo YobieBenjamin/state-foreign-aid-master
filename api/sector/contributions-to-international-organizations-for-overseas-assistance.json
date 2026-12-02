@@ -1,0 +1,97 @@
+{
+ "awards": 209,
+ "currently_funded": 28,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO25VC0008",
+   "obligated_usd": 769867333.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2025 VOLUNTARY CONTRIBUTION TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SPRMCO24VC0298",
+   "obligated_usd": 286848587.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SFEXFA26VC0005",
+   "obligated_usd": 275000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE REGIONAL HUMANITARIAN POOLED FUND FOR EASTERN AND SOUTHERN AFRICA,"
+  },
+  {
+   "award_id": "SFEXFA26VC0001",
+   "obligated_usd": 200000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "SUPPORT TO THE SUDAN HUMANITARIAN FUND (SHF)"
+  },
+  {
+   "award_id": "SFEXFA26VC0009",
+   "obligated_usd": 85000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "CONTRIBUTION IN SUPPORT OF IOM'S 2026 GLOBAL APPEAL, TO SUPPORT CENTRAL AFRICAN REPUBLIC OPERATIONS THAT DRIVE SOLUTIONS TO DISPLACEMENT THROUGH PROVIDING ASSISTANCE TO MIGRANTS ($"
+  },
+  {
+   "award_id": "SPRMCO24VC0303",
+   "obligated_usd": 84730583.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "SUPPORT OF THE SAFE MOBILITY OFFICES (SMOS) IN GUATEMALA, COLOMBIA, COSTA RICA, AND ECUADOR"
+  },
+  {
+   "award_id": "SPRMCO25VC0039",
+   "obligated_usd": 60011498.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "SUPPORT MIGRANTS, BOTH IN THE UNITED STATES AND IN THIRD COUNTRIES, TO ACCESS ASSISTED VOLUNTARY RETURN (AVR), TO THEIR COUNTRIES OF ORIGIN OR OF LEGAL STATUS, IN A SAFE AND DIGNIF"
+  },
+  {
+   "award_id": "SPRMCO26VC0039",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "UNHCR 2026 GLOBAL APPEAL FOR ITS OPERATIONS IN THE DEMOCRATIC REPUBLIC OF CONGO, IN SUPPORT OF THIRD COUNTRY NATIONAL ARRANGEMENT (TCNA) NEGOTIATIONS"
+  },
+  {
+   "award_id": "SPRMCO24VC0014",
+   "obligated_usd": 48200000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2024 VOLUNTARY CONTRIBUTIONS TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SPRMCO25VC0059",
+   "obligated_usd": 39000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "CONTRIBUTIONS TO UNICEF APPEALS SUPPORTING PALESTINIANS IN GAZA/WEST BANK, EGYPT, JORDAN, LEBANON, AND SYRIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1630789287.36,
+  "2026": 713032969.27,
+  "2027": -2500000.0
+ },
+ "obligated_usd": 2341322256.63,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/contributions-to-international-organizations-for-overseas-assistance/",
+ "sector": "CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS FOR OVERSEAS ASSISTANCE",
+ "window": "FY2025-FY2027"
+}

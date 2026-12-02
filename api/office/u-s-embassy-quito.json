@@ -1,0 +1,97 @@
+{
+ "awards": 56,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19EC7525P0152",
+   "obligated_usd": 352350.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EMERGENCY POWER STATIONS"
+  },
+  {
+   "award_id": "19EC7525P0039",
+   "obligated_usd": 212378.32,
+   "origin": "State award",
+   "recipient": "COMERCIAL URGENTONER CIA LTDA",
+   "status": "ended",
+   "title": "EMERGENCY POWER STATIONS"
+  },
+  {
+   "award_id": "SEC75025GR0006",
+   "obligated_usd": 207150.0,
+   "origin": "State award",
+   "recipient": "FUNDACION CIUDADANIA Y DESARROLLO",
+   "status": "ended",
+   "title": "THE AWARD WILL SUPPORT THE CREATION OF AN INDEPENDENT PARALLEL SELECTION PANEL WITH CIVIL SOCIETY AND ACADEMIA MEMBERS FOR ECUADOR'S NEW ATTORNEY GENERAL"
+  },
+  {
+   "award_id": "19EC7525P1014",
+   "obligated_usd": 206881.75,
+   "origin": "State award",
+   "recipient": "FAAC INCORPORATED",
+   "status": "ended",
+   "title": "VIRTUAL SHOOTING RANGES FOR ECUADORIAN NAVY AND ENP"
+  },
+  {
+   "award_id": "SEC75026GR0014",
+   "obligated_usd": 170000.0,
+   "origin": "State award",
+   "recipient": "GOBIERNO AUTONOMO DESCENTRALIZADO MUNICIPAL DEL CANTON MONTECRISTI",
+   "status": "active",
+   "title": "DOCUMENTS AND INTERPRETS THE LEGACY OF THE MONTECRISTI (PANAMA) HAT, POPULARIZED WORLDWIDE BY PRESIDENT ROOSEVELT"
+  },
+  {
+   "award_id": "19EC7525P0090",
+   "obligated_usd": 163948.46,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR14933239: OUTBOARD ENGINES FOR COGUAR VESSELS"
+  },
+  {
+   "award_id": "19EC7526C0003",
+   "obligated_usd": 127444.76,
+   "origin": "State award",
+   "recipient": "BOLANOS ALBAN FAUSTO TARQUINO",
+   "status": "active",
+   "title": "PR16110863: GOE PORTOVIEJO REFURBISHMENT- FIRST PHASE"
+  },
+  {
+   "award_id": "19EC7525P0906",
+   "obligated_usd": 120000.0,
+   "origin": "State award",
+   "recipient": "AVP. SISTEMAS S.A.",
+   "status": "ended",
+   "title": "RENEWAL OF INSEYETS ONLINE PRO UFED PA FOR C4I2 ENP"
+  },
+  {
+   "award_id": "19EC7525F0174",
+   "obligated_usd": 113803.88,
+   "origin": "State award",
+   "recipient": "CONSORCIO ECUATORIANO DE TELECOMUNICACIONES S.A. CONECEL",
+   "status": "ended",
+   "title": "MOBILE SERVICES FOR MISSION ECUADOR"
+  },
+  {
+   "award_id": "19EC7527C0001",
+   "obligated_usd": 94000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL POLYGRAPH STUDIES",
+   "status": "ended",
+   "title": "PR16323308: CERT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2040190.98,
+  "2026": 463926.25,
+  "2027": 94261.5
+ },
+ "obligated_usd": 2598378.73,
+ "office": "U.S. EMBASSY QUITO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-quito/",
+ "window": "FY2025-FY2027"
+}

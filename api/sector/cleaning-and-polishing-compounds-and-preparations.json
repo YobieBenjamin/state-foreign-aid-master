@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19SS3025P0072",
+   "obligated_usd": 16264.9,
+   "origin": "State award",
+   "recipient": "O.K.I GENERAL TRADING (L.L.C)",
+   "status": "ended",
+   "title": "JUBA - MGT_CLEANING SUPPLIES"
+  },
+  {
+   "award_id": "72048620P00109",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ANNUAL CANNON CAPSULE, DEEP CLEANING ) SERVICE FOR RDMA AND ARTC"
+  },
+  {
+   "award_id": "72011723P00002",
+   "obligated_usd": -365.03,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CLEANING SERVICES FOR USAID/MOLDOVA"
+  },
+  {
+   "award_id": "72066823P00107",
+   "obligated_usd": -9660.0,
+   "origin": "Former USAID award",
+   "recipient": "AYISA INVESTMENTS",
+   "status": "ended",
+   "title": "2699; PURCHASE VARIOUS CLEANING SUPPLIES FOR RESIDENTIAL COMPOUND"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6239.87,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 6239.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cleaning-and-polishing-compounds-and-preparations/",
+ "sector": "CLEANING AND POLISHING COMPOUNDS AND PREPARATIONS",
+ "window": "FY2025-FY2027"
+}

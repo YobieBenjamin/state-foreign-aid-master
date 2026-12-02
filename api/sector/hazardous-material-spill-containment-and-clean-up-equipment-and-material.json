@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0672",
+   "obligated_usd": 553582.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "UNOPES DETECTION DEVICES"
+  },
+  {
+   "award_id": "19AQMM26F0544",
+   "obligated_usd": 391252.78,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PERSONAL PROTECTIVE EQUIPMENT (PPE)"
+  },
+  {
+   "award_id": "19MX9025P0006",
+   "obligated_usd": 114590.0,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "AWARD INL-IN23MX66 MASKS AND RESPIRATORS FOR CN TRAINING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 114590.0,
+  "2026": 1131089.78,
+  "2027": -186255.0
+ },
+ "obligated_usd": 1059424.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazardous-material-spill-containment-and-clean-up-equipment-and-material/",
+ "sector": "HAZARDOUS MATERIAL SPILL CONTAINMENT AND CLEAN-UP EQUIPMENT AND MATERIAL",
+ "window": "FY2025-FY2027"
+}

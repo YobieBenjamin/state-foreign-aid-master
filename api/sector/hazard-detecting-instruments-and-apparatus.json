@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F1516",
+   "obligated_usd": 968319.95,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "DETECTION EQUIPMENT FOR CHECKPOINTS, VIKEN NIGHTHAWK-BTX 140KV 7W HANDHELD BACKSCATTER X-RAY SYSTEM"
+  },
+  {
+   "award_id": "19AQMM25F1462",
+   "obligated_usd": 176658.69,
+   "origin": "State award",
+   "recipient": "SAS R & D SERVICES, INC.",
+   "status": "ended",
+   "title": "SEDENA DETECTION EQUIPMENT FOR CHECKPOINTS, CONTRABAND DETECTION KITS"
+  },
+  {
+   "award_id": "19GT5026C0006",
+   "obligated_usd": 157650.15,
+   "origin": "State award",
+   "recipient": "KWOLYEWM SERVICES LLC",
+   "status": "ended",
+   "title": "GUATEMALA-INL-G MRI IP-ANTIGANG TASK FORCE- 1 IBIS CLEARCASE"
+  },
+  {
+   "award_id": "191NLE24P0098",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $544,998"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1144978.64,
+  "2026": 157650.15,
+  "2027": 0.0
+ },
+ "obligated_usd": 1302628.79,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazard-detecting-instruments-and-apparatus/",
+ "sector": "HAZARD-DETECTING INSTRUMENTS AND APPARATUS",
+ "window": "FY2025-FY2027"
+}

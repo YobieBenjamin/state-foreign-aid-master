@@ -1,0 +1,97 @@
+{
+ "awards": 194,
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "former_usaid": 194,
+ "largest_awards": [
+  {
+   "award_id": "72067423C00003",
+   "obligated_usd": 31903609.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "EMPOWERING EAST AND CENTRAL AFRICA (EECA)"
+  },
+  {
+   "award_id": "72067418CA00023",
+   "obligated_usd": 25599743.0,
+   "origin": "Former USAID award",
+   "recipient": "ANOVA HEALTH INSTITUTE",
+   "status": "ended",
+   "title": "“ACCELERATING PROGRAM ACHIEVEMENTS TO CONTROL THE EPIDEMIC (APACE) ACTIVITY IN SOUTH AFRICA” WHICH AIMS TO ACCELERATE THE HIV RESPONSE IN GAUTENG PROVINCE (JOHANNESBURG AND SEDIBEN"
+  },
+  {
+   "award_id": "72067425C00001",
+   "obligated_usd": 23533469.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "active",
+   "title": "THE EMPOWER NIGERIA PROGRAM IS POWER AFRICAS FLAGSHIP PROGRAM IN NIGERIA, FURTHERING POWER AFRICAS WORK OF INCREASING AVAILABLE ON- AND OFF-GRID GENERATION CAPACITY, ACCESS TO ELEC"
+  },
+  {
+   "award_id": "72067424C00002",
+   "obligated_usd": 15125000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "active",
+   "title": "THE AWARD WILL CONTRIBUTE TO ADDRESSING THIS DEMAND BY ESTABLISHING A PARTNERSHIP MODEL BETWEEN POWER AFRICA COLLABORATORS AND WEST AFRICAN COUNTERPARTS"
+  },
+  {
+   "award_id": "72067422CA00003",
+   "obligated_usd": 12250000.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "A GLOBAL DEVELOPMENT ALLIANCE ACTIVITY WORKING WITH A SET OF STAKEHOLDERS—INCLUDING OTHER DONOR ORGANIZATIONS,   PRIVATE SECTOR, AND NON-GOVERNMENTAL ORGANIZATIONS—TO ELECTRIFY AND"
+  },
+  {
+   "award_id": "72067419CA00005",
+   "obligated_usd": 8489064.0,
+   "origin": "Former USAID award",
+   "recipient": "NETWORKING HIV AND AIDS COMMUNITY OF SOUTHERN AFRICA",
+   "status": "ended",
+   "title": "COMMUNITY BASED VIOLENCE PREVENTION AND LINKAGES TO RESPONSE IN SOUTH AFRICA"
+  },
+  {
+   "award_id": "72067424C00001",
+   "obligated_usd": 6600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "EMPOWERING SOUTHERN AFRICA (ESA)"
+  },
+  {
+   "award_id": "72067423CA00005",
+   "obligated_usd": 6445837.0,
+   "origin": "Former USAID award",
+   "recipient": "ANOVA HEALTH INSTITUTE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY WILL BE TO CLOSE THE GAPS TO HIV EPIDEMIC CONTROL; SUSTAIN HEALTH GAINS THROUGH   STRENGTHENED, IMPROVED, AND RESILIENT HEALTH SYSTEMS; AND LEVERAGE CO"
+  },
+  {
+   "award_id": "72067418CA00031",
+   "obligated_usd": 5318331.0,
+   "origin": "Former USAID award",
+   "recipient": "HIV SA NPC",
+   "status": "ended",
+   "title": "PREVENTING HIV AND AIDS IN VULNERABLE POPULATIONS FOCUSING ON ORPHANS AND VULNERABLE CHILDREN IN THE GAUTENG PROVINCE"
+  },
+  {
+   "award_id": "72067423FA00005",
+   "obligated_usd": 4847635.0,
+   "origin": "Former USAID award",
+   "recipient": "BAYLOR COLLEGE OF MEDICINE CHILDREN'S FOUNDATION - LESOTHO",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE LEADR ACTIVITY IS TO PROVIDE EFFECTIVE DECENTRALIZED, DIFFERENTIATED, AND INTEGRATED FACILITY AND COMMUNITY SERVICES TO MAXIMIZE EQUITABLE ACCESS TO COMPREHENSIV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 199512572.49,
+  "2026": 5296577.32,
+  "2027": 1591.28
+ },
+ "obligated_usd": 204810741.09,
+ "office": "USAID/SOUTH AFRICA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-south-africa/",
+ "window": "FY2025-FY2027"
+}

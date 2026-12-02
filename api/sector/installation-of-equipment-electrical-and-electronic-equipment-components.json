@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19RP3826P0034",
+   "obligated_usd": 226621.01,
+   "origin": "State award",
+   "recipient": "TIGRIS WAY CORP.",
+   "status": "ended",
+   "title": "INL - COAST GUARD STATION POWER SUPPLY"
+  },
+  {
+   "award_id": "19ZA6025F0366",
+   "obligated_usd": 201408.35,
+   "origin": "State award",
+   "recipient": "SMARTENERGY INLAND (PTY) LTD",
+   "status": "ended",
+   "title": "INSTALLATION OF SOLAR PV SYSTEMS AT 14 RESIDENCES"
+  },
+  {
+   "award_id": "19GT5025C0009",
+   "obligated_usd": 59876.25,
+   "origin": "State award",
+   "recipient": "EQUIPOS INTEGRADOS, SA",
+   "status": "ended",
+   "title": "INL GUATEMALA - NETWORK OPERATING SYSTEM DIFE & CICANG"
+  },
+  {
+   "award_id": "72062124P00026",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMTEC CONSULTING COMPANY LIMITED",
+   "status": "ended",
+   "title": "FIRM FIXED PURCHASE ORDER FOR DESIGN AND INSTALLATION OF TELECOMMUNICATIONS CABLING FOR USAID BUILDING"
+  },
+  {
+   "award_id": "72066822C00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE DESIGN-BUILD SERVICES FOR US EMBASSY JUBA COMPOUND ELECTRICAL UPGRADE AS FURTHER DESCRIBED IN DETAIL IN SECTION C OF THE STATEMENT OF WOR"
+  },
+  {
+   "award_id": "19C01524P0181",
+   "obligated_usd": -6056.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "47/SIJIN-DICAR/ELECTRICAL LOAD INCREASE AUTHORIZATION/0624"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 255228.15,
+  "2026": 226621.01,
+  "2027": 0.0
+ },
+ "obligated_usd": 481849.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electrical-and-electronic-equipment-components/",
+ "sector": "INSTALLATION OF EQUIPMENT- ELECTRICAL AND ELECTRONIC EQUIPMENT COMPONENTS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 67,
+ "awards_covering_other_countries": 0,
+ "country": "Türkiye",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -9985941.37,
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24CA0300",
+   "obligated_usd": 11905387.0,
+   "origin": "State award",
+   "recipient": "COMMISSION INTERNATIONALE CATHOLIQUE POUR LES MIGRATIONS CICM",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SPRMCO24VC0041",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNFPA",
+   "status": "ended",
+   "title": "VOLUNTARY CONTRIBUTION TO UNFPA'S 2024 3RP PROGRAMS IN TURKIYE AND JORDAN"
+  },
+  {
+   "award_id": "SPRMCO25VC0031",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "IOM TURKEY 3RP APPEAL- TRANCHE 1 IN SUPPORT OF IOM ACTIVITIES IN TURKEY AS OUTLINED IN THE 2025 SYRIA REGIONAL REFUGEE AND RESILIENCE PLAN (3RP)"
+  },
+  {
+   "award_id": "19GE5024F0578",
+   "obligated_usd": 2519578.99,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0445",
+   "obligated_usd": 963237.81,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "ended",
+   "title": "BASE YEAR - STATE, LES  HEALTH IN"
+  },
+  {
+   "award_id": "STU15026GR0004",
+   "obligated_usd": 375000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE SECOND PHASE OF CRITICAL STABILIZATION INTERVENTIONS AND FURTHER PROGRESS ON THE RECONSTRUCTION AND REHABILITATION TO ANTIOCH'S GREEK ORTHODOX CHURCH, DEDICATED TO S"
+  },
+  {
+   "award_id": "SAQMIP25CA0052",
+   "obligated_usd": 273314.09,
+   "origin": "State award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "CONTINUATION GRANT FOLLOWING NOVATION OF SAQMIP23CA0004"
+  },
+  {
+   "award_id": "72027624S00001",
+   "obligated_usd": 244754.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC TO PROVIDE SERVICES FOR BHA SYRIA TEAM"
+  },
+  {
+   "award_id": "SISNDF23GR0004",
+   "obligated_usd": 212504.0,
+   "origin": "State award",
+   "recipient": "SAME JUSTICE",
+   "status": "ended",
+   "title": "CVDCS SHALL USE THE FUNDS PROVIDED BY THIS GRANT TO FUND THE CONTINUING ESTABLISHMENT OF ITS OPERATIONAL FACILITIES IN BELGIUM AND TURKEY, TO BACKSTOP ITS VOLUNTEER INVESTIGATIVE A"
+  },
+  {
+   "award_id": "19GE5026F0052",
+   "obligated_usd": 120795.22,
+   "origin": "State award",
+   "recipient": "METLIFE EMEKLILIK VE HAYAT ANONIM SIRKETI",
+   "status": "active",
+   "title": "LIFE INSURANCE BASE YEAR SERVICES FOR U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 19646633.73,
+  "2026": -1779622.84,
+  "2027": 0.0
+ },
+ "obligated_usd": 17867010.89,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/t-rkiye/",
+ "window": "FY2025-FY2027"
+}

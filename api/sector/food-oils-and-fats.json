@@ -1,0 +1,97 @@
+{
+ "awards": 38,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 37,
+ "largest_awards": [
+  {
+   "award_id": "720BHA25F50013",
+   "obligated_usd": 5887051.15,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 332 MT OF RUSF FOR WFP DRC AND 1050 MT OF RUSF FOR WFP ETHIOPIA FROM CALL 28"
+  },
+  {
+   "award_id": "720BHA25F50005",
+   "obligated_usd": 4995000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANA NUTRITIVE AID PRODUCTS INCORPORATED",
+   "status": "ended",
+   "title": "PURCHASE OF 1,240 MT RUTF FOR UNICEF MALI AND 425 MT RUTF FOR UNICEF ETHIOPIA FROM BPA CALL 27"
+  },
+  {
+   "award_id": "720BHA25F50002",
+   "obligated_usd": 4991000.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 1130 MT OF RUTF FOR UNICEF NIGERIA AND 480 MT OF RUTF FOR UNICEF SOUTH SUDAN FROM CALL 27"
+  },
+  {
+   "award_id": "720BHA25F50012",
+   "obligated_usd": 4977500.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 1,810 MT OF RUSF FOR WFP DRC FROM CALL 28"
+  },
+  {
+   "award_id": "720BHA25F50009",
+   "obligated_usd": 4898640.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 252 MT OF LNS-MQ FOR WFP SOUTH SUDAN AND 1500 MT OF RUSF FROM WFP NIGERIA FROM CALL 28"
+  },
+  {
+   "award_id": "720BHA25F50010",
+   "obligated_usd": 4888600.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 1,186 MT OF RUSF AND 530 MT OF LNS-MQ FOR WFP PROGRAMS FROM CALL 28"
+  },
+  {
+   "award_id": "720BHA25F50003",
+   "obligated_usd": 4885600.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 1,576 MT OF RUTF FOR UNICEF SOUTH SUDAN FROM CALL 27"
+  },
+  {
+   "award_id": "720BHA25F50011",
+   "obligated_usd": 4878500.0,
+   "origin": "Former USAID award",
+   "recipient": "EDESIA, INC.",
+   "status": "ended",
+   "title": "PROCUREMENT OF 350 MT OF RUSF FOR WFP SYRIA AND 1424 MT OF RUSF FOR WFP SOUTH SUDAN FROM CALL 28"
+  },
+  {
+   "award_id": "720BHA25F50008",
+   "obligated_usd": 4464000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANA NUTRITIVE AID PRODUCTS INCORPORATED",
+   "status": "ended",
+   "title": "PURCHASE OF 1,488 MT RUTF FOR UNICEF PROGRAMS FROM BPA CALL 27"
+  },
+  {
+   "award_id": "720BHA25F50006",
+   "obligated_usd": 4164000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANA NUTRITIVE AID PRODUCTS INCORPORATED",
+   "status": "ended",
+   "title": "PURCHASE OF 1,388 MT RUTF FOR UNICEF ETHIOPIA FROM BPA CALL 27"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 58118584.0,
+  "2026": 2114177.82,
+  "2027": -0.04
+ },
+ "obligated_usd": 60232761.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-oils-and-fats/",
+ "sector": "FOOD, OILS AND FATS",
+ "window": "FY2025-FY2027"
+}

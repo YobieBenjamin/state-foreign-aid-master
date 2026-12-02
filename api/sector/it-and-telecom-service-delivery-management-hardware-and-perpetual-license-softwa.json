@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "19MX9026P0060",
+   "obligated_usd": 268000.0,
+   "origin": "State award",
+   "recipient": "SMARTECH LLC",
+   "status": "ended",
+   "title": "WHP"
+  },
+  {
+   "award_id": "19GT5026C0011",
+   "obligated_usd": 163800.0,
+   "origin": "State award",
+   "recipient": "CONVERUS, INC",
+   "status": "ended",
+   "title": "GUATEMALA INL-G EYEDETECT LICENSES"
+  },
+  {
+   "award_id": "72068824C00002",
+   "obligated_usd": 99180.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRIBONE MALI SA",
+   "status": "ended",
+   "title": "WDIN INTERNET CONTRACT RENEWAL"
+  },
+  {
+   "award_id": "72029425P00011",
+   "obligated_usd": 67836.28,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "INC3653571 PURCHASE ORDER FOR IPHONES AND IT ACCESSORIES FROM CIO"
+  },
+  {
+   "award_id": "72029423P00033",
+   "obligated_usd": 30000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ANNUAL LINE CONNECTIONS, INTERNET CONNECTIONS, IP PHONES AND SERVICES (BEZEQ) FOR 3 LINES IN TEL AVIV AND JERUSALEM OFFICES"
+  },
+  {
+   "award_id": "72029425P00012",
+   "obligated_usd": 26078.48,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "QUOTE NUMBER: B-520686 DATED 12/16/2024 PURCHASE OF NETWORK PRINTER & MONITORS AS BELOW: HP T3U56A#AAZ CLIN 0011F 220V HP COLOR LASERJET ENTERPRISE FLOW MFP M776ZS (220V) [47QTCA18"
+  },
+  {
+   "award_id": "72029423P00034",
+   "obligated_usd": 9000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ANNUAL LINE CONNECTION, INTERNET CONNECTIONS AND WI-FI (HOT) FOR 2 LINES IN TEL AVIV AND JERUSALEM OFFICES"
+  },
+  {
+   "award_id": "72029423P00035",
+   "obligated_usd": 7130.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ANNUAL LINE CONNECTION, INTERNET CONNECTIONS AND SERVICES (PARTNER) FOR 3 LINES IN TEL AVIV AND JERUSALEM OFFICES"
+  },
+  {
+   "award_id": "7200AA24P00069",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SDL INC",
+   "status": "ended",
+   "title": "TRADOS GROUPSHARE LICENSES, PROFESSIONAL SERVICES, ADMIN AND USER TRAINING AND MAINTENANCE"
+  },
+  {
+   "award_id": "72029424P00043",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "THE DASTON CORPORATION",
+   "status": "ended",
+   "title": "CIO VC EQUIPMENT FOR TEL AVIV AND JERUSALEM PER THE ATTACHED PRICE QUOTE DATED 09/12/2024 - TOTAL AMOUNT IS $13,300 -INC3525791 - LARGE GOOGLE MEET KIT, RALLY MIC, RALLY HUB, AND R"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -214759.55,
+  "2026": 688393.96,
+  "2027": -22677.96
+ },
+ "obligated_usd": 450956.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-service-delivery-management-hardware-and-perpetual-license-softwa/",
+ "sector": "IT AND TELECOM - SERVICE DELIVERY MANAGEMENT (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 28,
+ "awards_covering_other_countries": 0,
+ "country": "Timor-Leste",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -215340.49,
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "72047224F00001",
+   "obligated_usd": 3871299.7,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE ACCOUNTABILITY AND INTEGRITY ACTIVITY IS TO STRENGTHEN THE ACCOUNTABILITY ECOSYSTEM AND ADVANCE THE GOVERNMENT OF TIMOR-LESTES GOTL ANTI-CORRUPTION REFORMS, INCL"
+  },
+  {
+   "award_id": "72047223CA00002",
+   "obligated_usd": 2400000.0,
+   "origin": "Former USAID award",
+   "recipient": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+   "status": "active",
+   "title": "USAID WOMEN AND YOUTH CREATING OUR FUTURE"
+  },
+  {
+   "award_id": "SINLEC26LA0145",
+   "obligated_usd": 1399945.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "HARMONIZE TIMOR LESTE LAW WITH INTERNATIONAL STANDARDS AND INCREASE OPERATIONAL CAPACITY OF LE TO PREVENT AND RESPOND TO THREATS OF TRANSNATIONAL CRIMES"
+  },
+  {
+   "award_id": "72047225FA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "HIAM HEALTH",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO SUPPORT LOCAL YOUTH IN VIQUEQUE TO HAVE PRODUCTIVE LIVES THROUGH   THEIR LEADERSHIP OF ADVANCING SUSTAINABLE SOLUTIONS TO SOCIO-ECONOMIC CHALLENG"
+  },
+  {
+   "award_id": "19TT1025P0109",
+   "obligated_usd": 40476.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICS: CELLPHONE SERVICES FOR EMBASSY STAFF/MAR 1 - FEB 28, 25"
+  },
+  {
+   "award_id": "19TT1026P0318",
+   "obligated_usd": 26952.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TT POSTPAID CELLPHONE"
+  },
+  {
+   "award_id": "72047225P00002",
+   "obligated_usd": 22470.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS IS FOR ANNUAL SUBSCRIPTION FEE FOR THE DEDICATED INTERNET ACCESS (DIA) OF ISP (METROLINK) FOR WDIN WIFI AT 15 MBPS FOR THE PERIOD OF PERFORMANCE OF 11-05-2024 TO 11-04-2025"
+  },
+  {
+   "award_id": "19TT1025P0134",
+   "obligated_usd": 11700.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SHATTER WINDOW REGISTER FILM SRWF"
+  },
+  {
+   "award_id": "19TT1024P0523",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GATEWAY TECHNOLOGY UNIPESSOAL LDA",
+   "status": "ended",
+   "title": "FAC: REPAIRS AT USAID"
+  },
+  {
+   "award_id": "72047220C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERPART INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/TIMOR-LESTE NGO ADVOCACY FOR GOOD GOVERNANCE ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7204641.87,
+  "2026": 1394575.04,
+  "2027": 0.0
+ },
+ "obligated_usd": 8599216.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/timor-leste/",
+ "window": "FY2025-FY2027"
+}

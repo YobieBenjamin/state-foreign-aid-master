@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8026P0919",
+   "obligated_usd": 171234.57,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P1034",
+   "obligated_usd": 77722.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL 1930 GC45' VESSEL HJ322 CORRECTIVE MAINT"
+  },
+  {
+   "award_id": "19CS8026P0773",
+   "obligated_usd": 43253.75,
+   "origin": "State award",
+   "recipient": "QUEPOS BOAT YARD SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "191NLE24C0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BERING STRAITS PROFESSIONAL SERVICES, LLC",
+   "status": "ended",
+   "title": "SERVERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 273047.05,
+  "2027": 19163.46
+ },
+ "obligated_usd": 292210.51,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-ship-and-marine-equipment/",
+ "sector": "MAINT/REPAIR/REBUILD OF EQUIPMENT- SHIP AND MARINE EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,43 @@
+{
+ "awards": 4,
+ "awards_covering_other_countries": 1,
+ "country": "Tuvalu",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26GR0004",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "ARRANGEMENT OF DELEGATED COOPERATION WITH AUSTRALIA FOR THE PURPOSES OF COMPLETING THE SECURE AND TRUSTED UNDERSEA CABLE CONNECTION TO THE ISLAND OF TUVALU"
+  },
+  {
+   "award_id": "SAQMIP24GR5340",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE PACIFIC COMMUNITY",
+   "status": "active",
+   "title": "SCALE UP PROGRAM TO ENHANCE THE UPTAKE OF SUSTAINABLE BIOGAS TECHNOLOGIES IN TUVALU OUTER ISLANDS"
+  },
+  {
+   "award_id": "SAQMIP24GR5382",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "STRENGTHEN THE COASTAL RESILIENCY OF  TUVALU THROUGH LAND RECLAMATION IN THE SOUTHERN AND NORTHERN AREAS OF THE FUNAFUTI ATOLL AND IMPROVE THE LONG TERM ENVIRONMENTAL SECURITY OF T"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 10000000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 10000000.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tuvalu/",
+ "window": "FY2025-FY2027"
+}

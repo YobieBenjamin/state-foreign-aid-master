@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8026P0307",
+   "obligated_usd": 46731.94,
+   "origin": "State award",
+   "recipient": "DISTRIBUIDORA COMERCIAL ADONAY",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "191NLE22P0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AXON ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $526,813"
+  },
+  {
+   "award_id": "191NLE24P0067",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BERING STRAITS PROFESSIONAL SERVICES, LLC",
+   "status": "ended",
+   "title": "AUDIO VISUAL WALL"
+  },
+  {
+   "award_id": "191NLE24P0101",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER FOR BODYCAM FOR DIRAN WITH A PERFORMANCE PERIOD OF FOR ONE YEAR"
+  },
+  {
+   "award_id": "19GE5024P0062",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DIEGO HURTADO",
+   "status": "ended",
+   "title": "LICENSE PLATE READER SYSTEM FOR INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS ECUADOR"
+  },
+  {
+   "award_id": "19GE5023C0003",
+   "obligated_usd": -1265.7,
+   "origin": "State award",
+   "recipient": "TSE D.O.O.",
+   "status": "ended",
+   "title": "VIDEO AND AUDIO SYSTEM KOSOVO COURTS - CONTRACT NUMBER REPLACEMENT ADMIN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 45466.24,
+  "2027": 0.0
+ },
+ "obligated_usd": 45466.24,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/video-recording-and-reproducing-equipment/",
+ "sector": "VIDEO RECORDING AND REPRODUCING EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

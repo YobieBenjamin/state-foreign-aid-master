@@ -1,0 +1,97 @@
+{
+ "awards": 39,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19HA7026P0203",
+   "obligated_usd": 163113.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL- HNP-PARTS FOR 60 TOYOTA LAND CRUISER MODELS 76, 78, 79 ENGINE 1HZ"
+  },
+  {
+   "award_id": "19HA7026P0215",
+   "obligated_usd": 106769.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DT-CELL PHONE BILLS FOR THE MONTHS OF JANUARY/FEBRUARY/MARCH"
+  },
+  {
+   "award_id": "19HA7026P0569",
+   "obligated_usd": 81600.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PAP-DT-CELL PHONE BILLS FOR THE MONTHS OF APRIL/MAY/JUNE2026"
+  },
+  {
+   "award_id": "19HA7027P0134",
+   "obligated_usd": 77250.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "PAP-INL-DIESEL FUEL FOR HNP SITES"
+  },
+  {
+   "award_id": "19HA7026P1098",
+   "obligated_usd": 68520.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "PAP INL DIESEL FUEL FOR HNP SITES"
+  },
+  {
+   "award_id": "19HA7026P0780",
+   "obligated_usd": 68385.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-HNP-GPS TRACKER SERVICE FOR 141 VEHICLES"
+  },
+  {
+   "award_id": "19HA7025P0452",
+   "obligated_usd": 65065.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-HNP-GPS TRACKER SERVICE FOR 143 VEHICLES"
+  },
+  {
+   "award_id": "19HA7025F0247",
+   "obligated_usd": 61400.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY FOR SWAT/UTAG 20K"
+  },
+  {
+   "award_id": "19HA7026P0159",
+   "obligated_usd": 46831.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELL PHONE BILLS FOR THE MONTH OF DECEMBER 2025"
+  },
+  {
+   "award_id": "19HA7025F0249",
+   "obligated_usd": 46050.0,
+   "origin": "State award",
+   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
+   "status": "ended",
+   "title": "INL-HNP DIESEL FUEL DELIVERY FOR BLTS PAP OFFICE 15K"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 220073.17,
+  "2026": 512880.46,
+  "2027": 77250.0
+ },
+ "obligated_usd": 810203.63,
+ "office": "AMERICAN EMBASSY PORT-AU-PRINCE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-port-au-prince/",
+ "window": "FY2025-FY2027"
+}

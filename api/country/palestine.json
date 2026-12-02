@@ -1,0 +1,99 @@
+{
+ "awards": 122,
+ "awards_covering_other_countries": 4,
+ "country": "Palestine",
+ "currently_funded": 16,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -82961625.85,
+ "former_usaid": 74,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00005",
+   "obligated_usd": 512107295.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "(ME20241038) PROVISION OF UNCONDITIONAL FOOD ASSISTANCE (INCLUDING THROUGH CBT AND IN-KIND MODALITIES) TO POOR AND FOOD INSECURE HOUSEHOLDS IN THE WB AND GAZA"
+  },
+  {
+   "award_id": "SFEXFA26GR0043",
+   "obligated_usd": 160000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE FOOD AND CASH-BASED ASSISTANCE TO VULNERABLE POPULATIONS, PREVENT MALNUTRITION AMONG PREGNANT AND BREASTFEEDING WOMEN AND CHILDREN UNDER FIVE, AND SUPPORT LOGISTICS CLUSTER"
+  },
+  {
+   "award_id": "SPRMCO25VC0059",
+   "obligated_usd": 39000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "CONTRIBUTIONS TO UNICEF APPEALS SUPPORTING PALESTINIANS IN GAZA/WEST BANK, EGYPT, JORDAN, LEBANON, AND SYRIA"
+  },
+  {
+   "award_id": "720BHA23CA00026",
+   "obligated_usd": 35000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY HEALTH, PROTECTION, NUTRITION AND DRR SUPPORT IN GAZA"
+  },
+  {
+   "award_id": "7200AA25FA00001",
+   "obligated_usd": 30000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FOOD ASSISTANCE"
+  },
+  {
+   "award_id": "SFEXFA26GR0092",
+   "obligated_usd": 18968583.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NEW AWARD FOR MULTISECTORAL RESPONSE IN GAZA"
+  },
+  {
+   "award_id": "720BHA23GR00147",
+   "obligated_usd": 16500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO DELIVER EMERGENCY FOOD SECURITY AND LIVELIHOODS SUPPORT TO VULNERABLE HOUSEHOLDS IN GAZA"
+  },
+  {
+   "award_id": "72029423LA00002",
+   "obligated_usd": 14500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "active",
+   "title": "EFFECTIVE MANAGEMENT OF IRRIGATION WATER ACTIVITY"
+  },
+  {
+   "award_id": "720BHA24CA00031",
+   "obligated_usd": 13750000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE MULTISECTORAL ASSISTANCE TO CONFLICT-AFFECTED POPULATIONS IN GAZA"
+  },
+  {
+   "award_id": "720BHA22GR00108",
+   "obligated_usd": 13333333.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE MULTI-PURPOSE CASH ASSISTANCE TO VULNERABLE HOUSEHOLDS IN GAZA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 524095902.25,
+  "2026": 417832802.15,
+  "2027": 0.0
+ },
+ "obligated_usd": 941928704.4,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/palestine/",
+ "window": "FY2025-FY2027"
+}

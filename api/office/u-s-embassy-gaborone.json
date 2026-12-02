@@ -1,0 +1,97 @@
+{
+ "awards": 31,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BC4025P0968",
+   "obligated_usd": 43988.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HR - LE STAFF GROUP LIFE INSURANCE 2025-2026 - GAP PO"
+  },
+  {
+   "award_id": "19BC4025F0121",
+   "obligated_usd": 41744.16,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 2 | SEP 2025-AUG 2026"
+  },
+  {
+   "award_id": "19BC4026F0119",
+   "obligated_usd": 41016.25,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 3 | SEP 2026-AUG 2027"
+  },
+  {
+   "award_id": "19BC4027P0082",
+   "obligated_usd": 38122.09,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA - URGENT - HOTEL ROOMS FOR COMMAND/LEADERSHIP STUDENTS"
+  },
+  {
+   "award_id": "19BC4025P1053",
+   "obligated_usd": 26961.36,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ISC - MASCOM PREPAID HYBRID - SEP 1, 2025, TO AUG 31, 2026"
+  },
+  {
+   "award_id": "19BC4026P0160",
+   "obligated_usd": 15187.95,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA: ENG-FR COURSE MATERIAL TRANSLATION- TOURBILLION INVESTMENTS"
+  },
+  {
+   "award_id": "19BC4026P0167",
+   "obligated_usd": 15014.24,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENG-FRE SIMULTANEOUS INTERPRETATION: FEB/APR | DIGADIGADOO"
+  },
+  {
+   "award_id": "19BC4026P0164",
+   "obligated_usd": 14878.97,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA 2026 COURSE MATERIAL TRANSLATION| ENG-FR: DIGADIGADOO"
+  },
+  {
+   "award_id": "19BC4026P0174",
+   "obligated_usd": 14000.95,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SIMULTANEOUS ENG-FRE INTERPRETATION-FEB/MAR - ANNULUS HOLDINGS"
+  },
+  {
+   "award_id": "19BC4026P0099",
+   "obligated_usd": 13921.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA GABORONE BRANDED BILLFOLD CASES - NOTEBOOKS (600 COUNT)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -168862.26,
+  "2026": -83389.89,
+  "2027": 38122.09
+ },
+ "obligated_usd": -214130.06,
+ "office": "U.S. EMBASSY GABORONE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-gaborone/",
+ "window": "FY2025-FY2027"
+}

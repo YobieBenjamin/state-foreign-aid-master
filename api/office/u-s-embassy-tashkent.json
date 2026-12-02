@@ -1,0 +1,97 @@
+{
+ "awards": 57,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SUZ80023CA0075",
+   "obligated_usd": 375000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "FACILITATE OPERATIONS AND ACTIVITIES AT THE EMBASSY'S NETWORK OF AMERICAN CORNERS TO SUSTAIN ENGAGEMENT WITH YOUTH AND CONTINUE TO PROMOTE AMERICAN LEADERSHIP IN UZBEKISTAN"
+  },
+  {
+   "award_id": "SUZ80023CA0046",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO SUPPORT UZBEKISTAN BUSINESS LEADERS PROGRAM IMPLEMENTATION"
+  },
+  {
+   "award_id": "SUZ80024CA0070",
+   "obligated_usd": 275000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO ADMINISTER THE FACULTY ENRICHMENT PROGRAM (FEP) IN SUPPORT OF MODERNIZING UZBEKISTAN'S HIGHER EDUCATION BY EQUIPPING FACULTY WITH SKILLS AND EXPERTISE"
+  },
+  {
+   "award_id": "19UZ8025F0102",
+   "obligated_usd": 226262.8,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC MEDICAL INSURANCE PLAN FOR LE STAFF (DOS)"
+  },
+  {
+   "award_id": "19UZ8025F0024",
+   "obligated_usd": 141400.0,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC MEDICAL INSURANCE FOR LE STAFF (DEPARTMENT OF STATE)"
+  },
+  {
+   "award_id": "SUZ80021CA3153",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INSTITUTE OF INTERNATIONAL EDUCATION INC",
+   "status": "ended",
+   "title": "TO SUPPORT FOUR 2021-22 RENEWAL ETAS, FOUR 2022-23 RENEWAL ETAS, 8 NEW FY2022-23 ETAS AND 10 NEW FY2023-24 ETAS AT UZBEKISTAN PUBLIC SCHOOLS AND UNIVERSITIES"
+  },
+  {
+   "award_id": "SUZ80022CA0069",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO DESIGN AND IMPLEMENT ENGLISH ACCESS MICROSCHOLARSHIP PROGRAM IN UZBEKISTAN FOR 2022-2024"
+  },
+  {
+   "award_id": "SUZ80022CA0073",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "active",
+   "title": "TO SUPPORT APPROXIMATELY SIX EL FELLOWS FOR UZBEKISTAN HIGHER EDUCATION INSTITUTIONS"
+  },
+  {
+   "award_id": "SUZ80022IN0100",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SUZ80022IN0111",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 807589.02,
+  "2026": -1940533.85,
+  "2027": 0.0
+ },
+ "obligated_usd": -1132944.83,
+ "office": "U.S. EMBASSY TASHKENT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tashkent/",
+ "window": "FY2025-FY2027"
+}

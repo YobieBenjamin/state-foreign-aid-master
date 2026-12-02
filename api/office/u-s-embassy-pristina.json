@@ -1,0 +1,97 @@
+{
+ "awards": 48,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SKV42025GR0010",
+   "obligated_usd": 300000.0,
+   "origin": "State award",
+   "recipient": "NEXTGEN NETWORKS",
+   "status": "active",
+   "title": "TO STRENGTHEN KOSOVO 'S RESILIENCE IN THE FACE OF GROWING CYBER THREATS AND RAPID DIGITALIZATION"
+  },
+  {
+   "award_id": "SKV42024GR0522",
+   "obligated_usd": 175000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO PROMOTE CULTURAL AWARENESS, ACADEMIC COLLABORATION, AND PROFESSIONAL DEVELOPMENT, THEREBY ENHANCING BILATERAL TIES AND CONTRIBUTING TO THE DEVELOPMENT OF BOTH SOCIETIES"
+  },
+  {
+   "award_id": "SKV42025GR0011",
+   "obligated_usd": 96899.0,
+   "origin": "State award",
+   "recipient": "KOSOVO UNITED STATES ALUMNI (KUSA)",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO DEVELOP KOSOVO YOUTH INTO FUTURE LEADERS BY EQUIPPING THEM WITH CUTTING-EDGE DIGITAL SKILLS AND LEADERSHIP TRAINING IN U"
+  },
+  {
+   "award_id": "SKV42025GR0003",
+   "obligated_usd": 72432.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FOSTERING LINKS BETWEEN JUSTICE AND RULE OF LAW SECTOR INSTITUTIONS AND THE COMMUNITIES THEY SERVE THROUGH SUPPORT TO LOCAL CIVIL SOCIETY AND EDUCATIONAL ORGANIZATIONS, INCLUDING E"
+  },
+  {
+   "award_id": "SKV42024GR0518",
+   "obligated_usd": 65000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN ADVISING CENTER",
+   "status": "ended",
+   "title": "TO PROMOTE U"
+  },
+  {
+   "award_id": "19KV4225P0091",
+   "obligated_usd": 35072.4,
+   "origin": "State award",
+   "recipient": "GJIRAFA, INC - DEGA NE KOSOVE",
+   "status": "ended",
+   "title": "INL XKS - COMPUTERS FOR SPECIALIST CHAMBER"
+  },
+  {
+   "award_id": "SKV42024GR0004",
+   "obligated_usd": 16969.31,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACCOUNTABLE, CREDIBLE AND TRANSPARENT JUSTICE SECTOR IN KOSOVA- ACT-JS"
+  },
+  {
+   "award_id": "19KV4225P0092",
+   "obligated_usd": 15424.97,
+   "origin": "State award",
+   "recipient": "GJIRAFA, INC - DEGA NE KOSOVE",
+   "status": "ended",
+   "title": "INL XKS - CELL PHONES FOR SPECIALIST CHAMBER"
+  },
+  {
+   "award_id": "SKV42025GR0004",
+   "obligated_usd": 5279.79,
+   "origin": "State award",
+   "recipient": "NGO AKTIV",
+   "status": "ended",
+   "title": "THE OVERRIDING OBJECTIVE OF THE PROJECT IS TO ENHANCE THE DEPTH AND QUALITY OF THE PARTICIPATION OF CITIZENS PARTICIPATION IN DECISION-MAKING PROCESS AT THE SERB MAJORITY MUNICIPAL"
+  },
+  {
+   "award_id": "SKV42025GR0006",
+   "obligated_usd": 1327.5,
+   "origin": "State award",
+   "recipient": "ASSOCIATION OF AMERICAN VOICES",
+   "status": "ended",
+   "title": "THIS AMA PROGRAM WILL FURTHER REGIONAL GOALS OF ECONOMIC INTEGRATION, PROMOTING DEMOCRACY, AND IMPROVED INTER-ETHNIC RELATIONS WITH ENGAGEMENTS TARGETING YOUTH, UNDERSERVED COMMUNI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 317286.11,
+  "2026": -784586.66,
+  "2027": 0.0
+ },
+ "obligated_usd": -467300.55,
+ "office": "U.S. EMBASSY PRISTINA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-pristina/",
+ "window": "FY2025-FY2027"
+}

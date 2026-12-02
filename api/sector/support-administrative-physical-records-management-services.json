@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA26M00002",
+   "obligated_usd": 2597635.56,
+   "origin": "Former USAID award",
+   "recipient": "IRON MOUNTAIN INFORMATION MANAGEMENT LLC",
+   "status": "active",
+   "title": "RECORDS DIGITIZATION SERVICES"
+  },
+  {
+   "award_id": "72001G21M00003",
+   "obligated_usd": 1905.88,
+   "origin": "Former USAID award",
+   "recipient": "IRON MOUNTAIN INFORMATION MANAGEMENT LLC",
+   "status": "ended",
+   "title": "IRON MOUNTAIN: RECORDS MANAGEMENT, STORAGE AND DESTRUCTION OF RECORDS"
+  },
+  {
+   "award_id": "72066824F50023",
+   "obligated_usd": -17116.35,
+   "origin": "Former USAID award",
+   "recipient": "NILE SOIL FOR AUCTION AND INVESTMENT CO.LTD",
+   "status": "ended",
+   "title": "PROCUREMENT OF AUCTION SERVICE, PHASE TWO, 8% PAYMENT FROM THE PROCEEDS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -15349.57,
+  "2026": 2597774.66,
+  "2027": 0.0
+ },
+ "obligated_usd": 2582425.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-physical-records-management-services/",
+ "sector": "SUPPORT - ADMINISTRATIVE: PHYSICAL RECORDS MANAGEMENT SERVICES",
+ "window": "FY2025-FY2027"
+}

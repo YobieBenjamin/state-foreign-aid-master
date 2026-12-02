@@ -1,0 +1,97 @@
+{
+ "awards": 17,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SNP40026GR0006",
+   "obligated_usd": 442161.0,
+   "origin": "State award",
+   "recipient": "RESILIENCE LABS",
+   "status": "active",
+   "title": "STRUCTURAL RENOVATION OF THE HERITAGE PEDESTRIAN BRIDGE AT THE PASHUPATINATH TEMPLE COMPLEX"
+  },
+  {
+   "award_id": "19NP4021C0004",
+   "obligated_usd": 298599.13,
+   "origin": "State award",
+   "recipient": "PRABHU INSURANCE LIMITED",
+   "status": "ended",
+   "title": "LE STAFFS HEALTH INSURANCE SERVICE"
+  },
+  {
+   "award_id": "19NP4026P1303",
+   "obligated_usd": 287816.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDHI ID PRIMARY CARTR"
+  },
+  {
+   "award_id": "19NP4026P1305",
+   "obligated_usd": 285425.46,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDINTEL"
+  },
+  {
+   "award_id": "19NP4026P1306",
+   "obligated_usd": 187642.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_NP-RASUWA FLOOD-DNA CHEMICALS-RAPIDHIT ID ACE GLOBALFIL"
+  },
+  {
+   "award_id": "19NP4023P0948",
+   "obligated_usd": 42303.23,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IRM/TEL: CELL PHONE CONTRACT FOR BASE YEAR & 2 OPTION YEARS"
+  },
+  {
+   "award_id": "19NP4026P0801",
+   "obligated_usd": 23903.5,
+   "origin": "State award",
+   "recipient": "NEPAL DOORSANCHAR COMPANY LIMITED",
+   "status": "active",
+   "title": "DT - MOBILE TELECOMM"
+  },
+  {
+   "award_id": "19NP4025P0690",
+   "obligated_usd": 21697.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PARKING SPACE RENTAL"
+  },
+  {
+   "award_id": "19NP4024F0477",
+   "obligated_usd": 624.08,
+   "origin": "State award",
+   "recipient": "ORIENT INTERNATIONAL FREIGHT FORWARDING",
+   "status": "ended",
+   "title": "SHIPPING AND PACKING"
+  },
+  {
+   "award_id": "19NP4024F0770",
+   "obligated_usd": 64.01,
+   "origin": "State award",
+   "recipient": "ATLAS INTERNATIONAL RELOCATIONS PVT. LTD.",
+   "status": "ended",
+   "title": "SHIPPING AND PACKING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 351601.92,
+  "2026": 364200.62,
+  "2027": 0.0
+ },
+ "obligated_usd": 715802.54,
+ "office": "U.S. EMBASSY KATHMANDU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kathmandu/",
+ "window": "FY2025-FY2027"
+}

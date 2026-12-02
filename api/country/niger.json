@@ -1,0 +1,99 @@
+{
+ "awards": 73,
+ "awards_covering_other_countries": 1,
+ "country": "Niger",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5680999.87,
+ "former_usaid": 36,
+ "largest_awards": [
+  {
+   "award_id": "72068520CA00005",
+   "obligated_usd": 8191199.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "USAID KULAWA ACTIVITY FOR IMPLEMENTATION OF HEALTH SERVICES DELIVERY ACTIVITY IN THE REPUBLIC OF NIGER"
+  },
+  {
+   "award_id": "720BHA24IO00068",
+   "obligated_usd": 6943050.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVIDING $13,500,000 IN IDA FUNDING TO SUPPORT THE WORLD FOOD PROGRAMME (WFP)'S INTEGRATED FOOD AND NUTRITION ASSISTANCE PROGRAM"
+  },
+  {
+   "award_id": "72068324CA00002",
+   "obligated_usd": 5460753.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE ACTIVITY IS TO INCREASE SAFE AND EQUITABLE NON-FORMAL LEARNING OPPORTUNITIES FOR OUT-OF-SCHOOL YOUTH TO DEVELOP THE FOUNDATIONAL OR VOCATIONAL SKILLS NEEDED TO T"
+  },
+  {
+   "award_id": "72068523CA00001",
+   "obligated_usd": 5011967.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "ADVANCING HEALTH AND MALARIA SERVICES ACTIVITY IN NIGER: A NEW MALARIA SERVICE DELIVERY ACTIVITY TO INCREASE   COVERAGE AND USE OF KEY LIFE-SAVING MALARIA INTERVENTIONS IN SUPPORT "
+  },
+  {
+   "award_id": "72068520LA00002",
+   "obligated_usd": 2631847.0,
+   "origin": "Former USAID award",
+   "recipient": "FREEDOM HOUSE, INC.",
+   "status": "ended",
+   "title": "NIGER ACCESS TO JUSTICE AND HUMAN RIGHTS ACTIVITY"
+  },
+  {
+   "award_id": "72068519CA00004",
+   "obligated_usd": 2597872.0,
+   "origin": "Former USAID award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "ended",
+   "title": "THIS COOPERATIVE AGREEMENT AWARD IS MADE FOR THE IMPLEMENTATION OF THE PROGRAM ENTITLED ¿SAHEL HUMAN VOICE IN GOVERNANCE ACTIVITY (SHIGA)¿ IN THE REPUBLIC OF NIGER"
+  },
+  {
+   "award_id": "72068521CA00002",
+   "obligated_usd": 1740924.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERPART INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "RESILIENT GOVERNANCE IN NIGER ACTIVITY"
+  },
+  {
+   "award_id": "72068324GR00002",
+   "obligated_usd": 600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": ": HHS AFFECTED BY FLOODING IN MARADI AND DOSSO REGIONS LIVE IN DIGNIFIED AND SECURE SHELTERS WITH THEIR BASIC NEEDS MET     CRS WILL WORK WITH LOCAL PARTNER CARITAS DEVELOPMENT NIG"
+  },
+  {
+   "award_id": "720BHA24GR00161",
+   "obligated_usd": 450000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "HUMANITARIAN ASSISTANCE TO VULNERABLE COMMUNITIES IN NIGER"
+  },
+  {
+   "award_id": "72068324GR00001",
+   "obligated_usd": 400000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "HHS AFFECTED BY FLOODING IN MARADI AND DOSSO REGIONS LIVE IN DIGNIFIED AND SECURE SHELTERS WITH THEIR BASIC NEEDS MET     CRS WILL WORK WITH LOCAL PARTNER CARITAS DEVELOPMENT NIGER"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32164210.62,
+  "2026": -881050.63,
+  "2027": -898290.42
+ },
+ "obligated_usd": 30384869.57,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/niger/",
+ "window": "FY2025-FY2027"
+}

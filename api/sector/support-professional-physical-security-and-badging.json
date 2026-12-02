@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72066820C00004",
+   "obligated_usd": 1699794.0,
+   "origin": "Former USAID award",
+   "recipient": "RISK AND STRATEGIC MANAGEMENT, CORP",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS CONTRACT IS TO PROVIDE USAID/SOUTH SUDAN IPS AND THEIR SUB-PARTNERS RESOURCES AND OPPORTUNITIES TO REDUCE THEIR SECURITY RISK PROFILE WITH THE GOAL OF IMPROVI"
+  },
+  {
+   "award_id": "19GT5026P0823",
+   "obligated_usd": 18262.71,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-G CAPACITY ENHANCEMENT - SECURITY GUARD SERVICE CAYALA"
+  },
+  {
+   "award_id": "19EC7525P0340",
+   "obligated_usd": 10867.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ERGONOMIC CHAIRS WIRE ROOM SIU"
+  },
+  {
+   "award_id": "19AQMM18F5300",
+   "obligated_usd": -975654.18,
+   "origin": "State award",
+   "recipient": "MICHAEL STAPLETON ASSOCIATES, LTD.",
+   "status": "ended",
+   "title": "AWARD FOR EXPLOSIVE DETECTION CANINES TRAINING SERVICES  OFFICE OF ANTI-TERRORISM ASSISTANCE BUREAU OF DIPLOMATIC SECURITY US DEPARTMENT OF STATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 735007.32,
+  "2026": 18262.71,
+  "2027": 0.0
+ },
+ "obligated_usd": 753270.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-physical-security-and-badging/",
+ "sector": "SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING",
+ "window": "FY2025-FY2027"
+}

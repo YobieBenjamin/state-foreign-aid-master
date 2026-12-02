@@ -1,0 +1,97 @@
+{
+ "awards": 134,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26GR0044",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "DELIVER LIFESAVING ASSISTANCE AND SUSTAIN ESSENTIAL NUTRITION, HEALTH, WATER, SANITATION AND HYGIENE, AND CHILD PROTECTION SERVICES TO REDUCE PREVENTABLE MORBIDITY, MORTALITY AND P"
+  },
+  {
+   "award_id": "SFEXFA26GR0047",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT ACTIVITIES THAT PROVIDE ASSISTANCE TO OR ON BEHALF OF VULNERABLE MIGRANTS IN THE DOMINICAN REPUBLIC, INCLUDING ACTIVITIES THAT STRENGTHEN THE DOMINICAN REPUBLIC'S IMMIGR"
+  },
+  {
+   "award_id": "SPRMCO26GR0037",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "MIGRATION MANAGEMENT ACTIVITIES AND BUILDING CAPACITY FOR THE REPUBLIC OF LIBERIA"
+  },
+  {
+   "award_id": "SPRMCO26GR0012",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FOOD ASSISTANCE AND LOGISTICS SUPPORT TO AFFECTED COMMUNITIES IN JAMAICA"
+  },
+  {
+   "award_id": "SPRMCO26GR0013",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FOOD ASSISTANCE AND LOGISTICS SUPPORT TO AFFECTED COMMUNITIES IN HAITI"
+  },
+  {
+   "award_id": "SPRMCO26GR0021",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "TO PROVIDE COORDINATED HUMANITARIAN ASSISTANCE THAT ADDRESSES THE IMMEDIATE NEEDS OF COMMUNITIES AFFECTED BY HURRICANE MELISSA IN JAMAICA AND THE BAHAMAS, WITH A SPECIFIC FOCUS ON "
+  },
+  {
+   "award_id": "SPRMCO26GR0028",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO DELIVER LIFE-SAVING DISASTER ASSISTANCE TO PEOPLE AFFECTED BY HURRICANE MELISSA IN JAMAICA"
+  },
+  {
+   "award_id": "SPRMCO26GR0014",
+   "obligated_usd": 3499532.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "ended",
+   "title": "TO SAVE LIVES AND REDUCE THE SUFFERING OF AFFECTED POPULATIONS THROUGH THE DELIVERY OF CRITICAL SHELTER SUPPORT, NON-FOOD ITEMS (NFIS), AND WATER, SANITATION AND HYGIENE (WASH) SER"
+  },
+  {
+   "award_id": "SPRMCO24CA0281",
+   "obligated_usd": 2816890.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "PADF WILL PROVIDE LIFE-SAVING HUMANITARIAN AND PROTECTION ASSISTANCE TO PRM'S POPULATIONS OF CONCERN INCLUDING ASYLUM SEEKERS, REFUGEES, STATELESS PERSONS, AND VULNERABLE MIGRANTS,"
+  },
+  {
+   "award_id": "SPRMCO26GR0015",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "SUPPORT TO HAITIAN COMMUNITIES IMPACTED BY HURRICANE MELISSA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2668469.27,
+  "2026": 52890033.88,
+  "2027": 0.0
+ },
+ "obligated_usd": 55558503.15,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-western-hemisphere/",
+ "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR WESTERN HEMISPHERE",
+ "window": "FY2025-FY2027"
+}

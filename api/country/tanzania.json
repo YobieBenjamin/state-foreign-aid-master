@@ -1,0 +1,99 @@
+{
+ "awards": 147,
+ "awards_covering_other_countries": 0,
+ "country": "Tanzania",
+ "currently_funded": 29,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -12699507.29,
+ "former_usaid": 93,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0402",
+   "obligated_usd": 135814603.0,
+   "origin": "State award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO SUSTAIN LIFESAVING HEALTH SERVICES, ADVANCE NATIONAL OWNERSHIP, CLOSE GAPS IN HIV, TB, MALARIA, MNCH, POLIO, AND HEALTH SECURITY, PROTECT HEALTH GAINS, REDUCE P"
+  },
+  {
+   "award_id": "SAQMMA26CA0320",
+   "obligated_usd": 38193941.0,
+   "origin": "State award",
+   "recipient": "ELIZABETH GLASER PEDIATRIC AIDS FOUNDATION",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT LIFE-SAVING INTEGRATED HIV SERVICES IN LESOTHO AND TANZANIA AS WELL AS TRIPLE ELIMINATION OF HIV, SYPHILIS AND HEPATITIS B ACROSS COUNTRIES"
+  },
+  {
+   "award_id": "72062122C00002",
+   "obligated_usd": 24912822.7,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LIMITED",
+   "status": "ended",
+   "title": "TECHNICAL ASSISTANCE SERVICES NECESSARY FOR THE SUCCESSFUL IMPLEMENTATION OF THE USAID TANZANIA CLIENT CENTERED HEALTH PROGRAM HIV AND TUBERCULOSIS"
+  },
+  {
+   "award_id": "72062122C00001",
+   "obligated_usd": 18101469.87,
+   "origin": "Former USAID award",
+   "recipient": "ELIZABETH GLASER PEDIATRIC AIDS FOUNDATION",
+   "status": "ended",
+   "title": "IMPLEMENTATION FOR HIV AND TB ACTIVITIES FOR THE LOCAL AWARD ON COMPREHENSIVE CLIENT CENTERED HEALTH PROJECT"
+  },
+  {
+   "award_id": "72062122C00004",
+   "obligated_usd": 17228062.17,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL INCREASE THE DEMAND FOR AND USE OF QUALITY INTEGRATED RMNCAH SERVICES IN TARGET REGIONS, PARTICULARLY WOMEN OF REPRODUCTIVE AGE, YOUTH AND CHILDREN, BY IMPROVING "
+  },
+  {
+   "award_id": "72062125CA00002",
+   "obligated_usd": 15220000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR INTERNATIONAL HEALTH, EDUCATION AND BIOSECURITY-TANZANIA",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO SUPPORT THE STRENGTHENING OF TANZANIA'S CAPACITIES TO DEVELOP, VALIDATE, AND IMPLEMENT INTERVENTIONS TO PREVENT, DETECT, AND RESPOND TO EMERGING "
+  },
+  {
+   "award_id": "72062123N00003",
+   "obligated_usd": 15064882.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE ACTIVITY STRENGTHENS THE HEALTH, WATER, AND MARKET-BASED FOOD AND SANITATION SYSTEMS THAT PROMOTE THE ADOPTION OF OPTIMAL NUTRITION-RELATED BEHAVIORS ACROSS A RANGE OF STAKEHOL"
+  },
+  {
+   "award_id": "72062122C00008",
+   "obligated_usd": 10264605.48,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE FEED THE FUTURE TANZANIA KILIMO TIJA ACTIVITY IS PART OF THE U"
+  },
+  {
+   "award_id": "7200AA19CA00006",
+   "obligated_usd": 9394357.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THE GOAL OF THE REACHING PREGNANT AND BREASTFEEDING WOMEN, INFANTS, CHILDREN, AND YOUTH (RCAY) PROJECT IS TO ACHIEVE AND MAINTAIN HIV/AIDS EPIDEMIC CONTROL SPECIFICALLY FOR THE MOS"
+  },
+  {
+   "award_id": "72062125F00001",
+   "obligated_usd": 9134859.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "USAID GLOBAL HEALTH EFFORTS ARE FOCUSED TO PREVENT CHILD AND MATERNAL DEATHS, CONTROL THE HIV/AIDS EPIDEMIC, CONTROL AND ELIMINATE MALARIA, INCREASE AND SUSTAIN ACCESS TO SAFE, VOL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 172138297.86,
+  "2026": 207771090.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 379909388.59,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tanzania/",
+ "window": "FY2025-FY2027"
+}

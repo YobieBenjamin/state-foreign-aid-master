@@ -1,0 +1,99 @@
+{
+ "awards": 159,
+ "awards_covering_other_countries": 1,
+ "country": "Mozambique",
+ "currently_funded": 23,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -6691960.62,
+ "former_usaid": 73,
+ "largest_awards": [
+  {
+   "award_id": "72065619C00008",
+   "obligated_usd": 54363545.01,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "EFFICIENCIES FOR CLINICAL HIV OUTCOMES (ECHO) ACTIVITY IN MOZAMBIQUE"
+  },
+  {
+   "award_id": "72065621C00001",
+   "obligated_usd": 13966803.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICA GLOBAL LOGISTICS MOCAMBIQUE, S.A",
+   "status": "active",
+   "title": "THE AUTHORIZED AGENT IS REQUESTED TO ISSUE AN RFP TO PROCURE 4PL SERVICES FOR THE TRANSPORTATION OF COMMODITIES"
+  },
+  {
+   "award_id": "72065622CA00010",
+   "obligated_usd": 7917000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT ENTERPRISES",
+   "status": "active",
+   "title": "USAID/MOZAMBIQUE INTENDS TO AWARD A $24"
+  },
+  {
+   "award_id": "72065619CA00004",
+   "obligated_usd": 6900000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "QUALITY HEALTH INITIATIVE"
+  },
+  {
+   "award_id": "72065622F00002",
+   "obligated_usd": 5674901.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "USAID LOCAL GOVERNANCE STRENGTHENING (USAID LOGOS)"
+  },
+  {
+   "award_id": "72065622CA00007",
+   "obligated_usd": 5101546.0,
+   "origin": "Former USAID award",
+   "recipient": "MEDICAL CARE DEVELOPMENT INC",
+   "status": "active",
+   "title": "USAID MALARIA CAPACITY STRENGTHENING (MCAPS) IN NAMPULA, ZAMBEZIA AND MANICA PROVINCES OF MOZAMBIQUE"
+  },
+  {
+   "award_id": "SAQMMA26CA0261",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "active",
+   "title": "TO HELP THE POLICE OF THE REPUBLIC OF MOZAMBIQUE (PRM) DETECT AND DISRUPT TERRORISM THREATS ALONG THE N380 AND N1 HIGHWAYS, WHICH LEAD INTO CABO DELGADO AND CONNECT STRATEGIC ECONO"
+  },
+  {
+   "award_id": "72065625CA00001",
+   "obligated_usd": 3325749.0,
+   "origin": "Former USAID award",
+   "recipient": "KUKUMBI - ORGANIZACAO DE DESENVOLVIMENTO RURAL",
+   "status": "active",
+   "title": "FORTIFYING OVC SERVICES, EMPOWERING ADOLESCENTS, AND YOUTH, AND LEVERAGING AND INCORPORATING COMMUNITY FEEDBACK IN ZAMBEZIA (FELIZ) ACTIVITY"
+  },
+  {
+   "award_id": "720BHA24IO00179",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE FINANCIAL SUPPORT TO UNICEF FOR A PROGRAM ENTITLED “RESPONSE TO HUMANITARIAN NEEDS IN THE NORTH” IN MOZAMBIQUE"
+  },
+  {
+   "award_id": "SAQMMA26CA0262",
+   "obligated_usd": 2960039.0,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO ENABLE LAW ENFORCEMENT TO IDENTIFY, ASSESS, AND RESPOND TO POTENTIAL THREATS BEFORE THEY MATERIALIZE, THEREBY PREVENTING ATTACKS AND DISRUPTIONS TO CRITICAL U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 73630620.66,
+  "2026": 53278657.4,
+  "2027": 0.0
+ },
+ "obligated_usd": 126909278.06,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mozambique/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0025",
+   "obligated_usd": 6445650.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT SECURITY LLC",
+   "status": "ended",
+   "title": "INL AMMO - SBA REQUIREMENT NUMBER: EJ1734642587F"
+  },
+  {
+   "award_id": "191NLE26P0050",
+   "obligated_usd": 3650000.0,
+   "origin": "State award",
+   "recipient": "BIGHORN GOVERNMENT SERVICES LLC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $3,650,000 FOR AMMUNITION WITH A DELIVERY DATE OF 2/18/27"
+  },
+  {
+   "award_id": "191NLE26P0006",
+   "obligated_usd": 1993600.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "INL KYIV UAS AMMO"
+  },
+  {
+   "award_id": "191NLE26P0020",
+   "obligated_usd": 1296000.0,
+   "origin": "State award",
+   "recipient": "PHOENIX CONTRACTING LLC",
+   "status": "ended",
+   "title": "INL COLOMBIA TRAINING AMMUNITION"
+  },
+  {
+   "award_id": "191NLE26P0008",
+   "obligated_usd": 464576.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "SPARE PARTS FOR M2 WEAPON SYSTEMS"
+  },
+  {
+   "award_id": "191NLE26P0038",
+   "obligated_usd": 162792.0,
+   "origin": "State award",
+   "recipient": "AQUILA INTERNATIONAL LLC",
+   "status": "active",
+   "title": "EOD EQUIP FOR NPU AND SGU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6445650.0,
+  "2026": 7566968.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 14012618.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/ammunition-through-30mm/",
+ "sector": "AMMUNITION, THROUGH 30MM",
+ "window": "FY2025-FY2027"
+}

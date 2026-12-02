@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19HA7026P0780",
+   "obligated_usd": 68385.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-HNP-GPS TRACKER SERVICE FOR 141 VEHICLES"
+  },
+  {
+   "award_id": "19HA7025P0452",
+   "obligated_usd": 65065.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-HNP-GPS TRACKER SERVICE FOR 143 VEHICLES"
+  },
+  {
+   "award_id": "19TS8026P0487",
+   "obligated_usd": 29731.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA SERVER ROOM SAFETY AND SECURITY"
+  },
+  {
+   "award_id": "19CS8026P0763",
+   "obligated_usd": 25379.02,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "ended",
+   "title": "INL 1930 INSTALLATION IP VIDEO SURVEILLANCE, DEA SIU HOUSE"
+  },
+  {
+   "award_id": "7200AA22M00017",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CYNERGY PROFESSIONAL SYSTEMS LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SUPPORT SERVICES TO OBTAIN AN ELECTRONIC SECURITY SYSTEM (ESS) AT ALL UNITED STATES AGENCY FOR INTERNATIONAL DEVELOPMENT (USAID) FACILITI"
+  },
+  {
+   "award_id": "72063324P00022",
+   "obligated_usd": -1192.8,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALLATION OF THE FIKE TWINFLEX PRO INTELLIGENT CONVENTIONAL FIRE DETECTION AND ALARM SYSTEM AT PLOT 2483-1/2, 3135 AND 4846"
+  },
+  {
+   "award_id": "AIDOAAC1700053",
+   "obligated_usd": -8099.56,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL NETWORKS INC",
+   "status": "ended",
+   "title": "IGF::OT::IGF   C-CURE SUPPORT SERVICES FOR USAID/OFFICE OF SECURITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 58867.16,
+  "2026": 120400.56,
+  "2027": 0.0
+ },
+ "obligated_usd": 179267.72,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-alarm-signal-and-security-detection-systems/",
+ "sector": "INSTALLATION OF EQUIPMENT- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+ "window": "FY2025-FY2027"
+}

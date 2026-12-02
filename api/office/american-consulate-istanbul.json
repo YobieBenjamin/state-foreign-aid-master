@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TU4626F1086",
+   "obligated_usd": 61899.41,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES ISTANBUL ALL"
+  },
+  {
+   "award_id": "19TU4625F1125",
+   "obligated_usd": 46175.85,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES ISTANBUL ALL"
+  },
+  {
+   "award_id": "19TU4624F1188",
+   "obligated_usd": 497.73,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES ISTANBUL ALL"
+  },
+  {
+   "award_id": "19TU4623F1328",
+   "obligated_usd": 8.64,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELL PHONE SERVICE FOR MISSION TURKIYE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 45898.79,
+  "2026": 62682.84,
+  "2027": 0.0
+ },
+ "obligated_usd": 108581.63,
+ "office": "AMERICAN CONSULATE ISTANBUL",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-consulate-istanbul/",
+ "window": "FY2025-FY2027"
+}

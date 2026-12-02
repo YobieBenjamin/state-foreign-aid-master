@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STC10021GR3023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE ANTIQUITIES COALITION",
+   "status": "active",
+   "title": "ESTABLISH A CULTURAL PRESERVATION NETWORK ACROSS U"
+  },
+  {
+   "award_id": "STC10020GR0027",
+   "obligated_usd": -10628.43,
+   "origin": "State award",
+   "recipient": "NEW YORK UNIVERSITY",
+   "status": "ended",
+   "title": "NYUAD ENGINEERING DESIGN STUDIO HOSTS 25 REGIONAL PARTICIPANTS FROM FACULTIES OF ENGINEERING PROGRAMS IN A 3-DAY STEM WORKSHOP II IN AD IN APRIL 2021"
+  },
+  {
+   "award_id": "STC10021GR3009",
+   "obligated_usd": -12013.58,
+   "origin": "State award",
+   "recipient": "NEW YORK UNIVERSITY",
+   "status": "ended",
+   "title": "DEVELOP THE CAREERS OF 10 UAE-BASED ARTISTS AND DEEPEN AND EXPAND STRATEGIC PARTNERSHIPS FOR SPOKEN WORD PERFORMANCE AND YOUTH ENGAGEMENT IN ART AND CULTURAL PRESERVATION BY AUGUST"
+  },
+  {
+   "award_id": "STC10020GR0017",
+   "obligated_usd": -14850.04,
+   "origin": "State award",
+   "recipient": "NEW YORK UNIVERSITY",
+   "status": "ended",
+   "title": "NYUAD ARTS CENTER RUNS 3 YOUTH-FOCUSED SHOWS, PART OF YOUTH THEATER PROMOTION, TO PROMOTE PERFORMING ARTS TO 450 UAE-BASED STUDENTS FROM FEB-APR 2021"
+  },
+  {
+   "award_id": "STC10020GR0014",
+   "obligated_usd": -19403.75,
+   "origin": "State award",
+   "recipient": "NEW YORK UNIVERSITY",
+   "status": "ended",
+   "title": "NYUAD ARTS CENTER RUNS BOOM"
+  },
+  {
+   "award_id": "STC10023GR0010",
+   "obligated_usd": -20270.86,
+   "origin": "State award",
+   "recipient": "COLLEGE ENTRANCE EXAMINATION BOARD",
+   "status": "ended",
+   "title": "TO ACHIEVE PROFESSIONAL DEVELOPMENT OUTCOMES FOR ADEK HIGH-SCHOOL COUNSELORS AND ENABLE UAE STUDENTS TO STUDY IN THE UNITED STATES"
+  },
+  {
+   "award_id": "STC10020GR0031",
+   "obligated_usd": -22010.25,
+   "origin": "State award",
+   "recipient": "AMERICA-MIDEAST EDUCATIONAL AND TRAINING SERVICES, INC.",
+   "status": "ended",
+   "title": "RUN YOUTH ENGLISH PROGRAM FOR 80 MIDDLE SCHOOL STUDENTS IN RAK CITY AND ALJAZIRAH ALHAMRA(DEC 2020-DEC 2021)TO IMPROVE PROFESSIONAL & ACADEMIC SKILLS"
+  },
+  {
+   "award_id": "STC10023GR0027",
+   "obligated_usd": -24143.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS AWARD IS TO SUPPORT US ART EXPERTS' IN SHARJAH ART FOUNDATION'S MARCH MEETING AND PUBLIC OUTREACH  2024"
+  },
+  {
+   "award_id": "STC10022GR0004",
+   "obligated_usd": -59327.37,
+   "origin": "State award",
+   "recipient": "TEXAS INTERNATIONAL EDUCATION CONSORTIUM",
+   "status": "ended",
+   "title": "LAUNCH THE COLLOQUY ON HIGHER EDUCATION COLLABORATION FROM OCT 2022 TO SEP 2023 BY RUNNING 2 VIRTUAL SESSIONS AND A ONE-WEEK, IN-PERSON COLLOQUY ON MULTI-INSTITUTIONAL MODELS OF HI"
+  },
+  {
+   "award_id": "STC10023GR0009",
+   "obligated_usd": -100000.0,
+   "origin": "State award",
+   "recipient": "CASE WESTERN RESERVE UNIVERSITY",
+   "status": "ended",
+   "title": "TO DEVELOP ACADEMIC AND JOINT RESEARCH PROGRAMS AND TO EXPAND THEIR ACTIVITIES IN AREAS IMPORTANT TO BOTH INSTITUTIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -399546.04,
+  "2026": -59327.37,
+  "2027": 0.0
+ },
+ "obligated_usd": -458873.41,
+ "office": "U.S EMBASSY ABU DHABI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-abu-dhabi/",
+ "window": "FY2025-FY2027"
+}

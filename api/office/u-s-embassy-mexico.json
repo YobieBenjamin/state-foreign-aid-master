@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MX5326F0522",
+   "obligated_usd": 305452.24,
+   "origin": "State award",
+   "recipient": "AXA SEGUROS",
+   "status": "active",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19MX5325F0446",
+   "obligated_usd": 256519.66,
+   "origin": "State award",
+   "recipient": "AXA SEGUROS",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "SMX53026GR0041",
+   "obligated_usd": 185000.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "CELEBRATION OF AMERICAN ATHLETIC HISTORY AND CONTRIBUTIONS TO THE WORLD OF SPORT AT THE UNIVERSITY OLYMPIC STADIUM IN MEXICO CITY"
+  },
+  {
+   "award_id": "19MX5326F1155",
+   "obligated_usd": 30979.29,
+   "origin": "State award",
+   "recipient": "RADIOMOVIL DIPSA, S.A. DE C.V.",
+   "status": "ended",
+   "title": "MEX-INL-CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19MX5325F1401",
+   "obligated_usd": 28023.45,
+   "origin": "State award",
+   "recipient": "RADIOMOVIL DIPSA, S.A. DE C.V.",
+   "status": "ended",
+   "title": "MX-INL-CELLPHONE CONTRACT / SEPT 21 2025 / SEPT 20 2026"
+  },
+  {
+   "award_id": "19MX5325P1088",
+   "obligated_usd": 15667.51,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TEMPORARY ACCOMODATION FOR ARRIVING NEW OFFICIAL"
+  },
+  {
+   "award_id": "19MX5325F0441",
+   "obligated_usd": 12957.85,
+   "origin": "State award",
+   "recipient": "SEGUROS ATLAS",
+   "status": "ended",
+   "title": "MEX-INL-LIFE INSURANCE MAR25-FEB26"
+  },
+  {
+   "award_id": "19MX5325F0563",
+   "obligated_usd": 12389.52,
+   "origin": "State award",
+   "recipient": "SEGUROS ATLAS",
+   "status": "active",
+   "title": "LIFE INSURANCE"
+  },
+  {
+   "award_id": "19MX5325F1547",
+   "obligated_usd": 10902.18,
+   "origin": "State award",
+   "recipient": "REY Y CIA",
+   "status": "ended",
+   "title": "JANITORIAL SERVICES"
+  },
+  {
+   "award_id": "19MX5326F0481",
+   "obligated_usd": 1180.79,
+   "origin": "State award",
+   "recipient": "AXA SEGUROS",
+   "status": "ended",
+   "title": "NA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 322288.62,
+  "2026": -230239.91,
+  "2027": 0.0
+ },
+ "obligated_usd": 92048.71,
+ "office": "U.S. EMBASSY MEXICO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-mexico/",
+ "window": "FY2025-FY2027"
+}

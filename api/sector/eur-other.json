@@ -1,0 +1,97 @@
+{
+ "awards": 41,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEUACE26GR0002",
+   "obligated_usd": 201000000.0,
+   "origin": "State award",
+   "recipient": "TRIPP+ ENTERPRISE FUND",
+   "status": "active",
+   "title": "TRIPP+ TRANS-CASPIAN ENTERPRISE FUND"
+  },
+  {
+   "award_id": "SAQMIP23GR0411",
+   "obligated_usd": 35000000.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "STRENGTHENING CYBERSECURITY CAPABILITIES AND BUILDING SUSTAINABLE LOCAL KNOWLEDGE TO COUNTER AND WITHSTAND CYBER-ATTACKS ACROSS EUROPE, EURASIA, AND CENTRAL ASIA"
+  },
+  {
+   "award_id": "SAU91025GR0004",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (AEECA) IN 2025 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91026GR0004",
+   "obligated_usd": 10407818.39,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF BILL 1 AND 2 (NSIP/FIELD OPERATIONS) IN 2026 UNIFIED BUDGET ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91026AC0003",
+   "obligated_usd": 7933841.93,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF 1ST BILL (DCP) IN 2026 OSCE UNIFIED BUDGET - ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SAU91025AC0003",
+   "obligated_usd": 7572294.78,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "ended",
+   "title": "USOSCE PAYMENT OF 1ST BILL (DCP) IN 2025 OSCE UNIFIED BUDGET - ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SEUACE26GR0010",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "active",
+   "title": "TO IMPROVE THE WELL-BEING, LIVING CONDITIONS, AND SOCIAL ENGAGEMENT OF VULNERABLE DISPLACED POPULATIONS AND HIGHLY VULNERABLE HOST COMMUNITY FAMILIES IN ARMENIA THROUGH INTEGRATED "
+  },
+  {
+   "award_id": "SEUACE25GR0007",
+   "obligated_usd": 1600000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "ended",
+   "title": "2024-2025 OPERATING BUDGET OF THE OFFICE OF THE HIGH REPRESENTATIVE (OHR)"
+  },
+  {
+   "award_id": "SEUACE26GR0012",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "active",
+   "title": "THIS GRANT IS TO SUPPORT THE ACTIVITIES AND PRIORITIES OF OHR AS OUTLINED IN THE 2026-2027 OPERATING BUDGET ADOPTED BY THE PEACE IMPLEMENTATION COUNCIL (PIC) STEERING BOARD AMBASSA"
+  },
+  {
+   "award_id": "SEUACE25VC0002",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE L EUROPE",
+   "status": "ended",
+   "title": "THIS CONTRIBUTION IS FOR THE ACTIVITIES AND PRIORITIES OF THE REGISTER OF DAMAGE IN SUPPORT OF DOCUMENTATION AND COLLECTION OF EVIDENCE AND CLAIMS, LOSS AND/OR INJURY  CAUSED BY TH"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 25170411.49,
+  "2026": 257838766.51,
+  "2027": 0.0
+ },
+ "obligated_usd": 283009178.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/eur-other/",
+ "sector": "EUR-OTHER",
+ "window": "FY2025-FY2027"
+}

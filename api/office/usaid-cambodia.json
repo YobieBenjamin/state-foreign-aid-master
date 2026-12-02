@@ -1,0 +1,97 @@
+{
+ "awards": 23,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 23,
+ "largest_awards": [
+  {
+   "award_id": "72044222C00002",
+   "obligated_usd": 5716154.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "EO14042 THE OVERARCHING GOAL OF THE FEED THE FUTURE CAMBODIA AGRICULTURE PARTNERSHIP HUB ACTIVITY IS TO PROMOTE SUSTAINABLE, BROAD-BASED ECONOMIC GROWTH THROUGH INCREASED DIVERSIFI"
+  },
+  {
+   "award_id": "72044222C00001",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "EO14042 - THE GOAL OF USAID MORODOK BAITANG IS TO FOSTER SUSTAINABLE, CONSERVATION-FRIENDLY, CLIMATE-SMART, AND SOCIALLY EQUITABLE ECONOMIC GROWTH TO ACHIEVE CAMBODIAN NATIONAL DEV"
+  },
+  {
+   "award_id": "72044221CA00001",
+   "obligated_usd": 4778489.0,
+   "origin": "Former USAID award",
+   "recipient": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID DIGITAL FUTURE CAMBODIA IS TO CREATE A COHORT OF CAMBODIAN YOUTH WITH ENTERPRISE-DRIVEN SKILLS, TRAINING, AND QUALIFICATIONS THAT WILL HELP THEM CONTRIBUTE TO "
+  },
+  {
+   "award_id": "72044225CA00001",
+   "obligated_usd": 1653000.0,
+   "origin": "Former USAID award",
+   "recipient": "KAMPUCHEA ACTION TO PROMOTE EDUCATION",
+   "status": "active",
+   "title": "BRIDGING EDUCATION SOLUTIONS FOR TRANSFORMATION (BEST) ACTIVITY"
+  },
+  {
+   "award_id": "72044220CA00002",
+   "obligated_usd": 300000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "USAID/CAMBODIA INTEGRATED EARLY CHILDHOOD DEVELOPMENT (IECD) ACTIVITY"
+  },
+  {
+   "award_id": "72044224S00001",
+   "obligated_usd": 20828.62,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OFFSHORE USPSC DEVELOPMENT OUTREACH AND COMMUNICATION ADVISOR"
+  },
+  {
+   "award_id": "72044221S00001",
+   "obligated_usd": 15024.65,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC"
+  },
+  {
+   "award_id": "72044221C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "ended",
+   "title": "CAMBODIA MALARIA ELIMINATION PROJECT 2 (CMEP 2)"
+  },
+  {
+   "award_id": "72044221C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "THE IPEA ACTIVITY AIMS TO IMPROVE EARLY GRADE LEARNING SKILLS OF CHILDREN WITH AND WITHOUT DISABILITIES IN ALL PRIMARY SCHOOLS IN CAMBODIA"
+  },
+  {
+   "award_id": "72044221LA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "CIVIL SOCIETY SUPPORT (CSS) ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17392796.07,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 17392796.07,
+ "office": "USAID/CAMBODIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-cambodia/",
+ "window": "FY2025-FY2027"
+}

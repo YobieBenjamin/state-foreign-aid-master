@@ -1,0 +1,97 @@
+{
+ "awards": 36,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 31,
+ "largest_awards": [
+  {
+   "award_id": "72001G25M00006",
+   "obligated_usd": 2826627.17,
+   "origin": "Former USAID award",
+   "recipient": "WILLIAMS, ADLEY & COMPANY DC LLP",
+   "status": "active",
+   "title": "FINANCIAL STATEMENT GMRA AUDIT SERVICES (FY25 & FY26)"
+  },
+  {
+   "award_id": "72001G26M00002",
+   "obligated_usd": 871177.48,
+   "origin": "Former USAID award",
+   "recipient": "WILLIAMS, ADLEY & COMPANY DC LLP",
+   "status": "active",
+   "title": "MCC FINANCIAL STATEMENT AUDIT (FY26-FY30)"
+  },
+  {
+   "award_id": "19AQMM26C0530",
+   "obligated_usd": 504700.0,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CORRECTIONAL ASSOCIATION",
+   "status": "active",
+   "title": "AUDIT & ACCREDITATION SERVICES FOR MEXICAN CORRECTIONAL FACILITIES"
+  },
+  {
+   "award_id": "72001G22M00001",
+   "obligated_usd": 273351.93,
+   "origin": "Former USAID award",
+   "recipient": "RMA ASSOCIATES LLC",
+   "status": "active",
+   "title": "AUDIT SERVICES FOR MILLENNIUM CHALLENGE CORPORATIONS PERFORMANCE AUDITS ON PAYMENT INTEGRITY INFORMATION ACT AND CHARGE CARD ACT RISK ASSESSMENT FOR FISCAL YEARS 2021 THROUGH 2025"
+  },
+  {
+   "award_id": "72062125M00002",
+   "obligated_usd": 190747.07,
+   "origin": "Former USAID award",
+   "recipient": "JONES AND COMPANY PROFESSIONAL CORPORATION",
+   "status": "ended",
+   "title": "PROCUREMENT OF A CONTRACTOR TO CONDUCT A FORENSIC AUDIT AS A FOLLOW-UP TO FRAUD INCIDENTS REPORTED UNDER THE COMPLETED USAID BORESHA AFYA AWARD, WHICH WAS IMPLEMENTED BY DELOITTE C"
+  },
+  {
+   "award_id": "72029425P00008",
+   "obligated_usd": 144078.0,
+   "origin": "Former USAID award",
+   "recipient": "FORVIS MAZARS CHARTERED ACCOUNTANTS AND CONSULTANTS",
+   "status": "ended",
+   "title": "TO PERFORM A NUMBER OF AUDITS AND EXAMINATIONS UNDER THE MISSION'S FY25 AUDIT PLAN"
+  },
+  {
+   "award_id": "72029425P00009",
+   "obligated_usd": 69000.0,
+   "origin": "Former USAID award",
+   "recipient": "ERNST & YOUNG - MIDDLE EAST",
+   "status": "ended",
+   "title": "PERFORM SELECTED AUDITS AND ENGAGEMENTS FROM THE MISSION'S FY 2025 AUDIT PLAN"
+  },
+  {
+   "award_id": "72061125P00001",
+   "obligated_usd": 45215.0,
+   "origin": "Former USAID award",
+   "recipient": "BDO ZAMBIA AUDIT SERVICES",
+   "status": "ended",
+   "title": "AUDIT OF THE SCHEDULE OF EXPENDITURES OF THE USAID AWARD MANAGED BY FRANKFURT ZOOLOGICAL SOCIETY OF ZAMBIA (FZS ZAMBIA) UNDER LUANGWA LIVELIHOOD AND CONSERVATION ACTIVITY 72061122C"
+  },
+  {
+   "award_id": "19M05526P0368",
+   "obligated_usd": 41837.5,
+   "origin": "State award",
+   "recipient": "THE AMERICAN CORRECTIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "INL-ACCREDITATION AUDIT IN MOROCCO"
+  },
+  {
+   "award_id": "72029425P00007",
+   "obligated_usd": 35315.0,
+   "origin": "Former USAID award",
+   "recipient": "FARRAGE & NASHWAN CO.",
+   "status": "ended",
+   "title": "ACQUIRING THE SERVICES OF THE AUDIT FIRM TO PERFORM FINANCIAL AUDITS AND ENGAGEMENTS FROM THE FY 2025 MISSION'S ANNUAL AUDIT PLAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1786868.39,
+  "2026": 1943459.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 3730328.12,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-auditing/",
+ "sector": "SUPPORT- MANAGEMENT: AUDITING",
+ "window": "FY2025-FY2027"
+}

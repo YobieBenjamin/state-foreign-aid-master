@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0017",
+   "obligated_usd": 178448.96,
+   "origin": "State award",
+   "recipient": "AMSAN AIRPARTS CORP",
+   "status": "ended",
+   "title": "46/ESRAN-DIEPO/FURNITURE FOR LODGING BUILDINGS/0125"
+  },
+  {
+   "award_id": "19C01525P0019",
+   "obligated_usd": 139875.18,
+   "origin": "State award",
+   "recipient": "AVS COLOMBIA SAS",
+   "status": "ended",
+   "title": "45/RSE/2330/FURNITURE 3 BUILDINGS CONAT-FUDAT CAUCASIA 0125"
+  },
+  {
+   "award_id": "19C01525P0028",
+   "obligated_usd": 73239.15,
+   "origin": "State award",
+   "recipient": "GRUPO MID SAS",
+   "status": "ended",
+   "title": "46/ESANA-DIEPO/FURNITURE FOR LODGING BUILDING/0125"
+  },
+  {
+   "award_id": "19C01525P0023",
+   "obligated_usd": 58990.62,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "46/ESGON-DIEPO/FURNITURE FOR LODGING BUILDING/0125"
+  },
+  {
+   "award_id": "19RP3825P0157",
+   "obligated_usd": 25859.37,
+   "origin": "State award",
+   "recipient": "REDORANGE LLC",
+   "status": "ended",
+   "title": "INL - VESSEL MAINTENANCE WORKSHOP FURNITURE"
+  },
+  {
+   "award_id": "19C01525P0048",
+   "obligated_usd": 24698.85,
+   "origin": "State award",
+   "recipient": "YACO WORKROOM SAS",
+   "status": "ended",
+   "title": "37/ESCIC/FURNITURE FOR INTELLIGENCE TRAINING SCENARIOS/0125"
+  },
+  {
+   "award_id": "19C01525P0089",
+   "obligated_usd": 19035.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "43/ERAD/PECAT/INDUSTRIAL SECURITY SUPPLIES/042025"
+  },
+  {
+   "award_id": "19C01526K0031",
+   "obligated_usd": 15851.5,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "38- POLARIZED FILM & CURTAINS NEW OFFICE CTG DIJIN 012026"
+  },
+  {
+   "award_id": "19CS8025K0209",
+   "obligated_usd": 10752.56,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01524P0375",
+   "obligated_usd": 3122.8,
+   "origin": "State award",
+   "recipient": "SOLUCIONES EMPRESARIALES ECG S.A.S",
+   "status": "ended",
+   "title": "45/MATTRESSES FOR JUNGLA BASES/1024"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 405955.74,
+  "2026": 15851.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 421807.24,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-furniture-and-fixtures/",
+ "sector": "MISCELLANEOUS FURNITURE AND FIXTURES",
+ "window": "FY2025-FY2027"
+}

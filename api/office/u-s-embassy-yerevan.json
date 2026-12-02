@@ -1,0 +1,97 @@
+{
+ "awards": 62,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAM10023CA0047",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "CHILDREN OF ARMENIA CHARITABLE FUND",
+   "status": "active",
+   "title": "THE PROJECT AIMS AT ENHANCING STUDENTS' ENGLISH LANGUAGE PROFICIENCY AND FOSTERING INTERCULTURAL UNDERSTANDING AND PROVIDING ENGLISH TEACHERS WITH PROFESSIONAL DEVELOPMENT OPPORTUN"
+  },
+  {
+   "award_id": "SAM10026CA0012",
+   "obligated_usd": 166000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "RENOVATE THE KHOREN DER-HAROOTIAN MEMORIAL MUSEUM IN EJMIATSIN TO PROTECT ITS BUILDING AND COLLECTION, RESTORE FULL EXHIBITION CAPACITY, AND CREATE A SUSTAINABLE PERMANENT PRESENTA"
+  },
+  {
+   "award_id": "19AM1025F0316",
+   "obligated_usd": 144920.36,
+   "origin": "State award",
+   "recipient": "\"LIGA INSURANCE\" INSURANCE CLOSE JOINT-STOCK COMPANY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR EMBASSY LOCAL EMPLOYEES"
+  },
+  {
+   "award_id": "19AM1025F0082",
+   "obligated_usd": 137625.03,
+   "origin": "State award",
+   "recipient": "\"LIGA INSURANCE\" INSURANCE CLOSE JOINT-STOCK COMPANY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR EMBASSY LOCAL EMPLOYEES"
+  },
+  {
+   "award_id": "19AM1026F0300",
+   "obligated_usd": 88880.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "POL-ECON-TO2-LEGAL SERV"
+  },
+  {
+   "award_id": "19AM1026F0188",
+   "obligated_usd": 44040.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "POL-ECON-TO1-LEGAL SERV"
+  },
+  {
+   "award_id": "19AM1025F0306",
+   "obligated_usd": 20526.32,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DTO-TASK ORDER 22 FOR MOB"
+  },
+  {
+   "award_id": "19AM1025F0047",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IRM-TASK ORDER 19 FOR MOB"
+  },
+  {
+   "award_id": "19AM1025F0137",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DTO-TASK ORDER 20 FOR MOB"
+  },
+  {
+   "award_id": "19AM1025F0239",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DTO-TASK ORDER 21 FOR MOB"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -415657.09,
+  "2026": -1617837.46,
+  "2027": 0.0
+ },
+ "obligated_usd": -2033494.55,
+ "office": "U.S. EMBASSY YEREVAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-yerevan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72D0T120S00039",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES, OPERATIONS AND MANAGEMENT DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72D0T120S00060",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES,  OPERATIONS AND MANAGEMENT DIVISION AND ITS OBJECTIVES"
+  },
+  {
+   "award_id": "72D0T120S00067",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNITED STATES PERSONAL SERVICES CONTRACT IN SUPPORT OF THE OFFICE OF TRANSITION INITIATIVES,  OPERATIONS AND MANAGEMENT DIVISION AND ITS OBJECTIVES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "office": "USAID DCHA/OTI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-oti/",
+ "window": "FY2025-FY2027"
+}

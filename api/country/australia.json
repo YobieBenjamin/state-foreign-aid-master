@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Australia",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -33334.28,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SOESCI26AC0011",
+   "obligated_usd": 120000.0,
+   "origin": "State award",
+   "recipient": "COMMISSION FOR THE CONSERVATION OF ANTARCTIC MARINE LIVING RESOURCES",
+   "status": "ended",
+   "title": "FY26 COMMISSION FOR THE CONSERVATION OF ANTARCTIC MARINE LIVING RESOURCES (CCAMLR) ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "SOESCI25AC0017",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "COMMISSION FOR THE CONSERVATION OF ANTARCTIC MARINE LIVING RESOURCES",
+   "status": "ended",
+   "title": "FY25 COMMISSION FOR THE CONSERVATION OF ANTARCTIC MARINE LIVING RESOURCES (CCAMLR) ASSESSED CONTRIBUTION"
+  },
+  {
+   "award_id": "19TT1025P0135",
+   "obligated_usd": 46800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ARMADILLO RIOT SHIELDS"
+  },
+  {
+   "award_id": "7200AA24C00079",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL PTY LTD",
+   "status": "ended",
+   "title": "ABACUS CONTROL#FA20241732 FUNDING FOR STORAGE AND HANDLING COSTS OF BRISBANE (AUSTRALIA) AND PORT MORESBY (PAPUA NEW GUINEA) WAREHOUSES"
+  },
+  {
+   "award_id": "SAS20022GR0014",
+   "obligated_usd": -323.68,
+   "origin": "State award",
+   "recipient": "GIR SYMPOSIUM",
+   "status": "ended",
+   "title": "SYMPOSIUM THEMED AROUND 'CHALLENGES OF THE FUTURE'"
+  },
+  {
+   "award_id": "SAS20023GR0003",
+   "obligated_usd": -33010.6,
+   "origin": "State award",
+   "recipient": "MINDEROO FOUNDATION LIMITED",
+   "status": "ended",
+   "title": "COUSIN ENERGY: FIRST NATIONS ANGEL INVESTMENT EXCHANGE - EXCHANGE PROGRAM WILL SEE 10 LEADERS FROM AUSTRALIA TRAVEL TO THE UNITED STATES AND CONNECT WITH PEERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 146476.32,
+  "2026": 86989.4,
+  "2027": 0.0
+ },
+ "obligated_usd": 233465.72,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/australia/",
+ "window": "FY2025-FY2027"
+}

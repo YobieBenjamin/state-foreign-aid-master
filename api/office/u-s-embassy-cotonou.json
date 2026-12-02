@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BN1525P0317",
+   "obligated_usd": 11782.65,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HOTEL ROOM FOR TIBU CHEH FROM MARCH 3 - JUNE 3, 2025"
+  },
+  {
+   "award_id": "19BN1524F0022",
+   "obligated_usd": 655.69,
+   "origin": "State award",
+   "recipient": "L'AFRICAINE DES ASSURANCES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE COVERAGE FOR LE STAFF"
+  },
+  {
+   "award_id": "SBN15024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "ended",
+   "title": "THE PROPOSED PROJECT SEEKS TO ENHANCE BENIN'S ABILITY TO PREVENT AND COMBAT HUMAN TRAFFICKING BY IMPROVING INVESTIGATION AND PROSECUTION CAPACITIES, EXPANDING VICTIM IDENTIFICATION"
+  },
+  {
+   "award_id": "SBN15024GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RESEAU DES FEMMES LEADERS POUR LE DEVELOPPEMENT",
+   "status": "ended",
+   "title": "STRENGTHEN CITIZEN PARTICIPATION AND ELECTED OFFICIALS ACCOUNTABILITY IN THE FOUR COMMUNES OF BEMBEREKE, KALALE, PERERE AND SINENDE"
+  },
+  {
+   "award_id": "SBN15024GR0025",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SOS VILLAGE D'ENFANTS BENIN",
+   "status": "ended",
+   "title": "-IMPROVE HYGIENE AND SANITATION CONDITIONS IN SWAMIKROUMA"
+  },
+  {
+   "award_id": "SBN15024GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FOSTER THE GROWTH AND DEVELOPMENT OF YOUNG PEOPLE BY PROVIDING A SUPPORTIVE LEARNING AND SOCIALIZATION ENVIRONMENT"
+  },
+  {
+   "award_id": "SBN15024GR0024",
+   "obligated_usd": -3440.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVIDE TECHNICAL SUPPORT TO YOUNG PLANTAIN FARMERS IN DANGBO"
+  },
+  {
+   "award_id": "SBN15024GR0023",
+   "obligated_usd": -3540.0,
+   "origin": "State award",
+   "recipient": "BIEN ETRE ET DEVELOPPEMENT DURABLE ONG",
+   "status": "ended",
+   "title": "INCREASE WOMEN'S ECONOMIC EMPOWERMENT AND PROMOTE SUSTAINABLE AGRICULTURAL PRACTICES"
+  },
+  {
+   "award_id": "SBN15024GR0026",
+   "obligated_usd": -3780.0,
+   "origin": "State award",
+   "recipient": "ONG TERRE MERE",
+   "status": "ended",
+   "title": "ENSURE SUSTAINABLE ACCESS TO CLEAN AND SAFE DRINKING WATER FOR STUDENTS AND COMMUNITY MEMBERS IN DEROU GAROU (BANIKOARA)"
+  },
+  {
+   "award_id": "SBN15024GR0028",
+   "obligated_usd": -3840.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVIDE DRINKING WATER FOR CATHERINE PUZZEY HIGH SCHOOL STUDENTS IN BADJOUDE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -34161.66,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -34161.66,
+ "office": "U.S. EMBASSY COTONOU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-cotonou/",
+ "window": "FY2025-FY2027"
+}

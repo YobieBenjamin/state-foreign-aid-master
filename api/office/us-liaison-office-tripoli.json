@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SLY80026GR0012",
+   "obligated_usd": 106000.0,
+   "origin": "State award",
+   "recipient": "SOLIYA INC",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SLY80026GR0003",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "TANMIA 360 ORGANIZATION",
+   "status": "active",
+   "title": "EQUIP 75?100 LIBYAN YOUTH WITH AI-ENABLED DIGITAL, ENGLISH, FREELANCING, AND EMPLOYABILITY SKILLS TO BUILD A WORKFORCE THAT SUPPORTS GROWING U"
+  },
+  {
+   "award_id": "SLY80026GR0008",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "GLOBAL SPORTS PARTNERS INC",
+   "status": "active",
+   "title": "STRENGTHEN BASKETBALL COACHING AND PHYSICAL EDUCATION IN LIBYA THROUGH U"
+  },
+  {
+   "award_id": "SLY80026IN0009",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLY80026IN0015",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLY80026GR0011",
+   "obligated_usd": 99999.0,
+   "origin": "State award",
+   "recipient": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+   "status": "active",
+   "title": "TO STRENGTHEN LIBYA 'S DISASTER PREPAREDNESS BY TRAINING GOVERNMENT OFFICIALS AND UNIVERSITY EXPERTS TO ACCESS AND USE RELIABLE DATA, IMPROVE FLOOD FORECASTING, AND APPLY EARLY WAR"
+  },
+  {
+   "award_id": "SLY80026GR0005",
+   "obligated_usd": 99980.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "EXPAND HANDS-ON STEM AND ROBOTICS EDUCATION FOR LIBYAN YOUTH BY CREATING 40 FTC TEAMS AND FOUR UNIVERSITY FRC HUBS, BUILDING TECHNICAL, LEADERSHIP, AND WORKFORCE SKILLS WHILE STREN"
+  },
+  {
+   "award_id": "SLY80026GR0007",
+   "obligated_usd": 99760.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "EQUIP A GROUP OF LIBYAN YOUTH WITH PRACTICAL WORKFORCE-READINESS, PROBLEM-ANALYSIS, AND BUSINESS-CHALLENGE-SOLVING SKILLS; EXPOSE THEM TO U"
+  },
+  {
+   "award_id": "SLY80026GR0010",
+   "obligated_usd": 99065.0,
+   "origin": "State award",
+   "recipient": "MOOMKEN ORGANIZATION FOR AWARENESS AND MEDIA",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SLY80026IN0013",
+   "obligated_usd": 92500.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "active",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 33360.0,
+  "2026": 938110.15,
+  "2027": 0.0
+ },
+ "obligated_usd": 971470.15,
+ "office": "US LIAISON OFFICE TRIPOLI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/us-liaison-office-tripoli/",
+ "window": "FY2025-FY2027"
+}

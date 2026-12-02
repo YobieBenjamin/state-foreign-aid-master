@@ -1,0 +1,97 @@
+{
+ "awards": 76,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 76,
+ "largest_awards": [
+  {
+   "award_id": "72051422D00001",
+   "obligated_usd": 12605000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "unknown",
+   "title": "THE INCLUSIVE JUSTICE ACTIVITY'S PRINCIPAL PURPOSE IS TO ACQUIRE AND DIRECT AGENCY-SPECIFIED SERVICES TO STRENGTHEN THE CAPACITY OF COLOMBIAN GOVERNMENT INSTITUTIONS AND ACTORS RES"
+  },
+  {
+   "award_id": "72051423IO00001",
+   "obligated_usd": 12126694.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "USAID/COLOMBIA RESTORING OUR FUTURE ACTIVITY AIMS TO ADVANCE RECONCILIATION AND PREVENT REPETITION OF THE CONFLICT BY PROTECTING VICTIMS RIGHTS; SUPPORTING COMPREHENSIVE MEMORY, TR"
+  },
+  {
+   "award_id": "72051422CA00001",
+   "obligated_usd": 11200018.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE INDIGENOUS PEOPLES AND AFRO-COLOMBIAN EMPOWERMENT ACTIVITY IS TO CONTRIBUTE TO INDIGENOUS PEOPLES AND AFRO-COLOMBIANS' SELF-DETERMINED DEVELOPMENT, BY STRENGTHEN"
+  },
+  {
+   "award_id": "72051421CA00001",
+   "obligated_usd": 10910306.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "YRA SEEKS TO SUPPORT THE EFFORTS OF AN ORGANIZATION TO  EQUIP YOUTH IN HIGH RISK ENVIRONMENTS, INCLUDING RETURNED COLOMBIANS AND VENEZUELANS, DISENGAGED CHILD SOLDIERS, AND FORMER "
+  },
+  {
+   "award_id": "72051423D00001",
+   "obligated_usd": 9080000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "unknown",
+   "title": "THE PURPOSE OF THE ACTIVITY IS TO BUILD SUSTAINABLE BUSINESS MODELS FOR COLOMBIA'S NATURE TOURISM SECTOR THAT SUPPORT COMMUNITY DEVELOPMENT, CONSERVE THE COUNTRY'S RICH BIODIVERSIT"
+  },
+  {
+   "award_id": "7200AA21CA00003",
+   "obligated_usd": 9000000.0,
+   "origin": "Former USAID award",
+   "recipient": "PARTNERS OF THE AMERICAS, INC.",
+   "status": "active",
+   "title": "IMPROVE EDUCATION SYSTEMS AND EXPERTISE TO ACHIEVE THE GOVERNMENT OF COLOMBIA'S GOAL OF PROVIDING SUSTAINABLE AND INCLUSIVE QUALITY EDUCATION TO ALL SCHOOL-AGED CHILDREN RESIDING I"
+  },
+  {
+   "award_id": "72051422F00005",
+   "obligated_usd": 9000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO IMPROVE THE SOCIAL AND ECONOMIC INCLUSION OF SEDENTARY MIGRANTS, COLOMBIAN RETURNEES, AND RECEPTOR COMMUNITY MEMBERS"
+  },
+  {
+   "award_id": "72051421F00018",
+   "obligated_usd": 8814000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO OFFER A RAPID RESPONSE TO VENEZUELAN MIGRANTS IN COLOMBIA IMMEDIATE NEEDS AND A MORE METHODICAL, MEDIUM- TO LONG-TERM EFFORT TO STRENGTHEN THE GO"
+  },
+  {
+   "award_id": "72051422D00003",
+   "obligated_usd": 7263000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "unknown",
+   "title": "THE PURPOSE OF THE EF ACTIVITY IS TO ACQUIRE AND DIRECT AGENCY-SPECIFIED SERVICES TO IMPROVE THE SUPPLY AND DEMAND OF FORMAL FINANCIAL SERVICES IN RURAL, UNDERSERVED AND CONFLICT R"
+  },
+  {
+   "award_id": "72051423C00001",
+   "obligated_usd": 5853869.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE GOAL PURSUED IN THE USAID TIERRA DORADA ACTIVITY IS TO REDUCE GREENHOUSE GAS EMISSIONS, PROMOTE BIODIVERSITY CONSERVATION AND SUPPORT LICIT LIVELIHOODS THROUGH THE DEVELOPMENT "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 150122729.46,
+  "2026": -309370.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 149813359.09,
+ "office": "USAID/COLOMBIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-colombia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "72048223FA00001",
+   "obligated_usd": 1300000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO IMPROVE ACCESS TO HIGH-QUALITY; PATIENT-CENTERED CARE FOR DRUG SUSCEPTIBLE   TUBERCULOSIS, DRUG-RESISTANT TB AND TB/HIV SERVICES IN BURMA"
+  },
+  {
+   "award_id": "72048222S00001",
+   "obligated_usd": 88458.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USAID/BURMA OFFSHORE USPSC SENIOR CONFLICT AND GOVERNANCE ADVISOR"
+  },
+  {
+   "award_id": "72048218C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO PROVIDE TECHNICAL ASSISTANCE TO PROMOTE TRANSPARENCY, ACCOUNTABILITY AND PUBLIC CONFIDENCE IN THE LEGAL SYSTEM, ACCESS TO JUSTICE AND RESPECT FOR HUMAN RIGHTS"
+  },
+  {
+   "award_id": "72048220C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PROMOTE CIVILIAN OWNERSHIP OF THE BURMA  ECONOMY BY INCREASING THE SHARE HELD BY RESPONSIBLE, ACCOUNTABLE, AND TRANSPARENT FIRMS"
+  },
+  {
+   "award_id": "72048220C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SUPPORT PUBLIC INTEREST JOURNALISM ORIGINATING FROM LOCAL AND NATIONAL MEDIA HOUSES AND INDEPENDENT JOURNALISTS"
+  },
+  {
+   "award_id": "72048221CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT LEARNERS IN ETHNIC-BASED EDUCATION SYSTEMS IN BURMA TO HAVE IMPROVED LEARNING OUTCOMES IN READING, MATH AND SOCIAL-EMOTIONAL LEARNING"
+  },
+  {
+   "award_id": "72048221F00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BIXAL SOLUTIONS INCORPORATED",
+   "status": "ended",
+   "title": "TASK ORDER TO IMPLEMENT THE USAID  MEL SUPPORT ACTIVITY (MELSA)"
+  },
+  {
+   "award_id": "72048223C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "USAID/BURMA DIVERSITY AND INCLUSION SCHOLARSHIP PROGRAM (DISP)"
+  },
+  {
+   "award_id": "AID482LA1600001",
+   "obligated_usd": -100974.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "STRENGTHENING DEMOCRATIC INSTITUTION"
+  },
+  {
+   "award_id": "AID486A1100010",
+   "obligated_usd": -168960.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "ended",
+   "title": "HUMANITARIAN ASSISTANCE IN CENTRAL BURMA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -501476.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -501476.0,
+ "office": "USAID/BURMA-U.S. EMBASSY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-burma-u-s-embassy/",
+ "window": "FY2025-FY2027"
+}

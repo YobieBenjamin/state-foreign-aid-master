@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM21C0008",
+   "obligated_usd": 1209362.88,
+   "origin": "State award",
+   "recipient": "GUARDIAN LIFE LIMITED",
+   "status": "ended",
+   "title": "AWARD HR LIFE AND HEALTH INSURANCE REQUIREMENT SUPPORT US MISSION JAMAICA TO GUARDIAN LIFE"
+  },
+  {
+   "award_id": "191S4025F0022",
+   "obligated_usd": 198851.3,
+   "origin": "State award",
+   "recipient": "BITUHIT - YOSSI SCHWARTZ INSURANCE AGANCY",
+   "status": "ended",
+   "title": "GOV MANDATORY INSURANCES PER LOCAL LAW"
+  },
+  {
+   "award_id": "19UZ8025F0024",
+   "obligated_usd": 141400.0,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC MEDICAL INSURANCE FOR LE STAFF (DEPARTMENT OF STATE)"
+  },
+  {
+   "award_id": "19PM0726P0294",
+   "obligated_usd": 136000.0,
+   "origin": "State award",
+   "recipient": "ASEGURADORA ANCON, S.A.",
+   "status": "ended",
+   "title": "HELICOPTER INSURANCE"
+  },
+  {
+   "award_id": "19GE5026F0445",
+   "obligated_usd": 74642.31,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "19CS8025P0289",
+   "obligated_usd": 25955.84,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15132210: SPLIT HR ANNUAL RENEWAL OF WORK INSURANCE POLICY FOR LES"
+  },
+  {
+   "award_id": "19M05525P0187",
+   "obligated_usd": 25419.97,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL INSURANCE FOR RABAT SERVICED GOV 2025"
+  },
+  {
+   "award_id": "19NS5025P0481",
+   "obligated_usd": 18944.99,
+   "origin": "State award",
+   "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
+   "status": "ended",
+   "title": "SOR INSURANCE"
+  },
+  {
+   "award_id": "19LE2025F0036",
+   "obligated_usd": 15484.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OPTION YEAR TWO OF THE FLEET INSURANCE SERVICES CONTRACT"
+  },
+  {
+   "award_id": "19TS8025P0426",
+   "obligated_usd": 12862.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GSO/MOTORPOOL INSURANCE RENEWAL FOR EMBASSY FLEET 2024/2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1065192.66,
+  "2026": 774976.51,
+  "2027": 39.94
+ },
+ "obligated_usd": 1840209.11,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-insurance-programs-other/",
+ "sector": "SOCIAL- GOVERNMENT INSURANCE PROGRAMS: OTHER",
+ "window": "FY2025-FY2027"
+}

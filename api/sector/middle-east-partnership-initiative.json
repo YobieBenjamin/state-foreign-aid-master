@@ -1,0 +1,97 @@
+{
+ "awards": 52,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SNEAAC23CA0036",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "LEBANESE AMERICAN UNIVERSITY",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC23CA0038",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC23CA0040",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC22CA0009",
+   "obligated_usd": 2880000.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO RECRUIT QUALIFIED STUDENTS FOR THE TOMORROW'S LEADERS UNDERGRADUATE AND GRADUATE PROGRAMS"
+  },
+  {
+   "award_id": "SNEAAC23CA0013",
+   "obligated_usd": 2425000.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE TOMORROWS LEADERS UNDERGRADUATE STUDY ABROAD PROGRAM PROVIDES APPROXIMATELY 60 QUALIFIED STUDENTS WITH THE OPPORTUNITY TO CONDUCT ONE SEMESTER OF STUDY AT AN U"
+  },
+  {
+   "award_id": "SMO55523GR0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTRE FOR ENTREPREUNARIAL AND EXECUTIVE DEVELOPMENT MAROC",
+   "status": "ended",
+   "title": "ENTREPRENEURIAL AND PARTICIPATIVE DEVELOPMENT IN THE NORTH REGION OF MOROCCO"
+  },
+  {
+   "award_id": "SMO55523GR0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SIMSIM-PARTICIPATION CITOYENNE",
+   "status": "ended",
+   "title": "SUPPORT AND MONITOR THE PROGRESS OF THE PARLIAMENT OPENNESS IN THE FRAMEWORK OF THE OPEN GOVERNMENT PARTNERSHIP INITIATIVE"
+  },
+  {
+   "award_id": "SMO55524GR0080",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LEADERS ORGANIZATION",
+   "status": "ended",
+   "title": "THE WEST BANK TECH BOOST PROJECT AIMS TO STRENGTHEN THE PALESTINIAN TECH ECOSYSTEM BY DEVELOPING THE INTERNATIONALIZATION POTENTIAL OF TECH AND TECH-ENABLED STARTUPS"
+  },
+  {
+   "award_id": "SMO55524GR0085",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TAHALUF CONSULTING AND CAPACITY DEVELOPMENT",
+   "status": "ended",
+   "title": "PROVIDING ADVANCED TRAINING AND MENTORSHIP IN ICT, DIGITAL MARKETING, AND GRAPHIC DESIGN IN ADDITION TO MANAGEMENT AND LEADERSHIP SKILLS TO 50 YOUNG WOMEN, LAST YEAR UNIVERSITY STU"
+  },
+  {
+   "award_id": "SMO55524GR0086",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OPEN TUNISIA",
+   "status": "ended",
+   "title": "THE PROGRAM WILL INCREASE AWARENESS AND KNOWLEDGE OF DIGITAL ENTREPRENEURSHIP AMONG 90 UNIVERSITY STUDENTS AND WOMEN RESEARCHERS FROM MARGINALIZED REGIONS WITH HIGH STUDENT PRESENC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16657578.31,
+  "2026": -6465690.53,
+  "2027": 0.0
+ },
+ "obligated_usd": 10191887.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/middle-east-partnership-initiative/",
+ "sector": "MIDDLE EAST PARTNERSHIP INITIATIVE",
+ "window": "FY2025-FY2027"
+}

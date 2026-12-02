@@ -1,0 +1,99 @@
+{
+ "awards": 38,
+ "awards_covering_other_countries": 2,
+ "country": "Taiwan",
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3778618.45,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0008",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "SAQMIP24CA5419",
+   "obligated_usd": 24190000.0,
+   "origin": "State award",
+   "recipient": "CQR INC.",
+   "status": "active",
+   "title": "THE CLOUD GLOBAL PROGRAM IS DESIGNED TO INCREASE PARTNERS' CYBER RESILIENCY, WITH A FOCUS ON UPGRADING ITS DATA SERVICES AND CLOUD-BASED BACK-UPS"
+  },
+  {
+   "award_id": "SAQMIP24CA5363",
+   "obligated_usd": 8996257.82,
+   "origin": "State award",
+   "recipient": "AMERICAN NATIONAL STANDARDS INSTITUTE INCORPORATED",
+   "status": "active",
+   "title": "THE GLOBAL ICT AND CET STANDARDS PROGRAM AIMS TO SUPPORT AN INTERNATIONAL STANDARDS DEVELOPMENT PROCESS GROUNDED IN TRANSPARENCY, PRIVATE SECTOR LEADERSHIP AND PUBLIC SECTOR SUPPOR"
+  },
+  {
+   "award_id": "SAQMMA26CA0448",
+   "obligated_usd": 8820372.59,
+   "origin": "State award",
+   "recipient": "DEVELOPMENT GATEWAY INC",
+   "status": "active",
+   "title": "THE FUELING AI INNOVATION AND ADOPTION PROGRAM (FAIIA) ADDRESSES FOUNDATIONAL BARRIERS TO AI DEPLOYMENT AND ADOPTION ABROAD"
+  },
+  {
+   "award_id": "SAQMMA26CA0480",
+   "obligated_usd": 6493425.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "PROJECT RISE DELIVERS A FLEXIBLE PORTFOLIO OF ACTIVITIES?RANGING FROM ASSESSMENTS AND TECHNICAL ADVISORY SUPPORT TO PILOTS, TRUSTED TECHNOLOGY PROCUREMENT AND DEPLOYMENT, AND INSTI"
+  },
+  {
+   "award_id": "19AQMM22F4233",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN INSTITUTE IN TAIWAN",
+   "status": "active",
+   "title": "AIT GCTF TO"
+  },
+  {
+   "award_id": "SAQMIP25CA0019",
+   "obligated_usd": 2466250.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "TO BUILD SOCIAL COHESION BETWEEN AT-RISK GROUPS IN NORTHERN GHANA AND NORTHERN COTE D?IVOIRE BY IMPROVING EQUITABLE ACCESS TO LIVELIHOODS IN COMMUNITIES HOSTING REFUGEES AND ASYLUM"
+  },
+  {
+   "award_id": "SAQMMA26CA0285",
+   "obligated_usd": 2442032.0,
+   "origin": "State award",
+   "recipient": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+   "status": "active",
+   "title": "STRENGTHEN LEGAL AND REGULATORY FRAMEWORKS, INSTITUTIONAL AND INDUSTRY COMPLIANCE, AND DATA?DRIVEN ENFORCEMENT CAPABILITIES TO PREVENT THE PROLIFERATION OF WMD?RELATED, DEFENSE, AN"
+  },
+  {
+   "award_id": "SAQMIP24CA5367",
+   "obligated_usd": 2250000.0,
+   "origin": "State award",
+   "recipient": "FPF EDUCATION AND INNOVATION FOUNDATION",
+   "status": "active",
+   "title": "TO INCREASE THE CAPACITY OF PARTNER COUNTRIES TO DEVELOP, ADOPT, AND IMPLEMENT LEGAL FRAMEWORKS THAT PROTECT INDIVIDUAL DATA PRIVACY WHILE EDUCATING KEY STAKEHOLDERS AND ENABLING T"
+  },
+  {
+   "award_id": "SAQMMA26CA0241",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "U.S. TELECOMMUNICATIONS TRAINING INSTITUTE, INC.",
+   "status": "active",
+   "title": "TO SUPPORT FOREIGN PARTNERS IN DEVELOPING ROBUST ICT POLICIES THAT COUNTER CHINESE COMMUNIST PARTY MARKET MANIPULATION, SECURE TRUSTED SUPPLY CHAINS, ADVANCE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6843041.0,
+  "2026": 104772540.85,
+  "2027": 148000.0
+ },
+ "obligated_usd": 111763581.85,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/taiwan/",
+ "window": "FY2025-FY2027"
+}

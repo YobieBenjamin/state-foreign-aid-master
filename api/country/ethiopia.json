@@ -1,0 +1,99 @@
+{
+ "awards": 227,
+ "awards_covering_other_countries": 0,
+ "country": "Ethiopia",
+ "currently_funded": 24,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -48971916.95,
+ "former_usaid": 156,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0105",
+   "obligated_usd": 723073000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "DELIVERY OF LIFE-SAVING FOOD AND NUTRITION ASSISTANCE WHILE IMPROVING COORDINATION, REDUCING FUNDING FRAGMENTATION, AND STRENGTHENING ACCOUNTABILITY AND PERFORMANCE OVERSIGHT"
+  },
+  {
+   "award_id": "SFEXFA26CA0102",
+   "obligated_usd": 218744229.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO SAVE LIVES AND PROTECT THE WELLBEING OF CRISIS-AFFECTED CHILDREN, WOMEN, AND FAMILIES BY DELIVERING TIMELY, EQUITABLE, AND COORDINATED LIFESAVING ASSISTANCE ACR"
+  },
+  {
+   "award_id": "720BHA23CA00003",
+   "obligated_usd": 55283020.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO PEOPLE FACING SEVERE ACUTE FOOD INSECURITY IN ETHIOPIA"
+  },
+  {
+   "award_id": "720BHA24IO00114",
+   "obligated_usd": 49400947.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FY24 NEW IDA AWARD TO WFP FOR NUTRITION (CSP ACTIVITY 2 AND 3) SECTORS"
+  },
+  {
+   "award_id": "SAQMMA26CA0317",
+   "obligated_usd": 34707267.0,
+   "origin": "State award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH, INC.",
+   "status": "active",
+   "title": "THIS PROGRAM STRENGTHENS HEALTH SYSTEM RESILIENCE BY IMPROVING FACILITY MANAGEMENT, SUPPLY CHAINS, LEADERSHIP, SURVEILLANCE, LABORATORY QUALITY, AND DOMESTIC RESOURCE MOBILIZATION "
+  },
+  {
+   "award_id": "SFEXFA26CA0192",
+   "obligated_usd": 28316559.38,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO AWARD CRS ETHIOPIA (APS 72DFFP20APS00003) JOINT EMERGENCY OPERATION (JEOP) FOR FOOD ASSISTANCE IN ETHIOPIA"
+  },
+  {
+   "award_id": "720BHA25IO00011",
+   "obligated_usd": 18013620.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "NEW FY25 TII AWARD FOR $18,013,620"
+  },
+  {
+   "award_id": "72066323C00003",
+   "obligated_usd": 17000000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "TO AWARD NEW CONTRACT FOR USAID/ETHIOPIA FEED THE FUTURE ETHIOPIA FOOD & AGRICULTURE SYSTEM TRANSFORMATION (FAST) ACTIVITY"
+  },
+  {
+   "award_id": "72066324C00004",
+   "obligated_usd": 14043878.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH, INC.",
+   "status": "active",
+   "title": "CONTRACT FOR USAID SUPPLY CHAIN STRENGTHENING ACTIVITY WITH A TOTAL ESTIMATED BUDGET OF $ 42,699,619 OVER FIVE YEARS"
+  },
+  {
+   "award_id": "72066323CA00005",
+   "obligated_usd": 11000000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "PROVIDE SUPPORT TO ADDRESS THE PUBLIC PURPOSE OF IMPROVING NUTRITIONAL OUTCOMES TO IMPROVE THE NUTRITIONAL STATUS OF   WOMEN AND CHILDREN THROUGH IMPROVING APPROPRIATE NUTRITIONAL "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 199394715.88,
+  "2026": 1155900380.47,
+  "2027": 0.0
+ },
+ "obligated_usd": 1355295096.35,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ethiopia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 64,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SOESCI26AC0002",
+   "obligated_usd": 52403000.0,
+   "origin": "State award",
+   "recipient": "GREAT LAKES FISHERY COMMISSION",
+   "status": "ended",
+   "title": "GLFC (GREAT LAKES FISHERY COMMISSION) ASSESSED CONTRIBUTION PAYMENT FOR FY26"
+  },
+  {
+   "award_id": "SOESCI25AC0001",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "GREAT LAKES FISHERY COMMISSION",
+   "status": "ended",
+   "title": "GLFC (GREAT LAKES FISHERY COMMISSION) ASSESSED CONTRIBUTION PAYMENT FOR FY25"
+  },
+  {
+   "award_id": "SOESCI26AC0003",
+   "obligated_usd": 5211907.37,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL PACIFIC HALIBUT COMMISSION",
+   "status": "ended",
+   "title": "IPHC (INTERNATIONAL PACIFIC HALIBUT COMMISSION) ASSESSED CONTRIBUTION PAYMENT FOR FY26"
+  },
+  {
+   "award_id": "SOESCI25AC0002",
+   "obligated_usd": 5030833.92,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL PACIFIC HALIBUT COMMISSION",
+   "status": "ended",
+   "title": "IPHC (INTERNATIONAL PACIFIC HALIBUT COMMISSION) ASSESSED CONTRIBUTION PAYMENT FOR FY25- PARTIAL PAYMENT"
+  },
+  {
+   "award_id": "SOESCI25AC0020",
+   "obligated_usd": 1851595.12,
+   "origin": "State award",
+   "recipient": "PACIFIC SALMON COMMISSION",
+   "status": "ended",
+   "title": "PACIFIC SALMON COMMISSION (PSC) ASSESSED CONTRIBUTION FOR FY25"
+  },
+  {
+   "award_id": "SOESCI25AC0009",
+   "obligated_usd": 1746553.0,
+   "origin": "State award",
+   "recipient": "INTER-AMERICAN TROPICAL TUNA COMMISSION",
+   "status": "ended",
+   "title": "INTER-AMERICAN TROPICAL TUNA COMMISSION (IATTC) ASSESSED CONTRIBUTION PAYMENT FOR FY25"
+  },
+  {
+   "award_id": "SOESCI26AC0004",
+   "obligated_usd": 1746553.0,
+   "origin": "State award",
+   "recipient": "INTER-AMERICAN TROPICAL TUNA COMMISSION",
+   "status": "ended",
+   "title": "INTER-AMERICAN TROPICAL TUNA COMMISSION (IATTC) ASSESSED CONTRIBUTION PAYMENT FOR FY26"
+  },
+  {
+   "award_id": "SOESCI26AC0020",
+   "obligated_usd": 1036885.64,
+   "origin": "State award",
+   "recipient": "PACIFIC SALMON COMMISSION",
+   "status": "ended",
+   "title": "PACIFIC SALMON COMMISSION (PSC) ASSESSED CONTRIBUTION FOR FY26"
+  },
+  {
+   "award_id": "SOESCI26AC0019",
+   "obligated_usd": 835953.0,
+   "origin": "State award",
+   "recipient": "WESTERN AND CENTRAL PACIFIC FISHERIES COMMISSION",
+   "status": "ended",
+   "title": "FY26 WCPFC (WESTERN AND CENTRAL PACIFIC FISHERIES COMMISSION) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SOESCI25AC0013",
+   "obligated_usd": 762841.0,
+   "origin": "State award",
+   "recipient": "WESTERN AND CENTRAL PACIFIC FISHERIES COMMISSION",
+   "status": "ended",
+   "title": "FY25 WCPFC (WESTERN AND CENTRAL PACIFIC FISHERIES COMMISSION) ASSESSED CONTRIBUTION PAYMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 63236066.66,
+  "2026": 64964106.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 128200173.39,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-fisheries-commissions/",
+ "sector": "INTERNATIONAL FISHERIES COMMISSIONS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 26,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19KE5026P1555",
+   "obligated_usd": 71738.0,
+   "origin": "State award",
+   "recipient": "DELL FEDERAL SYSTEMS L.P",
+   "status": "ended",
+   "title": "DEA-SIU-POLICE: LAPTOPS"
+  },
+  {
+   "award_id": "19KE5026P1759",
+   "obligated_usd": 44850.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEA-NIR LAB DRUG TESTING EQUIPMENT"
+  },
+  {
+   "award_id": "19KE5026P1577",
+   "obligated_usd": 33979.8,
+   "origin": "State award",
+   "recipient": "AGILE CLOUD LIMITED",
+   "status": "ended",
+   "title": "SERVER"
+  },
+  {
+   "award_id": "19KE5026P0827",
+   "obligated_usd": 31111.08,
+   "origin": "State award",
+   "recipient": "PEN-LINK, LTD",
+   "status": "ended",
+   "title": "RENEWAL OF PENLINK /X(PLX) SOFTWARE L"
+  },
+  {
+   "award_id": "19KE5025P0304",
+   "obligated_usd": 27810.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF CELL PHONES CASES, ADAPTER, ETC"
+  },
+  {
+   "award_id": "19KE5026P1149",
+   "obligated_usd": 25113.98,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE EQUIPMENT AND LICENSE FOR A DEA-SIU"
+  },
+  {
+   "award_id": "19KE5025F0194",
+   "obligated_usd": 24751.7,
+   "origin": "State award",
+   "recipient": "UAP LIFE ASSURANCE LTD",
+   "status": "ended",
+   "title": "DOS Q1 - LE STAFF LIFE/DISABILITY INSURANCE PREMIUMS ESTIMATES (NOV 15, 2024, TO FEB 14, 2025)"
+  },
+  {
+   "award_id": "19KE5025P1145",
+   "obligated_usd": 22623.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19KE5026P1411",
+   "obligated_usd": 17530.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DOJ/OPDAT: AUDIO RECORDING & TRANSCRIPTION EQUIPMENT"
+  },
+  {
+   "award_id": "19KE5026P0853",
+   "obligated_usd": 15799.78,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EXBS SGC BILL TECHNICAL REVIEW JUNE 15-19"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -326107.75,
+  "2026": 240122.64,
+  "2027": 0.0
+ },
+ "obligated_usd": -85985.11,
+ "office": "AMERICAN EMBASSY NAIROBI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-nairobi/",
+ "window": "FY2025-FY2027"
+}

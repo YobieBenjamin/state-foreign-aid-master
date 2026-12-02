@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP22CA0072",
+   "obligated_usd": 493340.0,
+   "origin": "State award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "ended",
+   "title": "WOMEN-LED AND GENDER-RESPONSIVE NETWORKS AND COALITIONS ARE SUPPORTED TO IMPLEMENT AND SCALE-UP COMMUNITY-LED, STEM-INFORMED SOLUTIONS THAT MITIGATE OR PROMOTE ADAPTATION TO THE NE"
+  },
+  {
+   "award_id": "SAQMIP24CA5060",
+   "obligated_usd": 296004.0,
+   "origin": "State award",
+   "recipient": "SAFERWORLD",
+   "status": "ended",
+   "title": "TO ADVANCE THE WOMEN, PEACE, AND SECURITY (WPS) AGENDA BY ENHANCING THE CAPACITY, TECHNICAL EXPERTISE, CIVIL SOCIETY INCLUSION AND ENGAGEMENT, NETWORK, KNOWLEDGE AND SUSTAINABILITY"
+  },
+  {
+   "award_id": "SLMAQM21CA3368",
+   "obligated_usd": 98668.0,
+   "origin": "State award",
+   "recipient": "SEARCH FOR COMMON GROUND",
+   "status": "ended",
+   "title": "ADVANCE LOCALLY DESIGNED WPS INITIATIVES IN FIVE COUNTRIES"
+  },
+  {
+   "award_id": "SAQMIP22CA0078",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "TO STRENGTHEN WOMENS ECONOMIC SECURITY BY SUPPORTING WOMENS CHAMBERS OF COMMERCE AND BUSINESS ASSOCIATIONS THROUGH LOCALLY DESIGNED AND LED RESPONSES TO BUILDING GENDER RESPONSIVE "
+  },
+  {
+   "award_id": "SAQMIP22CA0195",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COOPERATIVE FOR ASSISTANCE AND RELIEF EVERYWHERE, INC.",
+   "status": "ended",
+   "title": "WOMEN ARE ECONOMICALLY SECURE AND EQUITABLE PARTICIPATE IN TRADE AND BUSINESS"
+  },
+  {
+   "award_id": "SAQMIP23CA0271",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SEARCH FOR COMMON GROUND",
+   "status": "ended",
+   "title": "TO ADVANCE WOMEN-LED AND MULTISECTORAL PREVENTION, PROTECTION, AND RESPONSE TO TECHNOLOGY-FACILITATED GENDER-BASED VIOLENCE (TFGBV) TO FOSTER SAFE, MEANINGFUL ONLINE ENGAGEMENT AND"
+  },
+  {
+   "award_id": "SAQMIP23CA0280",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "ended",
+   "title": "TO EXPAND INTEGRATION OF WOMEN, PEACE AND SECURITY (WPS) ACROSS PEACE AND SECURITY EFFORTS THROUGH A CONSOLIDATED GLOBAL NETWORK OF WPS CHAMPIONS WITH THE EXPERTISE, SUPPORT, AND P"
+  },
+  {
+   "award_id": "SAQMIP23CA0383",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "STICHTING HIVOS (HUMANISTISCH INSTITUUT VOOR ONTWIKKELINGS SAMENWERKING)",
+   "status": "ended",
+   "title": "TO FOSTER AND ELEVATE A DIVERSE MOVEMENT OF GIRL-CENTERED CLIMATE ACTION TO LEAD, SHAPE, AND INFORM EQUITABLE, INCLUSIVE CLIMATE POLICIES AND ACTIONS"
+  },
+  {
+   "award_id": "SAQMIP23GR0382",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VITAL VOICES GLOBAL PARTNERSHIP INC",
+   "status": "ended",
+   "title": "TO STRENGTHEN WOMENS ECONOMIC SECURITY BY SUPPORTING WOMEN ENTREPRENEURS AND LEADERS THROUGH NETWORKING, MENTORSHIP, AND PROFESSIONAL DEVELOPMENT OPPORTUNITIES"
+  },
+  {
+   "award_id": "SLMAQM20CA2116",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MERCY CORPS",
+   "status": "ended",
+   "title": "TO SUPPORT WOMEN IN SUDAN TO PREVENT AND MITIGATE VIOLENCE AND CONFLICT AND PARTICIPATE IN DECISION-MAKING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 794492.2,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 794492.2,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-of-global-women-s-issues/",
+ "sector": "OFFICE OF GLOBAL WOMEN'S ISSUES",
+ "window": "FY2025-FY2027"
+}

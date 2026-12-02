@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SUY60026GR0009",
+   "obligated_usd": 210000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO RESTORE THE MUSEO DEL FUTBOL AT ESTADIO CENTENARIO, PRESERVING ITS 1930 WORLD CUP HERITAGE AND HONORING THE HISTORIC TIES BETWEEN URUGUAY AND THE UNITED STATES AS WORLD CUP HOST"
+  },
+  {
+   "award_id": "19UY6025P0361",
+   "obligated_usd": 29000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ODC - HAP DONATION #88963 MOH MICROSCOPE"
+  },
+  {
+   "award_id": "SUY60024CA0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ALIANZA CULTURAL URUGUAY ESTADOS UNIDOS DE AMERICA",
+   "status": "active",
+   "title": "THIS CA AIMS TO SUPPORT URUGUAY IN ESTABLISHING A CIVIL SPACE AGENCY, BUILDING CAPACITY IN SPACE-RELATED FIELDS, STRENGTHENING SPACE EDUCATION PROGRAMS, AND INCREASING ECONOMIC DIV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 29000.0,
+  "2026": 210000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 239000.0,
+ "office": "U.S. EMBASSY MONTEVIDEO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-montevideo/",
+ "window": "FY2025-FY2027"
+}

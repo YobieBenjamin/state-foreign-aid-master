@@ -1,0 +1,43 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 0,
+ "country": "Vanuatu",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -100000.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72049225GR00003",
+   "obligated_usd": 250000.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "USAID/BHA RESPONSE TO DECLARATION OF HUMANITARIAN NEED FOR EARTHQUAKE IN VANUATU"
+  },
+  {
+   "award_id": "19AQMM21F4549",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ACADEMI TRAINING CENTER LLC",
+   "status": "ended",
+   "title": "SENIOR ADVISOR IN VANUATU"
+  },
+  {
+   "award_id": "SPP50024GR0012",
+   "obligated_usd": -100000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IS TO IMPLEMENT THE REHABILITATION PROGRAM (MANGROVE PLANTING, VETIVER GRASS PLANTING AND CORAL PLANTING) AND YOUTH MENTORSHIP, VANUATU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 250000.0,
+  "2026": -100000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 150000.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/vanuatu/",
+ "window": "FY2025-FY2027"
+}

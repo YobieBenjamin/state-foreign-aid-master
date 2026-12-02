@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "AID667C1400001",
+   "obligated_usd": 6000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "IGF::CL::IGF-THE GOAL OF THIS PROGRAM IS TO PROVIDE A QUICK RESPONSE MECHANISM TO SUPPORT THE ADMINISTRATION'S EFFORT TO SEEK CREATIVE AND FLEXIBLE PROGRAMS TO ADDRESS NEEDS IN SUD"
+  },
+  {
+   "award_id": "72066725S00003",
+   "obligated_usd": 227862.41,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR A U"
+  },
+  {
+   "award_id": "72066725S00001",
+   "obligated_usd": 136661.71,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO CREATE A CONTRACT FOR THE USAID/SUDAN OFM CONTROLLER"
+  },
+  {
+   "award_id": "72066722F00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PANAGORA GROUP INC.",
+   "status": "ended",
+   "title": "TASK ORDER - USAID/SUDAN MONITORING, EVALUATION AND LEARNING ACTIVITY"
+  },
+  {
+   "award_id": "72066722S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "STATEMENT OF DUTIES SUDANS REMOVAL FROM THE STATE SPONSORED TERRORISM SST LIST HAS ENHANCED THE COUNTRYS ROLE AS A MAJOR STRATEGIC PLAYER IN AFRICA AND IMPORTANCE AS A GEO-POLITICA"
+  },
+  {
+   "award_id": "72066722S00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "U"
+  },
+  {
+   "award_id": "72066722S00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "DG SUPPORT SERVICE FOR A U"
+  },
+  {
+   "award_id": "72066722S00006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS USPSC HEALTH ADVISOR SUPPORT FOR THE PERIOD OCTOBER 14, 2022 UP TO OCTOBER 13, 2024"
+  },
+  {
+   "award_id": "72066724C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SIX MONTHS CONTRACT FOR FINANCIAL MANAGEMENT ADVISOR, FROM AUGUST 05, 2024 TO FEBRUARY 04,2025"
+  },
+  {
+   "award_id": "72066724C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SINGLE SOURCE SIX MONTH SHORT TERM PERSONAL SERVICES CONTRACTOR PSC CONTRACT TO PROVIDE DEMOCRACY AND GOVERNANCE DG MANAGEMENT SERVICES INCLUDING DESIGN IMPLEMENTATION AND MONITORI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6332714.21,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 6332714.21,
+ "office": "USAID/SUDAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sudan/",
+ "window": "FY2025-FY2027"
+}

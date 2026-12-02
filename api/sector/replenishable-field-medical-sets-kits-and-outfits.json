@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19MD7026P0054",
+   "obligated_usd": 67000.0,
+   "origin": "State award",
+   "recipient": "TRI-TECH FORENSICS, INC.",
+   "status": "ended",
+   "title": "INL - MEDICAL EQUIPMENT FOR SWAT"
+  },
+  {
+   "award_id": "72012125P00002",
+   "obligated_usd": 64299.06,
+   "origin": "Former USAID award",
+   "recipient": "ALTITUDE TECHNOLOGIES INC.",
+   "status": "ended",
+   "title": "FIRST AID KITS (IFAKS AND VFAKS) FOR THE US EMBASSY KYIV"
+  },
+  {
+   "award_id": "19ES6027P0019",
+   "obligated_usd": 16810.4,
+   "origin": "State award",
+   "recipient": "GALLS, LLC",
+   "status": "ended",
+   "title": "INL ES - RMLI - MARITIME ASSAULT KIT CCR F/ STORM/PR15834295"
+  },
+  {
+   "award_id": "19MX9025P0040",
+   "obligated_usd": 10579.0,
+   "origin": "State award",
+   "recipient": "CON10GENCY CONSULTING, LLC",
+   "status": "ended",
+   "title": "MEX-INL-IN41MX70-FIRST AID KITS FOR INL-USMS FICAP TRNG"
+  },
+  {
+   "award_id": "19AQMM22C0161",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "ended",
+   "title": "ARMENIA PEACEKEEPING EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMM22D0062",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
+   "status": "unknown",
+   "title": "INL KYIV MEDICAL KITS AND SUPPLIES IDIQ"
+  },
+  {
+   "award_id": "19ES6024P0359",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "REDORANGE LLC",
+   "status": "ended",
+   "title": "INL - MEDICAL FIRST AID KITS FOR COASTAL POLICE (PNC)-19ES6024P0359"
+  },
+  {
+   "award_id": "19PK3324P1581",
+   "obligated_usd": -91545.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INVESTIGATION KITS FOR KP POLICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -16667.44,
+  "2026": 67000.0,
+  "2027": 16810.4
+ },
+ "obligated_usd": 67142.96,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/replenishable-field-medical-sets-kits-and-outfits/",
+ "sector": "REPLENISHABLE FIELD MEDICAL SETS, KITS, AND OUTFITS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19MX9025P0056",
+   "obligated_usd": 116000.0,
+   "origin": "State award",
+   "recipient": "BEAVERFIT NORTH AMERICA LLC",
+   "status": "ended",
+   "title": "IN23MX66-PERFORMANCE LOCKER CONTAINER GYM_ AWARD"
+  },
+  {
+   "award_id": "19M16025P0148",
+   "obligated_usd": 10706.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GYM AND OFFICE SUPPLIES FOR USAID MALAWI"
+  },
+  {
+   "award_id": "19C01525P0059",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "45/GYM ELEMENTS FOR JUNGLA/0225"
+  },
+  {
+   "award_id": "72066824P00051",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD HAWKS COMPANY",
+   "status": "ended",
+   "title": "PURCHASE AND DELIVERY OF ASSORTED GYM EQUIPMENT FOR US EMBASSY JUBA, SOUTH SUDAN"
+  },
+  {
+   "award_id": "72026324M00002",
+   "obligated_usd": -522.14,
+   "origin": "Former USAID award",
+   "recipient": "LIFE FITNESS SALES, INC.",
+   "status": "ended",
+   "title": "PURCHASING GYM EQUIPMENT FOR THE USAID BUILDING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 126184.23,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 126184.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/recreational-and-gymnastic-equipment/",
+ "sector": "RECREATIONAL AND GYMNASTIC EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

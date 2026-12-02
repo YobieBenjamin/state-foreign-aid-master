@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25C0029",
+   "obligated_usd": 726750.0,
+   "origin": "State award",
+   "recipient": "COMPANIA HOTELERA SALVADORENA SA",
+   "status": "ended",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $468,900"
+  },
+  {
+   "award_id": "191NLE26C0030",
+   "obligated_usd": 207180.0,
+   "origin": "State award",
+   "recipient": "COMPANIA HOTELERA SALVADORENA SA",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $207,180"
+  },
+  {
+   "award_id": "19ES6026P0400",
+   "obligated_usd": 37570.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CATERING SERVICE"
+  },
+  {
+   "award_id": "19VE3026P0243",
+   "obligated_usd": 24048.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DHR - MEALS AND WATER FOR DART OPERATION SUPPORT"
+  },
+  {
+   "award_id": "19GE2124P0726",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "F/CARE:   CSA FOOD/BEVERAGE SERVICES"
+  },
+  {
+   "award_id": "72052023A00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "BPA CAFETERIA SERVICES FOR USAID ACTIVITIES"
+  },
+  {
+   "award_id": "72026324P00040",
+   "obligated_usd": -536.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MISSION IFTAR AT MDV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 488364.0,
+  "2026": 526648.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1015012.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-food/",
+ "sector": "HOUSEKEEPING- FOOD",
+ "window": "FY2025-FY2027"
+}

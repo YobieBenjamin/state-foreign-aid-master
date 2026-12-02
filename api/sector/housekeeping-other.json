@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19M16025P1501",
+   "obligated_usd": 55474.42,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH COLLECTION"
+  },
+  {
+   "award_id": "19CG5025P0863",
+   "obligated_usd": 29250.0,
+   "origin": "State award",
+   "recipient": "MAMA NA BANA",
+   "status": "ended",
+   "title": "GSO/PROP: REPATRIATION DECOMMISSIONING-ASSET MOVE"
+  },
+  {
+   "award_id": "191V1025P0768",
+   "obligated_usd": 10792.79,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "R09: DECOMMISSIONING WORKS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 67933.77,
+  "2026": 27583.44,
+  "2027": 0.0
+ },
+ "obligated_usd": 95517.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-other/",
+ "sector": "HOUSEKEEPING- OTHER",
+ "window": "FY2025-FY2027"
+}

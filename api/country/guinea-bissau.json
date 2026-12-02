@@ -1,0 +1,59 @@
+{
+ "awards": 5,
+ "awards_covering_other_countries": 0,
+ "country": "Guinea-Bissau",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -18650.0,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA24CA0053",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $1,000,000"
+  },
+  {
+   "award_id": "SSG20024GR0052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ADDRESS THE SHORTAGE OF EDUCATIONAL FACILITIES IN QUEBO, CONSTRUCT TWO CLASSROOMS IN A SCHOOL FOCUSED ON ENVIRONMENTAL PROTECTION AND SUSTAINABLE DEVELOPMENT"
+  },
+  {
+   "award_id": "SSG20024GR0053",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENHANCE THE EDUCATIONAL EXPERIENCE BY PROVIDING A SAFER, MORE EFFICIENT, AND SUPPORTIVE ENVIRONMENT FOR STUDENTS"
+  },
+  {
+   "award_id": "SSG20018GR0023",
+   "obligated_usd": -6250.0,
+   "origin": "State award",
+   "recipient": "AD - ACCAO PARA O DESENVOLVIMENTO",
+   "status": "ended",
+   "title": "SUPPORT LIVELIHOODS ACTIVITIES FOR REFUGEES WHO FLED SENEGAL S CASAMANCE REGION AND SOUGHT SHELTER IN GUINEA BISSAU"
+  },
+  {
+   "award_id": "SPRMCO22GR0336",
+   "obligated_usd": -12400.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO PROMOTE SOCIOECONOMIC EMPOWERMENT OF URBAN WOMEN AND GIRL REFUGEES IN BISSAU IN ORDER TO FACILITATE THEIR LOCAL INTEGRATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 481350.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 481350.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guinea-bissau/",
+ "window": "FY2025-FY2027"
+}

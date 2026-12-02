@@ -1,0 +1,99 @@
+{
+ "awards": 111,
+ "awards_covering_other_countries": 0,
+ "country": "Pakistan",
+ "currently_funded": 14,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -6493609.01,
+ "former_usaid": 50,
+ "largest_awards": [
+  {
+   "award_id": "AID391A1700002",
+   "obligated_usd": 17703307.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "INTEGRATED HEALTH SYSTEM STRENGTHENING AND SERVICE DELIVERY ACTIVITY"
+  },
+  {
+   "award_id": "SAQMMA26CA0318",
+   "obligated_usd": 13703937.0,
+   "origin": "State award",
+   "recipient": "AGA KHAN UNIVERSITY",
+   "status": "active",
+   "title": "CONTRIBUTE TO REDUCED PREVENTABLE MORBIDITY, MORTALITY AND TRANSMISSION FROM PRIORITY COMMUNICABLE DISEASES AND PUBLIC HEALTH EMERGENCIES IN PAKISTAN (SINDH PROVINCE) THROUGH EQUIT"
+  },
+  {
+   "award_id": "72039122CA00006",
+   "obligated_usd": 12616397.0,
+   "origin": "Former USAID award",
+   "recipient": "PATHFINDER INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS COOPERATIVE AGREEMENT IS TO PROVIDE SUPPORT TO EXPAND ACCESS TO AND UTILIZATION OF ESSENTIAL   HEALTH CARE IN PAKISTAN, INCLUDING QUALITY FAMILY PLANNING (FP) A"
+  },
+  {
+   "award_id": "72039125N00002",
+   "obligated_usd": 7613907.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE SERVICES FOR SHE LEADS PAKISTAN RISES ACTIVITY"
+  },
+  {
+   "award_id": "SAQMMA26CA0280",
+   "obligated_usd": 5920078.0,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO STRENGTHEN THE CAPACITY OF VETTED PAKISTANI CIVILIAN LAW ENFORCEMENT AGENCIES IN BALOCHISTAN PROVINCE TO PROTECT CRITICAL INFRASTRUCTURE, TRANSPORTATION NETWORKS, COMMERCIAL FAC"
+  },
+  {
+   "award_id": "72039121CA00001",
+   "obligated_usd": 5495150.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF UTAH",
+   "status": "ended",
+   "title": "HIGHER EDUCATION SYSTEM STRENGTHENING ACTIVITY (HESSA)"
+  },
+  {
+   "award_id": "SAQMMA26CA0367",
+   "obligated_usd": 3300000.0,
+   "origin": "State award",
+   "recipient": "PPHI SINDH",
+   "status": "active",
+   "title": "STRENGTHEN TB SCREENING, DIAGNOSIS, TREATMENT LINKAGE, TB CONTACT INVESTIGATION, CONSIDERATION OF TB PREVENTIVE TREATMENT INITIATION FOR ELIGIBLE CONTACTS, TB-HIV SERVICES, INFECTI"
+  },
+  {
+   "award_id": "72039124CA00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOPASI FOUNDATION",
+   "status": "active",
+   "title": "TB-LON ACTIVITY"
+  },
+  {
+   "award_id": "72039122CA00001",
+   "obligated_usd": 2880000.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSOCIATES IN DEVELOPMENT PRIVATE LIMITED",
+   "status": "active",
+   "title": "ECONOMIC RECOVERY AND DEVELOPMENT ACTIVITY"
+  },
+  {
+   "award_id": "72039122C00001",
+   "obligated_usd": 2718272.94,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE INVESTMENT PROMOTION ACTIVITY IS TO STRENGTHEN PAKISTAN BUSINESS ENABLING ENVIRONMENT AND INCRAESE FDI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60107457.18,
+  "2026": 23822879.39,
+  "2027": 0.0
+ },
+ "obligated_usd": 83930336.57,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/pakistan/",
+ "window": "FY2025-FY2027"
+}

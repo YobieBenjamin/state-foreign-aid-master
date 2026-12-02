@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE24C0012",
+   "obligated_usd": 2610.0,
+   "origin": "State award",
+   "recipient": "NEWSAT NORTH AMERICA, LLC",
+   "status": "ended",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $688,265"
+  },
+  {
+   "award_id": "191NLE24P0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "EDGE TECHNOLOGY DISTRIBUTORS, INC.",
+   "status": "ended",
+   "title": "AWARD OF RADIO SPARE PARTS FOR INL COLOMBIA"
+  },
+  {
+   "award_id": "191NLE24P0095",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "PURCHASE OF HARRIS RADIO EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE24P0136",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "EDGE TECHNOLOGY DISTRIBUTORS, INC.",
+   "status": "ended",
+   "title": "MOTOROLA RADIO AND TELECOMMUNICATIONS EQUIPMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2610.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2610.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/antennas-waveguides-and-related-equipment/",
+ "sector": "ANTENNAS, WAVEGUIDES, AND RELATED EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0555",
+   "obligated_usd": 958400.0,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "PAK C208 ENGINE PROCUREMENT"
+  },
+  {
+   "award_id": "19AQMM25D0106",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARISTA AVIATION SERVICES, LLC.",
+   "status": "unknown",
+   "title": "INL/A T700 & PT6 ENGINE PURCHASE/OVERHAUL/REPAIR"
+  },
+  {
+   "award_id": "19AQMM25D0108",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "STANDARDAERO ATLANTIC, INC.",
+   "status": "unknown",
+   "title": "PRATT AND WHITNEY 123E & 150A ENGINES, REPAIRS AND OVERHAULS"
+  },
+  {
+   "award_id": "19AQMM25D0803",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MINT TURBINES LLC",
+   "status": "unknown",
+   "title": "INL/A T700 & PT6 ENGINE PURCHASE/OVERHAUL/REPAIR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 958400.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 958400.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/gas-turbines-and-jet-engines-aircraft-prime-moving-and-components/",
+ "sector": "GAS TURBINES AND JET ENGINES, AIRCRAFT, PRIME MOVING; AND COMPONENTS",
+ "window": "FY2025-FY2027"
+}

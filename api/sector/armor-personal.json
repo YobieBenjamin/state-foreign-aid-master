@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25C0028",
+   "obligated_usd": 6400160.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "ARMORED FULL-SIZE 4WD SUV/APC"
+  },
+  {
+   "award_id": "191NLE25C0042",
+   "obligated_usd": 4520644.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "MSS HEAVY VEHICLES"
+  },
+  {
+   "award_id": "191NLE25C0030",
+   "obligated_usd": 4379815.0,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "ended",
+   "title": "INL HAITI MSS AMMUNITION"
+  },
+  {
+   "award_id": "191NLE26F0008",
+   "obligated_usd": 3386557.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $3,386,557"
+  },
+  {
+   "award_id": "191NLE26P0021",
+   "obligated_usd": 3177850.49,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $2,880,288"
+  },
+  {
+   "award_id": "19AQMM26F0401",
+   "obligated_usd": 453066.2,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "BALLISTIC SHIELDS AND THERMAL MONOCULARS FOR PUNJAB AND KHYBER PAKHTUNKHWA POLICE"
+  },
+  {
+   "award_id": "19AQMM25F0232",
+   "obligated_usd": 272730.8,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "INLP-PAP: FCON BALLISTIC EQPT"
+  },
+  {
+   "award_id": "191NLE26F7040",
+   "obligated_usd": 205304.88,
+   "origin": "State award",
+   "recipient": "SRT SUPPLY, LLC",
+   "status": "ended",
+   "title": "NEW BPA CALL IN THE AMOUNT OF $205,304"
+  },
+  {
+   "award_id": "191NLE25F7021",
+   "obligated_usd": 147348.01,
+   "origin": "State award",
+   "recipient": "SRT SUPPLY, LLC",
+   "status": "ended",
+   "title": "INL GUATEMALA BALLISTIC VESTS"
+  },
+  {
+   "award_id": "19DR8625P1456",
+   "obligated_usd": 41151.0,
+   "origin": "State award",
+   "recipient": "POINT BLANK ENTERPRISES, INC",
+   "status": "ended",
+   "title": "BODY ARMOR FOR MARSHALLS' VETTED UNIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 15760978.56,
+  "2026": 7222778.57,
+  "2027": 0.0
+ },
+ "obligated_usd": 22983757.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/armor-personal/",
+ "sector": "ARMOR, PERSONAL",
+ "window": "FY2025-FY2027"
+}

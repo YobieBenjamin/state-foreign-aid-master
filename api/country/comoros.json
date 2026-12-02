@@ -1,0 +1,75 @@
+{
+ "awards": 7,
+ "awards_covering_other_countries": 0,
+ "country": "Comoros",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72068725CA00001",
+   "obligated_usd": 930000.0,
+   "origin": "Former USAID award",
+   "recipient": "C I P MAEECHA",
+   "status": "active",
+   "title": "YOUTH EMPLOYMENT DEVELOPMENT THROUGH ENERGY FOR SUSTAINABLE GROWTH WITH MAEECHA IN COMOROS"
+  },
+  {
+   "award_id": "19AQMM23F2385",
+   "obligated_usd": 207957.21,
+   "origin": "State award",
+   "recipient": "NEXT EVOLUTION WATER SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "COMOROS UAS"
+  },
+  {
+   "award_id": "SMA10024GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PURCHASE EQUIPMENT FOR FOOD PRESERVATION"
+  },
+  {
+   "award_id": "SMA10024GR0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO TRAIN VULNERABLE WOMEN AND YOUNG COMORIANS ON ENVIRONMENT AND ENTREPRENEURSHIP AND PURCHASE OF AGRICULTURAL EQUIPMENT AND VARIOUS SEEDS"
+  },
+  {
+   "award_id": "SMA10024GR0047",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PURCHASE MATERIAL, SUPPLIES AND EQUIPMENT FOR SOLAR ENERGY"
+  },
+  {
+   "award_id": "SMA10024GR0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION FONDATION MBAE TRAMBWE",
+   "status": "ended",
+   "title": "TO PURCHASE EDUCATION MATERIALS AND EQUIPMENT FOR THE COMMUNITY EDUCATION CENTER IN KOIMBANI-OICHILI"
+  },
+  {
+   "award_id": "SMA10024GR0049",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PURCHASE MATERIALS AND EQUIPMENT FOR THE LIBRARY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1137957.21,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1137957.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/comoros/",
+ "window": "FY2025-FY2027"
+}

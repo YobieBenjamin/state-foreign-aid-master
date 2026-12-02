@@ -1,0 +1,97 @@
+{
+ "awards": 73,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F1270",
+   "obligated_usd": 8209572.0,
+   "origin": "State award",
+   "recipient": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+   "status": "ended",
+   "title": "STARLINK KITS AND SERVICE"
+  },
+  {
+   "award_id": "19GE5025F0363",
+   "obligated_usd": 2338814.76,
+   "origin": "State award",
+   "recipient": "DELTA BRIDGE, INC.",
+   "status": "ended",
+   "title": "INTERNET SERVICES"
+  },
+  {
+   "award_id": "19SF7526F0354",
+   "obligated_usd": 683466.02,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "active",
+   "title": "SERVICED AGENCY MOBILE PHONE CONTRACT OPTION YEAR ONE"
+  },
+  {
+   "award_id": "19AQMM25F1269",
+   "obligated_usd": 348513.86,
+   "origin": "State award",
+   "recipient": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+   "status": "ended",
+   "title": "STARLINK KITS AND SERVICE"
+  },
+  {
+   "award_id": "19PE5026P0106",
+   "obligated_usd": 130000.0,
+   "origin": "State award",
+   "recipient": "INT80.IO, LLC",
+   "status": "ended",
+   "title": "DEA[AIP RA INL FUNDS]CASE MANAGEMENT SOFTWARE JWIP"
+  },
+  {
+   "award_id": "19SS3025F0001",
+   "obligated_usd": 108276.56,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "JUBA - MISSION MOBILE CELLPHONE SERVICE TASK ORDER"
+  },
+  {
+   "award_id": "19LE2026F0099",
+   "obligated_usd": 100371.12,
+   "origin": "State award",
+   "recipient": "MOBILE INTERIM COMPANY 1 S.A.L",
+   "status": "ended",
+   "title": "MOBILE TELECOMMUNICATION SERVICES - THREE MONTHS DECEMBER 9, 2025 - MARCH 8, 2026"
+  },
+  {
+   "award_id": "191N6526F0378",
+   "obligated_usd": 94623.25,
+   "origin": "State award",
+   "recipient": "ARYA OMNITALK RADIO TRUNKING SERVICES PRIVATE LIMITED",
+   "status": "active",
+   "title": "E&E TRUNKED DIGITAL RADIO SERVICES"
+  },
+  {
+   "award_id": "19PP5025P0338",
+   "obligated_usd": 93895.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15136191 POM EMB NEN NON ENTERPRISE NTWK 1APR25-31MAR26"
+  },
+  {
+   "award_id": "19GE5024C0003",
+   "obligated_usd": 90595.04,
+   "origin": "State award",
+   "recipient": "AFRIBONE MALI SA",
+   "status": "ended",
+   "title": "DEDICATED INTERNET CONNECTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11749025.57,
+  "2026": 1542341.9,
+  "2027": 0.0
+ },
+ "obligated_usd": 13291367.47,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-as-a-service/",
+ "sector": "IT AND TELECOM - NETWORK AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

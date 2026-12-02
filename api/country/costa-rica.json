@@ -1,0 +1,99 @@
+{
+ "awards": 193,
+ "awards_covering_other_countries": 2,
+ "country": "Costa Rica",
+ "currently_funded": 26,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -25751572.53,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26VC0055",
+   "obligated_usd": 22609372.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "REGULAR MIGRATION STATUS AND SOCIOECONOMIC INTEGRATION FOR MIGRANTS RECEIVED BY THE GOVERNMENT OF COSTA RICA"
+  },
+  {
+   "award_id": "SBOIOA26AC0057",
+   "obligated_usd": 14705975.0,
+   "origin": "State award",
+   "recipient": "INTER-AMERICAN INSTITUTE FOR COOPERATION ON AGRICULTURE",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR CY 2025 - CY 2026 FOR INTER-AMERICAN INSTITUTE FOR COOPERATION ON AGRICULTURE (IICA)"
+  },
+  {
+   "award_id": "SBOIOA25AC0017",
+   "obligated_usd": 14691800.0,
+   "origin": "State award",
+   "recipient": "INTER-AMERICAN INSTITUTE FOR COOPERATION ON AGRICULTURE",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR CY 2024 - CY 2025 FOR INTER-AMERICAN INSTITUTE FOR COOPERATION ON AGRICULTURE (IICA)"
+  },
+  {
+   "award_id": "19AQMM25F1455",
+   "obligated_usd": 7407239.79,
+   "origin": "State award",
+   "recipient": "OLGOONIK TECHNICAL SERVICES, LLC",
+   "status": "active",
+   "title": "INL WHP ADVISORY AND ASSISTANCE SERVICES - COSTA RICA"
+  },
+  {
+   "award_id": "SAQMIP23CA0290",
+   "obligated_usd": 5698997.67,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO PROVIDE CYBERSECURITY ASSISTANCE TO COSTA RICA"
+  },
+  {
+   "award_id": "7200AA22M00009",
+   "obligated_usd": 3693768.9,
+   "origin": "Former USAID award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "REGIONAL DISASTER ASSISTANCE PROGRAM RECOMPETE"
+  },
+  {
+   "award_id": "191NLE25C0033",
+   "obligated_usd": 3087755.0,
+   "origin": "State award",
+   "recipient": "VIKEN DETECTION CORPORATION",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $2,019,100"
+  },
+  {
+   "award_id": "SFEXFA26GR0150",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "INTER-AMERICAN INSTITUTE FOR COOPERATION ON AGRICULTURE",
+   "status": "active",
+   "title": "THE PROPOSED PROGRAM WILL STRENGTHEN PRIORITY TECHNICAL AND INSTITUTIONAL CAPACITIES IN CENTRAL AMERICA AND MEXICO TO SUPPORT THE EFFECTIVE IMPLEMENTATION OF THE STERILE INSECT TEC"
+  },
+  {
+   "award_id": "SINLEC26CA0125",
+   "obligated_usd": 2766000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE COMPREHENSIVE AND EFFICIENT TRAVEL AND LOGISTICS COORDINATION IN SUPPORT OF INL COSTA RICA 'S PRIORITIES TO ADDRESS TRANSNATIONAL CRIME, NARCOTICS TRAFFICKING, AND CORRUPTI"
+  },
+  {
+   "award_id": "191NLE24C0021",
+   "obligated_usd": 2234086.88,
+   "origin": "State award",
+   "recipient": "SAFE BOATS INTERNATIONAL LLC",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $6,679,766"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32607974.22,
+  "2026": 50595705.25,
+  "2027": 202592.26
+ },
+ "obligated_usd": 83406271.73,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/costa-rica/",
+ "window": "FY2025-FY2027"
+}

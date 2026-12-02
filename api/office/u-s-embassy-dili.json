@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TT1025P0135",
+   "obligated_usd": 46800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ARMADILLO RIOT SHIELDS"
+  },
+  {
+   "award_id": "19TT1025P0109",
+   "obligated_usd": 40476.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ICS: CELLPHONE SERVICES FOR EMBASSY STAFF/MAR 1 - FEB 28, 25"
+  },
+  {
+   "award_id": "19TT1026P0318",
+   "obligated_usd": 26952.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TT POSTPAID CELLPHONE"
+  },
+  {
+   "award_id": "19TT1025P0134",
+   "obligated_usd": 11700.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SHATTER WINDOW REGISTER FILM SRWF"
+  },
+  {
+   "award_id": "19TT1024P0523",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GATEWAY TECHNOLOGY UNIPESSOAL LDA",
+   "status": "ended",
+   "title": "FAC: REPAIRS AT USAID"
+  },
+  {
+   "award_id": "STT10023GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ENGINEERS WITHOUT BORDERS AUSTRALIA",
+   "status": "ended",
+   "title": "TO PROMOTE THE CAREERS OF EMERGING TIMORESE WOMEN ENGINEERS"
+  },
+  {
+   "award_id": "STT10024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ABUNDANT WATER INC-AW",
+   "status": "ended",
+   "title": "TO EMPOWER WOMEN ECONOMICALLY, PROMOTE RECYCLING EDUCATION, AND ENHANCE CLIMATE RESILIENCE IN RURAL SCHOOLS IN MAUCATAR AND SUAI ADMINISTRATIVE POST"
+  },
+  {
+   "award_id": "STT10023GR0018",
+   "obligated_usd": -2113.95,
+   "origin": "State award",
+   "recipient": "ALOLA FOUNDATION",
+   "status": "ended",
+   "title": "TO SUPPORT RURAL WOMEN TO DEVELOP INNOVATIVE BUSINESS THROUGH TRAINING ON BUSINESS MANAGEMENT, FINANCIAL SKILLS, MARKETING AND GENDER-BASED VIOLENCE WORKSHOP"
+  },
+  {
+   "award_id": "STT10024GR0021",
+   "obligated_usd": -5778.3,
+   "origin": "State award",
+   "recipient": "FOUNDATION RE-INVENTING LOCAL PRODUCTION (RELOKA)",
+   "status": "ended",
+   "title": "TO RESEARCH ON THE ANCIENT NATURAL DYE RECIPES, AND TECHNIQUES THAT CHARACTERIZE THE TYPICAL TRADITIONAL TAIS, MADE  BY WOMEN OF TIMOR-LESTE"
+  },
+  {
+   "award_id": "STT10023GR0019",
+   "obligated_usd": -10000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO RAISE AWARENESS ON GBV TO VULNERABLE GROUPS TO ACCESS TO MULTI-SECTORAL ESSENTIAL SERVICES, INCREASE CAPACITY OF THE REFERRAL NETWORK GROUP AND IMPROVE THE IMPLEMENTATION AND MO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 90286.31,
+  "2026": -6972.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 83314.31,
+ "office": "U.S. EMBASSY DILI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dili/",
+ "window": "FY2025-FY2027"
+}

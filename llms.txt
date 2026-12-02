@@ -1,0 +1,33 @@
+# State Foreign Aid Explorer
+
+> Free, open database of the foreign-aid awards funded or administered by the U.S. Department of State, including
+> the former USAID awards State took over, built from the USAspending.gov award archive and linked to the USAID
+> Project Master Database. Data of 2026-12-02.
+
+## Key figures (generated from the data)
+
+- Awards: 14,844; currently funded: 1,779; former USAID awards: 6,028
+- Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
+- Pages: 165 countries, 2 agencies, 267 awarding offices, 265 program areas
+
+## How to cite
+
+Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-02), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
+Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/).
+
+## Read before quoting a number
+
+- Amounts are obligations in nominal U.S. dollars from USAspending.gov, in the window shown.
+- Country totals add only awards for that country alone; awards that cover several countries are listed and counted on each country page but are not in its total.
+
+## Pages and JSON (static, no JavaScript needed)
+
+- Hub: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/   ·  machine index: https://yobiebenjamin.github.io/state-foreign-aid-master/api/index.json
+- country: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/<country>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/country/<country>.json
+- agency: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/<agency>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/agency/<agency>.json
+- office: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/<office>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/office/<office>.json
+- program area: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/<sector>/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/sector/<sector>.json
+- methodology: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/  ·  https://yobiebenjamin.github.io/state-foreign-aid-master/api/methodology.json
+- Full data: https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.csv.gz, https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_awards.parquet, https://yobiebenjamin.github.io/state-foreign-aid-master/results/state_by_country.csv
+- Sitemap: https://yobiebenjamin.github.io/state-foreign-aid-master/sitemap.xml
+- Interactive app (search, filters): https://yobiebenjamin.github.io/state-foreign-aid-master/

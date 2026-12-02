@@ -1,0 +1,99 @@
+{
+ "awards": 126,
+ "awards_covering_other_countries": 1,
+ "country": "Ecuador",
+ "currently_funded": 22,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2053303.99,
+ "former_usaid": 19,
+ "largest_awards": [
+  {
+   "award_id": "72051823F00003",
+   "obligated_usd": 10059454.95,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO EXPAND CITIZENS' ACCESS TO CRITICAL PUBLIC SERVICES, INCLUDING TO WATER, SANITATION, AND HYGIENE (WASH), BY STRENGTHENING THE CAPACITY OF LOCAL G"
+  },
+  {
+   "award_id": "SINLEC24CA5035",
+   "obligated_usd": 5145000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "PROVIDE LOGISTICAL SUPPORT FOR BENEFICIARIES ENGAGED IN INL ECUADOR FOREIGN ASSISTANCE PROGRAMMING ACROSS THE TRANSNATIONAL THREATS AND CRIME, CITIZEN SECURITY AND LAW ENFORCEMENT,"
+  },
+  {
+   "award_id": "7200AA23F00004",
+   "obligated_usd": 5000000.07,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "TO ACQUIRE IMPLEMENTING PARTNER SUPPORT TO ESTABLISH AND MANAGE A FLEXIBLE, QUICK-RESPONSE MECHANISM SUPPORTING ACTIVITIES THAT WILL SUPPORT DEMOCRACY AND STABILITY IN ECUADOR"
+  },
+  {
+   "award_id": "19GE5025P0152",
+   "obligated_usd": 4016777.88,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "active",
+   "title": "INTERCEPTORS, INL"
+  },
+  {
+   "award_id": "72051825CA00002",
+   "obligated_usd": 3456000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE NATURE CONSERVANCY",
+   "status": "active",
+   "title": "AMAZON BIOCORRIDOR INITIATIVE"
+  },
+  {
+   "award_id": "SINLEC26LA0115",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "THIS PROJECT SUPPORTS ENP 'S EFFORTS TO DISMANTLE FTOS/TCOS AND ENHANCES LOCAL AND NATIONAL GOVERNMENT SECURITY COORDINATION"
+  },
+  {
+   "award_id": "72051825CA00001",
+   "obligated_usd": 2800000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION ANDINA PARA LA OBSERVACION SOCIAL Y EL ESTUDIO DE MEDIOS, FUNDAMEDIOS",
+   "status": "active",
+   "title": "USAID ECUADOR - FOSTERING ACCOUNTABILITY THROUGH INVESTIGATIVE REPORTING (FAIR) ACTIVITY"
+  },
+  {
+   "award_id": "7200AA23F00008",
+   "obligated_usd": 2700000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "AWARD FRAGILE WATERS PROCUREMENT"
+  },
+  {
+   "award_id": "72051824CA00002",
+   "obligated_usd": 2470000.0,
+   "origin": "Former USAID award",
+   "recipient": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+   "status": "active",
+   "title": "THE GOAL OF THIS ACTIVITY IS TO REDUCE PLASTIC POLLUTION REACHING THE OCEAN BY CREATING IMPROVED  ISWM SYSTEMS IN THE GALAPAGOS AND MANABÍ PROVINCES OF ECUADOR"
+  },
+  {
+   "award_id": "SINLEC26LA0093",
+   "obligated_usd": 2455000.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "ANALYZE ORGANIZED CRIME BEHAVIOR AND ENHANCE THE FIGHT AGAINST ORGANIZED CRIME THROUGH STRATEGIC LITIGATION, AND PROSECUTION AND CONVICTION OF HIGH IMPACT AML CASES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 46494851.3,
+  "2026": 15161755.89,
+  "2027": 94261.5
+ },
+ "obligated_usd": 61750868.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ecuador/",
+ "window": "FY2025-FY2027"
+}

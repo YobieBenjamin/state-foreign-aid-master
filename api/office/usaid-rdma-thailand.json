@@ -1,0 +1,97 @@
+{
+ "awards": 82,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 82,
+ "largest_awards": [
+  {
+   "award_id": "72048622F00001",
+   "obligated_usd": 9309832.25,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID/RDMA SOUTHEAST ASIA'S SMART POWER PROGRAM"
+  },
+  {
+   "award_id": "72043921CA00001",
+   "obligated_usd": 7266030.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "THE GOAL OF THE MATERNAL AND CHILD HEALTH AND NUTRITION ACTIVITY IS: “IMPROVED HEALTH AND NUTRITION OUTCOMES AMONG PREGNANT AND POSTPARTUM WOMEN, NEWBORNS, CHILDREN AND ADOLESCENTS"
+  },
+  {
+   "award_id": "AID486LA1700001",
+   "obligated_usd": 2732000.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "USAID THAILAND COUNTER TRAFFICKING IN PERSONS (USAID THAILAND CTIP)"
+  },
+  {
+   "award_id": "72047223CA00002",
+   "obligated_usd": 2400000.0,
+   "origin": "Former USAID award",
+   "recipient": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+   "status": "active",
+   "title": "USAID WOMEN AND YOUTH CREATING OUR FUTURE"
+  },
+  {
+   "award_id": "72048619F00004",
+   "obligated_usd": 1407141.53,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BUSINESS INITIATIVES LLC",
+   "status": "ended",
+   "title": "LAOS BUSINESS ENVIRONMENT ACTIVITY"
+  },
+  {
+   "award_id": "72048620F00002",
+   "obligated_usd": 1200000.0,
+   "origin": "Former USAID award",
+   "recipient": "CORE INTERNATIONAL INC",
+   "status": "ended",
+   "title": "NEW TASK ORDER FOR ENHANCING EQUALITY IN ENERGY SECTOR FOR SOUTHEAST ASIA ACTIVITY"
+  },
+  {
+   "award_id": "72048618CA00001",
+   "obligated_usd": 850000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "USAID LEGAL AID SUPPORT ACTIVITY"
+  },
+  {
+   "award_id": "72048624S00002",
+   "obligated_usd": 407803.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OFFSHORE HIRE USPSC SENIOR GLOBAL HEALTH SECURITY ADVISOR"
+  },
+  {
+   "award_id": "72048623IO00001",
+   "obligated_usd": 350000.0,
+   "origin": "Former USAID award",
+   "recipient": "ASIAN DISASTER PREPAREDNESS CENTER",
+   "status": "active",
+   "title": "NEW AWARD WITH ADPC: SERVIR-SOUTHEAST ASIA"
+  },
+  {
+   "award_id": "72048623S00003",
+   "obligated_usd": 203467.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OFFSHORE-HIRE USPSC REGIONAL CONSERVATION ADVISOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 25470160.42,
+  "2026": -10261.91,
+  "2027": 0.0
+ },
+ "obligated_usd": 25459898.51,
+ "office": "USAID/RDMA/THAILAND",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rdma-thailand/",
+ "window": "FY2025-FY2027"
+}

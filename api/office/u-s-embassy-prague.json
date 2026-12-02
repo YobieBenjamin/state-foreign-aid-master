@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEZ80026GR0008",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "MESTO SLAVICIN",
+   "status": "active",
+   "title": "THIS PROJECT IS A JOINT CZECH-U"
+  },
+  {
+   "award_id": "SEZ80023GR0037",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NADACE THE BAKALA FOUNDATION",
+   "status": "ended",
+   "title": "THE ACHILLES DATA PROGRAM AIMS TO PROMOTE AND ENHANCE INVESTIGATIVE JOURNALISM IN THE V4 COUNTRIES"
+  },
+  {
+   "award_id": "SEZ80024GR0040",
+   "obligated_usd": -23088.0,
+   "origin": "State award",
+   "recipient": "USTAV NEZAVISLE ZURNALISTIKY, Z.U.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PROJECT IS TO SUPPORT LOCAL, INVESTIGATIVE JOURNALISM TO PROMOTE TRANSPARENCY AND ACCOUNTABILITY AND COMBAT DISINFORMATION IN TARGETED RURAL, HISTORICALLY MARGI"
+  },
+  {
+   "award_id": "SEZ80023GR0038",
+   "obligated_usd": -25030.0,
+   "origin": "State award",
+   "recipient": "ASOCIACE UCITELU OBCANSKE VYCHOVY A SPOLECENSKYCH VED, Z.S",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS GRANT IS TO CREATE A CIVICS CURRICULUM AND PROVIDE TRAINING FOR TEACHERS WITH A SPECIFIC FOCUS ON PROMOTING DEMOCRATIC VALUES AND FOSTERING A GLOBAL PERSPECTIVE"
+  },
+  {
+   "award_id": "SEZ80024CA0037",
+   "obligated_usd": -85896.44,
+   "origin": "State award",
+   "recipient": "DROM, ROMSKE STREDISKO",
+   "status": "ended",
+   "title": "BRIDGING OPPORTUNITIES: EMPOWERMENT FOR YOUNG ROMA THROUGH ENGLISH LANGUAGE AND SOFT SKILLS TRAINING IN THE CZECH REPUBLIC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -110926.44,
+  "2026": 26912.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -84014.44,
+ "office": "U.S. EMBASSY PRAGUE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-prague/",
+ "window": "FY2025-FY2027"
+}

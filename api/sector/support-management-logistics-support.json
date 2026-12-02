@@ -1,0 +1,97 @@
+{
+ "awards": 66,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 34,
+ "largest_awards": [
+  {
+   "award_id": "72069625F00002",
+   "obligated_usd": 29712680.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-10 BY $12,185,969 FOR COP24 HIV COMMODITY  PROCUREMENT"
+  },
+  {
+   "award_id": "19AQMM24F0009",
+   "obligated_usd": 14636716.21,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "active",
+   "title": "INL HAITI HNP TRAINING, LOGISTICAL, AND FACILITIES SUPPORT"
+  },
+  {
+   "award_id": "19AQMM19F0009",
+   "obligated_usd": 12976372.42,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "LOGISTICAL SUPPORT, PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES/AMISON SOMALIA"
+  },
+  {
+   "award_id": "72069625F00001",
+   "obligated_usd": 11721461.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-9 BASE YEAR BY $5,558,171 FOR THE COMMODITY  PROCUREMENT  OF MOP22 AND MOP23  COMMODITIES"
+  },
+  {
+   "award_id": "19AQMM22F2522",
+   "obligated_usd": 5945825.69,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "active",
+   "title": "AWARD TASK ORDER FOR LOGISTICS/LIFE SUPPORT FOR PORT-AU-PRINCE, HAITI"
+  },
+  {
+   "award_id": "19GE5027F0010",
+   "obligated_usd": 2208751.9,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "active",
+   "title": "SUPPORT CONTRACT"
+  },
+  {
+   "award_id": "72069623F00003",
+   "obligated_usd": 1556888.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "PROJECT MANAGEMENT SERVICES FOR TRANSFORMING RWANDA MEDICAL SUPPLY (TRMS)IDIQ CONTRACT"
+  },
+  {
+   "award_id": "720BHA25C00001",
+   "obligated_usd": 1306143.0,
+   "origin": "Former USAID award",
+   "recipient": "KUEHNE + NAGEL INC.",
+   "status": "ended",
+   "title": "[ME20251189] TRANSPORT OF NFIS FROM UAE/CHINA TO JORDAN/EGYPT FOR LEVANTCE (TRN-25-008)"
+  },
+  {
+   "award_id": "720BHA25C00003",
+   "obligated_usd": 929250.0,
+   "origin": "Former USAID award",
+   "recipient": "MAERSK LINE, LIMITED",
+   "status": "ended",
+   "title": "OCEAN TRANSPORTATION OF 1,700 MT RUTF FOR UNICEF PROGRAMS FROM CALL 25"
+  },
+  {
+   "award_id": "72049220C00002",
+   "obligated_usd": 797941.1,
+   "origin": "Former USAID award",
+   "recipient": "WSP USA SOLUTIONS INC",
+   "status": "ended",
+   "title": "LOGISTICS SERVICES TO SUPPORT VISITS OF USAID PERSONNEL AND OTHER USG OFFICIALS AND VISITORS TO MINDANAO, PHILIPPINES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 30420269.64,
+  "2026": 49885067.25,
+  "2027": 2076709.24
+ },
+ "obligated_usd": 82382046.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-logistics-support/",
+ "sector": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+ "window": "FY2025-FY2027"
+}

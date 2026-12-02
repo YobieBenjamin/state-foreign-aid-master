@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19DR8625C0034",
+   "obligated_usd": 15977.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC-MAKE READY WORK BAMBUES 26 PID 843 USAID - CONTRACT DANIEL LEE"
+  },
+  {
+   "award_id": "19DR8625C0048",
+   "obligated_usd": 14659.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC-MAKE READY WORK BAMBUES 21 PID 845 USAID EX-LAI RES"
+  },
+  {
+   "award_id": "19DR8625C0001",
+   "obligated_usd": 11851.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID - MAKE READY WORK LOS BAMBUES 51 PID 860 - AWARD"
+  },
+  {
+   "award_id": "19DR8625C0052",
+   "obligated_usd": 11239.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC-MAKE READY WORK BAMBUES 01 PID 822 USAID - AWARD EX-THURLOW RES"
+  },
+  {
+   "award_id": "19DR8624C0068",
+   "obligated_usd": 3481.4,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID- COMMISSIONING WORK MIRABEL V HOUSE 1 PID928 - AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 57208.84,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 57208.84,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maintenance-of-restoration-of-real-property-public-or-private/",
+ "sector": "MAINTENANCE OF RESTORATION OF REAL PROPERTY (PUBLIC OR PRIVATE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8026P0057",
+   "obligated_usd": 140000.0,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0804",
+   "obligated_usd": 92311.74,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19ES6023P1124",
+   "obligated_usd": -10800.0,
+   "origin": "State award",
+   "recipient": "TRADER, S.A. DE C.V.",
+   "status": "ended",
+   "title": "INL - OUTBOARD ENGINES FOR COASTAL POLICE (PNC)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 81511.74,
+  "2026": 140000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 221511.74,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-engines-and-components/",
+ "sector": "MISCELLANEOUS ENGINES AND COMPONENTS",
+ "window": "FY2025-FY2027"
+}

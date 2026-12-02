@@ -1,0 +1,97 @@
+{
+ "awards": 41,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0001",
+   "obligated_usd": 2577613.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ TECHNICAL SERVICES LLC",
+   "status": "ended",
+   "title": "IBIS BALLISTICS HARDWARE AND SOFTWARE FOR MEXICAN STATE ATTORNEYS GENERAL OFFICES"
+  },
+  {
+   "award_id": "19AQMM26F0703",
+   "obligated_usd": 1596736.0,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "active",
+   "title": "NON-INTRUSIVE INSPECTION EQUIPMENT FOR MEXICAN FEDERAL PRISONS"
+  },
+  {
+   "award_id": "19AQMM23F3396",
+   "obligated_usd": 809620.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "BUREAU OF INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS (INL) FUNCTIONAL AREA 5 MULTIPLE AWARD IDIQS - INL KYIV - EXPLOSIVE ORDNANCE DISPOSAL (EOD)"
+  },
+  {
+   "award_id": "191NLE26P0040",
+   "obligated_usd": 622633.23,
+   "origin": "State award",
+   "recipient": "BIOANALYTICAL INSTRUMENTS INC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $622,633"
+  },
+  {
+   "award_id": "19C01527P0005",
+   "obligated_usd": 255218.0,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "active",
+   "title": "43/UAS ISR DIGITAL MICROSCOPE AND EQUIPMENT/1226"
+  },
+  {
+   "award_id": "19AL6026P0423",
+   "obligated_usd": 122412.94,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS CHROMATOGRAPH MASS SPECTROMETER FOR DRUG LABORATORY OF THE ASP"
+  },
+  {
+   "award_id": "19MX9026P0071",
+   "obligated_usd": 112756.76,
+   "origin": "State award",
+   "recipient": "NORMA ISABEL GUTIERREZ LOPEZ",
+   "status": "ended",
+   "title": "INL-MX_CD-FOR_TRAININGS SUPPLIES FORENSIC LABWHP"
+  },
+  {
+   "award_id": "19CS8026P0893",
+   "obligated_usd": 85349.41,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19GT5026P0793",
+   "obligated_usd": 77505.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-G RM&LI CHROMATOGRAPH TRAY VIAL AND TESTING LIBRARIES"
+  },
+  {
+   "award_id": "19C01525P0139",
+   "obligated_usd": 73557.78,
+   "origin": "State award",
+   "recipient": "COMERCIALIZADORA ARCADIA SAS",
+   "status": "ended",
+   "title": "43/ARINT/PECAT/NOMAD SPRAY STATION ELEMENTS/1025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1058065.22,
+  "2026": 5380376.96,
+  "2027": 398846.5
+ },
+ "obligated_usd": 6837288.68,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/laboratory-equipment-and-supplies/",
+ "sector": "LABORATORY EQUIPMENT AND SUPPLIES",
+ "window": "FY2025-FY2027"
+}

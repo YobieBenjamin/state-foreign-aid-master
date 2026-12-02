@@ -1,0 +1,97 @@
+{
+ "awards": 28,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 28,
+ "largest_awards": [
+  {
+   "award_id": "72026823CA00001",
+   "obligated_usd": 18780000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "QUALITY INSTRUCTION TOWARDS BASIC EDUCATION IMPROVEMENT AND ACCESS 3 ACTIVITY (QITABI 3)"
+  },
+  {
+   "award_id": "72026822CA00001",
+   "obligated_usd": 13400000.0,
+   "origin": "Former USAID award",
+   "recipient": "LEBANESE AMERICAN UNIVERSITY",
+   "status": "ended",
+   "title": "HIGHER EDUCATION SCHOLARSHIPS PHASE 2 WITH THE LEBANESE AMERICAN UNIVERSITY"
+  },
+  {
+   "award_id": "72026820C00001",
+   "obligated_usd": 11000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THIS REQUISITION IS TO INITIALLY FUND THE NEW EG AGRICULTURE AND RURAL EMPOWERMENT (ARE) ACTIVITY TO SUPPORT RURAL ECONOMIES IN LEBANON"
+  },
+  {
+   "award_id": "72026821C00001",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THIS IS A NEW CONTRACT TO IMPLEMENT A NEW ACTIVITY: \"THE WATER SANITATION AND CONSERVATION' (WSC) ACTIVITY"
+  },
+  {
+   "award_id": "72026821C00002",
+   "obligated_usd": 6900000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "IMPLEMENTATION OF THE NEW LDO IDEAS BAA RENEWABLE ELECTRICITY SUPPLY LEBANON INNOVATION FOR AFFORDABLE AND RENEWABLE ENERGY FOR ALL INARA"
+  },
+  {
+   "award_id": "72026824GR00001",
+   "obligated_usd": 6300000.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "ended",
+   "title": "CRISIS MEDICAL RESPONSE FOR LEBANON (CMR LEBANON) ACTIVITY - AUB"
+  },
+  {
+   "award_id": "72026819CA00005",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "BERYTECH FOUNDATION",
+   "status": "active",
+   "title": "THE LII ACTIVITY WILL PROVIDE AND LEVERAGE INVESTMENT CAPITAL AND BUILD SUPPORTING INSTITUTIONS IN LEBANON"
+  },
+  {
+   "award_id": "72026821F00005",
+   "obligated_usd": 2649854.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "THIS TASK ORDER IS FOR THE MONITORING AND EVALUATION PROGRAM FOR LEBANON (MEPL) TO SUPPLEMENT THE MONITORING AND PROGRAM MANAGEMENT EFFORTS OF USAID/LEBANON STAFF, AND TO VERIFY, M"
+  },
+  {
+   "award_id": "72026821LA00001",
+   "obligated_usd": 2500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FHI DEVELOPMENT 360 LLC",
+   "status": "ended",
+   "title": "THE GOAL OF THE PROGRAM IS TO ACCELERATE CIVIL SOCIETY EFFORTS TO ADVANCE INCLUSIVE RIGHTS-BASED CHANGE OF POLICIES AND PRACTICES THAT RESPOND TO LOCALLY-DRIVEN DEMANDS FOR ACCOUNT"
+  },
+  {
+   "award_id": "72026820C00002",
+   "obligated_usd": 2400000.0,
+   "origin": "Former USAID award",
+   "recipient": "ECODIT LLC",
+   "status": "ended",
+   "title": "THIS REQUISITION IS TO INITIALLY FUND THE NEW LDO DIVERTING WASTE BY ENCOURAGING REUSE AND RECYCLING (DWERR)ACTIVITY  TO ESTABLISH SUSTAINABLE AND REPLICABLE INTEGRATED SOLID WASTE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 100629854.0,
+  "2026": -37265675.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 63364179.0,
+ "office": "USAID/LEBANON",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-lebanon/",
+ "window": "FY2025-FY2027"
+}

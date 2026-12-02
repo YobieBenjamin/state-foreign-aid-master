@@ -1,0 +1,99 @@
+{
+ "awards": 156,
+ "awards_covering_other_countries": 0,
+ "country": "Bosnia and Herzegovina",
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -8406993.22,
+ "former_usaid": 16,
+ "largest_awards": [
+  {
+   "award_id": "72016824C00001",
+   "obligated_usd": 14100134.37,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO ACCELERATE THE SUSTAINABLE DEVELOPMENT OF THE ENERGY SECTOR IN BOSNIA AND HERZEGOVINA (BIH)"
+  },
+  {
+   "award_id": "SPMWRA25GR0014",
+   "obligated_usd": 6214016.0,
+   "origin": "State award",
+   "recipient": "CENTAR ZA OBUKU PASA ZA OTKRIVANJE MINA U BIH",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,000,000 FOR LAND RELEASE ACTIVITIES IN BIH FOR 22 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA23GR0029",
+   "obligated_usd": 2518385.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,003,356 IN FUNDING WITH A 36 MONTH PERIOD OF PERFORMANCE"
+  },
+  {
+   "award_id": "SEUACE25GR0007",
+   "obligated_usd": 1600000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "ended",
+   "title": "2024-2025 OPERATING BUDGET OF THE OFFICE OF THE HIGH REPRESENTATIVE (OHR)"
+  },
+  {
+   "award_id": "SEUACE26GR0012",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "active",
+   "title": "THIS GRANT IS TO SUPPORT THE ACTIVITIES AND PRIORITIES OF OHR AS OUTLINED IN THE 2026-2027 OPERATING BUDGET ADOPTED BY THE PEACE IMPLEMENTATION COUNCIL (PIC) STEERING BOARD AMBASSA"
+  },
+  {
+   "award_id": "SSJTIP24CA0023",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "WORLD VISION WILL ENHANCE PROTECTION SERVICES TO PROVIDE CARE FOR UKRAINIAN NATIONALS IDENTIFIED AS VICTIMS OF TRAFFICKING AND/OR OTHER GROUPS WHO MAY BE VULNERABLE TO HUMAN TRAFFI"
+  },
+  {
+   "award_id": "19AQMM24F0020",
+   "obligated_usd": 1126143.64,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "BIH CONVENTIONAL WEAPONS OF DESTRUCTION/ CONVENTIONAL MUNITIONS STOCKPILE REDUCTION BOSNIA AND HERZEGOVINA WITH A BASE YEAR + FOUR OPTION YEARS"
+  },
+  {
+   "award_id": "SBK80026GR0002",
+   "obligated_usd": 218000.0,
+   "origin": "State award",
+   "recipient": "GRAD GRADACAC",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO PRESERVE AND STABILIZE THE HISTORIC TOWER OF THE DRAGON OF BOSNIA IN GRADACAC WHILE ALIGNING WITH U"
+  },
+  {
+   "award_id": "SBK80024CA0143",
+   "obligated_usd": 140500.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF NEBRASKA",
+   "status": "active",
+   "title": "TO IMPLEMENT THE BOLD INSTITUTE ON CIVIC ENGAGEMENT FOR 10 PARTICIPANTS AGED 18-25 WITH A PRE-DEPARTURE VIRTUAL COMPONENT; INTENSIVE FOUR-WEEK ACADEMIC RESIDENCY; ONE-WEEK OF EDUCA"
+  },
+  {
+   "award_id": "SBK80024CA0150",
+   "obligated_usd": 140500.0,
+   "origin": "State award",
+   "recipient": "ENTREPRENEURS FOR GLOBAL CHANGE INC.",
+   "status": "active",
+   "title": "TO PROVIDE 10 FELLOWS WITH VITAL ENTREPRENEURIAL & LEADERSHIP SKILLS, EXPOSE THEM TO THE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9412625.96,
+  "2026": 12725909.32,
+  "2027": 0.0
+ },
+ "obligated_usd": 22138535.28,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bosnia-and-herzegovina/",
+ "window": "FY2025-FY2027"
+}

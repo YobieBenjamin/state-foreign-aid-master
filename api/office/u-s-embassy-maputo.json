@@ -1,0 +1,97 @@
+{
+ "awards": 69,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MZ5025F0021",
+   "obligated_usd": 446212.8,
+   "origin": "State award",
+   "recipient": "VODACOM MOCAMBIQUE, S.A.",
+   "status": "ended",
+   "title": "MISSION CELLPHONE SERVICES JAN1-DEC 31 2025 BASE YEAR"
+  },
+  {
+   "award_id": "19MZ5026F0026",
+   "obligated_usd": 123903.94,
+   "origin": "State award",
+   "recipient": "VODACOM MOCAMBIQUE, S.A.",
+   "status": "active",
+   "title": "MISSION CELLPHONE SERVICES JAN1-DEC 31 2026 OPTION YEAR 1"
+  },
+  {
+   "award_id": "19MZ5025P0038",
+   "obligated_usd": 64397.11,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MISSION MAPUTO VODACOM CELL PHONE SERVICES - NOV-DEC 2024"
+  },
+  {
+   "award_id": "19MZ5025F0018",
+   "obligated_usd": 44684.85,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH COLLECTION FOR ALL MISSION JAN - DEZ 2025 BASE YEAR"
+  },
+  {
+   "award_id": "19MZ5026F0013",
+   "obligated_usd": 41253.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TRASH COLLECTION FOR ALL MISSION JAN-DEZ 2026 - OY 1"
+  },
+  {
+   "award_id": "19MZ5026P0608",
+   "obligated_usd": 40200.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HPG SECRETARIAT CONTRACT"
+  },
+  {
+   "award_id": "19MZ5026P0142",
+   "obligated_usd": 38766.86,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAO//CONFERENCE ROOM - STAKEHOLDERS MEETING FEB 09-13, 2026"
+  },
+  {
+   "award_id": "SMZ50025GR0003",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "ASSCODECHA - ASSOCIACAO COMUNITARIA PARA O DESENVOLVIMENTO HUMANO",
+   "status": "ended",
+   "title": "TO IMPROVE ACCESS TO QUALITY HIV SERVICES, ENHANCE COMMUNITY ENGAGEMENT IN PREVENTION AND EDUCATION, AND INCREASE AWARENESS AMONG ADOLESCENTS AND YOUNG PEOPLE THROUGH TARGETED COMM"
+  },
+  {
+   "award_id": "SMZ50025GR0004",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO RAISE AWARENESS, PROMOTE PREVENTION, AND ENCOURAGE ADHERENCE TO HIV/AIDS TREATMENT AMONG YOUNGER GENERATIONS THROUGH TARGETED EDUCATIONAL PROGRAMS, COMMUNITY ENGAGEMENT ACTIVITI"
+  },
+  {
+   "award_id": "SMZ50025GR0005",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO EMPOWER YOUTH IN MOAMBA DISTRICT WITH KNOWLEDGE AND RESOURCES TO PREVENT HIV/AIDS, REDUCE STIGMA AND DISCRIMINATION, AND IMPROVE ACCESS TO PREVENTION SERVICES THROUGH CREATIVE, "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 301661.69,
+  "2026": -1218815.31,
+  "2027": 0.0
+ },
+ "obligated_usd": -917153.62,
+ "office": "U.S. EMBASSY MAPUTO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-maputo/",
+ "window": "FY2025-FY2027"
+}

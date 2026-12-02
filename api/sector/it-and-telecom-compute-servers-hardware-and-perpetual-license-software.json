@@ -1,0 +1,97 @@
+{
+ "awards": 47,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26C0641",
+   "obligated_usd": 2799500.0,
+   "origin": "State award",
+   "recipient": "DKW CONSULTING LLC",
+   "status": "active",
+   "title": "DELL SERVERS EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE25P0058",
+   "obligated_usd": 2473906.9,
+   "origin": "State award",
+   "recipient": "EXPERIS TECHNOLOGY GROUP, INC.",
+   "status": "ended",
+   "title": "UPDATE AND CHANGE TO REQUIREMENTS FOR SERVERS FOR STATISTICAL ANALYSIS SYSTEM (SAS) PLATFORM"
+  },
+  {
+   "award_id": "191NLE25P0059",
+   "obligated_usd": 1246177.85,
+   "origin": "State award",
+   "recipient": "IQTEK SOLUTIONS-PUERTO RICO CRL",
+   "status": "ended",
+   "title": "AWARD FOR INL SANTO DOMINGO PHASE IIB FOR GPON BOXES FOR CAMERA UPGRADES IN THE AMOUNT OF $1,246,177"
+  },
+  {
+   "award_id": "19AQMM26F0289",
+   "obligated_usd": 978067.0,
+   "origin": "State award",
+   "recipient": "FCN, INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT DONATION TO STATE OF NUEVO LEON"
+  },
+  {
+   "award_id": "19AQMM26F0026",
+   "obligated_usd": 317246.26,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "ended",
+   "title": "TABLEAU LICENSE RENEWALS UNDER ESTABLISHED NASA SEWP AGENCY CATALOGUE"
+  },
+  {
+   "award_id": "19C01526P0108",
+   "obligated_usd": 304520.1,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "45/2318 COMPUTER FOR DIRAN/1026"
+  },
+  {
+   "award_id": "191NLE25F0031",
+   "obligated_usd": 244426.88,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "INL GUATEMALA COMPUTER EQUIPMENT FOR IBI BCC"
+  },
+  {
+   "award_id": "19C01526P0136",
+   "obligated_usd": 215082.0,
+   "origin": "State award",
+   "recipient": "CUKOLICE LLC",
+   "status": "ended",
+   "title": "37/DIASE/IT EQUIPMENT FOR KIDNAPPING INVESTIGATIONS/1026"
+  },
+  {
+   "award_id": "19C01526P0134",
+   "obligated_usd": 195881.95,
+   "origin": "State award",
+   "recipient": "IOCOM SAS",
+   "status": "ended",
+   "title": "47/DIASE/BASE TRANSCEIVER STATION - BTS/0926"
+  },
+  {
+   "award_id": "191NLE25P0064",
+   "obligated_usd": 185454.0,
+   "origin": "State award",
+   "recipient": "COMERCIALIZADORA BGO, SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL GUATEMALA SERVER AND IT EQUIPMENT PROCUREMENT AND INSTALLATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4455806.04,
+  "2026": 5685689.98,
+  "2027": 52713.41
+ },
+ "obligated_usd": 10194209.43,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-servers-hardware-and-perpetual-license-software/",
+ "sector": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

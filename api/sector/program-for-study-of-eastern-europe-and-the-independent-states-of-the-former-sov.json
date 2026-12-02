@@ -1,0 +1,97 @@
+{
+ "awards": 16,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP24GR5115",
+   "obligated_usd": 224438.0,
+   "origin": "State award",
+   "recipient": "NATIONAL COUNCIL FOR EURASIAN & EAST EUROPEAN RESEARCH",
+   "status": "active",
+   "title": "TO ENCHANCE UNDERSTANDING OF THE STATES OF THE FORMER USSR AND EASTERN AND CENTRAL EUROPE"
+  },
+  {
+   "award_id": "SAQMIP24GR5120",
+   "obligated_usd": 224438.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF ILLINOIS",
+   "status": "active",
+   "title": "TO ENHANCE AMERICAN KNOWLEDGE OF THE FORMER U"
+  },
+  {
+   "award_id": "SAQMIP22GR0109",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO DEVELOP AND SUSTAIN U"
+  },
+  {
+   "award_id": "SAQMIP23GR0313",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "DEVELOP SUPPORT AND DEEPEN AMERICAN EXPERTISE IN THE COUNTRIES OF EASTERN EUROPE AND THE INDEPENDENT STATES OF THE FORMER SOVIET UNION"
+  },
+  {
+   "award_id": "SAQMIP23GR0320",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WOODROW WILSON INTERNATIONAL CENTER FOR SCHOLARS",
+   "status": "ended",
+   "title": "DEVELOP SUPPORT AND DEEPEN AMERICAN EXPERTISE IN THE COUNTRIES OF EASTERN EUROPE AND THE INDEPENDENT STATES OF THE FORMER SOVIET UNION"
+  },
+  {
+   "award_id": "SAQMIP24GR5116",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO ENHANCE AMERICAN KNOWLEDGE OF THE STATES OF CENTRAL AND EASTERN EUROPE AND THE FORMER U"
+  },
+  {
+   "award_id": "SAQMIP24GR5117",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WOODROW WILSON INTERNATIONAL CENTER FOR SCHOLARS",
+   "status": "ended",
+   "title": "TO ENHANCE AMERICAN KNOWLEDGE OF THE STATES OF EASTERN AND CENTRAL EUROPE, AND THE FORMER U"
+  },
+  {
+   "award_id": "SAQMIP24GR5119",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF WISCONSIN SYSTEM",
+   "status": "ended",
+   "title": "TO ENHANCE AMERICA'S KNOWLEDGE OF THE STATES OF THE FORMER U"
+  },
+  {
+   "award_id": "SAQMIP24GR5121",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TRUSTEES OF INDIANA UNIVERSITY",
+   "status": "active",
+   "title": "TO ENHANCE AMERICAN UNDERSTANDING OF THE STATES OF EASTERN AND CENTRAL EUROPE, AND THE FORMER SOVIET UNION"
+  },
+  {
+   "award_id": "SAQMR24GR0059",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARIZONA STATE UNIVERSITY",
+   "status": "active",
+   "title": "DEVELOP SUPPORT AND DEEPEN AMERICAN KNOWLEDGE OF EASTERN EUROPE AND THE STATES OF THE FORMER SOVIET UNION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 63672.74,
+  "2026": 224438.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 288110.74,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/program-for-study-of-eastern-europe-and-the-independent-states-of-the-former-sov/",
+ "sector": "PROGRAM FOR STUDY OF EASTERN EUROPE AND THE INDEPENDENT STATES OF THE FORMER SOVIET UNION",
+ "window": "FY2025-FY2027"
+}

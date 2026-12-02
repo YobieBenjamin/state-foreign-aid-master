@@ -1,0 +1,99 @@
+{
+ "awards": 28,
+ "awards_covering_other_countries": 0,
+ "country": "Fiji",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5156269.44,
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "72049221CA00002",
+   "obligated_usd": 3700346.0,
+   "origin": "Former USAID award",
+   "recipient": "THE PACIFIC COMMUNITY",
+   "status": "ended",
+   "title": "PROJECT GOVERNANCE ACTIVITY"
+  },
+  {
+   "award_id": "72049221CA00005",
+   "obligated_usd": 3600000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "THE PACIFIC RISE CTIP FOCUSES ON DOMESTIC AND REGIONAL TRAFFICKING IN PERSONS ISSUES IN THE PACIFIC ISLAND   COUNTRIES"
+  },
+  {
+   "award_id": "SBOIOA26AC0042",
+   "obligated_usd": 1378206.0,
+   "origin": "State award",
+   "recipient": "THE PACIFIC COMMUNITY",
+   "status": "active",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR THE SECRETARIAT OF THE PACIFIC COMMUNITY (SPC)"
+  },
+  {
+   "award_id": "720BHA23IO00111",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNFPA",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY HEALTH AND PROTECTION SERVICES TO DISASTER-AFFECTED POPULATIONS IN THE PACIFIC"
+  },
+  {
+   "award_id": "19GE5025F0456",
+   "obligated_usd": 132301.33,
+   "origin": "State award",
+   "recipient": "DIGICEL (FIJI) PTE LIMITED",
+   "status": "ended",
+   "title": "CELL PHONE SERVICES BASE YEAR, U"
+  },
+  {
+   "award_id": "19FJ6025F0005",
+   "obligated_usd": 16679.75,
+   "origin": "State award",
+   "recipient": "DIGICEL (FIJI) PTE LIMITED",
+   "status": "ended",
+   "title": "PR15004335: IRM - DOS CELL PHONE TASK ORDER - DEC 2024"
+  },
+  {
+   "award_id": "19FJ6025F0015",
+   "obligated_usd": 16616.8,
+   "origin": "State award",
+   "recipient": "DIGICEL (FIJI) PTE LIMITED",
+   "status": "ended",
+   "title": "PR15066889:DTO- DOS CELL PHONE TASK ORDER - JAN 2025"
+  },
+  {
+   "award_id": "19AQMM20F4641",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "FIJI CIV-MIL RELATIONS - SENIOR ADVISOR"
+  },
+  {
+   "award_id": "72049221CA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF RHODE ISLAND",
+   "status": "ended",
+   "title": "THIS FIVE-YEAR ACTIVITY IN THE PACIFIC REGION SEEKS TO ADDRESS THE DRIVERS OF ILLEGAL, UNREPORTED, AND UNREGULATED (IUU) FISHING THAT ARE DEGRADING COASTAL FISHERIES AND BIODIVERSI"
+  },
+  {
+   "award_id": "72049223C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "ended",
+   "title": "DIGITAL CONNECTIVITY AND CYBERSECURITY PARTNERSHIP (DCCP)-PACIFIC ACTIVITY INITIAL OBLIGATION $7,140,000"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4613917.7,
+  "2026": 1161137.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 5775055.07,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/fiji/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 108,
+ "awards_covering_other_countries": 1,
+ "country": "Senegal",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -4211190.97,
+ "former_usaid": 62,
+ "largest_awards": [
+  {
+   "award_id": "72068525C00003",
+   "obligated_usd": 4456892.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "SCALING UP INVESTMENT IN WEATHER AND CLIMATE INFORMATION SERVICES\" (WCIS 2 ACTIVITY)"
+  },
+  {
+   "award_id": "72068519CA00010",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "ALIWILII II : TO ACHIEVE A PEACEFUL AND INCLUSIVE ENVIRONMENT THAT FACILITATES SOCIAL AND ECONOMIC DEVELOPMENT IN THE CASAMANCE AND KÉDOUGOU"
+  },
+  {
+   "award_id": "72068522CA00006",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "NATURAL RESOURCE GOVERNANCE INSTITUTE",
+   "status": "ended",
+   "title": "THE GOAL OF THIS FOUR-YEAR ACTIVITY (TRANSPARENCY AND ACCOUNTABILITY IN THE EXTRACTIVE SECTOR) IS TO INCREASE TRANSPARENCY AND ACCOUNTABILITY MECHANISMS IN THE MINING, OIL AND GAS "
+  },
+  {
+   "award_id": "7200AA25F00006",
+   "obligated_usd": 2700000.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE SERVICES FOR USAID/OTI TO SUPPORT U"
+  },
+  {
+   "award_id": "72068522CA00007",
+   "obligated_usd": 2650000.0,
+   "origin": "Former USAID award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "UH WILL SUPPORT SENEGAL LOCAL GOVERNMENT AUTHORITIES (COLLECTIVITÉS TERRITORIALES), THE MINISTRY OF HEALTH (MOH), AND OTHER STAKEHOLDERS TO DEVELOP AND IMPLEMENT COMPREHENSIVE PLAN"
+  },
+  {
+   "award_id": "SAQMIP24CA5165",
+   "obligated_usd": 2466699.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "active",
+   "title": "USING THE FINANCIAL ACTION TASK FORCE (FATF) RECOMMENDATIONS AS A GUIDELINE, FSVC WILL PROVIDE TECHNICAL ASSISTANCE VIA AN IMPLEMENTING BODY TO SELECTED COUNTRIES TO IMPROVE THEIR "
+  },
+  {
+   "award_id": "AID685A1600001",
+   "obligated_usd": 2085972.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRE AFRICAIN D'ETUDE SUPERIEURES EN GESTION",
+   "status": "ended",
+   "title": "YALI RLC"
+  },
+  {
+   "award_id": "72068525FA00002",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARED",
+   "status": "active",
+   "title": "THE GRANT WILL ALLOW ARED TO INCREASE ITS CAPACITY TO SUPPORT THE HARMONIZED MODEL OF BILINGUAL EDUCATION IN SENEGAL  (MOHEBS) BY DEVELOPING BILINGUAL MATERIALS AND TRAINING FOR AD"
+  },
+  {
+   "award_id": "72068522F00001",
+   "obligated_usd": 1630239.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID/SENEGAL PUBLIC FINANCIAL MANAGEMENT SUPPORT ACTIVITY  TO THE GOVERNMENT OF SENEGAL TO IMPROVE THEIR PUBLIC FINANCIAL MANAGEMENT AND PUBLIC ACCOUNTABILITY SYSTEM"
+  },
+  {
+   "award_id": "72068522LA00001",
+   "obligated_usd": 851354.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "THE GOAL OF THREE “NIETTI” ELECTIONS IS TO IDENTIFY, REINFORCE   AND CREATE OPPORTUNITIES TO STRENGTHEN THE ACCOUNTABILITY,   TRANSPARENCY, AND INTEGRITY OF SENEGAL’S ELECTORAL PRO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 22503064.09,
+  "2026": 1643418.18,
+  "2027": 243753.6
+ },
+ "obligated_usd": 24390235.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/senegal/",
+ "window": "FY2025-FY2027"
+}

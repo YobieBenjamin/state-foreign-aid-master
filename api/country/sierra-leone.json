@@ -1,0 +1,99 @@
+{
+ "awards": 22,
+ "awards_covering_other_countries": 0,
+ "country": "Sierra Leone",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -638136.71,
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0027",
+   "obligated_usd": 2375000.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF GEORGIA RESEARCH FOUNDATION, INC.",
+   "status": "active",
+   "title": "THIS AWARD PROTECTS U"
+  },
+  {
+   "award_id": "SFEXFA26GR0019",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "GOVERNMENT OF THE REPUBLIC OF SIERRA LEONE 'S HUMANITARIAN AND MIGRATION-RELATED NEEDS TO BE USED FOR  \"ASSISTANCE TO OR ON BEHALF OF REFUGEES"
+  },
+  {
+   "award_id": "72063623LA00001",
+   "obligated_usd": 700000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "THE GOAL OF THE ELECT ACTIVITY SEEKS TO STRENGTHEN CIVIL SOCIETY CAPACITY THROUGH THE FOLLOWING OBJECTIVES BY, (1) PROVIDING CITIZENS, AND PARTICULARLY WOMEN, YOUTH AND OTHER MARGI"
+  },
+  {
+   "award_id": "7200AA24S00007",
+   "obligated_usd": 40249.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "REGINALD HAWKINS INTERMITTENT USPSC"
+  },
+  {
+   "award_id": "7200AA22FA00014",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INNOVATIONS FOR POVERTY ACTION A NONPROFIT CORP",
+   "status": "ended",
+   "title": "SIERRA LEONE SEES TO LEARN: THE SL2 TRIAL"
+  },
+  {
+   "award_id": "7200AA22FA00022",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INNOVATIONS FOR POVERTY ACTION A NONPROFIT CORP",
+   "status": "ended",
+   "title": "SOCIAL INCENTIVES FOR CHILDHOOD IMMUNIZATION"
+  },
+  {
+   "award_id": "72063622S00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "BASE AWARD FOR THE SL US-PSC GHSA ADVISOR"
+  },
+  {
+   "award_id": "72063624FA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BENNIMIX FOOD COMPANY LTD",
+   "status": "active",
+   "title": "THE BENNIMIX ACTIVITY AIMS TO ADDRESS THE INTERRELATED PROBLEMS OF FOOD INSECURITY, MALNUTRITION, LOW AGRICULTURAL PRODUCTIVITY, AND OVERRELIANCE ON IMPORTED FOODS IN SIERRA LEONE"
+  },
+  {
+   "award_id": "72063624S00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD THE BASE CONTRACT FOR THE TCNPSC PMI ADVISOR IN SIERRA LEONE"
+  },
+  {
+   "award_id": "SINLEC22LA0374",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL DEVELOPMENT LAW ORGANIZATION",
+   "status": "ended",
+   "title": "IDLO PROJECT TO BUILD CRIMINAL JUSTICE CAPACITY FOR TRAFFICKING IN PERSONS CASES IN MANO RIVER UNION COUNTRIES (COTE D'IVOIRE, GUINEA, LIBERIA, AND SIERRA LEONE)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 112112.29,
+  "2026": 3870000.0,
+  "2027": -5000.0
+ },
+ "obligated_usd": 3977112.29,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sierra-leone/",
+ "window": "FY2025-FY2027"
+}

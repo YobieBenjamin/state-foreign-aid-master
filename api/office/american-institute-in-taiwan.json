@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STW20026CA0015",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR CULTURAL AND TECHNICAL INTERCHANGE BETWEEN EAST AND WEST, INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT TWO GCTF FRANCHISE WORKSHOPS IN AUCKLAND, NEW ZEALAND AND KOROR, PALAU"
+  },
+  {
+   "award_id": "STW20026CA0017",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "THE CNA CORPORATION",
+   "status": "active",
+   "title": "TO DESIGN AND IMPLEMENT GCTF CONNECT: URBAN RESILIENCE 2"
+  },
+  {
+   "award_id": "STW20026CA0012",
+   "obligated_usd": 249991.65,
+   "origin": "State award",
+   "recipient": "GIS GROUP GLOBAL CO., LTD.",
+   "status": "active",
+   "title": "THROUGH INTERNATIONAL WORKSHOPS AND EXCHANGES, THE PROGRAM PROMOTES DEMOCRATIC VALUES, STRENGTHENS GLOBAL PARTNERSHIPS, BUILDS SUSTAINABLE CAPACITY, ADVANCES WHOLE-OF-SOCIETY RESIL"
+  },
+  {
+   "award_id": "STW20025GR0033",
+   "obligated_usd": 220041.0,
+   "origin": "State award",
+   "recipient": "TAIWAN DEVELOPMENT ASSOCIATION FOR DISASTER MEDICAL TEAMS",
+   "status": "active",
+   "title": "THIS IS A GCTF CONNECT PROGRAM USING GCTF FUNDING TO ADDRESS MAJOR GAPS IN TAIWAN'S COMMUNITY-BASED TRAUMA CARE SYSTEMS AND TO STRENGTHEN TAIWAN'S DISASTER/EMERGENCY RESPONSE READI"
+  },
+  {
+   "award_id": "STW20025GR0021",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IMPLEMENTATION OF TWO GLOBAL COOPERATION AND TRAINING FRAMEWORK (GCTF) INTERNATIONAL WORKSHOPS (AUGUST?NOVEMBER 2025)"
+  },
+  {
+   "award_id": "STW20026GR0034",
+   "obligated_usd": 148000.0,
+   "origin": "State award",
+   "recipient": "TAIWAN ALLIANCE IN INTERNATIONAL DEVELOPMENT",
+   "status": "active",
+   "title": "THIS PROPOSAL ESTABLISHES AN NGO HUB IN TAIWAN UNDER THE GCTF, BUILDING REGIONAL RESILIENCE VIA A FELLOWSHIP, ALUMNI WEBINAR NETWORK, AND ASIA NGO FORUM?LEVERAGING TAIWAN'S DEMOCRA"
+  },
+  {
+   "award_id": "STW20026CA0014",
+   "obligated_usd": 116157.16,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS AWARD WILL IMPLEMENT TWO GLOBAL COOPERATION AND TRAINING FRAMEWORK (GCTF) WORKSHOPS ON ARTIFICIAL INTELLIGENCE AT THE VATICAN AND IN SWITZERLAND IN MAY 2026"
+  },
+  {
+   "award_id": "STW20025IN0018",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "STW20026CA0010",
+   "obligated_usd": 85000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "STW20025GR0039",
+   "obligated_usd": 75000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE GCTF CONNECT 2025 NGO FELLOWSHIP PROGRAM INVITES INDO-PACIFIC CIVIL SOCIETY LEADERS TO TAIWAN FOR TRAINING WITHIN KEY CSOS, ALIGNING WITH U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 593041.0,
+  "2026": 1037343.47,
+  "2027": 148000.0
+ },
+ "obligated_usd": 1778384.47,
+ "office": "AMERICAN INSTITUTE IN TAIWAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-institute-in-taiwan/",
+ "window": "FY2025-FY2027"
+}

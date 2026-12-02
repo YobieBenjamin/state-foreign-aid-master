@@ -1,0 +1,99 @@
+{
+ "awards": 63,
+ "awards_covering_other_countries": 0,
+ "country": "Burkina Faso",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1516833.81,
+ "former_usaid": 21,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0362",
+   "obligated_usd": 88479971.0,
+   "origin": "State award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "TO PROVIDE LIFESAVING ASSISTANCE IN THE AREAS OF MALARIA;?MATERNAL,?NEONATAL,?AND CHILD HEALTH;?HIV;?TUBERCULOSIS;?POLIO;?AND GLOBAL HEALTH SECURITY TO NATIONAL GOVERNMENTS, AND TO"
+  },
+  {
+   "award_id": "720BHA25IO00023",
+   "obligated_usd": 15013618.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD AND NUTRITION ASSISTANCE TO CONFLICTED-AFFECTED POPULATIONS IN BURKINA FASO"
+  },
+  {
+   "award_id": "72068525LE00001",
+   "obligated_usd": 9597843.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "USAID SAHEL REGIONAL RESILIENCE ACTIVITY - LEADER WITH ASSOCIATES (LWA)"
+  },
+  {
+   "award_id": "72068521CA00005",
+   "obligated_usd": 8807208.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "INTEGRATED HEALTH SERVICES ACTIVITY"
+  },
+  {
+   "award_id": "SOESCI25VC0006",
+   "obligated_usd": 2750000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "THE LEAST DEVELOPED COUNTRIES FUND (LDCF) ENABLES LDCS TO PREPARE FOR A MORE RESILIENT FUTURE"
+  },
+  {
+   "award_id": "72068521CA00004",
+   "obligated_usd": 1309431.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "BURKINA FASO GOVERNANCE ACTIVITY WILL STRENGTHEN GOVERNMENT LEGITIMACY AND IMPROVE THE CAPABILITY OF GOVERNANCE INSTITUTIONS IN BURKINA FASO"
+  },
+  {
+   "award_id": "72068520LA00001",
+   "obligated_usd": 1213477.0,
+   "origin": "Former USAID award",
+   "recipient": "FREEDOM HOUSE, INC.",
+   "status": "active",
+   "title": "THE OVERARCHING GOAL OF THIS ACTIVITY IS TO REDUCE BURKINA FASO’S VULNERABILITY TO VIOLENT EXTREMISM THAT IS BOTH DRIVEN BY AND RESULTS IN HUMAN RIGHTS VIOLATIONS"
+  },
+  {
+   "award_id": "720BHA22GR00184",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "NORWEGIAN REFUGEE COUNCIL (NRC) - STIFTELSEN FLYKTNINGHJELPEN",
+   "status": "ended",
+   "title": "FOR A NEW AWARD IN WATER, SANITATION, AND HYGIENE IN BURKINA FASO"
+  },
+  {
+   "award_id": "19GE5026F0150",
+   "obligated_usd": 710881.6,
+   "origin": "State award",
+   "recipient": "RAYNAL ASSURANCES IARD",
+   "status": "active",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0519",
+   "obligated_usd": 331651.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLULAR TELEPHONE SERVICES FOR U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 39878809.52,
+  "2026": 88332762.31,
+  "2027": -41733.34
+ },
+ "obligated_usd": 128169838.49,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/burkina-faso/",
+ "window": "FY2025-FY2027"
+}

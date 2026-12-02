@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "720SEC25PC00016",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+   "status": "ended",
+   "title": "HKS AI TRAINING MSANTAW"
+  },
+  {
+   "award_id": "720SEC19PC00264",
+   "obligated_usd": -0.88,
+   "origin": "Former USAID award",
+   "recipient": "CITIBANK NA (INCORPORATED IN THE UNITED STATES OF AMERICA)",
+   "status": "ended",
+   "title": "THE WORK NUMBER VERIFICATION SYSTEM"
+  },
+  {
+   "award_id": "720SEC21PC00022",
+   "obligated_usd": -5.55,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL NETWORKS INC",
+   "status": "ended",
+   "title": "LABOR FOR NETWORK SWITCHES"
+  },
+  {
+   "award_id": "720SEC19PC00081",
+   "obligated_usd": -139.04,
+   "origin": "Former USAID award",
+   "recipient": "HAWORTH INC",
+   "status": "ended",
+   "title": "3 UNIGROUP WORKSTATIONS FOR ANNEX-2"
+  },
+  {
+   "award_id": "720SEC21PC00036",
+   "obligated_usd": -14242.06,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL NETWORKS INC",
+   "status": "ended",
+   "title": "CAMERA INSTALL AT THE COOP SITE"
+  },
+  {
+   "award_id": "720SEC20PC00161",
+   "obligated_usd": -19950.0,
+   "origin": "Former USAID award",
+   "recipient": "SATTRANS USA, LLC",
+   "status": "ended",
+   "title": "IRIDIUM EXTREME GSA (9575-GSA) SATELLITE PHONE"
+  },
+  {
+   "award_id": "720SEC19PC00277",
+   "obligated_usd": -25000.0,
+   "origin": "Former USAID award",
+   "recipient": "ALLTRANSPACK, INC.",
+   "status": "ended",
+   "title": "PURCHASE WOODEN SHIPPING CRATES"
+  },
+  {
+   "award_id": "720SEC21PC00177",
+   "obligated_usd": -25000.0,
+   "origin": "Former USAID award",
+   "recipient": "RANE NETWORK INC.",
+   "status": "ended",
+   "title": "THREAT LENS SUBSCRIPTION FOR 12 USERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -84337.53,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -84337.53,
+ "office": "USAID SEC",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sec/",
+ "window": "FY2025-FY2027"
+}

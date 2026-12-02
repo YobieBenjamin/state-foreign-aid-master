@@ -1,0 +1,97 @@
+{
+ "awards": 28,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 28,
+ "largest_awards": [
+  {
+   "award_id": "72026725IO00001",
+   "obligated_usd": 13000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THE PROGRAM SUPPORTS VICTIMS AND SURVIVORS OF CONFLICTS AND VIOLENCE IN IRAQ"
+  },
+  {
+   "award_id": "72026820C00003",
+   "obligated_usd": 9000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THIS REQUISITION IS TO INITIALLY FUND THE NEW EG TRADE AND INVESTMENT FACILITATION (TIF)ACTIVITY"
+  },
+  {
+   "award_id": "72027623CA00002",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "BEYAZ BARETLILER DERNEGI",
+   "status": "active",
+   "title": "STRENGTHEN COMMUNITY RESILIENCE IN NORTHWEST SYRIA ACTIVITY"
+  },
+  {
+   "award_id": "72066423C00001",
+   "obligated_usd": 6400000.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "EO14042 POWER TUNISIA ACTIVITY"
+  },
+  {
+   "award_id": "72027623C00002",
+   "obligated_usd": 5921406.25,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL COMMUNITIES, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE IS TO IMPROVE AGRICULTURAL VALUE CHAINS AND HOUSEHOLD RESILIENCE THROUGH MARKET-STRENGTHENING APPROACHES THAT ENHANCE FOOD SECURITY, CREATE SUSTAINABLE EMPLOYMENT OPPOR"
+  },
+  {
+   "award_id": "72027923CA00001",
+   "obligated_usd": 5905000.0,
+   "origin": "Former USAID award",
+   "recipient": "JOHN SNOW, INCORPORATED",
+   "status": "active",
+   "title": "USAID STRENGTHENING HEALTHCARE ACCESS"
+  },
+  {
+   "award_id": "72026718CA00001",
+   "obligated_usd": 4184679.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "ENABLING DURABLE SOLUTIONS FOR THE NINEWA PLAIN"
+  },
+  {
+   "award_id": "72027920C00001",
+   "obligated_usd": 623674.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "YEMEN CONTINUOUS LEARNING AND EVALUATION PROGRAM (YCLE)"
+  },
+  {
+   "award_id": "72027622F50001",
+   "obligated_usd": 291232.19,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "PROGRAM SPECIALIST (SYRIA-START)"
+  },
+  {
+   "award_id": "72028024S00001",
+   "obligated_usd": 156044.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC RH A&A SPECIALIST USAID MERP"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 53131547.04,
+  "2026": -92846.01,
+  "2027": 0.0
+ },
+ "obligated_usd": 53038701.03,
+ "office": "USAID/MERP (MID EAST REG PRO FRANK)",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-merp-mid-east-reg-pro-frank/",
+ "window": "FY2025-FY2027"
+}

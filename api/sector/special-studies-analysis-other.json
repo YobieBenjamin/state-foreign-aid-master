@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F1165",
+   "obligated_usd": 43595109.82,
+   "origin": "State award",
+   "recipient": "AMERICAN INSTITUTE IN TAIWAN",
+   "status": "active",
+   "title": "FUNDING TASK ORDER FOR AIT"
+  },
+  {
+   "award_id": "19AQMM20C0214",
+   "obligated_usd": 40625.0,
+   "origin": "State award",
+   "recipient": "POLLFISH INC",
+   "status": "ended",
+   "title": "AUDIENCE POLLING"
+  },
+  {
+   "award_id": "19EC7525P0238",
+   "obligated_usd": 34845.0,
+   "origin": "State award",
+   "recipient": "ZUNIGA TORRES LILIANA ALEXANDRA",
+   "status": "ended",
+   "title": "A&E SERVICES TO DEVELOP DESIGNS FOR COGUAR ACADEMY PHASE II"
+  },
+  {
+   "award_id": "72011124C00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "ARMENIA TRANSPORT STRATEGY ASSESSMENT"
+  },
+  {
+   "award_id": "72053224P00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE CONTRACTING AND ISSUANCE OF A PURCHASE ORDER FOR A LOCAL CONSULTANT TO SUPPORT THE UPDATING OF THE 118/119 FORESTRY AND BIODIVERSITY ANALYSIS"
+  },
+  {
+   "award_id": "72068024P00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "EXPANDING OPPORTUNITIES IN INTERNATIONAL DEVELOPMENT AND AFFAIRS CAREERS PROCUREMENT"
+  },
+  {
+   "award_id": "72065618P00007",
+   "obligated_usd": -1221.64,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "IGF::CL::IGF THE PURPOSE OF THIS PURCHASE ORDER IS TO PROVIDE CONSULTANCY SERVICES REGARDING USAID'S PERFORMANCE MANAGEMENT PROGRAM, AS OUTLINED IN ADS 461 EMPLOYEE EVALUATION PROG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14234471.1,
+  "2026": 29434887.08,
+  "2027": 0.0
+ },
+ "obligated_usd": 43669358.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-studies-analysis-other/",
+ "sector": "SPECIAL STUDIES/ANALYSIS- OTHER",
+ "window": "FY2025-FY2027"
+}

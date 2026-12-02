@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26P0013",
+   "obligated_usd": 987085.0,
+   "origin": "State award",
+   "recipient": "VIKEN DETECTION CORPORATION",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $987,085 FOR HANDHELD XRAY IMAGING SYSTEM WITH A PERFORMANCE PERIOD OF 04/23/26 TO 09/23/26"
+  },
+  {
+   "award_id": "191NLE26F0015",
+   "obligated_usd": 338935.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $338,935"
+  },
+  {
+   "award_id": "19C01526P0051",
+   "obligated_usd": 286621.83,
+   "origin": "State award",
+   "recipient": "MEDCORE S.A.S",
+   "status": "ended",
+   "title": "46/RSE/K9 LABORATORY/TEST/EQUIPMENTS/DICAR/0726"
+  },
+  {
+   "award_id": "19C01526P0114",
+   "obligated_usd": 263541.0,
+   "origin": "State award",
+   "recipient": "GEM SUPPLIES LLC",
+   "status": "ended",
+   "title": "45/RSE/DICAR-DIRAN K9 SANTA MARTA VET WELFARE TOOLS/0926"
+  },
+  {
+   "award_id": "19C01526P0054",
+   "obligated_usd": 217748.12,
+   "origin": "State award",
+   "recipient": "TEO VET SAS",
+   "status": "ended",
+   "title": "46/K9-EMERGENCY VETERINARY & HEALTH SERVICES/06260527"
+  },
+  {
+   "award_id": "19C01525P0055",
+   "obligated_usd": 185139.0,
+   "origin": "State award",
+   "recipient": "HOCL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "46/RSE/DICAR/K9 VETERINARIAN DISINFECTION/CLEANPRODUCTS/0325"
+  },
+  {
+   "award_id": "19ES6026P0425",
+   "obligated_usd": 67165.0,
+   "origin": "State award",
+   "recipient": "CUKOLICE LLC",
+   "status": "ended",
+   "title": "INL SS - MISC"
+  },
+  {
+   "award_id": "19C01526P0052",
+   "obligated_usd": 34655.96,
+   "origin": "State award",
+   "recipient": "TORRES SAENZ SANDRA EDELMIRA",
+   "status": "ended",
+   "title": "46/FORT/DICAR/ K9 COMPLEX WELFARE TOOLS/052026"
+  },
+  {
+   "award_id": "19CS8026P0752",
+   "obligated_usd": 32531.37,
+   "origin": "State award",
+   "recipient": "INSTRUMENTACION ANALITICA Y BIOTECNOLOGICA SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01525K0002",
+   "obligated_usd": 19546.03,
+   "origin": "State award",
+   "recipient": "COMERCIALIZADORA ARCADIA SAS",
+   "status": "ended",
+   "title": "45/EQUIPMENT FOR PORTS  K9 UNITS DIRAN/1124"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 204685.03,
+  "2026": 2228283.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 2432968.31,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/imaging-equipment-and-supplies-medical-dental-veterinary/",
+ "sector": "IMAGING EQUIPMENT AND SUPPLIES: MEDICAL, DENTAL, VETERINARY",
+ "window": "FY2025-FY2027"
+}

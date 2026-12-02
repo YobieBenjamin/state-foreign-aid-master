@@ -1,0 +1,75 @@
+{
+ "awards": 7,
+ "awards_covering_other_countries": 0,
+ "country": "New Zealand",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -9201.47,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STW20026CA0015",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR CULTURAL AND TECHNICAL INTERCHANGE BETWEEN EAST AND WEST, INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT TWO GCTF FRANCHISE WORKSHOPS IN AUCKLAND, NEW ZEALAND AND KOROR, PALAU"
+  },
+  {
+   "award_id": "SOESCI26AC0018",
+   "obligated_usd": 111112.73,
+   "origin": "State award",
+   "recipient": "SPRFMO SECRETARIAT",
+   "status": "ended",
+   "title": "FY26 SOUTH PACIFIC REGIONAL FISHERIES MANAGEMENT ORGANIZATION (SPRFMO) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SOESCI25AC0023",
+   "obligated_usd": 96002.97,
+   "origin": "State award",
+   "recipient": "SPRFMO SECRETARIAT",
+   "status": "ended",
+   "title": "FY25 SOUTH PACIFIC REGIONAL FISHERIES MANAGEMENT ORGANIZATION (SPRFMO) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SNZ95026GR0008",
+   "obligated_usd": 40000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "RESTORATION AND INTERPRETATION OF THE DOUGLAS DC3 AT MOTAT AS A TRANSFORMATIVE AMERICAN INNOVATION THAT ADVANCED FREEDOM OF MOVEMENT, WARTIME COOPERATION AND POSTWAR DEMOCRATIC CON"
+  },
+  {
+   "award_id": "SOESCI25VC0038",
+   "obligated_usd": 20000.0,
+   "origin": "State award",
+   "recipient": "SPRFMO SECRETARIAT",
+   "status": "ended",
+   "title": "SOUTH PACIFIC REGIONAL FISHERIES MANAGEMENT ORGANIZATION (SPRFMO) VOLUNTARY CONTRIBUTION-EXTRA BUDGETARY FUNDS FOR FY25"
+  },
+  {
+   "award_id": "19AQMM23F2452",
+   "obligated_usd": -379.75,
+   "origin": "State award",
+   "recipient": "CHEROKEE NATION SYSTEM SOLUTIONS LLC",
+   "status": "ended",
+   "title": "INTERNATIONAL ASSOCIATION OF WOMEN IN POLICE ANNUAL CONFERENCE KYIV WARSAW, POLAND AUCKLAND, NEW ZEALAND"
+  },
+  {
+   "award_id": "191NLE23P0088",
+   "obligated_usd": -937.42,
+   "origin": "State award",
+   "recipient": "HUMAN DOMAIN SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATION FOR IAWP CONFERENCE, NEW ZEALAND"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 114685.8,
+  "2026": 401112.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 515798.53,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/new-zealand/",
+ "window": "FY2025-FY2027"
+}

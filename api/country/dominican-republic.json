@@ -1,0 +1,99 @@
+{
+ "awards": 71,
+ "awards_covering_other_countries": 1,
+ "country": "Dominican Republic",
+ "currently_funded": 16,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2384036.86,
+ "former_usaid": 25,
+ "largest_awards": [
+  {
+   "award_id": "72051722CA00002",
+   "obligated_usd": 7433457.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PROVIDE DIRECT HIV SERVICES TO ATTAIN EPIDEMIC CONTROL AND SUSTAINED REDUCTION IN   HIV TRANSMISSION, MORBIDITY, AND MORTALITY AMONG FOCUS CLIENT"
+  },
+  {
+   "award_id": "SFEXFA26GR0047",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT ACTIVITIES THAT PROVIDE ASSISTANCE TO OR ON BEHALF OF VULNERABLE MIGRANTS IN THE DOMINICAN REPUBLIC, INCLUDING ACTIVITIES THAT STRENGTHEN THE DOMINICAN REPUBLIC'S IMMIGR"
+  },
+  {
+   "award_id": "72051723CA00001",
+   "obligated_usd": 6812065.0,
+   "origin": "Former USAID award",
+   "recipient": "ENTRENA SRL",
+   "status": "active",
+   "title": "THE PURPOSE IS TO INTEGRATE OPPORTUNITY YOUTH WITH STRONG LEVELS OF VULNERABILITY FROM POOR AND MARGINALIZED   NEIGHBORHOODS INTO THE OPPORTUNITIES PRODUCED BY ECONOMIC GROWTH AND "
+  },
+  {
+   "award_id": "72051722C00003",
+   "obligated_usd": 5387137.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES FOR THE JUSTICE AND SECURITY FOR ALL ACTIVITY IN THE DOMINICAN REPUBLIC"
+  },
+  {
+   "award_id": "SINLEC25GR0113",
+   "obligated_usd": 3240000.0,
+   "origin": "State award",
+   "recipient": "STRATEGIC CAPACITY GROUP, INC",
+   "status": "active",
+   "title": "PROMOTING CRIMINAL JUSTICE SECTOR INSTITUTIONS AND COMBAT TRANSNATIONAL ORGANIZED CRIME, GANGS, AND CORRUPTION ACROSS SELECT COUNTRIES PARTICIPATING IN THE CARIBBEAN BASIN SECURITY"
+  },
+  {
+   "award_id": "SINLEC24GR5239",
+   "obligated_usd": 2464771.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "ADVANCING EFFECTIVE AND SUSTAINABLE JUSTICE SECTOR INSTITUTIONS AND COMBATING TRANSNATIONAL ORGANIZED CRIME, GANGS, AND CORRUPTION ACROSS THE THIRTEEN COUNTRIES COMPRISING THE U"
+  },
+  {
+   "award_id": "19AQMM26F1507",
+   "obligated_usd": 2418000.0,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "INL: SMALL UAS"
+  },
+  {
+   "award_id": "SINLEC23CA0174",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "AWARD TO PADF - DOMINICAN REPUBLIC JUSTICE SECTOR CAPACITY BUILDING PROGRAM TO COMBAT TRANSNATIONAL CRIME, FINANCIAL CRIME, AND CORRUPTION"
+  },
+  {
+   "award_id": "SINLEC24CA5224",
+   "obligated_usd": 1800000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "TO ASSIST WITH TRAVEL, TRAINING PROGRAMS AND OPERATIONAL SUPPORT UNDER THE AUTHORITY OF INL SANTO DOMINGO IN LOCATIONS THROUGHOUT THE WORLD FOR DOMINICAN LAW ENFORCEMENT AND JUSTIC"
+  },
+  {
+   "award_id": "72051723FA00001",
+   "obligated_usd": 1592803.0,
+   "origin": "Former USAID award",
+   "recipient": "CARIBBEAN BIODIVERSITY FUND",
+   "status": "active",
+   "title": "USAID'S SUSTAINABLE FINANCING FOR REGIONAL CONSERVATION ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 28542471.28,
+  "2026": 18988355.74,
+  "2027": 0.0
+ },
+ "obligated_usd": 47530827.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/dominican-republic/",
+ "window": "FY2025-FY2027"
+}

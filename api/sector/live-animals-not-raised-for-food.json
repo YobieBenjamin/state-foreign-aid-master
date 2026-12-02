@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE23P0105",
+   "obligated_usd": 377726.97,
+   "origin": "State award",
+   "recipient": "VETERINARIA TOTAL EXPRESS SA",
+   "status": "active",
+   "title": "VET SERVICES"
+  },
+  {
+   "award_id": "191NLE25P0056",
+   "obligated_usd": 342300.0,
+   "origin": "State award",
+   "recipient": "ARETE CANINE LLC",
+   "status": "active",
+   "title": "INL GUATEMALA PURCHASE OF 15 GREEN CANINES"
+  },
+  {
+   "award_id": "191NLE26P0015",
+   "obligated_usd": 144500.0,
+   "origin": "State award",
+   "recipient": "VON DER KING KENNELS AND TRAINING, LLC",
+   "status": "ended",
+   "title": "INL SAN SALVADOR IS PROCURING A TOTAL OF TEN (10) GREEN DOGS THAT MEET MINIMUM SELECTION CRITERIA (SELECTION TESTED) TO BE TRAINED TO DETECT DRUGS, NARCOTIC DRUGS, AND ILLICIT DRUG"
+  },
+  {
+   "award_id": "191NLE19S0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL TO PROVIDE 15 SINGLE PURPOSE GREEN CANINES TO BE USED FOR TRAINING ON NARCOTICS DETECTION, TRACKING PERSONS, EXPLOSIVES DETECTION, CURRENCY DETECTION ETC"
+  },
+  {
+   "award_id": "191NLE19S0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL TO PROVIDE 15 SINGLE PURPOSE GREEN CANINES TO BE USED FOR TRAINING ON NARCOTICS DETECTION, TRACKING PERSONS, EXPLOSIVES DETECTION, CURRENCY DETECTION, ETC"
+  },
+  {
+   "award_id": "191NLE19S0053",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE PURCHASE OF SEVEN (07) SINGLE-PURPOSE, GREEN, SELECTION-TESTED CANINES TO SUPPORT THE CANINE PROGRAM IN INL/GUATEMALA"
+  },
+  {
+   "award_id": "191NLE19S0062",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE PURCHASE OF FIFTEEN (15) SINGLE-PURPOSE, GREEN, SELECTION-TESTED CANINES TO SUPPORT THE CANINE PROGRAM IN INL/COSTA RICA"
+  },
+  {
+   "award_id": "191NLE19S0063",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE PURCHASE OF TEN (10) SINGLE-PURPOSE, GREEN, SELECTION-TESTED CANINES AND ACCESSORIES TO SUPPORT THE CANINE PROGRAM IN INL/PERU"
+  },
+  {
+   "award_id": "191NLE20F7019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE PURCHASE OF TWENTY-FIVE (25) SINGLE-PURPOSE, GREEN, SELECTION-TESTED CANINES TO SUPPORT THE CANINE PROGRAM IN INL/DOMINICAN REPUBLIC"
+  },
+  {
+   "award_id": "191NLE20F7020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HILL COUNTRY DOG CENTER LLC",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE PURCHASE OF FIFTEEN (15) SINGLE-PURPOSE, GREEN, SELECTION-TESTED CANINES TO SUPPORT THE CANINE PROGRAM IN INL/COSTA RICA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 168000.0,
+  "2026": 696526.97,
+  "2027": 0.0
+ },
+ "obligated_usd": 864526.97,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/live-animals-not-raised-for-food/",
+ "sector": "LIVE ANIMALS, NOT RAISED FOR FOOD",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 248,
+ "awards_covering_other_countries": 2,
+ "country": "South Africa",
+ "currently_funded": 21,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -9313667.11,
+ "former_usaid": 165,
+ "largest_awards": [
+  {
+   "award_id": "72067418CA00023",
+   "obligated_usd": 25599743.0,
+   "origin": "Former USAID award",
+   "recipient": "ANOVA HEALTH INSTITUTE",
+   "status": "ended",
+   "title": "“ACCELERATING PROGRAM ACHIEVEMENTS TO CONTROL THE EPIDEMIC (APACE) ACTIVITY IN SOUTH AFRICA” WHICH AIMS TO ACCELERATE THE HIV RESPONSE IN GAUTENG PROVINCE (JOHANNESBURG AND SEDIBEN"
+  },
+  {
+   "award_id": "SAQMMA26CA0283",
+   "obligated_usd": 13910000.0,
+   "origin": "State award",
+   "recipient": "MATERNAL ADOLESCENT AND CHILD HEALTH INSTITUTE",
+   "status": "active",
+   "title": "ENSURE EFFICIENT, EFFECTIVE & UNINTERRUPTED LIFE-SAVING HEALTH SERVICES; TRANSITION OF KEY HEALTH SYSTEMS & DATA USE SUCH THAT COUNTRY-OWNED SYSTEMS GAIN SUSTAINABLY; ENSURE A COOR"
+  },
+  {
+   "award_id": "19AQMM21F1846",
+   "obligated_usd": 12048964.1,
+   "origin": "State award",
+   "recipient": "G4S SECURE INTEGRATION LLC",
+   "status": "active",
+   "title": "LOCAL GUARD SERVICES IN US EMBASSY PRETORIA, SOUTH AFRICA (PRETORIA LOCATION)"
+  },
+  {
+   "award_id": "72067419CA00005",
+   "obligated_usd": 8489064.0,
+   "origin": "Former USAID award",
+   "recipient": "NETWORKING HIV AND AIDS COMMUNITY OF SOUTHERN AFRICA",
+   "status": "ended",
+   "title": "COMMUNITY BASED VIOLENCE PREVENTION AND LINKAGES TO RESPONSE IN SOUTH AFRICA"
+  },
+  {
+   "award_id": "72067424C00001",
+   "obligated_usd": 6600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "EMPOWERING SOUTHERN AFRICA (ESA)"
+  },
+  {
+   "award_id": "72067423CA00005",
+   "obligated_usd": 6445837.0,
+   "origin": "Former USAID award",
+   "recipient": "ANOVA HEALTH INSTITUTE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY WILL BE TO CLOSE THE GAPS TO HIV EPIDEMIC CONTROL; SUSTAIN HEALTH GAINS THROUGH   STRENGTHENED, IMPROVED, AND RESILIENT HEALTH SYSTEMS; AND LEVERAGE CO"
+  },
+  {
+   "award_id": "72067418CA00031",
+   "obligated_usd": 5318331.0,
+   "origin": "Former USAID award",
+   "recipient": "HIV SA NPC",
+   "status": "ended",
+   "title": "PREVENTING HIV AND AIDS IN VULNERABLE POPULATIONS FOCUSING ON ORPHANS AND VULNERABLE CHILDREN IN THE GAUTENG PROVINCE"
+  },
+  {
+   "award_id": "72067425F00001",
+   "obligated_usd": 4659699.0,
+   "origin": "Former USAID award",
+   "recipient": "ECODIT LLC",
+   "status": "ended",
+   "title": "POWER AFRICA INITIATIVE SUPPORT MECHANISM (PAISM) FOR MONITORING, EVALUATION, DATA MANAGEMENT, LEARNING AND OTHER PERFORMANCE MANAGEMENT AND TECHNICAL SUPPORT TASKS"
+  },
+  {
+   "award_id": "72067423CA00006",
+   "obligated_usd": 4600000.0,
+   "origin": "Former USAID award",
+   "recipient": "MATERNAL ADOLESCENT AND CHILD HEALTH INSTITUTE",
+   "status": "active",
+   "title": "ACHIEVING AND SUSTAINING HIV/TB EPIDEMIC CONTROL IN THE EASTERN CAPE PROVINCE – INTEGRATED SERVICE DELIVERY   RESPONSE"
+  },
+  {
+   "award_id": "72067418CA00027",
+   "obligated_usd": 4553875.0,
+   "origin": "Former USAID award",
+   "recipient": "WITS HEALTH CONSORTIUM (PTY) LTD",
+   "status": "ended",
+   "title": "HIV EPIDEMIC CONTROL IN SOUTH AFRICA PIVOTS ON THE SUCCESS OF PROVIDING APPROPRIATE SERVICES FOR KEY POPULATIONS, INCLUDING SEX WORKERS (SWS), THEIR CLIENTS, AND TRANSGENDER (TG) P"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 120219879.42,
+  "2026": 18578898.38,
+  "2027": 0.0
+ },
+ "obligated_usd": 138798777.8,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-africa/",
+ "window": "FY2025-FY2027"
+}

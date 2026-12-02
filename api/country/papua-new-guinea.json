@@ -1,0 +1,99 @@
+{
+ "awards": 32,
+ "awards_covering_other_countries": 0,
+ "country": "Papua New Guinea",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3047641.77,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA25CA0008",
+   "obligated_usd": 11500000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,250,000"
+  },
+  {
+   "award_id": "SFEXFA26GR0099",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "OBJECTIVE (AIM): BUILD NATIONAL AND LOCAL CAPACITY IN PAPUA NEW GUINEA TO EFFECTIVELY PREPARE FOR, RESPOND TO, AND RECOVER FROM NATURAL DISASTERS AND OTHER EMERGENCIES, AND AUGMENT"
+  },
+  {
+   "award_id": "SAQMMA26GR0349",
+   "obligated_usd": 3946000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE ?DROUGHT-RESPONSIVE NOURISHING FUTURES ' PROJECT IS A US$3"
+  },
+  {
+   "award_id": "72049221C00001",
+   "obligated_usd": 2668860.8,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "USAID-PAPUA NEW GUINEA ELECTRIFICATION PARTNERSHIP (PEP) ACTIVITY BASE AWARD $56,974,990 WITH INITIAL OBLIGATION OF $19,449,419"
+  },
+  {
+   "award_id": "SFEXFA26GR0023",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "$2,000,000 TO THE INTERNATIONAL ORGANIZATION FOR MIGRATION (IOM) FOR RESPONSE ACTIVITIES IN PAPUA NEW GUINEA AS OUTLINED IN THE APPLICATION, \"EMERGENCY RESPONSE TO TROPICAL CYCLONE"
+  },
+  {
+   "award_id": "19GE5025F0358",
+   "obligated_usd": 156713.57,
+   "origin": "State award",
+   "recipient": "LIFE INSURANCE CORPORATION PNG LIMITED",
+   "status": "ended",
+   "title": "BASE YEAR - LES HEALTH INSURANCE, U"
+  },
+  {
+   "award_id": "19GE5026F0254",
+   "obligated_usd": 147723.37,
+   "origin": "State award",
+   "recipient": "LIFE INSURANCE CORPORATION PNG LIMITED",
+   "status": "active",
+   "title": "HEALTH INSURANCE PREMIUM COVERAGE LE STAFF - PERFORMANCE PERIOD JUNE 01, 2026, TO MAY 31, 2027 - OPTION YEAR 1 - PORT MORESBY, PNG"
+  },
+  {
+   "award_id": "19PP5026P0206",
+   "obligated_usd": 147692.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PR15863589 POM MGT LE STAFF SHUTTLE SERVICE 01MAR26-28FEB27"
+  },
+  {
+   "award_id": "19PP5025P0273",
+   "obligated_usd": 144937.12,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15113459 MGT POM SHUTTLE LE STAFF 01MAR25-28FEB26 LOCAL EMPLOYEE STAFF"
+  },
+  {
+   "award_id": "19PP5025P0338",
+   "obligated_usd": 93895.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15136191 POM EMB NEN NON ENTERPRISE NTWK 1APR25-31MAR26"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5026141.82,
+  "2026": 23422696.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 28448838.68,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/papua-new-guinea/",
+ "window": "FY2025-FY2027"
+}

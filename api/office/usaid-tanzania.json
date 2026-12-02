@@ -1,0 +1,97 @@
+{
+ "awards": 87,
+ "currently_funded": 12,
+ "data_date": "2026-12-02",
+ "former_usaid": 87,
+ "largest_awards": [
+  {
+   "award_id": "72062122C00002",
+   "obligated_usd": 24912822.7,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LIMITED",
+   "status": "ended",
+   "title": "TECHNICAL ASSISTANCE SERVICES NECESSARY FOR THE SUCCESSFUL IMPLEMENTATION OF THE USAID TANZANIA CLIENT CENTERED HEALTH PROGRAM HIV AND TUBERCULOSIS"
+  },
+  {
+   "award_id": "72062122C00004",
+   "obligated_usd": 17228062.17,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL INCREASE THE DEMAND FOR AND USE OF QUALITY INTEGRATED RMNCAH SERVICES IN TARGET REGIONS, PARTICULARLY WOMEN OF REPRODUCTIVE AGE, YOUTH AND CHILDREN, BY IMPROVING "
+  },
+  {
+   "award_id": "72062125CA00002",
+   "obligated_usd": 15220000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR INTERNATIONAL HEALTH, EDUCATION AND BIOSECURITY-TANZANIA",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO SUPPORT THE STRENGTHENING OF TANZANIA'S CAPACITIES TO DEVELOP, VALIDATE, AND IMPLEMENT INTERVENTIONS TO PREVENT, DETECT, AND RESPOND TO EMERGING "
+  },
+  {
+   "award_id": "72062123N00003",
+   "obligated_usd": 15064882.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE ACTIVITY STRENGTHENS THE HEALTH, WATER, AND MARKET-BASED FOOD AND SANITATION SYSTEMS THAT PROMOTE THE ADOPTION OF OPTIMAL NUTRITION-RELATED BEHAVIORS ACROSS A RANGE OF STAKEHOL"
+  },
+  {
+   "award_id": "72062122C00008",
+   "obligated_usd": 10264605.48,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE FEED THE FUTURE TANZANIA KILIMO TIJA ACTIVITY IS PART OF THE U"
+  },
+  {
+   "award_id": "72062125F00001",
+   "obligated_usd": 9134859.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "USAID GLOBAL HEALTH EFFORTS ARE FOCUSED TO PREVENT CHILD AND MATERNAL DEATHS, CONTROL THE HIV/AIDS EPIDEMIC, CONTROL AND ELIMINATE MALARIA, INCREASE AND SUSTAIN ACCESS TO SAFE, VOL"
+  },
+  {
+   "award_id": "72062124C00001",
+   "obligated_usd": 9084240.99,
+   "origin": "Former USAID award",
+   "recipient": "EMIRATE BUILDERS CO. LIMITED",
+   "status": "ended",
+   "title": "THE USAID/TANZANIA ECONOMIC GROWTH OFFICE PLANS TO MAKE A TWO AND HALF-YEARS, $29"
+  },
+  {
+   "award_id": "72062123CA00003",
+   "obligated_usd": 6500000.0,
+   "origin": "Former USAID award",
+   "recipient": "TANZANIA HORTICULTURAL ASSOCIATION LIMITED",
+   "status": "active",
+   "title": "TO REDUCE FOOD LOSS AND WASTE AND COMBAT NEGATIVE EFFECTS OF CLIMATE CHANGE FOR IMPROVED FOOD SECURITY AND LIVELIHOODS"
+  },
+  {
+   "award_id": "72062122CA00008",
+   "obligated_usd": 4580412.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES INTERNATIONAL",
+   "status": "active",
+   "title": "THE TANZANIA MALARIA CASE MANAGEMENT AND SURVEILLANCE ACTIVITY AIMS TO SUPPORT THE GOVERNMENT OF TANZANIA (GOT) TO REDUCE THE BURDEN OF MALARIA AND MOVE TOWARDS THE LONG-TERM GOAL "
+  },
+  {
+   "award_id": "72062123F00001",
+   "obligated_usd": 4354043.8,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BUSINESS INITIATIVES LLC",
+   "status": "ended",
+   "title": "TANZANIA MONITORING, EVALUATION, LEARNING AND ADAPTATION (T-MELA) ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 151454337.71,
+  "2026": 13543402.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 164997740.35,
+ "office": "USAID/TANZANIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-tanzania/",
+ "window": "FY2025-FY2027"
+}

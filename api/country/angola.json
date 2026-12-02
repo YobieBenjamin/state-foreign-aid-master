@@ -1,0 +1,99 @@
+{
+ "awards": 30,
+ "awards_covering_other_countries": 0,
+ "country": "Angola",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -4023129.42,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA24GR0038",
+   "obligated_usd": 6702028.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,256,557 FOR HMA IN ANGOLA FOR 12 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA24GR0052",
+   "obligated_usd": 6702027.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,000,000 FOR HMA IN ANGOLA FOR 13 MONTHS"
+  },
+  {
+   "award_id": "7200AA25F00007",
+   "obligated_usd": 3250000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "TO ACQUIRE SERVICES TO ESTABLISH AND MANAGE A FLEXIBLE, QUICK RESPONSE MECHANISM SUPPORTING ACTIVITIES TO SUPPORT PROGRESS TOWARDS GREATER DEMOCRATIC OPENNESS AND DECENTRALIZATION"
+  },
+  {
+   "award_id": "72065425FA00001",
+   "obligated_usd": 800000.0,
+   "origin": "Former USAID award",
+   "recipient": "GOTEBORGS UNIVERSITET",
+   "status": "active",
+   "title": "LOCAL WORKS-ROAD TRAFFIC INJURIES (RTIS) IN ANGOLA"
+  },
+  {
+   "award_id": "72065424S00001",
+   "obligated_usd": 150823.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS FOR THE PEPFAR COORDINATOR POSITION SOLICITATION IN ANGOLA"
+  },
+  {
+   "award_id": "72065421CA00001",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "ADPP - AJUDA DE DESENVOLVIMENTO DE POVO PARA POVO",
+   "status": "ended",
+   "title": "STRENGTHENING MUNICIPAL EDUCATION SYSTEM TO ENSURE QUALITY EDUCATION FOR ALL CHILDREN (PROJECT SMS)"
+  },
+  {
+   "award_id": "72065425P00001",
+   "obligated_usd": 40761.79,
+   "origin": "Former USAID award",
+   "recipient": "BEAN GROUP GLOBAL LLC",
+   "status": "ended",
+   "title": "FACILITATION SERVICES FOR THE USAID/ANGOLA OFF-SITE RETREAT"
+  },
+  {
+   "award_id": "72065424S00002",
+   "obligated_usd": 30000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO CREATE A PERSONAL SERVICES CONTRACT FOR 12 MONTHS FOR SENIOR MALARIA ADVISOR AT MISSION ANGOLA"
+  },
+  {
+   "award_id": "72065420CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ADPP - AJUDA DE DESENVOLVIMENTO DE POVO PARA POVO",
+   "status": "active",
+   "title": "W-GDP WOMEN IN ANGOLAN FARMING ACTIVITY"
+  },
+  {
+   "award_id": "720BHA24IO00246",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "PROVIDE EMERGENCY NUTRITION SUPPORT TO THE MOST VULNERABLE CHILDREN IMPACTED BY EL NINO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8465270.37,
+  "2026": 5287240.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 13752510.37,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/angola/",
+ "window": "FY2025-FY2027"
+}

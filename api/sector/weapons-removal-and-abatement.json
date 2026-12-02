@@ -1,0 +1,97 @@
+{
+ "awards": 182,
+ "currently_funded": 74,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA25GR0021",
+   "obligated_usd": 23700000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $6,600,000 IN VIETNAM"
+  },
+  {
+   "award_id": "SPMWRA25CA0015",
+   "obligated_usd": 20650000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD TO COMPLETE CLUSTER MUNITION CLEARANCE OF SAVANNAKHET PROVINCE (INCREMENTALLY FUNDING $3"
+  },
+  {
+   "award_id": "SPMWRA25CA0019",
+   "obligated_usd": 20650000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $5,650,000 IN LAOS"
+  },
+  {
+   "award_id": "SPMWRA26GR0010",
+   "obligated_usd": 16007297.0,
+   "origin": "State award",
+   "recipient": "PEACETREES VIETNAM",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $12,000,000 TO CONDUCT DEMINING AND UXO CLEARANCE"
+  },
+  {
+   "award_id": "SPMWRA23GR0008",
+   "obligated_usd": 13200000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $3,600,000"
+  },
+  {
+   "award_id": "SPMWRA24GR0027",
+   "obligated_usd": 12104182.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,250,000 IN CAMBODIA"
+  },
+  {
+   "award_id": "SPMWRA25CA0008",
+   "obligated_usd": 11500000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,250,000"
+  },
+  {
+   "award_id": "SPMWRA24GR0028",
+   "obligated_usd": 11200000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $4,400,000 IN CAMBODIA"
+  },
+  {
+   "award_id": "SPMWRA23GR0044",
+   "obligated_usd": 10784286.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,000,000 IN COLOMBIA"
+  },
+  {
+   "award_id": "SPMWRA26GR0020",
+   "obligated_usd": 10057111.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $10,057,111 IN IRAQ FOR 14 MONTHS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 170186419.63,
+  "2026": 187757746.6,
+  "2027": 0.0
+ },
+ "obligated_usd": 357944166.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/weapons-removal-and-abatement/",
+ "sector": "WEAPONS REMOVAL AND ABATEMENT",
+ "window": "FY2025-FY2027"
+}

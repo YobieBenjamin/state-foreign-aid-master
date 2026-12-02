@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19VM3026P0658",
+   "obligated_usd": 19504.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HANOIINL/MEETING PKG/ASIB BOC PILOT/HALONG/SEP21-OCT2 URGENT"
+  },
+  {
+   "award_id": "19VM3025P0637",
+   "obligated_usd": 12961.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HANOIINL/MEETING PACKAGE/SEAVISION/PHU QUOC/AUG 18-29, 2025"
+  },
+  {
+   "award_id": "19VM3025P0667",
+   "obligated_usd": 9798.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HANOIINL/MEETING PKG/CYBERCRIME/HCMC/SEP 15 - 19, 2025"
+  },
+  {
+   "award_id": "19VM3022A0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SAO KHUE CONSULTING AND DEVELOPMENT JOINT STOCK COMPANY",
+   "status": "unknown",
+   "title": "HANOI BPA RSETUP TRANSLATION SERVICESSAO KHUE"
+  },
+  {
+   "award_id": "SVM30022IN0047",
+   "obligated_usd": -2141.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SVM30022IN0007",
+   "obligated_usd": -2556.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SVM30022GR0249",
+   "obligated_usd": -3024.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE AWARD IS TO RESTORE MANGROVE FORESTS IN KHANH HOA PROVINCE VIETNAM"
+  },
+  {
+   "award_id": "SVM30022GR0010",
+   "obligated_usd": -6692.39,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "ended",
+   "title": "TO AWARD THE NATIONAL CENTER FOR STATE COURTS TO CONDUCT A TRAINING WORKSHOP ON VIRTUAL HEARINGS FOR THE COURT ACADEMY"
+  },
+  {
+   "award_id": "SVM30024GR0137",
+   "obligated_usd": -200000.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF CALIFORNIA, DAVIS",
+   "status": "ended",
+   "title": "THE OVERALL GOAL OF THIS PROJECT IS TO SUPPORT VIETNAM IN ADOPTING CLIMATE-SMART AGRICULTURE PRACTICES, FOCUSING ON REDUCING METHANE EMISSIONS FROM DAIRY AND BEEF CATTLE PRODUCTION"
+  },
+  {
+   "award_id": "SVM30024CA0124",
+   "obligated_usd": -306594.67,
+   "origin": "State award",
+   "recipient": "INSTITUTE OF INTERNATIONAL EDUCATION INC",
+   "status": "ended",
+   "title": "TO ADVANCE ECONOMIC CONNECTIVITY, HUMAN RESOURCE DEVELOPMENT, AND NON TRADITIONAL SECURITY ACROSS MEKONG PARTNER COUNTRIES BURMA, CAMBODIA, LAOS, THAILAND, AND VN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -191653.46,
+  "2026": -287090.09,
+  "2027": 0.0
+ },
+ "obligated_usd": -478743.55,
+ "office": "U.S. EMBASSY HANOI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-hanoi/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "7200AA18M00017",
+   "obligated_usd": 320000.0,
+   "origin": "Former USAID award",
+   "recipient": "CLOUDBURST CONSULTING GROUP, INC.",
+   "status": "ended",
+   "title": "GENDER BASED VIOLENCE (GBV) LEARNING AGENDA"
+  },
+  {
+   "award_id": "7200AA21D00015",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "unknown",
+   "title": "INITIAL OBLIGATION FOR INDIVIDUAL IDIQ AWARD UNDER ACES"
+  },
+  {
+   "award_id": "7200AA21D00017",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "unknown",
+   "title": "INITIAL OBLIGATION FOR INDIVIDUAL IDIQ AWARD UNDER ACES"
+  },
+  {
+   "award_id": "7200AA22D00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT-DI ACES PARTNERSHIP LLC",
+   "status": "unknown",
+   "title": "INITIAL OBLIGATION FOR INDIVIDUAL IDIQ AWARD UNDER ACES"
+  },
+  {
+   "award_id": "7200AA22D00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "unknown",
+   "title": "INITIAL OBLIGATION FOR INDIVIDUAL IDIQ AWARD UNDER ACES"
+  },
+  {
+   "award_id": "7200AA22S00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PSC WILL PROVIDE FIELD SUPPORT, PROGRAM MANAGEMENT, AND OTHER EXPERTISE RELEVANT TO MEDIA ISSUES"
+  },
+  {
+   "award_id": "7200AA23S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "THE PSC WILL PROVIDE PROGRAM MANAGEMENT SUPPORT TO THE CSM TEAM IN DDI/DRG"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 320000.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 320000.0,
+ "office": "BUREAU FOR DEMOCRACY, HUMAN RIGHTS, AND GOVERNANCE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-democracy-human-rights-and-governance/",
+ "window": "FY2025-FY2027"
+}

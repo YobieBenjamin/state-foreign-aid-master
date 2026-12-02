@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM21F1846",
+   "obligated_usd": 12048964.1,
+   "origin": "State award",
+   "recipient": "G4S SECURE INTEGRATION LLC",
+   "status": "active",
+   "title": "LOCAL GUARD SERVICES IN US EMBASSY PRETORIA, SOUTH AFRICA (PRETORIA LOCATION)"
+  },
+  {
+   "award_id": "19AQMM21F1860",
+   "obligated_usd": 1608778.32,
+   "origin": "State award",
+   "recipient": "G4S SECURE INTEGRATION LLC",
+   "status": "active",
+   "title": "LOCAL GUARD SERVICES US EMBASSY SOUTH AFRICA (CAPE TOWN LOCATION)"
+  },
+  {
+   "award_id": "19GT5025P0528",
+   "obligated_usd": 14907.69,
+   "origin": "State award",
+   "recipient": "INTER-CON SECURITY SYSTEMS, INC.",
+   "status": "ended",
+   "title": "INL-G CE - GUARD SERVICES FOR CAYALA"
+  },
+  {
+   "award_id": "19PM0721P0352",
+   "obligated_usd": -332.16,
+   "origin": "State award",
+   "recipient": "CORPORACION CONSOLIDADA DE SEGURIDAD SA",
+   "status": "ended",
+   "title": "UNARMED SECURITY WATCH GUARD"
+  },
+  {
+   "award_id": "19GT5021C0004",
+   "obligated_usd": -599.98,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GUARD SERVICES FOR TPC HOUSE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6383002.34,
+  "2026": 7288715.63,
+  "2027": 0.0
+ },
+ "obligated_usd": 13671717.97,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-guard/",
+ "sector": "HOUSEKEEPING- GUARD",
+ "window": "FY2025-FY2027"
+}

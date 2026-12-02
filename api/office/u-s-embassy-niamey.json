@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SNG60024CA0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FUTURIST AFRICA LAB",
+   "status": "ended",
+   "title": "THE NEXUS YOUTH PROGRAM AIMS TO PROMOTE THE CIVIC ENGAGEMENT OF YOUNG NIGERIENS, BY INSTILLING IN THEM CERTAIN KEY VALUES ESSENTIAL TO THEIR DEVELOPMENT AS CITIZENS AND BY INTEGRAT"
+  },
+  {
+   "award_id": "SNG60024GR0014",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ONG GAPEC",
+   "status": "ended",
+   "title": "IMPROVE THE INCOME GENERATING CAPACITY OF NIGERIAN REFUGEES AND NIGERIEN REFUGEE-RETURNEES WHO ARE WIDOWED OR WHO ARE LIVING WITH DISABILITIES"
+  },
+  {
+   "award_id": "SNG60024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BUILD TWO BLOCKS OF THREE LATRINES AND HANDWASHING FACILITIES AT THE WINDI BERI VILLAGE SCHOOL IN KOLLO DEPARTMENT TO ADDRESS THE GAPS IN SANITARY INFRASTRUCTURE"
+  },
+  {
+   "award_id": "SNG60024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ACTION POUR LA FEMME RURALE",
+   "status": "ended",
+   "title": "CREATING JOBS OPPORTUNITY FOR GIRLS AND WOMEN BY PROFESSIONALIZING THEM IN SEWING AS INCOME GENERATING ACTIVITIES"
+  },
+  {
+   "award_id": "SNG60024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROMOTE WOMEN'S AUTONOMY THROUGH THE CREATION OF INCOME-GENERATING ACTIVITIES"
+  },
+  {
+   "award_id": "SNG60024GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSIST WOMEN IN FIGHTING AGAINST POVERTY THROUGH INCOME GENERATING ACTIVITY"
+  },
+  {
+   "award_id": "SNG60024GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INCREASE THE CAPACITIES OF WOMEN IN SHEEP FATTENING PRACTICE, IN THE MARKETING OF ANIMALS, IN ACCESS TO THE MEANS OF PRODUCTION AND IN THE MANAGEMENT OF THEIR PEASANT ORGANIZATIONS"
+  },
+  {
+   "award_id": "SNG60024GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INCREASE THE FINANCIAL AUTONOMY OF VULNERABLE WIDOWS AND ORPHANS THROUGH INCOME-GENERATING ACTIVITIES (SOAP-MAKING AND BAKING/PASTRY)"
+  },
+  {
+   "award_id": "SNG60024GR0029",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT CONSISTS IN EMPOWERING TWO WOMEN-EDUCATORS ASSOCIATIONS WITH INCOME GENERATING ACTIVITIES IN ORDER TO SUPPORT THEIR COMMUNITY SCHOOLS"
+  },
+  {
+   "award_id": "SNG60024GR0030",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ONG GAPEC",
+   "status": "ended",
+   "title": "EMPOWERING WOMEN AND GIRLS THROUGH TRAINING, PEANUT OIL EXTRACTION MATERIAL SUPPORT IN ORDER TO CONTINUOUSLY CARRY OUT INCOME-GENERATING ACTIVITIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "office": "U.S. EMBASSY NIAMEY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-niamey/",
+ "window": "FY2025-FY2027"
+}

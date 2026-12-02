@@ -1,0 +1,99 @@
+{
+ "awards": 23,
+ "awards_covering_other_countries": 2,
+ "country": "Djibouti",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1573807.07,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "720BHA25IO00044",
+   "obligated_usd": 21732221.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE AWARD WILL PROVIDE SUPPORT TO WFP'S WORLDWIDE FOOD AND NUTRITION ASSISTANCE HUMANITARIAN PROGRAM TO HAITI, DJIBOUTI, DRC AND ETHIOPIA CONSISTING OF TRANSFER OF 12,702 MT OF FY "
+  },
+  {
+   "award_id": "SNEAAC25GR0003",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "THIS AWARD SUPPORTS THE UN VERIFICATION AND INSPECTION MECHANISM (UNVIM)"
+  },
+  {
+   "award_id": "72060323CA00002",
+   "obligated_usd": 4610000.0,
+   "origin": "Former USAID award",
+   "recipient": "EDUCATION DEVELOPMENT CENTER, INC.",
+   "status": "ended",
+   "title": "THE GOAL OF THE YOUTH EMPLOYMENT ACTIVITY IS TO INCREASE YOUTH EMPLOYMENT THROUGH STRENGTHENED WORKFORCE PROGRAMS AND EXPANDED LINKS TO QUALITY JOBS"
+  },
+  {
+   "award_id": "7200AA21C00071",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "BMMI BSC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE WAREHOUSING AND OTHER LOGISTICS SERVICES IN DJIBOUTI"
+  },
+  {
+   "award_id": "72060323CA00001",
+   "obligated_usd": 4344476.0,
+   "origin": "Former USAID award",
+   "recipient": "MOTT MACDONALD, INC.",
+   "status": "ended",
+   "title": "THE PLAY TO LEARN ACTIVITY GOAL IS TO INCREASE THE NUMBER OF CHILDREN IN DJIBOUTI BENEFITING FROM HIGH-QUALITY, EQUITABLE, SAFE, AND INCLUSIVE ECE SERVICES"
+  },
+  {
+   "award_id": "72060322CA00001",
+   "obligated_usd": 1776558.0,
+   "origin": "Former USAID award",
+   "recipient": "THE KAIZEN COMPANY, LLC",
+   "status": "ended",
+   "title": "CITIZEN ENGAGEMENT FOR ADVOCACY AND ACCOUNTABILITY ACTIVITY (CEAA)"
+  },
+  {
+   "award_id": "19AQMM22F4194",
+   "obligated_usd": 656318.22,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "DESIGN AND BUILD (D&B) MARYAMA TRAINING CAMP, DJIBOUTI"
+  },
+  {
+   "award_id": "72060325P00001",
+   "obligated_usd": 40696.02,
+   "origin": "Former USAID award",
+   "recipient": "FRANKLIN COVEY CLIENT SALES INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS FOR A THREE DAY SEVEN HABITS TRAINING PROGRAM FOR 13 DJIBOUTI STAFF"
+  },
+  {
+   "award_id": "19DJ1025P0101",
+   "obligated_usd": 21947.11,
+   "origin": "State award",
+   "recipient": "PZI INTERNATIONAL CONSULTING, INC.",
+   "status": "ended",
+   "title": "USAID IN PERSON WORKSHOP WITH PZI INTERNATIONAL CONSULTING"
+  },
+  {
+   "award_id": "19DJ1025P0485",
+   "obligated_usd": 21223.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PACK-OUT FOR NANCY OSTROWSKI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 42403138.28,
+  "2026": -299944.52,
+  "2027": -955959.57
+ },
+ "obligated_usd": 41147234.19,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/djibouti/",
+ "window": "FY2025-FY2027"
+}

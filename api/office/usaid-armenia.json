@@ -1,0 +1,97 @@
+{
+ "awards": 35,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 35,
+ "largest_awards": [
+  {
+   "award_id": "72011125F00001",
+   "obligated_usd": 7000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ARMENIA FOOD SECURITY ACTIVITY"
+  },
+  {
+   "award_id": "72011123D00002",
+   "obligated_usd": 4465510.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "unknown",
+   "title": "ECONOMIC FOUNDATIONS FOR A RESILIENT ARMENIA ACTIVITY"
+  },
+  {
+   "award_id": "72011124LA00001",
+   "obligated_usd": 3900000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "THE GOAL OF THIS PROGRAM IS ELECTIONS AND POLITICAL PROCESSES THAT BETTER REFLECT AND RESPOND TO CITIZEN NEEDS"
+  },
+  {
+   "award_id": "72011125CA00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "EAST-WEST MANAGEMENT INSTITUTE INC",
+   "status": "active",
+   "title": "THE GOAL OF THE PROMOTING HUMAN RIGHTS IN ARMENIA ACTIVITY IS TO PROMOTE HUMAN RIGHTS AND FUNDAMENTAL FREEDOMS BY PREVENTING,  RESPONDING TO HUMAN RIGHTS VIOLATIONS AND ENHANCING R"
+  },
+  {
+   "award_id": "72011123CA00002",
+   "obligated_usd": 1750000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "active",
+   "title": "PROTECTION, INCLUSION AND EMPOWERMENT"
+  },
+  {
+   "award_id": "72011123CA00007",
+   "obligated_usd": 1600000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "active",
+   "title": "THE MEDIA PROGRAM IN ARMENIA ACTIVITY WILL WORK TO STRENGTHEN THE INTEGRITY OF THE INFORMATION SPACE IN ARMENIA BY ACHIEVING THE FOLLOWING OBJECTIVES:   (1) ENHANCE JOURNALISTIC ST"
+  },
+  {
+   "award_id": "72011119CA00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR AGRIBUSINESS & RURAL DEVELOPMENT",
+   "status": "active",
+   "title": "ARMENIA RURAL ECONOMIC DEVELOPMENT ¿ NEW ECONOMIC OPPORTUNITIES (RED-NEO) ACTIVITY AIMS TO PROMOTE INCLUSIVE, SUSTAINABLE ECONOMIC SECURITY AND ECONOMIC GROWTH IN TARGETED AREAS, W"
+  },
+  {
+   "award_id": "72011124C00001",
+   "obligated_usd": 1400000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID STRATEGIC COMMUNICATIONS SUPPORT ACTIVITY"
+  },
+  {
+   "award_id": "72011122F00002",
+   "obligated_usd": 1079042.07,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BUSINESS INITIATIVES LLC",
+   "status": "ended",
+   "title": "USAID/ARMENIA: PUBLIC FINANCE MANAGEMENT: THE ACTIVITY AIMS TO SUPPORT THE GOVERNMENT OF ARMENIA IN BUILDING MORE RESPONSIVE, TRANSPARENT AND EFFECTIVE PUBLIC FINANCIAL MANAGEMENT "
+  },
+  {
+   "award_id": "72011122C00005",
+   "obligated_usd": 1070000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEVELOPMENT PROFESSIONALS, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE RULE OF LAW/JUSTICE SECTOR SUPPORT PROJECT IS TO HELP THE GOVERNMENT OF ARMENIA REFORM JUSTICE SECTOR INSTITUTIONS THROUGH: (1) ESTABLISHING EFFECTIVE AND EFFICI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 25923163.25,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 25923163.25,
+ "office": "USAID/ARMENIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-armenia/",
+ "window": "FY2025-FY2027"
+}

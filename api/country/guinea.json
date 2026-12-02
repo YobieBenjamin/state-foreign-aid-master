@@ -1,0 +1,99 @@
+{
+ "awards": 36,
+ "awards_covering_other_countries": 0,
+ "country": "Guinea",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3464850.47,
+ "former_usaid": 18,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0398",
+   "obligated_usd": 41449421.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "THE OVERARCHING GOAL IS TO SUPPORT PARTNER COUNTRIES IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED HEALTH PROGRAMS THAT STRENGTHEN HEALTH SYSTEM RESILIENCE, ADVANCE HEALTH"
+  },
+  {
+   "award_id": "72067523LA00002",
+   "obligated_usd": 5282773.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "STEP GUINEA WITH THE OVERALL GOAL OF RETURNING GUINEA TO DEMOCRATIC RULE AND SUPPORTING INCREASED STABILITY IN THE COUNTRY AND THE SUB-REGION,  WILL CONTRIBUTE TO TWO  SPECIFIC OBJ"
+  },
+  {
+   "award_id": "72067523CA00001",
+   "obligated_usd": 2499165.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "GUINEA LOCAL HEALTH SYSTEMS STRENGTHENING (GLHSS) ACTIVITY WILL CONTRIBUTE TO SELF-RELIANCE AND SUSTAINABILITY BY BUILDING THE CAPACITY AND COMMITMENT OF COMMUNITY HEALTH COMMITTEE"
+  },
+  {
+   "award_id": "72067525S00001",
+   "obligated_usd": 524685.34,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE AWARD CONTRACT FOR THE USPSC COUNTRY COORDINATOR FOR US STRATEGY TO PREVENT CONFLICT AND PROMOTE STABILITY IN GUINEA"
+  },
+  {
+   "award_id": "191NLE26F7060",
+   "obligated_usd": 279120.68,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "active",
+   "title": "BPA CALL AWARD FOR THE SERVICES OF A BPA CALL AWARD FOR THE SERVICES OF A SPECIALIZED INSTRUCTOR IN GUINEA FOR THE INL SECTION AT THE US EMBASSY WITH A PERIOD OF PERFORMANCE 07/12/"
+  },
+  {
+   "award_id": "72067524S00001",
+   "obligated_usd": 268589.42,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE CONTRACT FOR THE USPSC GHSA ADVISOR IN GUINEA"
+  },
+  {
+   "award_id": "191NLE21F7049",
+   "obligated_usd": 250865.78,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "ended",
+   "title": "BPA CALL AWARD FOR THE SERVICES OF A SPECIALIZED INSTRUCTOR IN GUINEA FOR THE INL SECTION AT THE US EMBASSY WITH A PERIOD OF PERFORMANCE OF 12-JULY-2021 THROUGH 11-JULY-2022 IN THE"
+  },
+  {
+   "award_id": "72067525S00003",
+   "obligated_usd": 94063.17,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR THE SHORT-TERM TCN PSC SENIOR A&A SPECIALIST"
+  },
+  {
+   "award_id": "19GV1026P0150",
+   "obligated_usd": 47254.41,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONAK-INL WAREHOUSE CONSTRUCTION AT POLICE SHOOTING RANGE"
+  },
+  {
+   "award_id": "19AQMM18F5357",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "status": "ended",
+   "title": "POCB/ACOTA IDIQ TASK ORDER PSO TRAINING IN GUINEA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7140920.65,
+  "2026": 40124777.89,
+  "2027": 0.0
+ },
+ "obligated_usd": 47265698.54,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guinea/",
+ "window": "FY2025-FY2027"
+}

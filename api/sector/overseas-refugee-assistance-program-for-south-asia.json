@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26GR0036",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "TO PROTECT LIVES AND RESTORE DIGNITY OF COMMUNITIES AFFECTED BY CYCLONE DITWAH THROUGH TIMELY, INCLUSIVE, AND COORDINATED HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "award_id": "SPRMCO25GR0055",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO DELIVER LIFE-SAVING EMERGENCY FOOD ASSISTANCE TO FLOOD-AFFECTED PEOPLE IN PAKISTAN"
+  },
+  {
+   "award_id": "SPRMCO25GR0056",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO DELIVER LIFE-SAVING EMERGENCY ASSISTANCE TO FLOOD-AFFECTED PEOPLE IN PAKISTAN, INCLUDING NUTRITION ASSISTANCE AND HYGIENE/SANITATION SUPPLIES"
+  },
+  {
+   "award_id": "SPRMCO25GR0051",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "RESPONDING TO IMPACTS OF TROPICAL STORM WIPHA, TYPHOON CO-MAY, AND SOUTHWEST MONSOON FLOODING"
+  },
+  {
+   "award_id": "SPRMCO25GR0054",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "CONCERN WORLDWIDE US INC",
+   "status": "ended",
+   "title": "TO DELIVER LIFE-SAVING EMERGENCY ASSISTANCE TO FLOOD-AFFECTED PEOPLE IN PAKISTAN, INCLUDING SHELTER MATERIALS AND WATER/SANITATION ASSISTANCE"
+  },
+  {
+   "award_id": "SPK33022GR0090",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE MAIN PURPOSE OF THE PROJECT IS TO ENSURE A PROTECTIVE ENVIRONMENT FOR REFUGEES, UNDOCUMENTED AND HOST COMMUNITY WOMEN, GIRLS, BOYS, AND THEIR FAMILIES IN KHAZANA CAMP OF DISTRI"
+  },
+  {
+   "award_id": "SPRMCO24CA0102",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JESUIT REFUGEE SERVICE USA",
+   "status": "ended",
+   "title": "URBAN REFUGEES, INCLUDING THOSE WITHOUT UNHCR DOCUMENTATION AND THOSE FLEEING THE CIVIL WAR IN MYANMAR, RECEIVE IMPROVED PROTECTION AND ACCESS TO EMERGENCY HEALTH ASSISTANCE, MENTA"
+  },
+  {
+   "award_id": "SPRMCO24CA0234",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COMMISSION INTERNATIONALE CATHOLIQUE POUR LES MIGRATIONS CICM",
+   "status": "ended",
+   "title": "TO CONTRIBUTE TO REDUCING AND MITIGATING GENDER BASED VIOLENCE AMONG REFUGEES AND ASYLUM SEEKERS THROUGH CAPACITY BUILDING, INCREASING PROTECTION OF SURVIVORS, AND IMPROVING THEIR "
+  },
+  {
+   "award_id": "SPRMCO24CA0239",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "IMPROVE THE HEALTH, SAFETY, AND WELLBEING OF VULNERABLE WOMEN, MEN, BOYS AND GIRLS IN THE CAMPS AND SURROUNDING HOST COMMUNITIES OF COX?S BAZAR"
+  },
+  {
+   "award_id": "SPRMCO24CA0251",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "KUMPULAN A.C.T.S. BERHAD",
+   "status": "ended",
+   "title": "TO SUSTAIN THE WELL-BEING OF REFUGEES AND ASYLUM SEEKERS IN URBAN, RURAL SITES AND IMMIGRATION DETENTION CENTRES, FOR IMPROVING ACCESS TO BASIC HEALTH CARE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 962487.74,
+  "2026": 1675070.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 2637558.56,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-program-for-south-asia/",
+ "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAM FOR SOUTH ASIA",
+ "window": "FY2025-FY2027"
+}

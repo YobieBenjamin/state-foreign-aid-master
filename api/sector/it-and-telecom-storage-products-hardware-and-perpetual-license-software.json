@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1055",
+   "obligated_usd": 475635.56,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "active",
+   "title": "OKTA RENEWAL FY 2026"
+  },
+  {
+   "award_id": "19C01525P0013",
+   "obligated_usd": 78137.16,
+   "origin": "State award",
+   "recipient": "CENTRAL AEROSPACE S.A.S",
+   "status": "ended",
+   "title": "08/SUBSCRIPTION & UPDATING NAVIGATION DATABASE AIRCRAFT/1124"
+  },
+  {
+   "award_id": "19TH2026P1939",
+   "obligated_usd": 55957.77,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "03162526002  HARDWARE & SERVER SIU PROGRAM"
+  },
+  {
+   "award_id": "19AQMM26F1388",
+   "obligated_usd": 54719.46,
+   "origin": "State award",
+   "recipient": "ALVAREZ LLC",
+   "status": "active",
+   "title": "DTCXFEE BARRACUDA RENEWAL (FY 2026)"
+  },
+  {
+   "award_id": "19AQMM26F1561",
+   "obligated_usd": 22310.0,
+   "origin": "State award",
+   "recipient": "FCN, INC.",
+   "status": "ended",
+   "title": "---------- COMMENTS:   DIVISION/BUREAU: F/FAO O LOCATION/POST NAME: WASHDC/HST O OFFICE SYMBOL:  F/FAO/MEA/FACTS O ORG CODE:  011940 O ADMIN POC:  MAYA SMITH O TECHNICAL POC:  MAYA"
+  },
+  {
+   "award_id": "19ES6024P0923",
+   "obligated_usd": 829.04,
+   "origin": "State award",
+   "recipient": "IDS DE CENTROAMERICA SA DE CV",
+   "status": "ended",
+   "title": "INL - COMPUTER EQUIPMENT FOR UNIMUJERES AND CSJ"
+  },
+  {
+   "award_id": "191NLE22F0059",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "COMPUTER EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE22P0016",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEM NETWORK SYSTEMS LLC",
+   "status": "ended",
+   "title": "COMPUTER EQUIPMENT"
+  },
+  {
+   "award_id": "72012123F50008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "NETWORK EQUIPMENT (CORE ROUTER, CORE SWITCH AND POP ROUTER)"
+  },
+  {
+   "award_id": "72016824F50002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "NEW MONITORS PER QUOTE#: B-513086 DETAILS MANUFACTURER MFG# DESCRIPTION QUANTITY PRICE TOTAL DELL210-BBCL DELL P2725H 27IN MONITOR [47QTCA18D008H] USAIDSTANDARD CONFIGURATION 20 $3"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 65829.83,
+  "2026": 608622.79,
+  "2027": 0.0
+ },
+ "obligated_usd": 674452.62,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-storage-products-hardware-and-perpetual-license-software/",
+ "sector": "IT AND TELECOM - STORAGE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

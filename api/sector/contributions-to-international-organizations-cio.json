@@ -1,0 +1,97 @@
+{
+ "awards": 62,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0022",
+   "obligated_usd": 850000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR THE UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA25AC0012",
+   "obligated_usd": 327002414.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR THE CY 2024 UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA26AC0021",
+   "obligated_usd": 125395489.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2025/2026 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA26AC0030",
+   "obligated_usd": 117088749.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR PARTS OF CY 2024 AND 2025 ASSESSMENTS FOOD AND AGRICULTURE ORGANIZATION (FAO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0014",
+   "obligated_usd": 116498120.77,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2024/2025 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA25AC0027",
+   "obligated_usd": 78245000.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR CY 2024 FOOD AND AGRICULTURE ORGANIZATION (FAO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0032",
+   "obligated_usd": 55848280.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2024 - 2025 FOR THE PAN-AMERICAN HEALTH ORGANIZATION (PAHO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0020",
+   "obligated_usd": 46926000.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2025 - CY 2026 FOR ORGANIZATION OF AMERICAN STATES (OAS)"
+  },
+  {
+   "award_id": "SBOIOA25AC0013",
+   "obligated_usd": 29192725.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2024 - CY 2025 FOR ORGANIZATION OF AMERICAN STATES (OAS)"
+  },
+  {
+   "award_id": "SBOIOA25AC0033",
+   "obligated_usd": 20745000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CY 2025 OPCW ASSESSED CONTRIBUTION PAID WITH FY 2025 FUNDING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 625111232.78,
+  "2026": 1334573410.74,
+  "2027": 60965.0
+ },
+ "obligated_usd": 1959745608.52,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/contributions-to-international-organizations-cio/",
+ "sector": "CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS- CIO",
+ "window": "FY2025-FY2027"
+}

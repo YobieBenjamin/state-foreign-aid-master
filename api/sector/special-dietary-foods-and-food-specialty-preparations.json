@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0014",
+   "obligated_usd": 63917.78,
+   "origin": "State award",
+   "recipient": "LA HUERTA DE ORIENTE SAS",
+   "status": "ended",
+   "title": "45/4330/MILITARY FIELD RATIONS FOR CECAU/1124"
+  },
+  {
+   "award_id": "19GT5026F0217",
+   "obligated_usd": 48436.6,
+   "origin": "State award",
+   "recipient": "HEALTH CENTER PAWS, S.A.",
+   "status": "ended",
+   "title": "INLG RM&LI DRY DOG FOOD IDIQ 5TH ORDER"
+  },
+  {
+   "award_id": "19C01525P0037",
+   "obligated_usd": 29105.58,
+   "origin": "State award",
+   "recipient": "LA HUERTA DE ORIENTE SAS",
+   "status": "ended",
+   "title": "46/RSE/CNP MILITARY FIELD RATIONS FOR DECAU/1224"
+  },
+  {
+   "award_id": "19TU1525K3050",
+   "obligated_usd": 21851.35,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GRATUITIES"
+  },
+  {
+   "award_id": "19GT5025F0026",
+   "obligated_usd": 20058.33,
+   "origin": "State award",
+   "recipient": "AMBIENTES INTEGRALES S.A.",
+   "status": "ended",
+   "title": "INL-G/ MRI IBI/ MRES FOR ERADICATION OPERATION"
+  },
+  {
+   "award_id": "19GT5025F0257",
+   "obligated_usd": 8803.64,
+   "origin": "State award",
+   "recipient": "HEALTH CENTER PAWS, S.A.",
+   "status": "ended",
+   "title": "DRY DOG FOOD"
+  },
+  {
+   "award_id": "191NLE24F0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LIONHEART GROUP LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $22,867"
+  },
+  {
+   "award_id": "191NLE24F0057",
+   "obligated_usd": -22867.68,
+   "origin": "State award",
+   "recipient": "LIONHEART GROUP LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $22,867"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 120869.0,
+  "2026": 48436.6,
+  "2027": 0.0
+ },
+ "obligated_usd": 169305.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-dietary-foods-and-food-specialty-preparations/",
+ "sector": "SPECIAL DIETARY FOODS AND FOOD SPECIALTY PREPARATIONS",
+ "window": "FY2025-FY2027"
+}

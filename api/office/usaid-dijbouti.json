@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72060323CA00002",
+   "obligated_usd": 4610000.0,
+   "origin": "Former USAID award",
+   "recipient": "EDUCATION DEVELOPMENT CENTER, INC.",
+   "status": "ended",
+   "title": "THE GOAL OF THE YOUTH EMPLOYMENT ACTIVITY IS TO INCREASE YOUTH EMPLOYMENT THROUGH STRENGTHENED WORKFORCE PROGRAMS AND EXPANDED LINKS TO QUALITY JOBS"
+  },
+  {
+   "award_id": "72060323CA00001",
+   "obligated_usd": 4344476.0,
+   "origin": "Former USAID award",
+   "recipient": "MOTT MACDONALD, INC.",
+   "status": "ended",
+   "title": "THE PLAY TO LEARN ACTIVITY GOAL IS TO INCREASE THE NUMBER OF CHILDREN IN DJIBOUTI BENEFITING FROM HIGH-QUALITY, EQUITABLE, SAFE, AND INCLUSIVE ECE SERVICES"
+  },
+  {
+   "award_id": "72060325P00001",
+   "obligated_usd": 40696.02,
+   "origin": "Former USAID award",
+   "recipient": "FRANKLIN COVEY CLIENT SALES INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS FOR A THREE DAY SEVEN HABITS TRAINING PROGRAM FOR 13 DJIBOUTI STAFF"
+  },
+  {
+   "award_id": "72060324S00001",
+   "obligated_usd": 32617.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A PERSONAL SERVICE CONTRACT FOR A GENERAL DEVELOPMENT ADVISOR, WITH A PERFORMANCE PERIOD FROM SEPTEMBER 15, 2024, TO SEPTEMBER 14, 2026"
+  },
+  {
+   "award_id": "72060324FA00002",
+   "obligated_usd": -238367.0,
+   "origin": "Former USAID award",
+   "recipient": "CR ENERGY CONCEPTS, LLC",
+   "status": "ended",
+   "title": "THE ACTIVITY IS TO SUPPORT THE TRAINING CENTER TO BE ESTABLISHED AT THE RENEWABLE ENERGY PARK (REP) IN DJIBOUTI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8789422.02,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 8789422.02,
+ "office": "USAID/DIJBOUTI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dijbouti/",
+ "window": "FY2025-FY2027"
+}

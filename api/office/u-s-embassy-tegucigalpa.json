@@ -1,0 +1,97 @@
+{
+ "awards": 39,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19H08026P0265",
+   "obligated_usd": 119900.0,
+   "origin": "State award",
+   "recipient": "S & A WAVE TECHNOLOGY S DE RL",
+   "status": "ended",
+   "title": "INL - WAREHOUSE PRE-FABRICATED MEZZANINE - FY26"
+  },
+  {
+   "award_id": "19H08025P0014",
+   "obligated_usd": 114973.08,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL AUTOPSY EQUIPMENT AT CHOLUTECA FY25"
+  },
+  {
+   "award_id": "19H08026P0387",
+   "obligated_usd": 57700.0,
+   "origin": "State award",
+   "recipient": "SAM LOGISTICS AND SUPPLIES INC",
+   "status": "ended",
+   "title": "INL/CARSI - PD&S VEHICLE"
+  },
+  {
+   "award_id": "19H08026P0422",
+   "obligated_usd": 54910.63,
+   "origin": "State award",
+   "recipient": "SERVICIOS ENERGIA CONSTRUCCION Y TELECOMUNICACIONES SA DE CV",
+   "status": "active",
+   "title": "INL/CARSI: CONCRETE MATERIALS (BLOCKS&PAVERS) CHOLUTECA MORGUE"
+  },
+  {
+   "award_id": "19H08025P0076",
+   "obligated_usd": 39171.01,
+   "origin": "State award",
+   "recipient": "ERGO LIMITED SA DE CV",
+   "status": "ended",
+   "title": "INL CARSI - HNP INSPECTOR GENERAL FURNITURE"
+  },
+  {
+   "award_id": "19H08025P0056",
+   "obligated_usd": 37679.56,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/CARSI BORDER SECURITY - IHTT PROJECT TELECOM EQUIPMENT"
+  },
+  {
+   "award_id": "19H08025P0808",
+   "obligated_usd": 31045.96,
+   "origin": "State award",
+   "recipient": "ECOLOGY MIR GROUP LLC",
+   "status": "ended",
+   "title": "HELI AMERICA 3K ELECTRIC FORKLIFT"
+  },
+  {
+   "award_id": "19H08025P0041",
+   "obligated_usd": 30748.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - CARSI RUBBER FLOORING ITP TRAINING AREAS FY25"
+  },
+  {
+   "award_id": "19H08025K0052",
+   "obligated_usd": 19754.85,
+   "origin": "State award",
+   "recipient": "WINDSOR TRADING FZE",
+   "status": "ended",
+   "title": "INL/CARSI-CIVIL SOC-COMPUTERS FOR TRANSPARENCY DIRECTORATE"
+  },
+  {
+   "award_id": "19H08026F0419",
+   "obligated_usd": 18244.62,
+   "origin": "State award",
+   "recipient": "SEGUROS CREFISA SA",
+   "status": "ended",
+   "title": "LE STAFF HEALTH & LIFE INSURANCE CONTRACT, THIRD OPTION YEAR, I QUARTER (PP11-PP17) - STATE INL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 365680.18,
+  "2026": 361365.24,
+  "2027": 1.36
+ },
+ "obligated_usd": 727046.78,
+ "office": "U.S. EMBASSY TEGUCIGALPA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tegucigalpa/",
+ "window": "FY2025-FY2027"
+}

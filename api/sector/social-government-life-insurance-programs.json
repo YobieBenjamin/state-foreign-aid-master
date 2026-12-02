@@ -1,0 +1,97 @@
+{
+ "awards": 33,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19PK3326F1071",
+   "obligated_usd": 448873.85,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19PK3325F1511",
+   "obligated_usd": 382899.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19GE5025F0113",
+   "obligated_usd": 254214.59,
+   "origin": "State award",
+   "recipient": "AMERICAN LIFE INSURANCE COMPANY",
+   "status": "ended",
+   "title": "KATHMANDU, NEPAL GROUP LIFE & ACCIDENTAL INSURANCE"
+  },
+  {
+   "award_id": "19UZ8025F0102",
+   "obligated_usd": 226262.8,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC MEDICAL INSURANCE PLAN FOR LE STAFF (DOS)"
+  },
+  {
+   "award_id": "19GE5026F0065",
+   "obligated_usd": 122643.88,
+   "origin": "State award",
+   "recipient": "AMERICAN LIFE INSURANCE COMPANY",
+   "status": "active",
+   "title": "OPTION YEAR THREE (02/01/2026 - 01/31/2027)"
+  },
+  {
+   "award_id": "19GE5026F0052",
+   "obligated_usd": 120795.22,
+   "origin": "State award",
+   "recipient": "METLIFE EMEKLILIK VE HAYAT ANONIM SIRKETI",
+   "status": "active",
+   "title": "LIFE INSURANCE BASE YEAR SERVICES FOR U"
+  },
+  {
+   "award_id": "19MY3025F0443",
+   "obligated_usd": 78313.8,
+   "origin": "State award",
+   "recipient": "GENERALI LIFE INSURANCE MALAYSIA BERHAD",
+   "status": "ended",
+   "title": "GENERALI - LIFE INSURANCE FOR LE STAFF, BASE YEAR FY25"
+  },
+  {
+   "award_id": "19ET1025F0143",
+   "obligated_usd": 35914.18,
+   "origin": "State award",
+   "recipient": "THE UNITED INSURANCE COMPANY SC",
+   "status": "ended",
+   "title": "GLI AMENDMENT"
+  },
+  {
+   "award_id": "19PK3325F1079",
+   "obligated_usd": 29565.08,
+   "origin": "State award",
+   "recipient": "PAK QATAR FAMILY TAKAFUL LIMITED",
+   "status": "ended",
+   "title": "LIFE INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19KE5025F0194",
+   "obligated_usd": 24751.7,
+   "origin": "State award",
+   "recipient": "UAP LIFE ASSURANCE LTD",
+   "status": "ended",
+   "title": "DOS Q1 - LE STAFF LIFE/DISABILITY INSURANCE PREMIUMS ESTIMATES (NOV 15, 2024, TO FEB 14, 2025)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1179753.78,
+  "2026": 730482.14,
+  "2027": 1.36
+ },
+ "obligated_usd": 1910237.28,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-life-insurance-programs/",
+ "sector": "SOCIAL- GOVERNMENT LIFE INSURANCE PROGRAMS",
+ "window": "FY2025-FY2027"
+}

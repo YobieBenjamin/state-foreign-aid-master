@@ -1,0 +1,97 @@
+{
+ "awards": 88,
+ "currently_funded": 87,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGHSFA26VC0001",
+   "obligated_usd": 600000000.0,
+   "origin": "State award",
+   "recipient": "GAVI ALLIANCE",
+   "status": "active",
+   "title": "GAVI CONTRIBUTION LETTER"
+  },
+  {
+   "award_id": "SAQMMA26CA0365",
+   "obligated_usd": 323688046.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "SUPPORT PARTNER COUNTRIES ACROSS DIVERSE GEOGRAPHIC AND EPIDEMIOLOGICAL CONTEXTS IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED HEALTH PROGRAMS THAT STRENGTHEN HEALTH SYSTE"
+  },
+  {
+   "award_id": "SAQMMA26CA0036",
+   "obligated_usd": 250500000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "DELIVER COST-EFFECTIVE, HIGH-QUALITY INTEGRATED HEALTH SERVICES THROUGH STRENGTHENED COMMUNITY AND FACILITY-BASED HEALTH WORKERS USING FAITH- AND COMMUNITY-BASED PLATFORMS, WITH A "
+  },
+  {
+   "award_id": "SAQMMA26CA0353",
+   "obligated_usd": 156713782.0,
+   "origin": "State award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "TO SUSTAIN MALARIA VECTOR CONTROL, HIV PREVENTION AND TREATMENT AND LAB STRENGTHENING ACTIVITIES ACROSS 14 PRIORITY COUNTRIES"
+  },
+  {
+   "award_id": "SAQMMA26CA0402",
+   "obligated_usd": 135814603.0,
+   "origin": "State award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO SUSTAIN LIFESAVING HEALTH SERVICES, ADVANCE NATIONAL OWNERSHIP, CLOSE GAPS IN HIV, TB, MALARIA, MNCH, POLIO, AND HEALTH SECURITY, PROTECT HEALTH GAINS, REDUCE P"
+  },
+  {
+   "award_id": "SAQMMA26CA0379",
+   "obligated_usd": 108157338.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED HEALTH PROGRAMS WITH A PARTICULAR FOCUS ON TUBERCULOSIS (TB), MALARIA, AND ASSISTIVE TECHNOLOGY FOCUS"
+  },
+  {
+   "award_id": "SAQMMA26CA0375",
+   "obligated_usd": 95565571.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT THE AMERICA FIRST GLOBAL HEALTH STRATEGY AND STRENGTHEN HEALTH PROGRAMS THAT ADDRESS MATERNAL AND CHILD HEALTH, POLIO ERADICATION MALARIA, TUB"
+  },
+  {
+   "award_id": "SAQMMA26CA0362",
+   "obligated_usd": 88479971.0,
+   "origin": "State award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "TO PROVIDE LIFESAVING ASSISTANCE IN THE AREAS OF MALARIA;?MATERNAL,?NEONATAL,?AND CHILD HEALTH;?HIV;?TUBERCULOSIS;?POLIO;?AND GLOBAL HEALTH SECURITY TO NATIONAL GOVERNMENTS, AND TO"
+  },
+  {
+   "award_id": "SAQMMA26CA0338",
+   "obligated_usd": 59338519.0,
+   "origin": "State award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "SUPPORT RECIPIENT COUNTRIES IN STRENGTHENING HEALTH SYSTEM AND SECURITY THROUGH DATA-DRIVEN DECISION-MAKING, DIGITAL HEALTH INNOVATION, AND ADAPTIVE MANAGEMENT APPROACHES THAT OPTI"
+  },
+  {
+   "award_id": "SAQMMA26VC0238",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "MEDICAL COUNTERMEASURE (MCM) DEVELOPMENT, INCLUDING PRE-CLINICAL LABORATORY STUDIES, MANUFACTURING FOR CLINICAL TRIALS, AND OUTBREAK CLINICAL TRIALS FOR EMERGING INFECTIOUS DISEASE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 2884584260.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2884584260.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-health-security-and-transition-of-life-saving-services/",
+ "sector": "GLOBAL HEALTH SECURITY AND TRANSITION OF LIFE-SAVING SERVICES",
+ "window": "FY2025-FY2027"
+}

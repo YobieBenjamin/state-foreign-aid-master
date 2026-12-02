@@ -1,0 +1,97 @@
+{
+ "awards": 103,
+ "currently_funded": 15,
+ "data_date": "2026-12-02",
+ "former_usaid": 103,
+ "largest_awards": [
+  {
+   "award_id": "72062423C00001",
+   "obligated_usd": 23896247.15,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "AWARD OF A COST PLUS FIXED FEE COMPLETION TYPE CONTRACT TITLED \"STRENGTHENING REGIONAL PEACE AND STABILITY (SRPS) IN WEST AFRICA PROGRAM\" TO DAI GLOBAL LLC"
+  },
+  {
+   "award_id": "AID624A1700004",
+   "obligated_usd": 13755665.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "ENDING AIDS IN WEST AFRICA (EAWA)"
+  },
+  {
+   "award_id": "72062423CA00007",
+   "obligated_usd": 8850000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL PLANNED PARENTHOOD FEDERATION",
+   "status": "active",
+   "title": "TO BUILD OFF THE SUCCESSES OF THIS PREVIOUS INITIATIVE, USAID/WEST AFRICA INTENDS TO AWARD A $45,000,000"
+  },
+  {
+   "award_id": "72062418CA00005",
+   "obligated_usd": 6694444.0,
+   "origin": "Former USAID award",
+   "recipient": "NOUVELLE PHARMACIE DE LA SANTE PUBLIQUE DE COTE D'IVOIRE",
+   "status": "active",
+   "title": "THE LHSPLA ACTIVITY IS ENVISIONED AS A FIVE-YEAR ACTIVITY"
+  },
+  {
+   "award_id": "72064122C00001",
+   "obligated_usd": 5145636.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE TECHNICAL ASSISTANCE AND OTHER SERVICES AS DESCRIBED IN THE PERFORMANCE WORK STATEMENT FOUND IN SECTION C FOR THE IMPLEMENTATION OF USAID"
+  },
+  {
+   "award_id": "72064122C00002",
+   "obligated_usd": 5063371.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "RESILIENCY IN NORTHERN GHANA RING II SYSTEM STRENGTHENING AWARD"
+  },
+  {
+   "award_id": "72062418IO00001",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL FERTILIZER DEVELOPMENT CENTER",
+   "status": "ended",
+   "title": "USAID WEST AFRICA FERTILIZER PROGRAM"
+  },
+  {
+   "award_id": "72064121C00002",
+   "obligated_usd": 4438877.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "ended",
+   "title": "THE GOAL OF THE TRADE AND INVESTMENT ACTIVITY IS TO DIVERSIFY EXPORTS AND IMPROVE REVENUE COLLECTION TO BOOST NATIONAL GDP AND HOUSEHOLD INCOME FOR GHANANIAN CITIZENS"
+  },
+  {
+   "award_id": "72062421CA00002",
+   "obligated_usd": 4053959.0,
+   "origin": "Former USAID award",
+   "recipient": "EQUAL ACCESS INTERNATIONAL",
+   "status": "ended",
+   "title": "THE GOAL OF R4P IS TO STRENGTHEN COMMUNITY RESILIENCE AND LEARNING, PARTICULARLY FOR YOUTH AND WOMEN, TO COUNTER VIOLENT EXTREMISM (CVE) AND PREVENT THE SPILL OVER OF VE FROM THE S"
+  },
+  {
+   "award_id": "72062421CA00003",
+   "obligated_usd": 3800000.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID CÔTE D'IVOIRE BILATERAL MALARIA ACTIVITY ALSO KNOWN AS \"STOP DJEKOIDJO\" IS A 5 YEAR COOPERATIVE AGREEMENT WITH A TOTAL ESTIMATED AMOUNT OF $19,399,396"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 111330254.96,
+  "2026": 5377399.58,
+  "2027": 0.0
+ },
+ "obligated_usd": 116707654.54,
+ "office": "USAID/WEST AFRICA REGIONAL",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-west-africa-regional/",
+ "window": "FY2025-FY2027"
+}

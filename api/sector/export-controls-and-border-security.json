@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0284",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "active",
+   "title": "BOLSTER EXPORT CONTROLS, CUSTOMS, AND INVESTMENT SCREENING IN UP TO 33 CRITICAL MINERAL PRODUCER AND TRANSIT STATES TO MITIGATE U"
+  },
+  {
+   "award_id": "SAQMMA26CA0285",
+   "obligated_usd": 2442032.0,
+   "origin": "State award",
+   "recipient": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+   "status": "active",
+   "title": "STRENGTHEN LEGAL AND REGULATORY FRAMEWORKS, INSTITUTIONAL AND INDUSTRY COMPLIANCE, AND DATA?DRIVEN ENFORCEMENT CAPABILITIES TO PREVENT THE PROLIFERATION OF WMD?RELATED, DEFENSE, AN"
+  },
+  {
+   "award_id": "SAQMMA26CA0289",
+   "obligated_usd": 1547265.0,
+   "origin": "State award",
+   "recipient": "1NTEGER LLC",
+   "status": "active",
+   "title": "STRENGTHEN NATIONAL EXPORT CONTROL IMPLEMENTATION, AND THE INVESTIGATIVE, ANALYTICAL AND ENFORCEMENT CAPACITY OF PARTNER GOVERNMENT AGENCIES TO IDENTIFY AND TAKE ACTION AGAINST DIV"
+  },
+  {
+   "award_id": "SAQMMA26GR0294",
+   "obligated_usd": 1085347.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "ENHANCE CARGO CONTROL, STRATEGIC TRADE CONTROL, AND RELATED CAPABILITIES AT KEY PORTS OF ENTRY IN SELECT NEA COUNTRIES TO DETECT AND DISRUPT THE ILLICIT MOVEMENT OF STRATEGIC, DUAL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 11981402.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 11981402.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/export-controls-and-border-security/",
+ "sector": "EXPORT CONTROLS AND BORDER SECURITY",
+ "window": "FY2025-FY2027"
+}

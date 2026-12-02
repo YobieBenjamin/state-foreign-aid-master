@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "191NLE24C0011",
+   "obligated_usd": 1237954.68,
+   "origin": "State award",
+   "recipient": "INTERAMERICAN DE GUATEMALA SOCIEDAD ANONIMA",
+   "status": "active",
+   "title": "NEW VEHICLE RENTAL CONTRACT FOR GUATEMALA VU OPS"
+  },
+  {
+   "award_id": "19GE5025P0001",
+   "obligated_usd": 1106060.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "VEHICLES FOR DNIA AND BORDER POLICE"
+  },
+  {
+   "award_id": "19C01526P0019",
+   "obligated_usd": 56780.98,
+   "origin": "State award",
+   "recipient": "A&G RENTA CAR LTDA",
+   "status": "active",
+   "title": "46/RSE/CARGO TRUCK RENTAL/0226"
+  },
+  {
+   "award_id": "19C01524P0331",
+   "obligated_usd": -164.55,
+   "origin": "State award",
+   "recipient": "A&G RENTA CAR LTDA",
+   "status": "ended",
+   "title": "46/RSE/CARGO TRUCK RENTAL/08240725"
+  },
+  {
+   "award_id": "72026322P00006",
+   "obligated_usd": -1485.45,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CAR RENTAL SERVICE"
+  },
+  {
+   "award_id": "19GT5024P0014",
+   "obligated_usd": -5181.34,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "URGENT INL-G  CP RENTAL OF ARMORED VEHICLES FOR MOG"
+  },
+  {
+   "award_id": "19MX9024F0010",
+   "obligated_usd": -19130.77,
+   "origin": "State award",
+   "recipient": "VERONICA ANGUIANO SCHORENOH",
+   "status": "ended",
+   "title": "MEX-INL - PD&S RENT OF PASSENGER VAN-09/13/2024-04/26/2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1677777.12,
+  "2026": 697056.43,
+  "2027": 0.0
+ },
+ "obligated_usd": 2374833.55,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-ground-effect-vehicles-motor-vehicles-trailers-and/",
+ "sector": "LEASE OR RENTAL OF EQUIPMENT- GROUND EFFECT VEHICLES, MOTOR VEHICLES, TRAILERS, AND CYCLES",
+ "window": "FY2025-FY2027"
+}

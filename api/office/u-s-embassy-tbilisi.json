@@ -1,0 +1,97 @@
+{
+ "awards": 130,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGG80024CA0151",
+   "obligated_usd": 228000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "TO GROW AND SUSTAIN THE MODERN RESEARCH ADMINISTRATION AND DEVELOPMENT OFFICES OF HIGHER EDUCATION AND RESEARCH INSTITUTIONS TO INCREASE THEIR CONTRIBUTION TO INNOVATION AND ECONOM"
+  },
+  {
+   "award_id": "19GG8026F0652",
+   "obligated_usd": 196449.21,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-LES HEALTH INSURANCE SEPT_NOV 2026 (90%EMB)"
+  },
+  {
+   "award_id": "19GG8025F0162",
+   "obligated_usd": 192435.65,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-EMBASSY LES HEALTH INSURANCE JAN-MARCH 2025(90%EMB)"
+  },
+  {
+   "award_id": "19GG8027P0007",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL_GI-TOC TRANSNATIONAL CRIME AND CORRUPTION RESEARCH_9947"
+  },
+  {
+   "award_id": "19GG8025F0293",
+   "obligated_usd": 127307.55,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-EMBASSY LES HEALTH INSURANCE APRIL-MAY 2025(90%EMB)"
+  },
+  {
+   "award_id": "19GG8025F0145",
+   "obligated_usd": 26685.26,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-USAID LES HEALTH INSURANCE JANUARY-MARCH 2025"
+  },
+  {
+   "award_id": "19GG8026F0579",
+   "obligated_usd": 25878.94,
+   "origin": "State award",
+   "recipient": "MAGTICOM, LLC",
+   "status": "ended",
+   "title": "TASK ORDER FOR CELL PHONE SERVICES FOR AUG - OCT 2026"
+  },
+  {
+   "award_id": "19GG8026F0350",
+   "obligated_usd": 24424.78,
+   "origin": "State award",
+   "recipient": "MAGTICOM, LLC",
+   "status": "ended",
+   "title": "TASK ORDER FOR CELLULAR PHONE SERVICES FOR MAY- JULY 2026"
+  },
+  {
+   "award_id": "19GG8025F0436",
+   "obligated_usd": 21671.27,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-USAID LES HEALTH INSURANCE JUNE-AUG 15, 2025"
+  },
+  {
+   "award_id": "SGG80025GR0006",
+   "obligated_usd": 20546.52,
+   "origin": "State award",
+   "recipient": "RULE OF LAW CENTER",
+   "status": "ended",
+   "title": "TO INFORM PUBLIC ABOUT THE ACTIVITIES OF LAW ENFORCEMENT BODIES DURING THE ELECTION PERIOD THROUGH MONITORING AND ASSESSING THEIR ACTIONS IN PRE-ELECTION PERIOD , ON THE ELECTION D"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1026189.81,
+  "2026": -1214394.76,
+  "2027": 150000.0
+ },
+ "obligated_usd": -2090584.57,
+ "office": "U.S. EMBASSY TBILISI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tbilisi/",
+ "window": "FY2025-FY2027"
+}

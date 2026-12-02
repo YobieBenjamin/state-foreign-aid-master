@@ -1,0 +1,97 @@
+{
+ "awards": 105,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBK80026GR0002",
+   "obligated_usd": 218000.0,
+   "origin": "State award",
+   "recipient": "GRAD GRADACAC",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO PRESERVE AND STABILIZE THE HISTORIC TOWER OF THE DRAGON OF BOSNIA IN GRADACAC WHILE ALIGNING WITH U"
+  },
+  {
+   "award_id": "SBK80024CA0143",
+   "obligated_usd": 140500.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF NEBRASKA",
+   "status": "active",
+   "title": "TO IMPLEMENT THE BOLD INSTITUTE ON CIVIC ENGAGEMENT FOR 10 PARTICIPANTS AGED 18-25 WITH A PRE-DEPARTURE VIRTUAL COMPONENT; INTENSIVE FOUR-WEEK ACADEMIC RESIDENCY; ONE-WEEK OF EDUCA"
+  },
+  {
+   "award_id": "SBK80024CA0150",
+   "obligated_usd": 140500.0,
+   "origin": "State award",
+   "recipient": "ENTREPRENEURS FOR GLOBAL CHANGE INC.",
+   "status": "active",
+   "title": "TO PROVIDE 10 FELLOWS WITH VITAL ENTREPRENEURIAL & LEADERSHIP SKILLS, EXPOSE THEM TO THE U"
+  },
+  {
+   "award_id": "SBK80024GR0148",
+   "obligated_usd": 71000.0,
+   "origin": "State award",
+   "recipient": "UDRUZENJE 'TERRA ART' SARAJEVO",
+   "status": "active",
+   "title": "TO PROVIDE LOGISTICS AND TRAVEL ARRANGEMENTS FOR 20 STUDENTS FROM BOSNIA AND HERZEGOVINA WHO WILL PARTICIPATE IN THE BOLD ACADEMIC FELLOWSHIP ON ECONOMIC DEVELOPMENT IN NEW YORK, A"
+  },
+  {
+   "award_id": "SBK80024GR0146",
+   "obligated_usd": 54000.0,
+   "origin": "State award",
+   "recipient": "US ALUMNI ASOCIJACIJA U BOSNI I HERCEGOVINI",
+   "status": "active",
+   "title": "TO ADVANCE THE PROMOTION OF U"
+  },
+  {
+   "award_id": "19BK8025F0196",
+   "obligated_usd": 24611.17,
+   "origin": "State award",
+   "recipient": "BH TELECOM D.D",
+   "status": "ended",
+   "title": "CELLPHONE CONTRACT"
+  },
+  {
+   "award_id": "19BK8025P0109",
+   "obligated_usd": 16699.45,
+   "origin": "State award",
+   "recipient": "BH TELECOM D.D",
+   "status": "ended",
+   "title": "LANDLINE SERVICES"
+  },
+  {
+   "award_id": "19BK8025P0041",
+   "obligated_usd": 14707.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HOTEL SERVICES FOR THE REGIONAL CONFERENCE SARAJEVO - INL"
+  },
+  {
+   "award_id": "19BK8025F0108",
+   "obligated_usd": 12921.04,
+   "origin": "State award",
+   "recipient": "BH TELECOM D.D",
+   "status": "ended",
+   "title": "CELLPHONE CONTRACT"
+  },
+  {
+   "award_id": "19BK8025P0118",
+   "obligated_usd": 10549.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OFFICE EQUIPMENT AND FURNITURE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -541983.07,
+  "2026": 28176.53,
+  "2027": 0.0
+ },
+ "obligated_usd": -513806.54,
+ "office": "U.S. EMBASSY SARAJEVO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-sarajevo/",
+ "window": "FY2025-FY2027"
+}

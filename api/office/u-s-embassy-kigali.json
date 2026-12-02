@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RW6025P0029",
+   "obligated_usd": 236036.38,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19RW6026P0071",
+   "obligated_usd": 71109.93,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CASHPOWER UNITS"
+  },
+  {
+   "award_id": "SRW60024GR0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IMPROVING INCLUSION OF DEAF WOMEN AND GIRL REFUGEES IN RWANDA BY DEVELOPING GENDER-BASED VIOLENCE (GBV) PREVENTION AND EDUCATION MESSAGING IN RWANDAN SIGN LANGUAGE IN URBAN KIGALI "
+  },
+  {
+   "award_id": "SRW60023GR0029",
+   "obligated_usd": -0.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FUNDS WILL BE USED TO PROCURE MODERN SEWING MACHINES AND TEACH ADOLESCENT MOTHERS AND OTHER VULNERABLE WOMEN IN RWAMAGANA TO MAKE CUSTOM-DESIGN TEXTILE PRODUCTS"
+  },
+  {
+   "award_id": "SRW60022GR0023",
+   "obligated_usd": -642.0,
+   "origin": "State award",
+   "recipient": "LEGAL AID FORUM",
+   "status": "ended",
+   "title": "TO STRENGTHEN THE CAPACITY OF THE RWANDAN MEDIA TO DELIVER HIGH QUALITY INVESTIGATIVE JOURNALISM"
+  },
+  {
+   "award_id": "SRW60023GR0031",
+   "obligated_usd": -1333.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FUNDS WILL BE USED TO CONDUCT FINANCIAL LITERARY TRAINING FOR AGRIBUSINESS COOPERATIVES ACROSS THREE OF RWANDA S POOREST DISTRICTS OF GISAGARA, NYAMAGABE, AND NYARUGURU"
+  },
+  {
+   "award_id": "SRW60024GR0021",
+   "obligated_usd": -8339.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EQUIPPING YOUTH WITH DOWN SYNDROME (DS) WITH MARKETABLE SKILLS THROUGH VOCATIONAL TRAINING"
+  },
+  {
+   "award_id": "SRW60024GR0019",
+   "obligated_usd": -9940.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT SEEKS TO EMPOWER VULNERABLE YOUNG GIRLS IN RWAZA THROUGH TAILORING TRAINING AND PROVISION OF SEWING MACHINES AND RELATED TOOLS"
+  },
+  {
+   "award_id": "SRW60024GR0020",
+   "obligated_usd": -11883.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FUNDS WILL BE SPENT ON CONDUCTING TRAIN-THE-TRAINER CLUBFOOT EARLY DETECTION AND REFERRAL FOR HEALTHCARE WORKERS, COMMUNITY HEALTH WORKERS, AND TRADITIONAL HEALERS AT HOSPITALS IN "
+  },
+  {
+   "award_id": "SRW60023GR0032",
+   "obligated_usd": -103557.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS GRANT WAS TERMINATED FOR POLICY PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 235789.95,
+  "2026": -64339.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 171450.67,
+ "office": "U.S. EMBASSY KIGALI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kigali/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026P0036",
+   "obligated_usd": 850431.0,
+   "origin": "State award",
+   "recipient": "MICRORING, LLC",
+   "status": "active",
+   "title": "CYBERCRIME LAB FOR MOIA - INL ARMENIA"
+  },
+  {
+   "award_id": "7200AA26M00003",
+   "obligated_usd": 548658.89,
+   "origin": "Former USAID award",
+   "recipient": "AINS, LLC",
+   "status": "active",
+   "title": "TO PROCURE THE NECESSARY HOSTED SUBSCRIPTION LICENSES FOR FOIAXPRESS, PAL, THE COLLABORATION MODULE, THE DOCUMENT REVIEW AI UPGRADE MODULE, AND ECASE EDR (INCLUDING ASSOCIATED STOR"
+  },
+  {
+   "award_id": "7200AA24C00107",
+   "obligated_usd": 485883.4,
+   "origin": "Former USAID award",
+   "recipient": "AINS, LLC",
+   "status": "ended",
+   "title": "FOIA DATABASE SYSTEM"
+  },
+  {
+   "award_id": "72001G25C00001",
+   "obligated_usd": 340768.0,
+   "origin": "Former USAID award",
+   "recipient": "MAGNET FORENSICS, LLC",
+   "status": "ended",
+   "title": "SPECIALIZED DIGITAL FORENSIC CAPABILITY TOOLS FOR INVESTIGATIVE FUNCTIONS"
+  },
+  {
+   "award_id": "19TH2026P0412",
+   "obligated_usd": 234376.01,
+   "origin": "State award",
+   "recipient": "DATA EXPERT (THAILAND) COMPANY LIMITED",
+   "status": "ended",
+   "title": "INL 031623P2403 GRAYKEY MOBILE PREMIER AND MAGNET AXIOM FOR COMPUTER FORENSIC"
+  },
+  {
+   "award_id": "19ES6026P0552",
+   "obligated_usd": 107913.55,
+   "origin": "State award",
+   "recipient": "TECHNOLOGY AND SERVICES SOLUTIONS S.A. DE C.V.",
+   "status": "ended",
+   "title": "CAMERA SYSTEM"
+  },
+  {
+   "award_id": "19BL4026P0329",
+   "obligated_usd": 75039.93,
+   "origin": "State award",
+   "recipient": "PANAMERICA COMPUTERS, INC.",
+   "status": "ended",
+   "title": "INL: GRAYKEY"
+  },
+  {
+   "award_id": "72001G26C00011",
+   "obligated_usd": 58625.0,
+   "origin": "Former USAID award",
+   "recipient": "JTEK DATA SOLUTIONS LLC",
+   "status": "active",
+   "title": "ITMS ENDPOINT PATCH (SYMANTEC)"
+  },
+  {
+   "award_id": "19AQMM26F1111",
+   "obligated_usd": 30264.96,
+   "origin": "State award",
+   "recipient": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
+   "status": "active",
+   "title": "BELKIN UNIVERSAL SECURE DUAL-HEAD - 2ND GENERATION - KVM AUDIO SWITCH - 2"
+  },
+  {
+   "award_id": "19PM0726F0145",
+   "obligated_usd": 21203.28,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 515951.11,
+  "2026": 2312570.05,
+  "2027": 0.0
+ },
+ "obligated_usd": 2828521.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-products-hardware-and-perpetual-license-s/",
+ "sector": "IT AND TELECOM - SECURITY AND COMPLIANCE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 100,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72001G25M00005",
+   "obligated_usd": 860650.95,
+   "origin": "Former USAID award",
+   "recipient": "ATT MOBILITY LLC",
+   "status": "active",
+   "title": "CELLULAR SERVICE"
+  },
+  {
+   "award_id": "191NLE24F0049",
+   "obligated_usd": 332627.94,
+   "origin": "State award",
+   "recipient": "GRUPO DE COMUNICACIONES DIGITALES S.A.",
+   "status": "active",
+   "title": "NEW TASK ORDER IN THE AMOUNT OF $188,264"
+  },
+  {
+   "award_id": "19GE5025F0519",
+   "obligated_usd": 331651.19,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLULAR TELEPHONE SERVICES FOR U"
+  },
+  {
+   "award_id": "19MU3025F0017",
+   "obligated_usd": 248400.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT| DTO| OOREDOO OPTION YEAR 2 MOBILE PHONE CONTRACT"
+  },
+  {
+   "award_id": "19MU3026F0016",
+   "obligated_usd": 232592.73,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-DT-THIRD OPTION YEAR OOREDOO TELECOM CONTRACT 2026"
+  },
+  {
+   "award_id": "19SS3025F0020",
+   "obligated_usd": 199200.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MOBILE CELLPHONE SERVICE"
+  },
+  {
+   "award_id": "19WA8026F0027",
+   "obligated_usd": 172888.64,
+   "origin": "State award",
+   "recipient": "MOBILE TELECOMMUNICATIONS LIMITED",
+   "status": "active",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19UV7025P0323",
+   "obligated_usd": 138932.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLULAR TELEPHONE SERVICES"
+  },
+  {
+   "award_id": "19M05525F0171",
+   "obligated_usd": 138859.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES FOR RABAT, AUG 1, 2025-JUL 31, 2026"
+  },
+  {
+   "award_id": "19GE5025F0456",
+   "obligated_usd": 132301.33,
+   "origin": "State award",
+   "recipient": "DIGICEL (FIJI) PTE LIMITED",
+   "status": "ended",
+   "title": "CELL PHONE SERVICES BASE YEAR, U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2860012.88,
+  "2026": 2555962.57,
+  "2027": 114.64
+ },
+ "obligated_usd": 5416090.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-as-a-service/",
+ "sector": "IT AND TELECOM - MOBILE DEVICE AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 22,
+ "awards_covering_other_countries": 0,
+ "country": "Greece",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -67329.05,
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "SGR10026GR0004",
+   "obligated_usd": 128200.0,
+   "origin": "State award",
+   "recipient": "ICOM - HELLENIC NATIONAL COMMITTEE",
+   "status": "active",
+   "title": "TO IMPLEMENT THE U"
+  },
+  {
+   "award_id": "19GR1025F0406",
+   "obligated_usd": 18813.55,
+   "origin": "State award",
+   "recipient": "COSMOTE MOBILE TELECOMMUNICATIONS SINGLE MEMBER S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR MARCH 16 TO APRIL 15, 2025"
+  },
+  {
+   "award_id": "19GR1025F0634",
+   "obligated_usd": 18356.25,
+   "origin": "State award",
+   "recipient": "COSMOTE MOBILE TELECOMMUNICATIONS SINGLE MEMBER S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR MAY 16 TO JUNE 15, 2025"
+  },
+  {
+   "award_id": "19GR1025F0339",
+   "obligated_usd": 18101.49,
+   "origin": "State award",
+   "recipient": "COSMOTE MOBILE TELECOMMUNICATIONS SINGLE MEMBER S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR FEBRUARY 16 TO MARCH 15 2025"
+  },
+  {
+   "award_id": "19GR1025F0459",
+   "obligated_usd": 17779.52,
+   "origin": "State award",
+   "recipient": "COSMOTE MOBILE TELECOMMUNICATIONS SINGLE MEMBER S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR APRIL 16 TO MAY 15, 2025"
+  },
+  {
+   "award_id": "19GR1026F0222",
+   "obligated_usd": 15118.62,
+   "origin": "State award",
+   "recipient": "VODAFONE - PANAFON HELLENIC TELECOMMUNICATIONS COMPANY S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR FEB"
+  },
+  {
+   "award_id": "19GR1025F0874",
+   "obligated_usd": 11985.44,
+   "origin": "State award",
+   "recipient": "VODAFONE - PANAFON HELLENIC TELECOMMUNICATIONS COMPANY S.A.",
+   "status": "ended",
+   "title": "DT -  CELLPHONE CHARGES FOR AUGUST 16 TO SEPTEMBER 15, 2025"
+  },
+  {
+   "award_id": "19GR1025F0738",
+   "obligated_usd": 10552.75,
+   "origin": "State award",
+   "recipient": "VODAFONE - PANAFON HELLENIC TELECOMMUNICATIONS COMPANY S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR JUNE 16 TO JULY 15, 2025"
+  },
+  {
+   "award_id": "19GR1025F0944",
+   "obligated_usd": 10464.93,
+   "origin": "State award",
+   "recipient": "VODAFONE - PANAFON HELLENIC TELECOMMUNICATIONS COMPANY S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR SEPTEMBER 16 TO OCTOBER 15, 2025"
+  },
+  {
+   "award_id": "19GR1026F0063",
+   "obligated_usd": 10023.3,
+   "origin": "State award",
+   "recipient": "VODAFONE - PANAFON HELLENIC TELECOMMUNICATIONS COMPANY S.A.",
+   "status": "ended",
+   "title": "DT - CELLPHONE CHARGES FOR NOVEMBER 16 TO DECEMBER 15, 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 112413.91,
+  "2026": 152332.07,
+  "2027": 0.0
+ },
+ "obligated_usd": 264745.98,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/greece/",
+ "window": "FY2025-FY2027"
+}

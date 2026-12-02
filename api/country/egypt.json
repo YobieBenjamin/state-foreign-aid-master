@@ -1,0 +1,99 @@
+{
+ "awards": 117,
+ "awards_covering_other_countries": 1,
+ "country": "Egypt",
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -16192503.55,
+ "former_usaid": 71,
+ "largest_awards": [
+  {
+   "award_id": "SNEAAC25VC0002",
+   "obligated_usd": 34000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SNEAAC26VC0001",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY 2026 VOLUNTARY CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SFEXFA26GR0037",
+   "obligated_usd": 24292900.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE FOOD ASSISTANCE, NUTRITION AND LIVELIHOOD SUPPORT TO REFUGEES AND OTHER CRISIS-AFFECTED POPULATIONS"
+  },
+  {
+   "award_id": "AID263A1700002",
+   "obligated_usd": 16243870.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "UNIVERSITY CENTERS FOR CAREER DEVELOPMENT (UCCD)"
+  },
+  {
+   "award_id": "72026323CA00001",
+   "obligated_usd": 15348225.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID EGYPTIAN PIONEERS ACTIVITY IS TO BUILD A MORE INCLUSIVE AND CAPABLE WORKFORCE THAT ELEVATES SECTORS CRITICAL TO EGYPT'S ECONOMIC GROWTH"
+  },
+  {
+   "award_id": "72026322CA00005",
+   "obligated_usd": 12250991.0,
+   "origin": "Former USAID award",
+   "recipient": "PATHFINDER INTERNATIONAL",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PROMOTE WOMEN'S ACCESS TO ECONOMIC OPPORTUNITIES"
+  },
+  {
+   "award_id": "72026321C00003",
+   "obligated_usd": 9998378.0,
+   "origin": "Former USAID award",
+   "recipient": "MTC INTERNATIONAL DEVELOPMENT HOLDING COMPANY, LLC",
+   "status": "ended",
+   "title": "THE WORKFORCE ACTIVITY WILL TRANSFORM THE TECHNICAL EDUCATION AND VOCATIONAL TRAINING (TVET) SYSTEM TO PRODUCE THE SKILLS NEEDED FOR A GLOBALLY COMPETITIVE EGYPTIAN MARKET, THEREBY"
+  },
+  {
+   "award_id": "72026322CA00004",
+   "obligated_usd": 9653342.0,
+   "origin": "Former USAID award",
+   "recipient": "EDUCATION DEVELOPMENT CENTER, INC.",
+   "status": "active",
+   "title": "IMPROVE THE QUALITY AND RELEVANCE OF TEACHER PREPARATION IN EGYPTIAN PUBLIC UNIVERSITIES SO THAT CURRENT AND FUTURE PRIMARY SCHOOL TEACHERS HAVE ENHANCED SKILLS TO INCREASE STUDENT"
+  },
+  {
+   "award_id": "72026322CA00006",
+   "obligated_usd": 9500000.0,
+   "origin": "Former USAID award",
+   "recipient": "PATHFINDER INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THE OSRA ACTIVITY IS TO IMPROVE FAMILY HEALTH OUTCOMES BY REINFORCING THE NATIONAL FAMILY PLANNING AND REPRODUCTIVE HEALTH (FP/RH) PROGRAM IN PARTNERSHIP WITH THE MI"
+  },
+  {
+   "award_id": "72026320CA00002",
+   "obligated_usd": 9492369.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "A TOTAL OF 700 STUDENTS WILL RECEIVE SCHOLARSHIPS IN VARIOUS MAJORS THAT CONTRIBUTE TO EGYPT¿S DEVELOPMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 169936880.55,
+  "2026": 60043266.09,
+  "2027": 0.0
+ },
+ "obligated_usd": 229980146.64,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/egypt/",
+ "window": "FY2025-FY2027"
+}

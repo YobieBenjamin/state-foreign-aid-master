@@ -1,0 +1,99 @@
+{
+ "awards": 43,
+ "awards_covering_other_countries": 0,
+ "country": "Laos",
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3030939.88,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F0007",
+   "obligated_usd": 44412551.8,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "LAOS HUMANITARIAN MINE ACTION/UXO RESPONSE TASK ORDER WITH A BASE YR AND 4-OPTION YEARS"
+  },
+  {
+   "award_id": "SPMWRA25CA0015",
+   "obligated_usd": 20650000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD TO COMPLETE CLUSTER MUNITION CLEARANCE OF SAVANNAKHET PROVINCE (INCREMENTALLY FUNDING $3"
+  },
+  {
+   "award_id": "SPMWRA25CA0019",
+   "obligated_usd": 20650000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $5,650,000 IN LAOS"
+  },
+  {
+   "award_id": "72043921CA00001",
+   "obligated_usd": 7266030.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "THE GOAL OF THE MATERNAL AND CHILD HEALTH AND NUTRITION ACTIVITY IS: “IMPROVED HEALTH AND NUTRITION OUTCOMES AMONG PREGNANT AND POSTPARTUM WOMEN, NEWBORNS, CHILDREN AND ADOLESCENTS"
+  },
+  {
+   "award_id": "SPMWRA20CA0022",
+   "obligated_usd": 4843789.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "ended",
+   "title": "NEW AWARD FOR $7,000,000 FUNDING UXO CLEARANCE AND SURVEY IN LAOS"
+  },
+  {
+   "award_id": "SPMWRA20CA0024",
+   "obligated_usd": 4843788.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "ended",
+   "title": "NEW AWARD FOR $7,000,000 FUNDING ERW SURVEY AND CLEARANCE IN LAO PDR"
+  },
+  {
+   "award_id": "SSJTIP25GR0005",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO IMPLEMENT AWARENESS CAMPAIGNS THROUGH A COMMUNITY LED SURVIVOR INFORMED APPROACH TO PROMOTE SOCIAL BEHAVIORAL CHANGE ON CHILD MARRIAGE AND OR FORCED MARRIAGE THAT COULD LEAD TO "
+  },
+  {
+   "award_id": "SINLEC25LA0124",
+   "obligated_usd": 2346897.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS PROJECT WILL CONTINUE FUNDING TWO UNODC ADVISORS AND OTHER EXPERTS TO BUILD CAPACITY, DELIVER TECHNICAL ASSISTANCE, AND PROVIDE MENTORSHIP FOR LAO PDRS? LAW ENFORCEMENT, PROSE"
+  },
+  {
+   "award_id": "72048619F00004",
+   "obligated_usd": 1407141.53,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BUSINESS INITIATIVES LLC",
+   "status": "ended",
+   "title": "LAOS BUSINESS ENVIRONMENT ACTIVITY"
+  },
+  {
+   "award_id": "SSJTIP24CA0012",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "VILLAGE FOCUS, INTERNATIONAL",
+   "status": "active",
+   "title": "COMPREHENSIVE AND COORDINATED PROTECTION AND SUPPORT SERVICES TO ENHANCE THE QUALITY OF LIFE FOR HUMAN TRAFFICKING SURVIVORS AND AT-RISK VICTIMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 63922139.73,
+  "2026": 45131457.72,
+  "2027": 0.0
+ },
+ "obligated_usd": 109053597.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/laos/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 55,
+ "awards_covering_other_countries": 1,
+ "country": "Mali",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -257300.62,
+ "former_usaid": 41,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00188",
+   "obligated_usd": 5978700.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVIDE IDA FUNDING TO SUPPORT THE WORLD FOOD PROGRAMME (WFP) FOR FOOD AND NUTRITION ASSISTANCE PROGRAM IN MALI"
+  },
+  {
+   "award_id": "7200AA20CA00007",
+   "obligated_usd": 5621932.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES INTERNATIONAL",
+   "status": "ended",
+   "title": "PROVIDE MNCH/FP/RH TECHNICAL ASSISTANCE AND CAPACITY BUILDING TO PRIVATE HEALTHCARE PROVIDERS AND EXPANDING PUBLIC AND PRIVATE PARTNERSHIPS TO ENSURE A TOTAL MARKET APPROACH FOR IM"
+  },
+  {
+   "award_id": "720BHA24IO00117",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE FINANCIAL SUPPORT TO IOM FOR A PROGRAM ENTITLED “RESPONDING TO URGENT NEEDS OF AFFECTED COMMUNITIES IN NORTHERN AND CENTRAL MALI” IN MALI"
+  },
+  {
+   "award_id": "72068823LA00001",
+   "obligated_usd": 1880148.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS COOPERATIVE AGREEMENT IS TO SUPPORT THE RECIPIENT TO ADDRESS INFORMATION INTEGRITY IN THE   MALIAN INFORMATION ECOSYSTEM BY ENHANCING PUBLICLY AVAILABLE CONTE"
+  },
+  {
+   "award_id": "72068820CA00002",
+   "obligated_usd": 1556771.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "active",
+   "title": "MALI HOUSEHOLD AND COMMUNITY HEALTH ACTIVITY"
+  },
+  {
+   "award_id": "72068824CA00003",
+   "obligated_usd": 1250000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO SUPPORT THE USAID/MALI EDUCATION TEAM IMPLEMENT THE SHIFIN NI TAGNE -   CROSS-SECTORAL YOUTH ACTIVITY  IS TO ENABLE VULNERABLE AND MARGINALIZED 15 -"
+  },
+  {
+   "award_id": "720BHA24GR00301",
+   "obligated_usd": 1175000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRE D'ETUDE ET DE COOPERATION INTERNATIONALE",
+   "status": "ended",
+   "title": "THIS AWARD WILL PROVIDE $2,350,000"
+  },
+  {
+   "award_id": "720BHA23GR00346",
+   "obligated_usd": 864000.0,
+   "origin": "Former USAID award",
+   "recipient": "PREMIERE URGENCE INTERNATIONALE",
+   "status": "ended",
+   "title": "SUPPORT TO ENSURE MEANINGFUL ACCESS TO COMPREHENSIVE QUALITY PRIMARY HEALTH CARE IN RESPONSE TO ACUTE HUMANITARIAN NEEDS IN IN MALI"
+  },
+  {
+   "award_id": "72068825CA00001",
+   "obligated_usd": 400000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITE DES SCIENCES, DES TECHNIQUES ET DES TECHNOLOGIES DE BAMAKO (USTTB)",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO AWARD A COOPERATIVE AGREEMENT TO A LOCAL ORGANIZATION TO CONDUCT ENTOMOLOGICAL SURVEILLANCE, INSECTICIDE-TREATED BED NET (ITNS) DURABILITY MONITO"
+  },
+  {
+   "award_id": "72068824C00001",
+   "obligated_usd": 308290.71,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID SALAM IS TO  IS TO IMPROVE THE SOCIAL COHESION IN CONFLICT AFFECTED AREAS IN CENTRAL MALI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 21128902.48,
+  "2026": 2086331.85,
+  "2027": 0.0
+ },
+ "obligated_usd": 23215234.33,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mali/",
+ "window": "FY2025-FY2027"
+}

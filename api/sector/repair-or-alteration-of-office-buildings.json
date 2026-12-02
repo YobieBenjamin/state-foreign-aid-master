@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA25M00004",
+   "obligated_usd": 41142.16,
+   "origin": "Former USAID award",
+   "recipient": "EXPLUS, INC.",
+   "status": "ended",
+   "title": "REMOVAL AND RELOCATION OF USAID MEMORIAL WALL AND DEDICATION PLAQUE"
+  },
+  {
+   "award_id": "7200AA25P00022",
+   "obligated_usd": 15626.82,
+   "origin": "Former USAID award",
+   "recipient": "CENTERRA INTEGRATED SERVICES, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PURCHASE ORDER IS TO PROVIDE THE SPECIALIZED SERVICES REQUIRED TO DELICATELY REMOVE THE USAID BRONZE PLAQUE FROM RONALD REAGAN BUILDING"
+  },
+  {
+   "award_id": "72068523P00001",
+   "obligated_usd": -414.4,
+   "origin": "Former USAID award",
+   "recipient": "DABAKH OFFICE",
+   "status": "ended",
+   "title": "OFFICE FURNITURE FOR DRDR KAOLACK"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 56354.58,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 56354.58,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/repair-or-alteration-of-office-buildings/",
+ "sector": "REPAIR OR ALTERATION OF OFFICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

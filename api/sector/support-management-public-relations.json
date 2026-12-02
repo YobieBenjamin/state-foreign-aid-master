@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "72039125P00013",
+   "obligated_usd": 186245.28,
+   "origin": "Former USAID award",
+   "recipient": "MISBAH ASHER CONSULTING (SMC-PRIVATE) LIMITED",
+   "status": "ended",
+   "title": "PUBLICITY AND PRESS MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "72062024P00115",
+   "obligated_usd": 525.1,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PAYMENT FOR A TWO DAY HART IMPLEMENTING PARTNERS EVENT PER ATTACHED PROFORMA INVOICE LISTING REQUIRED DELIVERABLES"
+  },
+  {
+   "award_id": "19AQMM18F5132",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "EXECUTIVE PROTECTION SYSTEMS LLC",
+   "status": "ended",
+   "title": "IN SUPPORT OF THE GLOBAL PARTNERSHIP CONFERENCES:  HOTEL ACCOMMODATIONS AND RENTAL OF MEETING SPACE"
+  },
+  {
+   "award_id": "19GE5023A0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BORAM MARKETING D.O.O. SARAJEVO",
+   "status": "unknown",
+   "title": "EVENT MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "72011424A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UKIYO LLC",
+   "status": "unknown",
+   "title": "COMMUNICATIONS SUPPORT"
+  },
+  {
+   "award_id": "72011424A00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "JPM STRATEGIC SOLUTIONS LLC",
+   "status": "unknown",
+   "title": "COMMUNICATIONS SUPPORT"
+  },
+  {
+   "award_id": "72011424A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACYLAB LLC",
+   "status": "unknown",
+   "title": "COMMUNICATIONS SUPPORT"
+  },
+  {
+   "award_id": "72011424A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BETTER FLY LLC",
+   "status": "unknown",
+   "title": "COMMUNICATIONS SUPPORT"
+  },
+  {
+   "award_id": "72011425F50001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UKIYO LLC",
+   "status": "ended",
+   "title": "COMMUNICATIONS SUPPORT - USAID SECURITY AND PROSPERITY CAMPAIGN"
+  },
+  {
+   "award_id": "72066924P00042",
+   "obligated_usd": -495.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "19 PCS OF APC UPS FOR MISSION STAFF WITH FULL BATTERIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 57697.03,
+  "2026": -19477.94,
+  "2027": 0.0
+ },
+ "obligated_usd": 38219.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-public-relations/",
+ "sector": "SUPPORT- MANAGEMENT: PUBLIC RELATIONS",
+ "window": "FY2025-FY2027"
+}

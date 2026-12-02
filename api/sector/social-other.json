@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RC1125F0009",
+   "obligated_usd": 1482752.44,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE FOR IRAQ LES STAFF"
+  },
+  {
+   "award_id": "19RC1126F0015",
+   "obligated_usd": 242758.92,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (2 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19BR2525F0733",
+   "obligated_usd": 202530.46,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO AUG-SEPT 2025 - STATE"
+  },
+  {
+   "award_id": "19RC1126P0059",
+   "obligated_usd": 147054.65,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES MAY 22,2026 - JUNE 21,2026"
+  },
+  {
+   "award_id": "19RC1126F0003",
+   "obligated_usd": 123562.04,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (1 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19RC1126F0017",
+   "obligated_usd": 121014.18,
+   "origin": "State award",
+   "recipient": "ALMASEER INSURANCE COMPANY",
+   "status": "ended",
+   "title": "IRAQ LES STAFF GMC SERVICES (1 MONTH EXTENSION)"
+  },
+  {
+   "award_id": "19BR2526F0115",
+   "obligated_usd": 99359.38,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JAN-FEB/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0616",
+   "obligated_usd": 74691.58,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JUNE-JULY 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0376",
+   "obligated_usd": 72013.59,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO APRIL - MAY 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0216",
+   "obligated_usd": 69536.64,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO FEBRUARY - MARCH 2025 - STATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1941389.78,
+  "2026": 785616.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 2727005.9,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-other/",
+ "sector": "SOCIAL- OTHER",
+ "window": "FY2025-FY2027"
+}

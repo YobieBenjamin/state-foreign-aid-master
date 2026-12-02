@@ -1,0 +1,99 @@
+{
+ "awards": 39,
+ "awards_covering_other_countries": 0,
+ "country": "Germany",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -16131138.47,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "SINTOA24VC0071",
+   "obligated_usd": 10900000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS FRAMEWORK CONVENTION ON CLIMATE CHANGE",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS FRAMEWORK ON CLIMATE CHANGE UNFCCC"
+  },
+  {
+   "award_id": "720DD122IO00003",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "WBG IS LAUNCHING A NEW WORK PROGRAM ON CHILDCARE"
+  },
+  {
+   "award_id": "720DD123GR00001",
+   "obligated_usd": 1283370.0,
+   "origin": "Former USAID award",
+   "recipient": "DEUTSCHE GESELLSCHAFT FUER INTERNATIONALE ZUSAMMENARBEIT (GIZ) GMBH",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS TO SUPPORT THE CITIES FINANCE FACILITY PROJECT (THE \"PROJECT\")"
+  },
+  {
+   "award_id": "SFEXFA26GR0159",
+   "obligated_usd": 499000.0,
+   "origin": "State award",
+   "recipient": "DEUTSCHE WELTHUNGERHILFE E.V.",
+   "status": "active",
+   "title": "IMPROVE THE EFFICIENCY AND RESPONSIVENESS OF FUTURE COLLECTIVE RESPONSE HUMANITARIAN OPERATIONS, BY EXPANDING ACCESS TO ESUPS SERVICES, STRENGTHENING THE STOCKHOLM PLATFORM AND REL"
+  },
+  {
+   "award_id": "SGE21026GR0003",
+   "obligated_usd": 234826.0,
+   "origin": "State award",
+   "recipient": "ALLIIERTEN MUSEUM E.V.",
+   "status": "active",
+   "title": "AFCP - CONSERVE AND INTERPRET THE CHECKPOINT CHARLIE GUARDHOUSE, THE CROSSING POINT BETWEEN WEST AND EAST BERLIN DURING THE COLD WAR, TO EDUCATE VISITORS ABOUT THE COLD WAR AND THE"
+  },
+  {
+   "award_id": "SOESCI25VC0026",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "CONVENTION ON THE CONSERVATION OF MIGRATORY SHARKS FOR FY25"
+  },
+  {
+   "award_id": "SOESCI26VC0022",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "CONVENTION ON THE CONSERVATION OF MIGRATORY SHARKS FOR FY26"
+  },
+  {
+   "award_id": "19GE2124P0543",
+   "obligated_usd": 78647.82,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RAINGUTTER CLEANING CONTRACT"
+  },
+  {
+   "award_id": "SOESCI25VC0019",
+   "obligated_usd": 40000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "FY25 UNEP/CMS CONVENTION ON THE CONSERVATION OF MIGRATORY SPECIES OF WILD ANIMALS (UNEP/CMS) FOR IOSEA"
+  },
+  {
+   "award_id": "SOESCI26VC0015",
+   "obligated_usd": 40000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+   "status": "ended",
+   "title": "FY26 UNEP/CMS CONVENTION ON THE CONSERVATION OF MIGRATORY SPECIES OF WILD ANIMALS (UNEP/CMS) FOR IOSEA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 22384967.34,
+  "2026": -15142055.67,
+  "2027": 0.0
+ },
+ "obligated_usd": 7242911.67,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/germany/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 13,
+ "awards_covering_other_countries": 2,
+ "country": "Lithuania",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -112883.89,
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72011324LA00001",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CIVIL SOCIETY SUPPORT"
+  },
+  {
+   "award_id": "19AQMM22F4484",
+   "obligated_usd": 287434.71,
+   "origin": "State award",
+   "recipient": "MEC ENERGY SERVICES LLC",
+   "status": "active",
+   "title": "NEW AWARD - ASSISTANCE COORDINATOR (LITHUANIA)"
+  },
+  {
+   "award_id": "SLH50026GR0003",
+   "obligated_usd": 235000.0,
+   "origin": "State award",
+   "recipient": "SIAULIAI AUSRA MUSEUM",
+   "status": "active",
+   "title": "THIS AWARD SUPPORTS THE PRESERVATION OF THE CHAIM FRENKEL VILLA-MUSEUM IN SIAULIAI, LITHUANIA, INCLUDING RESTORATION OF HISTORIC ARCHITECTURAL ELEMENTS AND MUSEUM COLLECTIONS, TO P"
+  },
+  {
+   "award_id": "7200AA22F00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SWIFT 5 OTI BELARUS"
+  },
+  {
+   "award_id": "SLH50023GR0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LABDAROS IR PARAMOS FONDAS FRIDA",
+   "status": "ended",
+   "title": "TO PROVIDE UKRAINIAN WOMEN ACCESS TO COMPREHENSIVE LEGAL, SOCIAL, AND PSYCHOLOGICAL ASSISTANCE SERVICES AND TO FACILITATE AN INCLUSIVE COMMUNITY OF MUTUAL SUPPORT"
+  },
+  {
+   "award_id": "SLH50023GR0016",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LITHUANIAN TRADE UNION ALLIANCE",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES INCLUDING VULNERABLE REFUGEES BY PROVIDING LEGAL COUNSELLING, PSYCHOLOGICAL SUPPORT AN OTHER ASSISTANCE"
+  },
+  {
+   "award_id": "SLH50024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SVI RIBOLOGIJA",
+   "status": "ended",
+   "title": "TO PREVENT AND RESPOND TO SEXUAL AND GENDER-BASED VIOLENCE AMONG REFUGEES AND MIGRANTS AND TRAIN EXPERTS ASSISTING VICTIMS"
+  },
+  {
+   "award_id": "SLH50023GR0020",
+   "obligated_usd": -559.97,
+   "origin": "State award",
+   "recipient": "TAUTINIU BENDRIJU NAMAI",
+   "status": "ended",
+   "title": "TO HELP TO INTEGRATE UKRAINIAN REFUGEES TO LITHUANIAN SOCIETY"
+  },
+  {
+   "award_id": "SLH50023GR0013",
+   "obligated_usd": -9236.17,
+   "origin": "State award",
+   "recipient": "SAVE THE CHILDREN LITHUANIA",
+   "status": "ended",
+   "title": "TO ADDRESS UKRAINIAN REFUGEE NEEDS FOR EMOTIONAL AND SOCIAL SUPPORT THROUGH CHILD CENTERED APPROACH"
+  },
+  {
+   "award_id": "SLH50023GR0014",
+   "obligated_usd": -17310.89,
+   "origin": "State award",
+   "recipient": "REFUGEE COUNCIL OF LITHUANIA",
+   "status": "ended",
+   "title": "TO BUILD ENTREPRENEURIAL COMPETENCIES FOR UKRAINIAN REFUGEES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 601586.33,
+  "2026": 307964.49,
+  "2027": 0.0
+ },
+ "obligated_usd": 909550.82,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lithuania/",
+ "window": "FY2025-FY2027"
+}

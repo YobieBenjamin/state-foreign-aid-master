@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA20C00042",
+   "obligated_usd": -0.02,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "LAB INSTITUTIONAL CONTRACTOR - MEGA BRIDGE CONTRACT"
+  },
+  {
+   "award_id": "7200AA18F00015",
+   "obligated_usd": -2441.14,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "99999_E3LTRM_THE STRENGTHENING TENURE AND RESOURCE RIGHTS (STARR) II IDIQ PROGRAM IS A FOLLOW-ON TO THE STRENGTHENING TENURE AND RESOURCE RIGHTS (STARR) IDIQ THAT WILL END AUGUST 2"
+  },
+  {
+   "award_id": "7200AA18M00006",
+   "obligated_usd": -24551.41,
+   "origin": "Former USAID award",
+   "recipient": "TRAINING RESOURCES GROUP, INC.",
+   "status": "ended",
+   "title": "COMMUNICATIONS, EVIDENCE AND LEARNING (CEL)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -26992.57,
+  "2027": 0.0
+ },
+ "obligated_usd": -26992.57,
+ "office": "USAID DCHA/DG",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-dg/",
+ "window": "FY2025-FY2027"
+}

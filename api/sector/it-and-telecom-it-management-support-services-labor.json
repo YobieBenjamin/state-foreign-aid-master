@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24C0106",
+   "obligated_usd": 75427521.35,
+   "origin": "State award",
+   "recipient": "AKUMEN, INC.",
+   "status": "ended",
+   "title": "DIPLOMATIC TECHNOLOGY APPLICATION SERVICES"
+  },
+  {
+   "award_id": "72001G22M00002",
+   "obligated_usd": 3562773.81,
+   "origin": "Former USAID award",
+   "recipient": "PREMIER ENTERPRISE SOLUTIONS, LLC",
+   "status": "active",
+   "title": "INFORMATION ASSURANCE SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72MC1023M00004",
+   "obligated_usd": 2961590.18,
+   "origin": "Former USAID award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "USAID ENTERPRISE INFORMATION ASSURANCE AND ASSOCIATED SERVICES (EIA-AS)"
+  },
+  {
+   "award_id": "72001G22C00010",
+   "obligated_usd": 2145942.99,
+   "origin": "Former USAID award",
+   "recipient": "JSTP JV, LLC",
+   "status": "active",
+   "title": "JSTP OIG APPLICATION DEVELOPMENT AND NETWORK SUPPORT"
+  },
+  {
+   "award_id": "72MC1021M00013",
+   "obligated_usd": 1075684.36,
+   "origin": "Former USAID award",
+   "recipient": "CW GOVERNMENT TRAVEL INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ORDER IS TO PROVIDE IS TO STABLISH CLINS, TEC, AND INITIAL FUNDING FOR CWT SATO TRAVEL FOR THE USAID ETS2 AWARD"
+  },
+  {
+   "award_id": "72MC1022M00003",
+   "obligated_usd": 943000.0,
+   "origin": "Former USAID award",
+   "recipient": "STEALTH SOLUTIONS INC",
+   "status": "ended",
+   "title": "PROSPER AFRICA CRM SUPPORT PROJECT  GROUP REQ TO RECEIVE PROSPER AFRICA FUNDS TO SUPPORT A NEW 8A ANC DIRECTED AWARD TO STEALTH SOLUTIONS FOR THE MAINTENANCE AND ENHANCEMENT OF  PR"
+  },
+  {
+   "award_id": "72MC1022C00008",
+   "obligated_usd": 354741.0,
+   "origin": "Former USAID award",
+   "recipient": "METAPHASE CONSULTING LLC",
+   "status": "ended",
+   "title": "METAPHASE CLIENT SERVICES AND IT DEMAND MANAGEMENT"
+  },
+  {
+   "award_id": "19ES6023P0903",
+   "obligated_usd": 51450.0,
+   "origin": "State award",
+   "recipient": "TECH CITY S.A. DE C.V.",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "72068325P00005",
+   "obligated_usd": 42210.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT EXTENSION FOR IT SYSTEMS' MANAGER"
+  },
+  {
+   "award_id": "72068325P00007",
+   "obligated_usd": 38830.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "IT CONSULTANT - ASSOUA ASSOUMOU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 62817585.4,
+  "2026": 23723854.78,
+  "2027": 0.0
+ },
+ "obligated_usd": 86541440.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-support-services-labor/",
+ "sector": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

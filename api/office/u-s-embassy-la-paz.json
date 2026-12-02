@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19BL4026P0252",
+   "obligated_usd": 277183.98,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE"
+  },
+  {
+   "award_id": "19BL4026P0359",
+   "obligated_usd": 117328.84,
+   "origin": "State award",
+   "recipient": "GOVCONNECTION INC",
+   "status": "ended",
+   "title": "COMPUTER"
+  },
+  {
+   "award_id": "19BL4026P0329",
+   "obligated_usd": 75039.93,
+   "origin": "State award",
+   "recipient": "PANAMERICA COMPUTERS, INC.",
+   "status": "ended",
+   "title": "INL: GRAYKEY"
+  },
+  {
+   "award_id": "SBL40026IN0002",
+   "obligated_usd": 66240.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19BL4026P0313",
+   "obligated_usd": 17696.6,
+   "origin": "State award",
+   "recipient": "FAIRDEAL HOLDINGS LLC",
+   "status": "ended",
+   "title": "INL - FELCN IMAGE STABILIZING BINOCULARS"
+  },
+  {
+   "award_id": "SBL40024GR0050",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSIST VENEZUELAN FAMILIES, MIGRANTS, AND REFUGEES TO MAINTAIN FAMILIES AND PROMOTE INTEGRATION INTO BOLIVIAN SOCIETY"
+  },
+  {
+   "award_id": "SBL40024IN0031",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SBL40024IN0066",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 553489.35,
+  "2027": 0.0
+ },
+ "obligated_usd": 553489.35,
+ "office": "U.S. EMBASSY LA PAZ",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-la-paz/",
+ "window": "FY2025-FY2027"
+}

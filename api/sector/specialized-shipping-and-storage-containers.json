@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "19PK3325P1043",
+   "obligated_usd": 95511.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PORTABLE CAMP OFFICE FOR ETNC-S"
+  },
+  {
+   "award_id": "72066822A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MEBS GLOBAL REACH LTD",
+   "status": "unknown",
+   "title": "BLANK PURCHASE AGREEMENT(BPA) SETUP FOR THE PROVISION OF PACKING, SHIPPING, FORWARDING, CLEARANCE AND DELIVERY SERVICES TO THE UNITED SATES MISSION ,SOUTH SUDAN, JUBA (JUNE 1, 2022"
+  },
+  {
+   "award_id": "72066822A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AGS JUBA LIMITED",
+   "status": "unknown",
+   "title": "BLANK PURCHASE AGREEMENT(BPA) SETUP FOR THE PROVISION OF PACKING, SHIPPING, FORWARDING, CLEARANCE AND DELIVERY SERVICES TO THE UNITED SATES MISSION ,SOUTH SUDAN, JUBA (JUNE 1, 2022"
+  },
+  {
+   "award_id": "72066822A00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TRUELINE AFRICA LIMITED",
+   "status": "unknown",
+   "title": "SHIPPING BPA FOR PROVISION OF CUSTOMS CLEARANCE, FREIGHT FORWARDING AND SHIPMENT TRANSPORTATION"
+  },
+  {
+   "award_id": "72066824A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MEBS GLOBAL REACH LTD",
+   "status": "unknown",
+   "title": "BLANK PURCHASE AGREEMENT(BPA) SETUP FOR THE PROVISION OF PACKING, SHIPPING, FORWARDING, CLEARANCE AND DELIVERY SERVICES TO THE UNITED SATES MISSION ,JUBA, SOUTH SUDAN (SEPTEMBER 4 "
+  },
+  {
+   "award_id": "72067424P00028",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AIR FREIGHT PLUS, INC.",
+   "status": "ended",
+   "title": "SHIPMENT OF PRETORIA'S RIVERBEDS AND NEW CLOUDEDGE EQUIPMENT FROM USAID WAREHOUSE TO USAID/SOUTH AFRICA"
+  },
+  {
+   "award_id": "19PM0724P0894",
+   "obligated_usd": -21610.0,
+   "origin": "State award",
+   "recipient": "ISOBOX INC",
+   "status": "ended",
+   "title": "OFFICE AND DORMITORY CONTAINERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 73901.54,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 73901.54,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/specialized-shipping-and-storage-containers/",
+ "sector": "SPECIALIZED SHIPPING AND STORAGE CONTAINERS",
+ "window": "FY2025-FY2027"
+}

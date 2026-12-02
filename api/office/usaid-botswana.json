@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "72063324S00004",
+   "obligated_usd": 185778.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEW TWO-YEAR CONTRACT FOR THE SENIOR ADOLESCENT & YOUTH ADVISOR FOR THE USAID OFFICE IN BOTSWANA"
+  },
+  {
+   "award_id": "72063325S00002",
+   "obligated_usd": 156350.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD A NEW TWO-YEAR USPSC CONTRACT FOR A  PEPFAR COORDINATOR FOR BOTSWANA PEPFAR OFFICE"
+  },
+  {
+   "award_id": "72063324F50001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "BOTSWANA - SUPPLY OF 1X COLOR LASER JET ENTERPRISE FLOW MFP M776ZS (220V) PRINTER FOR BOTSWANA"
+  },
+  {
+   "award_id": "72063324P00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PARATUS TELECOMMUNICATIONS PROPRIETARY LIMITED",
+   "status": "ended",
+   "title": "CONTRACT TWO - 65MBPS ISP LINKS FOR USAID/BOTSWANA'S PRIMARY INTERNET AND WIFI"
+  },
+  {
+   "award_id": "72063324S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEW TWO-YEAR TCN/USPSC CONTRACT FOR A HEALTH SYSTEMS AND FINANCE ADVISOR FOR BOTSWANA USAID/PEPFAR OFFICE"
+  },
+  {
+   "award_id": "72063324P00009",
+   "obligated_usd": -1003.67,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "ROOF AND HOUSE REFURBISHMENTS FOR PLOT 4846"
+  },
+  {
+   "award_id": "72063324P00022",
+   "obligated_usd": -1192.8,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALLATION OF THE FIKE TWINFLEX PRO INTELLIGENT CONVENTIONAL FIRE DETECTION AND ALARM SYSTEM AT PLOT 2483-1/2, 3135 AND 4846"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 339931.53,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 339931.53,
+ "office": "USAID/BOTSWANA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-botswana/",
+ "window": "FY2025-FY2027"
+}

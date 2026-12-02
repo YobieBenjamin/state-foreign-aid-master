@@ -1,0 +1,91 @@
+{
+ "awards": 9,
+ "awards_covering_other_countries": 0,
+ "country": "Singapore",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -186450.94,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0035",
+   "obligated_usd": 1060487.0,
+   "origin": "State award",
+   "recipient": "ASIA-PACIFIC ECONOMIC COOPERATION (APEC) SECRETARIAT",
+   "status": "active",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR ASIA PACIFIC ECONOMIC COOPERATION (APEC)"
+  },
+  {
+   "award_id": "SBOIOA25AC0030",
+   "obligated_usd": 1050584.0,
+   "origin": "State award",
+   "recipient": "ASIA-PACIFIC ECONOMIC COOPERATION (APEC) SECRETARIAT",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2025 FOR ASIA PACIFIC ECONOMIC COOPERATION (APEC)"
+  },
+  {
+   "award_id": "SLMAQM20CA2279",
+   "obligated_usd": 394600.0,
+   "origin": "State award",
+   "recipient": "ASIA-PACIFIC ECONOMIC COOPERATION (APEC) SECRETARIAT",
+   "status": "active",
+   "title": "IMPROVING THE QUALITY OF APEC WORK BY PROVIDING PROFESSIONAL, TAILOR MADE RESEARCH, ANALYSIS, AND EVIDENCE BASED POLICY SUGGESTIONS"
+  },
+  {
+   "award_id": "SAQMIP24CA5137",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+   "status": "ended",
+   "title": "MITIGATE RISK OF DIVERSION, THEFT, AND OTHER MEANS OF MALIGN FOREIGN ACTORS' ACQUISITION OF MICROELECTRONICS TO SUPPORT MILITARY END-USES OR OTHERWISE VIOLATE/CIRCUMVENT SANCTIONS "
+  },
+  {
+   "award_id": "SAQMIP24GR5237",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CYBERLITE BOOKS PTE. LTD.",
+   "status": "ended",
+   "title": "HAVE AN IMMEDIATE EFFECT LEADING TO LONG TERM IMPROVEMENTS IN INCREASING THE CYBERSECURITY CAPACITY OF FUTURE WORKFORCE OF THE EAST ASIA AND PACIFIC REGION BY INCREASING K THROUGH "
+  },
+  {
+   "award_id": "SMY30023CA0040",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NATIONAL UNIVERSITY OF SINGAPORE",
+   "status": "ended",
+   "title": "TO CONDUCT RESEARCH, PROMOTION, AND PRESERVATION OF THE HOKKIEN LANGUAGE AND CULTURE"
+  },
+  {
+   "award_id": "SLMAQM21CA3515",
+   "obligated_usd": -55370.36,
+   "origin": "State award",
+   "recipient": "ELECTION INTEGRITY FOUNDATION, INC",
+   "status": "ended",
+   "title": "PROMOTE IMPROVED AND EXPANDED CYBERSECURITY CAPACITY-BUILDING PROGRAMS WITHIN ELIGIBLE ASEAN-MEMBER STATES"
+  },
+  {
+   "award_id": "SAQMIP22CA0138",
+   "obligated_usd": -65409.89,
+   "origin": "State award",
+   "recipient": "DATENNA B.V.",
+   "status": "ended",
+   "title": "TO CREATE A TRAINING PROGRAM EDUCATING EXBS PARTNERS ON THE NATIONAL SECURITY RISKS RELATED TO CONDUCTING BUSINESS WITH PRC-AFFILIATED ENTITIES IN EMERGING TECHNOLOGY SECTORS"
+  },
+  {
+   "award_id": "SLMAQM21CA3250",
+   "obligated_usd": -65670.69,
+   "origin": "State award",
+   "recipient": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
+   "status": "ended",
+   "title": "TO CONDUCT OUTREACH TO REGULATORY AUTHORITIES OF SELECT COUNTRIES TO FACILITATE ADOPTION, IMPLEMENTATION & ENFORCEMENT OF INTANGIBLE TRANSFER OF TECHNOLOGY CONTROLS, CATCH-ALL CONT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 929542.95,
+  "2026": 1389677.11,
+  "2027": 0.0
+ },
+ "obligated_usd": 2319220.06,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/singapore/",
+ "window": "FY2025-FY2027"
+}

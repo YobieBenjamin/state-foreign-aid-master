@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0050",
+   "obligated_usd": 2865600.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "IT AUTOMATION"
+  },
+  {
+   "award_id": "72MC1024C00009",
+   "obligated_usd": 1420179.95,
+   "origin": "Former USAID award",
+   "recipient": "LEIDIT, LLC",
+   "status": "ended",
+   "title": "SERVICENOW SUPPORT SERVICES"
+  },
+  {
+   "award_id": "19BB2126P0619",
+   "obligated_usd": 39857.0,
+   "origin": "State award",
+   "recipient": "GEM SUPPLIES LLC",
+   "status": "ended",
+   "title": "VENDOR TO PROVIDE AND INSTALL OFFICE IT EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE22P0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ACG SYSTEMS, INC.",
+   "status": "ended",
+   "title": "PURCHASE ORDER  IN THE AMOUNT OF $120,510"
+  },
+  {
+   "award_id": "19GE5026D0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "unknown",
+   "title": "IT AUTOMATION"
+  },
+  {
+   "award_id": "72066023P00048",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MICROCOM SARL",
+   "status": "ended",
+   "title": "INTERNET SERVICE AT MISSION DIRECTOR'S RESIDENCE ($34000)"
+  },
+  {
+   "award_id": "72MC1024C00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "LEIDIT, LLC",
+   "status": "ended",
+   "title": "LEIDIT SERVICENOW APEC SUPPORT"
+  },
+  {
+   "award_id": "72051421C00003",
+   "obligated_usd": -105672.0,
+   "origin": "Former USAID award",
+   "recipient": "HEINSOHN BUSINESS TECHNOLOGY S A",
+   "status": "ended",
+   "title": "USAID/COLOMBIA REQUIRES THE CONTRACTOR TO: (A) SUPPORT THE SYSTEM OPERATION AND DELIVERING TRAINING FOR ALL THE USERS FROM USAID/COLOMBIA AND ITS IMPLEMENTING PARTNERS, (B) CARRY-O"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1314507.95,
+  "2026": 2905457.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 4219964.95,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-service-delivery-support-services-itsm-operations-center-project/",
+ "sector": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+ "window": "FY2025-FY2027"
+}

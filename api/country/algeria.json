@@ -1,0 +1,99 @@
+{
+ "awards": 19,
+ "awards_covering_other_countries": 1,
+ "country": "Algeria",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -6618577.34,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00187",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL NUTRITION ASSISTANCE SERVICES THROUGH CASH-BASED TRANSFERS TO REFUGEES IN CAMPS NEAR TINDOUF"
+  },
+  {
+   "award_id": "SAG10019IN0089",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAG10021GR3059",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD MONUMENTS FUND, INC.",
+   "status": "active",
+   "title": "CONDUCT WORK ON IMEDGHASSEN MAUSOLEUM TO UNDERSTAND OVERALL STRUCTURAL INTEGRITY AND DEVELOP EFFECTIVE SOLUTIONS TO PREVENT FUTURE PARTIAL COLLAPSE AND ENSURE ITS STABILITY AND SAF"
+  },
+  {
+   "award_id": "SAG10023GR0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COUNCIL ON LIBRARY AND INFORMATION RESOURCES",
+   "status": "ended",
+   "title": "THIS AWARD IS TO CONDUCT A TRAINING FOR KHIZANA MANAGERS ON MANUSCRIPTS DIGITIZATION AND PRESERVATION"
+  },
+  {
+   "award_id": "SAQMIP22CA0116",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INSTITUTE FOR SCIENCE AND INTERNATIONAL SECURITY",
+   "status": "ended",
+   "title": "TO CONTINUE THE BIENNIAL PPI SERIES IN TRACKING PERFORMANCE AND PROGRESS MADE BY 200 COUNTRIES, ENTITIES, AND TERRITORIES INCLUDING ALL 57 EXBS PARTNERS AND PRIORITY COUNTRIES AS O"
+  },
+  {
+   "award_id": "SMO55524GR0068",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PROJECT IS TO PROVIDE AN OPPORTUNITY TO HELP THE GOA MEET THE CORE REQUIREMENTS OF FISCAL TRANSPARENCY AND EXPAND ACTIVITIES TO INCREASE CSO PARTICIPATION IN TH"
+  },
+  {
+   "award_id": "SNEAAC22GR0041",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "THIS AWARD SUPPORTS THE ENCOURAGING THE SUCCESS OF WOMEN AND YOUTH IN ALGERIA PROJECT"
+  },
+  {
+   "award_id": "SNEAAC23GR0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "ended",
+   "title": "THIS AWARD SUPPORTS THE WOMEN'S ECONOMIC EMPOWERMENT WE2 DESIGN LABS PROJECT IN ALGERIA"
+  },
+  {
+   "award_id": "SSJTIP22GR0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "ended",
+   "title": "INCREASE THE NUMBER OF TIP CASES IDENTIFIED, REFERRED,  INVESTIGATED AND PROSECUTED - THROUGH CAPACITY BUILDING AND AN OPERATIONAL NRM AT THE NATIONAL AND REGIONAL LEVEL"
+  },
+  {
+   "award_id": "SAG10021GR3028",
+   "obligated_usd": -0.03,
+   "origin": "State award",
+   "recipient": "FUNDACION KOUNACTIVA DE LA COMUNITAT VALENCIANA",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO HELP OFFICIALS AT DIFFERENT MINISTRIES DEVELOP THEIR ENGLISH LANGUAGE SKILLS, AND ALSO EXPAND THEIR GENERAL PROFESSIONAL SKILLS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -3597528.34,
+  "2026": -1521049.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -5118577.34,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/algeria/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "720FDA20S00136",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SRG-PHARMACIST; OPS DIVISION; YR"
+  },
+  {
+   "award_id": "720FDA20S00138",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "(P20201360) MILITARY LIAISON TEAM UNIT LEAD THE OPERATIONS (OPS) DIVISION YR"
+  },
+  {
+   "award_id": "720FDA20S00150",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "GAFF, PETER",
+   "status": "ended",
+   "title": "(P20201355) DISASTER OPERATIONS SPECIALIST AFRICA RESPONSE (AFD) DIVISION YR"
+  },
+  {
+   "award_id": "720FDA20S00153",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PERSONAL SERVICES CONTRACT (PSC) IS TO ESTABLISH AN EMPLOYEE/EMPLOYER RELATIONSHIP WITH THE CONTRACTOR FOR PERFORMANCE OF SERVICES PERSONALLY BY HIM AS A SUPPOR"
+  },
+  {
+   "award_id": "720FDA20S00178",
+   "obligated_usd": -133693.24,
+   "origin": "Former USAID award",
+   "recipient": "JOHNSON, EMILY",
+   "status": "ended",
+   "title": "DISASTER OPERATIONS SPECIALIST AFRICA RESPONSE (AFD) DIVISION YR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -133693.24,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -133693.24,
+ "office": "USAID DCHA/OFDA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-ofda/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 215,
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0002",
+   "obligated_usd": 750000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED  AND INCORPORATED IN THIS AGREE"
+  },
+  {
+   "award_id": "SFEXFA26GR0004",
+   "obligated_usd": 725000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "SFEXFA26GR0008",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "SFEXFA26GR0058",
+   "obligated_usd": 25000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL MEDICAL CORPS",
+   "status": "active",
+   "title": "INTEGRATED LIFESAVING EMERGENCY RESPONSE TO EBOLA VIRUS DISEASE AND CONTINUITY OF ESSENTIAL HEALTH SERVICES IN DRC, UGANDA, AND SOUTH SUDAN"
+  },
+  {
+   "award_id": "SFEXFA26GR0011",
+   "obligated_usd": 20000000.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "TO PROVIDE LIFE-SAVING FOOD ASSISTANCE TO THE PEOPLE OF SUDAN"
+  },
+  {
+   "award_id": "SFEXFA26GR0044",
+   "obligated_usd": 17000000.0,
+   "origin": "State award",
+   "recipient": "MEDAIR",
+   "status": "active",
+   "title": "TO CONTRIBUTE TO THE PREVENTION AND REDUCTION OF MORBIDITY AND MORTALITY SECONDARY TO THE EBOLA VIRUS DISEASE IN CONFLICT AFFECTED POPULATIONS IN DJUGU TERRITORY (ITURI PROVINCE) A"
+  },
+  {
+   "award_id": "SPRMCO26GR0033",
+   "obligated_usd": 9000000.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "HURRICANE-AFFECTED HOUSEHOLDS IN EASTERN CUBA MEET THEIR IMMEDIATE BASIC NEEDS WITH DIGNITY"
+  },
+  {
+   "award_id": "SPRMCO26GR0010",
+   "obligated_usd": 7500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EQUATORIAL GUINEA 'S HUMANITARIAN AND MIGRATION-RELATED NEEDS TO BE USED FOR  \"ASSISTANCE TO OR ON BEHALF OF REFUGEES"
+  },
+  {
+   "award_id": "SFEXFA26GR0056",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "STRENGTHENING HEALTH INFRASTRUCTURE FOR EBOLA DEFENSE (SHIELD)"
+  },
+  {
+   "award_id": "SPRMCO24CA0096",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "RELIEF INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "INTEGRATED RESPONSE FOR EMERGENCY ASSISTANCE AND RESILIENCE BUILDING: PROVISION OF HEALTH AND NUTRITION SERVICES FOR REFUGEES, RETURNEES, AND HOST COMMUNITIES IN RENK AND MABAN, UP"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 20299809.9,
+  "2026": 1614559127.45,
+  "2027": 0.0
+ },
+ "obligated_usd": 1634858937.35,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-africa/",
+ "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR AFRICA",
+ "window": "FY2025-FY2027"
+}

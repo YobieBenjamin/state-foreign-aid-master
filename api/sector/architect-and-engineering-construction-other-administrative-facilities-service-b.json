@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72029424F00008",
+   "obligated_usd": 7075000.67,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "ended",
+   "title": "USAID WEST BANK & GAZA ARCHITECT & ENGINEERING SERVICES ACTIVITY - DESIGN AND MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "72029424F00007",
+   "obligated_usd": 2300000.0,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "ended",
+   "title": "USAID WEST BANK & GAZA ARCHITECT & ENGINEERING SERVICES ACTIVITY - CONSTRUCTION MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "19EC7526C0003",
+   "obligated_usd": 127444.76,
+   "origin": "State award",
+   "recipient": "BOLANOS ALBAN FAUSTO TARQUINO",
+   "status": "active",
+   "title": "PR16110863: GOE PORTOVIEJO REFURBISHMENT- FIRST PHASE"
+  },
+  {
+   "award_id": "19CS8024P0600",
+   "obligated_usd": 21102.0,
+   "origin": "State award",
+   "recipient": "INDUSTRIAS BENDIG SA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "72029424D00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "unknown",
+   "title": "USAID WEST BANK & GAZA ARCHITECT & ENGINEERING SERVICES ACTIVITY"
+  },
+  {
+   "award_id": "72066922F00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "GREEN POWERED TECHNOLOGY LLC",
+   "status": "ended",
+   "title": "EG: THE PURPOSE OF THIS TO2 IS TO PROVIDE TECHNICAL ASSESSMENTS, ENGINEERING DESIGN AND CONSTRUCTION OVERSIGHT SUPPORT FOR CURRENT AND PLANNED WASH AND HEALTH INFRASTRUCTURE"
+  },
+  {
+   "award_id": "19GE5022F0665",
+   "obligated_usd": -15927.3,
+   "origin": "State award",
+   "recipient": "EFLA MIMARLIK MUHENDISLIK PROJE MUSAVIRLIK INSAAT TAAHHUT IC VE DIS TICARET LIMITED SIRKET",
+   "status": "ended",
+   "title": "A&E DESIGN AND CMS SERVICES FOR THE NEW HIV DATA CENTER IN LILONGWE, MALAWI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9380175.37,
+  "2026": 127444.76,
+  "2027": 0.0
+ },
+ "obligated_usd": 9507620.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-other-administrative-facilities-service-b/",
+ "sector": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OTHER ADMINISTRATIVE FACILITIES/SERVICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

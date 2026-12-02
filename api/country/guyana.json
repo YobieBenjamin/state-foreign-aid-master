@@ -1,0 +1,99 @@
+{
+ "awards": 15,
+ "awards_covering_other_countries": 0,
+ "country": "Guyana",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -672650.18,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26VC0101",
+   "obligated_usd": 7740215.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THIS PROJECT STABILIZES MIGRANTS RECEIVED BY GUYANA FROM THE U"
+  },
+  {
+   "award_id": "72053822M00002",
+   "obligated_usd": 6070617.88,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THE YOUTH RESILIENCE TO CRIME & VIOLENCE IN THE CARIBBEAN ACTIVITY IS TO ENGAGE AND EMPOWER YOUTH AND OTHER KEY POPULATIONS TO BUILD RESILIENT COMMUNITIES IN THE CAR"
+  },
+  {
+   "award_id": "SPRMCO24CA0164",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "ended",
+   "title": "SUPPORT THE LOCAL INTEGRATION OF VULNERABLE VENEZUELANS IN GUYANA (GY) AND TRINIDAD AND TOBAGO (TT) THROUGH PROTECTION, HEALTH, EDUCATION, AND SUSTAINABLE LIVELIHOODS"
+  },
+  {
+   "award_id": "SINLEC25GR0114",
+   "obligated_usd": 362500.0,
+   "origin": "State award",
+   "recipient": "STRATEGIC CAPACITY GROUP, INC",
+   "status": "active",
+   "title": "PROMOTING CRIMINAL JUSTICE SECTOR INSTITUTIONS AND COMBAT TRANSNATIONAL ORGANIZED CRIME, GANGS, AND CORRUPTION ACROSS SELECT COUNTRIES PARTICIPATING IN THE CARIBBEAN BASIN SECURITY"
+  },
+  {
+   "award_id": "19GE5025F0290",
+   "obligated_usd": 96044.81,
+   "origin": "State award",
+   "recipient": "ASSURIA GENERAL (GY) INC.",
+   "status": "ended",
+   "title": "LOCALLY EMPLOYED STAFF HEALTH INSURANCE FOR US EMBASSY GEORGETOWN, GUYANA"
+  },
+  {
+   "award_id": "19GE5026F0216",
+   "obligated_usd": 95567.03,
+   "origin": "State award",
+   "recipient": "ASSURIA GENERAL (GY) INC.",
+   "status": "ended",
+   "title": "LOCALLY EMPLOYED STAFF HEALTH INSURANCE SERVICES, U"
+  },
+  {
+   "award_id": "19GE5026F0014",
+   "obligated_usd": 86745.19,
+   "origin": "State award",
+   "recipient": "ASSURIA GENERAL (GY) INC.",
+   "status": "ended",
+   "title": "HEALTH INSURANCE PP 1"
+  },
+  {
+   "award_id": "SINLEC25LA0073",
+   "obligated_usd": 65000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "ended",
+   "title": "TO INTRODUCE OR UPDATE SOPS FOR LAW ENFORCEMENT ORGANIZATIONAL STRUCTURES, FOCUSING ON THE RECRUITMENT, RETENTION, AND PROFESSIONAL DEVELOPMENT FOR OFFICERS"
+  },
+  {
+   "award_id": "SINLEC25LA0058",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "UK HIGH COMMISSION CRIMINAL JUSTICE REFORM PROGRAM TO BUILD CAPACITY OF EC JUSTICE OFFICIALS TO STREAMLINE POLICIES AND PROCEDURES INTO AN OPERATIONAL\nFRAMEWORK ACHIEVING SUSTAINAB"
+  },
+  {
+   "award_id": "SLMAQM21GR3315",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ARTISANAL GOLD COUNCIL",
+   "status": "ended",
+   "title": "TO IDENTIFY APPROPRIATE TECHNOLOGIES AND BUSINESS MODELS FOR MERCURY-FREE GOLD PRODUCTION IN THE ARTISANAL AND SMALL-SCALE GOLD MINING SECTOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6840970.33,
+  "2026": 8053069.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 14894040.19,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guyana/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01527P0025",
+   "obligated_usd": 241713.19,
+   "origin": "State award",
+   "recipient": "AMSAN AIRPARTS CORP",
+   "status": "ended",
+   "title": "43/UAS-ISR/UAS & C-UAS EXPLOITATION LABORATORY TOOLS 1026"
+  },
+  {
+   "award_id": "19MX9025P0071",
+   "obligated_usd": 92530.0,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "INL-MEX-IN23MXZV-TRAINING MATERIALS FOR SBU"
+  },
+  {
+   "award_id": "19GT5026K0227",
+   "obligated_usd": 10346.93,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-G IBI TFTF TACTICAL TOOLS GEAR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 92530.0,
+  "2026": 10346.93,
+  "2027": 241713.19
+ },
+ "obligated_usd": 344590.12,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-machine-tools/",
+ "sector": "MISCELLANEOUS MACHINE TOOLS",
+ "window": "FY2025-FY2027"
+}

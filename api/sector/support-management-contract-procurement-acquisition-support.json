@@ -1,0 +1,97 @@
+{
+ "awards": 53,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 40,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F0407",
+   "obligated_usd": 12977023.84,
+   "origin": "State award",
+   "recipient": "NAKUPUNA SOLUTIONS, LLC",
+   "status": "active",
+   "title": "STAFFING SUPPORT FOR THE BUREAU OF GLOBAL HEALTH SECURITY AND DIPLOMACY GHSD"
+  },
+  {
+   "award_id": "72MC1023C00011",
+   "obligated_usd": 11900721.62,
+   "origin": "Former USAID award",
+   "recipient": "EAGLE ONE SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "MISSION-ORIENTED BUSINESS MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "72061525C00002",
+   "obligated_usd": 10217512.39,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "USAID KENYA PRIVATE SECTOR ACTIVITY"
+  },
+  {
+   "award_id": "72051722C00003",
+   "obligated_usd": 5387137.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES FOR THE JUSTICE AND SECURITY FOR ALL ACTIVITY IN THE DOMINICAN REPUBLIC"
+  },
+  {
+   "award_id": "72064121C00002",
+   "obligated_usd": 4438877.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "ended",
+   "title": "THE GOAL OF THE TRADE AND INVESTMENT ACTIVITY IS TO DIVERSIFY EXPORTS AND IMPROVE REVENUE COLLECTION TO BOOST NATIONAL GDP AND HOUSEHOLD INCOME FOR GHANANIAN CITIZENS"
+  },
+  {
+   "award_id": "72027821C00005",
+   "obligated_usd": 4240231.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE GOAL OF THE TECHNICAL ASSISTANCE PROGRAM (TAP) ACTIVITY IS TO TRANSFORM THE ORGANIZATIONAL CULTURE AND TECHNICAL AND INSTITUTIONAL CAPACITY WITHIN THE GOVERNMENT OF JORDAN (GOJ"
+  },
+  {
+   "award_id": "72051423D00002",
+   "obligated_usd": 3821356.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "unknown",
+   "title": "THE OBJECTIVE OF THIS CONTRACT IS TO PROVIDE SERVICES TO EXPAND LICIT, PROFITABLE AND CLIMATE-SMART AGRI-BUSINESS MODELS FOR COLOMBIA RURAL PRODUCERS AND VALUE CHAIN ACTORS IN CONF"
+  },
+  {
+   "award_id": "19AQMM21F0525",
+   "obligated_usd": 3598944.82,
+   "origin": "State award",
+   "recipient": "MEC ENERGY SERVICES LLC",
+   "status": "active",
+   "title": "PM WRA CWD STAFFING"
+  },
+  {
+   "award_id": "19AQMM26C0956",
+   "obligated_usd": 3166448.03,
+   "origin": "State award",
+   "recipient": "LOTTE HOTEL NEW YORK PALACE, LLC",
+   "status": "ended",
+   "title": "LOTTE NYC - UNGA81"
+  },
+  {
+   "award_id": "7200AA24M00012",
+   "obligated_usd": 2427145.76,
+   "origin": "Former USAID award",
+   "recipient": "OCT CONSULTING LLC",
+   "status": "active",
+   "title": "NEW M/OAA CLOSEOUT CONTRACT - BASE YEAR AND 4 OPTIONS YEARS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 49113694.48,
+  "2026": 16730966.08,
+  "2027": 0.0
+ },
+ "obligated_usd": 65844660.56,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-contract-procurement-acquisition-support/",
+ "sector": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+ "window": "FY2025-FY2027"
+}

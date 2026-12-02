@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19EC7525P1014",
+   "obligated_usd": 206881.75,
+   "origin": "State award",
+   "recipient": "FAAC INCORPORATED",
+   "status": "ended",
+   "title": "VIRTUAL SHOOTING RANGES FOR ECUADORIAN NAVY AND ENP"
+  },
+  {
+   "award_id": "19EC7525P1038",
+   "obligated_usd": 88954.8,
+   "origin": "State award",
+   "recipient": "ALLIANCE TECH DEL ECUADOR CIA. LTDA.",
+   "status": "ended",
+   "title": "INL_HIGH PERFORMANCE COMPUTER FOR ENP_UNASE"
+  },
+  {
+   "award_id": "19EC7526P0189",
+   "obligated_usd": 11121.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL_MATTRESS TWINS MULTIPLE UNITS_ANDEAN_SIU"
+  },
+  {
+   "award_id": "19EC7525P0279",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WADI AL-FAHUD COMPANY",
+   "status": "ended",
+   "title": "INL_HIGH PERFORMANCE COMPUTER FOR ENP_UNASE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 295836.55,
+  "2026": 11121.66,
+  "2027": 0.0
+ },
+ "obligated_usd": 306958.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/equipment-and-materials-testing-miscellaneous/",
+ "sector": "EQUIPMENT AND MATERIALS TESTING- MISCELLANEOUS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 147,
+ "awards_covering_other_countries": 1,
+ "country": "Honduras",
+ "currently_funded": 20,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -12529820.09,
+ "former_usaid": 53,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0156",
+   "obligated_usd": 15084668.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "REPUBLIC OF HONDURAS 'S HUMANITARIAN AND MIGRATION RELATED NEEDS BY FUNDING ASSISTANCE TO OR ON BEHALF OF REFUGEES AND MIGRANTS"
+  },
+  {
+   "award_id": "72052223CA00001",
+   "obligated_usd": 11418930.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "THE IPE ACTIVITY WILL INCREASE ACCESS TO SAFE, QUALITY BASIC EDUCATION FOR CHILDREN AND YOUTH BY IMPROVING SOCIO-  ECONOMIC OPPORTUNITIES, CONTRIBUTING TO THE MULTI-SECTORAL IMPACT"
+  },
+  {
+   "award_id": "72052221C00001",
+   "obligated_usd": 8979342.12,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO INCREASE EMPLOYMENT FOR YOUTH AT RISK OF IRREGULAR MIGRATION"
+  },
+  {
+   "award_id": "SINLEC26CA0110",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "SUPPORT LOGISTICAL NEEDS OF RULE OF LAW AND LAW ENFORCEMENT DEVELOPMENT ACTIVITIES, TRAININGS, EVENTS AND OPERATIONS IN HONDURAS"
+  },
+  {
+   "award_id": "AID522TO1700001",
+   "obligated_usd": 6740588.07,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "IGF::OT::IGF - TO ACQUIRE PROFESSIONAL AND TECHNICAL SERVICES FOR IMPLEMENTATION OF THE HONDURAS LOCAL GOVERNANCE (HLG) ACTIVITY (HLG, FOR ITS ACRONYM IN ENGLISH)"
+  },
+  {
+   "award_id": "72052222C00006",
+   "obligated_usd": 6541593.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "BUILDING CLIMATE RESILIENCE (BCR) ACTIVITY, HONDURAS"
+  },
+  {
+   "award_id": "72052224F00001",
+   "obligated_usd": 6000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WSP USA SOLUTIONS INC",
+   "status": "ended",
+   "title": "USAID/HONDURAS PUBLIC EFFECTIVENESS AND LOCALIZATION TASK ORDER 1 (TO1); 1) IMPROVE THE EFFECTIVE GOVERNANCE CAPACITY, TRANSPARENCY, ACCOUNTABILITY AND CITIZEN-RESPONSIVENESS OF GO"
+  },
+  {
+   "award_id": "AID522TO1600007",
+   "obligated_usd": 5601200.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "IGF::CL::IGF - JUSTICE, HUMAN RIGHTS AND SECURITY STRENGTHENING (JHRSS) ACTIVITY WILL SUPPORT ORGANIZATIONS TO REDUCE VIOLENCE IN TARGET AREAS, REDUCE IMPUNITY, AND PROTECT HUMAN R"
+  },
+  {
+   "award_id": "19AQMM25F1438",
+   "obligated_usd": 5557477.07,
+   "origin": "State award",
+   "recipient": "OLGOONIK TECHNICAL SERVICES, LLC",
+   "status": "active",
+   "title": "INL WHP ADVISORY AND ASSISTANCE - HONDURAS TRANSITION RFMS TO# 19AQMR25F5003 TO GFMS TO#19AQMM25F1438"
+  },
+  {
+   "award_id": "72052222F00004",
+   "obligated_usd": 5107329.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SEMBRANDO ESPERANZA TASK ORDER #1"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 80026091.83,
+  "2026": 23738352.41,
+  "2027": 1.36
+ },
+ "obligated_usd": 103764445.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/honduras/",
+ "window": "FY2025-FY2027"
+}

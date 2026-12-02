@@ -1,0 +1,99 @@
+{
+ "awards": 170,
+ "awards_covering_other_countries": 3,
+ "country": "Jordan",
+ "currently_funded": 22,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -22480265.63,
+ "former_usaid": 88,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24VC0133",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "SUPPORT FOR UNOPS? OPERATION AND MAINTENANCE OF THE LAND-BASED HUMANITARIAN CORRIDORS BETWEEN GAZA AND SURROUNDING COUNTRIES INCLUDING JORDAN AND EGYPT"
+  },
+  {
+   "award_id": "SPRMCO25VC0032",
+   "obligated_usd": 28200000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO SUPPORT UNICEF ACTIVITIES UNDER THE 2025 HUMANITARIAN ACTION FOR CHILDREN APPEAL TO ADDRESS THE HUMANITARIAN ASSISTANCE NEEDS OF SYRIAN REFUGEES AND OTHER POPULATIONS"
+  },
+  {
+   "award_id": "19AQMM26F7019",
+   "obligated_usd": 21157681.79,
+   "origin": "State award",
+   "recipient": "ATLANTIC DIVING SUPPLY, INC.",
+   "status": "active",
+   "title": "PLEASE ISSUE NEW CALL ORDER UNDER 19AQMM23A0106 FOR BPA CONTRACT HOLDER 'ADS' IN THE AMOUNT OF $21,157,681"
+  },
+  {
+   "award_id": "72027823F00002",
+   "obligated_usd": 16888814.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM INTERNATIONAL INC",
+   "status": "active",
+   "title": "BUILDING WATER INFRASTRUCTURE"
+  },
+  {
+   "award_id": "72027822F00001",
+   "obligated_usd": 16467191.65,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "FAIR COMPETITION PROCUREMENT OPPORTUNITY FOR TASK ORDER 1 UNDER ECONOMIC REFORM ACTIVITY  IDIQ"
+  },
+  {
+   "award_id": "72027825IO00001",
+   "obligated_usd": 14000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "USAID/JORDAN AIMS TO INCREASE THE CAPACITY AND COMMITMENT OF THE GOVERNMENT OF JORDAN (GOJ) TO BOOST HEALTH OUTCOMES OF FAMILIES AND COMMUNITIES, IMPROVE LEARNING OUTCOMES OF SCHOO"
+  },
+  {
+   "award_id": "72027822C00006",
+   "obligated_usd": 13147465.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM INTERNATIONAL INC",
+   "status": "active",
+   "title": "SUPPORT THE AQABA-AMMAN WATER DESALINATION AND CONVEYANCE PROJECT (AAWDCP) BY PROVIDING A&E SERVICES IN THE AREAS OF INFRASTRUCTURE PLANNING, ENGINEERING DESIGN, PROCUREMENT, AND T"
+  },
+  {
+   "award_id": "72027821C00006",
+   "obligated_usd": 12497421.42,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "WATER GOVERNANCE ACTIVITY"
+  },
+  {
+   "award_id": "72027822C00005",
+   "obligated_usd": 9676413.07,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "active",
+   "title": "WATER EFFICIENCY AND CONSERVATION (WEC) ACTIVITY"
+  },
+  {
+   "award_id": "72027825C00001",
+   "obligated_usd": 9500000.0,
+   "origin": "Former USAID award",
+   "recipient": "AL-MUSTASHAR LIL-HANDASAH",
+   "status": "active",
+   "title": "MANAGEMENT AND ENGINEERING SERVICE CONTRACT (MESC) III"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 153894883.83,
+  "2026": 75792302.21,
+  "2027": 0.0
+ },
+ "obligated_usd": 229687186.04,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/jordan/",
+ "window": "FY2025-FY2027"
+}

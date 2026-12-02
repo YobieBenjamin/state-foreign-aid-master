@@ -1,0 +1,97 @@
+{
+ "awards": 47,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 47,
+ "largest_awards": [
+  {
+   "award_id": "72011422C00001",
+   "obligated_usd": 8027621.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE USAID LOCAL GOVERNANCE PROGRAM IS TO ENHANCE THE EFFECTIVENESS, ACCOUNTABILITY, AND CITIZEN-RESPONSIVENESS OF TARGET LOCAL GOVERNMENTS IN GEORGIA"
+  },
+  {
+   "award_id": "72011424C00001",
+   "obligated_usd": 8022340.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID GREEN TRANSPORTATION AND LOGISTICS PROGRAM"
+  },
+  {
+   "award_id": "72011423C00001",
+   "obligated_usd": 7046188.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "active",
+   "title": "USAID FINANCIAL INNOVATION PROGRAM"
+  },
+  {
+   "award_id": "72011425C00001",
+   "obligated_usd": 6599999.65,
+   "origin": "Former USAID award",
+   "recipient": "LINC LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE USAID DATA-DRIVEN COLLABORATING, CAPACITY, LEARNING, AND ADAPTING (CCLA) SUPPORT SERVICES ACTIVITY IS TO ENABLE DATA-DRIVEN DECISION-MAKING; INSTITUTIONAL CAPACI"
+  },
+  {
+   "award_id": "72011424C00002",
+   "obligated_usd": 6533930.17,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "THE USAID AGRICULTURAL TRADE DIVERSIFICATION PROGRAM"
+  },
+  {
+   "award_id": "72011422CA00003",
+   "obligated_usd": 5963233.0,
+   "origin": "Former USAID award",
+   "recipient": "FOUNDATION UNITED NATIONS ASSOCIATION",
+   "status": "active",
+   "title": "USAID CIVIC AND ECONOMIC INTEGRATION PROGRAM"
+  },
+  {
+   "award_id": "72011423F00004",
+   "obligated_usd": 5916248.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE USAID NATIONAL GOVERNANCE PROGRAM IS TO WORK IN PARTNERSHIP WITH THE GOVERNMENT OF GEORGIA TO DELIVER CITIZEN-RESPONSIVE GOVERNANCE BASED ON GREATER ACCOUNTABILI"
+  },
+  {
+   "award_id": "72011421F00002",
+   "obligated_usd": 4473600.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID SECURING GEORGIA'S ENERGY FUTURE PROGRAM"
+  },
+  {
+   "award_id": "72011422C00002",
+   "obligated_usd": 4123731.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "USAID RESILIENT COMMUNITIES PROGRAM (THE PROGRAM) WILL IMPROVE THE SOCIOECONOMIC CONDITIONS OF AT-RISK GEORGIAN COMMUNITIES, WHILE ALSO IMPROVING THEIR ABILITY TO MITIGATE AND RECO"
+  },
+  {
+   "award_id": "72011424C00004",
+   "obligated_usd": 2967168.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "USAID GREEN ECONOMY PROGRAM CONTRACT AWARD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 73477479.64,
+  "2026": -16790.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 73460689.64,
+ "office": "USAID/CAUCASUS/GEORGIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-caucasus-georgia/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 36,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "STI40026CA0032",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "NGO DURAKHSHI MARIFAT",
+   "status": "active",
+   "title": "SUPPORT ENGLISH LANGUAGE TEACHERS AND LEARNERS AT ALL LEVELS ACROSS TAJIKISTAN THROUGH THE ENGLISH WITHOUT BORDERS PROGRAM, WHICH INCLUDES PEER-TO PEER NETWORKING, DEVELOPMENT OF P"
+  },
+  {
+   "award_id": "STI40023CA0065",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "IMPLEMENTATION AND MANAGEMENT OF A NETWORK OF ALUMNI FROM U"
+  },
+  {
+   "award_id": "19T14025P0041",
+   "obligated_usd": 14800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: INTERPRETATION SERVICE"
+  },
+  {
+   "award_id": "19T14025P0339",
+   "obligated_usd": 12120.0,
+   "origin": "State award",
+   "recipient": "MOVE ONE FZE",
+   "status": "ended",
+   "title": "FREIGHT RELOCATION OF PERSONAL BELONGINGS HHE POV UAB PACK OUTS, MR"
+  },
+  {
+   "award_id": "19T14024P0837",
+   "obligated_usd": 11300.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: ALL-IN-ONE COMPUTERS AND COLOR PRINTERS FOR MIA AND DCA"
+  },
+  {
+   "award_id": "STI40020GR0125",
+   "obligated_usd": 10000.0,
+   "origin": "State award",
+   "recipient": "AGA KHAN EDUCATION SERVICES",
+   "status": "ended",
+   "title": "TO FUND THE TEXTBOOK DEVELOPMENT FOR THE GRADE 7  TO 9 IN THE GOVERNMENT HIGH SCHOOLS OF TAJIKISTAN"
+  },
+  {
+   "award_id": "19T14024P0869",
+   "obligated_usd": 3200.0,
+   "origin": "State award",
+   "recipient": "TRANSPERFECT TRANSLATIONS INTERNATIONAL INC",
+   "status": "ended",
+   "title": "INL: INTERPRETATION SERVICES FOR IACP 2024"
+  },
+  {
+   "award_id": "19T14024P0814",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL: OPTICAL EQUIPMENT"
+  },
+  {
+   "award_id": "STI40021CA3016",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AGA KHAN EDUCATION SERVICES",
+   "status": "ended",
+   "title": "TO PROVIDE THE MINISTRY OF EDUCATION OF SCIENCE OF THE REPUBLIC OF TAJIKISTAN WITH THE PRINTED COPIES OF THE DEVELOPED ENGLISH LANGUAGE LEARNING TEXTBOOKS FOR GRADES 10 AND 11 IN T"
+  },
+  {
+   "award_id": "STI40021GR3084",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AGA KHAN EDUCATION SERVICES",
+   "status": "ended",
+   "title": "TO FUND THE TEXTBOOK DEVELOPMENT FOR THE GRADES 4 TO 6 IN THE GOVERNMENT HIGH SCHOOLS OF TAJIKISTAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 148965.39,
+  "2026": 75189.9,
+  "2027": -37265.0
+ },
+ "obligated_usd": 186890.29,
+ "office": "U.S. EMBASSY DUSHANBE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dushanbe/",
+ "window": "FY2025-FY2027"
+}

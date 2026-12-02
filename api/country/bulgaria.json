@@ -1,0 +1,59 @@
+{
+ "awards": 5,
+ "awards_covering_other_countries": 0,
+ "country": "Bulgaria",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -311404.65,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBU80026GR0019",
+   "obligated_usd": 120000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PRESERVE AND DIGITIZE THE ARCHIVAL HERITAGE OF THE AMERICAN COLLEGE OF SOFIA (ACS) AND ESTABLISH A PERMANENT, CAMPUS-BASED EXHIBITION TO SHARE THE HISTORY OF THE OLDEST U"
+  },
+  {
+   "award_id": "19AQMM24F2040",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "ended",
+   "title": "ADVISORY SERVICES IN BULGARIA"
+  },
+  {
+   "award_id": "19AQMM20F3849",
+   "obligated_usd": -46374.99,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "ended",
+   "title": "SENIOR ADVISOR IN BULGARIA"
+  },
+  {
+   "award_id": "SBU80022GR0048",
+   "obligated_usd": -65856.18,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERETHNIC DIALOGUE AND TOLERANCE AMALIPE",
+   "status": "ended",
+   "title": "THE GOAL OF THE PROJECT IS TO REACH BROAD NUMBER OF HIGH-SCHOOL-AGED STUDENTS, ESPECIALLY THOSE THAT ARE UNDERSERVED (BOTH IN FORMAL EDUCATION AND THOSE WHO HAVE DROPPED OUT OF SCH"
+  },
+  {
+   "award_id": "SBU80024GR0534",
+   "obligated_usd": -199173.48,
+   "origin": "State award",
+   "recipient": "TALYANA NOT FOR PROFIT ASSOCIATION",
+   "status": "ended",
+   "title": "TO CONSERVE THE HISTORIC BUILDING FROM 1827, ORIGINALLY SERVING AS AN OTTOMAN GUNPOWDER MAGAZINE CURRENTLY OCCUPIED BY THE REBONKERS CULTURAL CENTER, VARNA'S ONLY VENUE DEDICATED T"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -311404.65,
+  "2026": 120000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -191404.65,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bulgaria/",
+ "window": "FY2025-FY2027"
+}

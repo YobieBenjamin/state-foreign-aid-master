@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72063623LA00001",
+   "obligated_usd": 700000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "THE GOAL OF THE ELECT ACTIVITY SEEKS TO STRENGTHEN CIVIL SOCIETY CAPACITY THROUGH THE FOLLOWING OBJECTIVES BY, (1) PROVIDING CITIZENS, AND PARTICULARLY WOMEN, YOUTH AND OTHER MARGI"
+  },
+  {
+   "award_id": "72063624FA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BENNIMIX FOOD COMPANY LTD",
+   "status": "active",
+   "title": "THE BENNIMIX ACTIVITY AIMS TO ADDRESS THE INTERRELATED PROBLEMS OF FOOD INSECURITY, MALNUTRITION, LOW AGRICULTURAL PRODUCTIVITY, AND OVERRELIANCE ON IMPORTED FOODS IN SIERRA LEONE"
+  },
+  {
+   "award_id": "72063624S00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD THE BASE CONTRACT FOR THE TCNPSC PMI ADVISOR IN SIERRA LEONE"
+  },
+  {
+   "award_id": "72063621FA00001",
+   "obligated_usd": -55000.0,
+   "origin": "Former USAID award",
+   "recipient": "MOUNTAIN LION AGRICULTURE (MLA) LTD",
+   "status": "ended",
+   "title": "THE SUPPORTING A WOMEN-LED, SUSTAINABLE RICE REVOLUTION IN SIERRA LEONE IS TO BEGIN A SUSTAINABLE RICE   REVOLUTION – IMPROVING BOTH YIELDS AND LIVELIHOODS – AMONGST WELL ORGANIZED"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 645000.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 645000.0,
+ "office": "USAID/SIERRA LEONE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-sierra-leone/",
+ "window": "FY2025-FY2027"
+}

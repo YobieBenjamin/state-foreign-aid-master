@@ -1,0 +1,99 @@
+{
+ "awards": 54,
+ "awards_covering_other_countries": 1,
+ "country": "Somalia",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -44586642.75,
+ "former_usaid": 27,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00142",
+   "obligated_usd": 65000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FY24 FUNDING FOR EMERGENCY CASH-BASED FOOD ASSISTANCE, NUTRITION SUPPORT, AND COMMON LOGISTIC AND TRANSPORTATION SERVICES IN SOMALIA"
+  },
+  {
+   "award_id": "720BHA25IO00007",
+   "obligated_usd": 25187848.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE SUPPORT FOR WFP’S PROGRAM IN SOMALIA"
+  },
+  {
+   "award_id": "19AQMM19F0009",
+   "obligated_usd": 12976372.42,
+   "origin": "State award",
+   "recipient": "PAE GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "LOGISTICAL SUPPORT, PROCESS, PHYSICAL DISTRIBUTION, AND LOGISTICS CONSULTING SERVICES/AMISON SOMALIA"
+  },
+  {
+   "award_id": "SAQMIP23CA0170",
+   "obligated_usd": 9866798.21,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO TRAIN AND EQUIP AN INTERAGENCY NATIONAL OPERATIONS CENTER TO COORDINATE MULTI-AGENCY CRISIS RESPONSE TO TERRORIST ATTACKS AND OTHER DISASTERS IN MOGADISHU"
+  },
+  {
+   "award_id": "72062322C00001",
+   "obligated_usd": 9800000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "LOCALLY LEGITIMATE STABILIZATION-LLS"
+  },
+  {
+   "award_id": "720BHA25GR00009",
+   "obligated_usd": 9000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ALIGHT",
+   "status": "ended",
+   "title": "TO PROVIDE LIFESAVING HEALTH, NUTRITION, MPCA, WASH, AGRICULTURE, AND PROTECTION ASSISTANCE TO THE MOST VULNERABLE IN SOMALIA"
+  },
+  {
+   "award_id": "SAQMIP25CA0025",
+   "obligated_usd": 6921229.39,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO SUSTAIN THE OPERATIONAL CAPABILITY OF THE SOMALIA POLICE FORCE (SPF) COUNTERTERRORISM UNITS PREVIOUSLY TRAINED, EQUIPPED, AND MENTORED"
+  },
+  {
+   "award_id": "SAQMMA26CA0035",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "BANCROFT GLOBAL DEVELOPMENT",
+   "status": "active",
+   "title": "THIS ONE-YEAR, TIME-BOUND INITIATIVE WILL EQUIP HOST NATION FINANCIAL INTELLIGENCE UNITS, LAW ENFORCEMENT AGENCIES, JUDICIAL AUTHORITIES, AND OTHER RELEVANT STAKEHOLDERS WITH THE A"
+  },
+  {
+   "award_id": "SAQMIP25CA0026",
+   "obligated_usd": 4932500.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "ended",
+   "title": "TO BUILD THE CAPACITY OF SOMALI POLICE FORCE (SPF) CT UNITS, INCLUDING THE JOINT INVESTIGATIVE TEAM (JIT) AND THE FORENSIC SCIENCE LABORATORY (FSL) TO MORE FULLY COORDINATE ON COUN"
+  },
+  {
+   "award_id": "SPMWRA24CA0045",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $4,000,000 IN SOMALIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 143826393.43,
+  "2026": 9775068.51,
+  "2027": -201135.93
+ },
+ "obligated_usd": 153400326.01,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/somalia/",
+ "window": "FY2025-FY2027"
+}

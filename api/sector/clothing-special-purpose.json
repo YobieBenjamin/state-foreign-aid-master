@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMR25C5003",
+   "obligated_usd": 4519336.88,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PERSONAL PROTECTIVE EQUIPMENT FOR DONATION TO GOV"
+  },
+  {
+   "award_id": "19GE5025P0020",
+   "obligated_usd": 198032.0,
+   "origin": "State award",
+   "recipient": "SYNERJE GLOBAL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "SUPPLY AND DELIVERY OF UNIFORMS FOR INTERNAL SECURITY FORCES (ISF) PERSONNEL ON BEHALF OF INL LEBANON"
+  },
+  {
+   "award_id": "19C01525P0058",
+   "obligated_usd": 14307.08,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "43/SAP/DIVRI/INVICTUS GAMES UNIFORMS REQUEST/0125"
+  },
+  {
+   "award_id": "19NS5025P0056",
+   "obligated_usd": 13560.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - SAFETY BOOTS"
+  },
+  {
+   "award_id": "19TH2026P0161",
+   "obligated_usd": 13298.24,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "03161309127 ILEA POLO SHIRT"
+  },
+  {
+   "award_id": "19TH2025P0500",
+   "obligated_usd": 11346.96,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "03161109140,03161409404 ILEA - COURSE MATERIAL FOR PARTICIPANT"
+  },
+  {
+   "award_id": "19C01526P0017",
+   "obligated_usd": 11000.0,
+   "origin": "State award",
+   "recipient": "RED ORANGE NORTH AMERICA INC.",
+   "status": "ended",
+   "title": "48/GRIN3/TACTICAL UNIFORMS/0326"
+  },
+  {
+   "award_id": "72066825P00017",
+   "obligated_usd": 3050.0,
+   "origin": "Former USAID award",
+   "recipient": "OKI GENERAL TRADING FZCO",
+   "status": "ended",
+   "title": "MOTOR POOL UNIFORMS FOR FY 2025 AS DETAILED IN THE QUOTATION ENCLOSED"
+  },
+  {
+   "award_id": "191NLE22F0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $598,246"
+  },
+  {
+   "award_id": "191NLE22F0031",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "PECAT UNIFORMS - COLOMBIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4759632.92,
+  "2026": 24298.24,
+  "2027": 0.0
+ },
+ "obligated_usd": 4783931.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/clothing-special-purpose/",
+ "sector": "CLOTHING, SPECIAL PURPOSE",
+ "window": "FY2025-FY2027"
+}

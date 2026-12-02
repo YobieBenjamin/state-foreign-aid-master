@@ -1,0 +1,97 @@
+{
+ "awards": 92,
+ "currently_funded": 26,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP23CA0170",
+   "obligated_usd": 9866798.21,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO TRAIN AND EQUIP AN INTERAGENCY NATIONAL OPERATIONS CENTER TO COORDINATE MULTI-AGENCY CRISIS RESPONSE TO TERRORIST ATTACKS AND OTHER DISASTERS IN MOGADISHU"
+  },
+  {
+   "award_id": "SAQMMA26CA0256",
+   "obligated_usd": 8880118.0,
+   "origin": "State award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "TO  STRENGTHEN?BENEFICIARIES ' ABILITY TO HOLD FOREIGN TERRORIST ORGANIZATIONS (FTOS) ACCOUNTABLE BY?IMPROVING?LEGAL?FRAMEWORKS AND DISRUPTING THEIR FINANCIAL NETWORKS"
+  },
+  {
+   "award_id": "SAQMIP25CA0025",
+   "obligated_usd": 6921229.39,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO SUSTAIN THE OPERATIONAL CAPABILITY OF THE SOMALIA POLICE FORCE (SPF) COUNTERTERRORISM UNITS PREVIOUSLY TRAINED, EQUIPPED, AND MENTORED"
+  },
+  {
+   "award_id": "SAQMMA26CA0268",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "TO PROTECT AMERICAN ECONOMIC INTERESTS, PERSONNEL, AND NATIONAL SECURITY BY SUPPORTING THE GOVERNMENT OF IRAQ 'S (GOI) CAPABILITIES TO COUNTER UNMANNED AIRCRAFT SYSTEMS (C-UAS) THR"
+  },
+  {
+   "award_id": "SAQMMA26CA0277",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "TAG INTERNATIONAL DEVELOPMENT LIMITED",
+   "status": "active",
+   "title": "TO STRENGTHEN IRAQ 'S ABILITY TO INVESTIGATE AND RESPOND TO TERRORIST ATTACKS AND INCURSIONS ALONG THE IRAQ-SYRIA BORDER DURING A CRITICAL PERIOD OF REGIONAL TRANSITION"
+  },
+  {
+   "award_id": "SAQMMA26CA0258",
+   "obligated_usd": 5920078.0,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO IMPROVE THE COUNTERTERRORISM CAPABILITIES OF ONE OF THE ADVANCED TACTICAL LAW ENFORCEMENT UNITS WITHIN KENYA 'S ADMINISTRATIVE POLICE SERVICES (APS) TASKED WITH SECURING THE BOR"
+  },
+  {
+   "award_id": "SAQMMA26CA0280",
+   "obligated_usd": 5920078.0,
+   "origin": "State award",
+   "recipient": "GREYSCALE ADVISORY LLC",
+   "status": "active",
+   "title": "TO STRENGTHEN THE CAPACITY OF VETTED PAKISTANI CIVILIAN LAW ENFORCEMENT AGENCIES IN BALOCHISTAN PROVINCE TO PROTECT CRITICAL INFRASTRUCTURE, TRANSPORTATION NETWORKS, COMMERCIAL FAC"
+  },
+  {
+   "award_id": "SAQMMA26CA0281",
+   "obligated_usd": 5920078.0,
+   "origin": "State award",
+   "recipient": "JAMES MADISON UNIVERSITY",
+   "status": "active",
+   "title": "TO STRENGTHEN THE EOD CAPABILITIES OF FOREIGN GOVERNMENTS, INCLUDING IRAQI SECURITY FORCES, LEBANESE ARMED FORCES (LAF), LEBANESE INTERNAL SECURITY FORCES (ISF), AND GCC MEMBER STA"
+  },
+  {
+   "award_id": "SAQMIP25CA0055",
+   "obligated_usd": 5214602.87,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "active",
+   "title": "TO SUPPORT COMMUNITY ENGAGEMENT, ESTABLISH COMMUNICATION CHANNELS IN BORDER COMMUNITIES, AND IMPROVE BORDER SECURITY CAPABILITIES OF LIBYAN LAW ENFORCEMENT UNITS"
+  },
+  {
+   "award_id": "SAQMMA26CA0035",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "BANCROFT GLOBAL DEVELOPMENT",
+   "status": "active",
+   "title": "THIS ONE-YEAR, TIME-BOUND INITIATIVE WILL EQUIP HOST NATION FINANCIAL INTELLIGENCE UNITS, LAW ENFORCEMENT AGENCIES, JUDICIAL AUTHORITIES, AND OTHER RELEVANT STAKEHOLDERS WITH THE A"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 30324858.44,
+  "2026": 68782429.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 99107287.66,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-counterterrorism-programs/",
+ "sector": "GLOBAL COUNTERTERRORISM PROGRAMS",
+ "window": "FY2025-FY2027"
+}

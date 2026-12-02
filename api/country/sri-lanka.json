@@ -1,0 +1,99 @@
+{
+ "awards": 57,
+ "awards_covering_other_countries": 1,
+ "country": "Sri Lanka",
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1142446.3,
+ "former_usaid": 22,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA23GR0012",
+   "obligated_usd": 6050000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,800,000"
+  },
+  {
+   "award_id": "7200AA23F00005",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "USAID/OTI SWIFT 5 SRI LANKA PROGRAM"
+  },
+  {
+   "award_id": "SPMWRA26GR0009",
+   "obligated_usd": 3350000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $3,350,000 FOR DEMINING IN SRI LANKA FOR 18 MONTHS"
+  },
+  {
+   "award_id": "SPMWRA24GR0006",
+   "obligated_usd": 2600000.0,
+   "origin": "State award",
+   "recipient": "DELVON ASSISTANCE FOR SOCIAL HARMONY",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $900,000 AND A PERIOD OF PERFORMANCE STARTING 21 FEBRUARY 2024 AND EXPIRING 20 NOVEMBER 2024"
+  },
+  {
+   "award_id": "SPMWRA21GR3015",
+   "obligated_usd": 2470613.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $2,000,000 IN FY20/21 NADR-CWD GLOBAL BILATERAL FUNDS"
+  },
+  {
+   "award_id": "SPRMCO26GR0035",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "EMERGENCY CASH AND NFI ASSISTANCE TO FLOOD-AFFECTED COMMUNITIES IN SRI LANKA"
+  },
+  {
+   "award_id": "SPRMCO26GR0036",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "TO PROTECT LIVES AND RESTORE DIGNITY OF COMMUNITIES AFFECTED BY CYCLONE DITWAH THROUGH TIMELY, INCLUSIVE, AND COORDINATED HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "award_id": "72038321F00001",
+   "obligated_usd": 1945924.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "SRI LANKA ENERGY AWARD"
+  },
+  {
+   "award_id": "72038323LA00001",
+   "obligated_usd": 1800000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "PROMOTING POSITIVE INFORMATION (PRO-INFO) ACTIVITY"
+  },
+  {
+   "award_id": "72038321C00001",
+   "obligated_usd": 1043000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "USAID CLIMATE CHANGE ADAPTATION ACTIVITY (CCAA)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 17846949.74,
+  "2026": 11649188.68,
+  "2027": 0.0
+ },
+ "obligated_usd": 29496138.42,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sri-lanka/",
+ "window": "FY2025-FY2027"
+}

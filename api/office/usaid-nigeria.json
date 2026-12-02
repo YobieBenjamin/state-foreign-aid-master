@@ -1,0 +1,97 @@
+{
+ "awards": 95,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 95,
+ "largest_awards": [
+  {
+   "award_id": "72062022CA00007",
+   "obligated_usd": 8933423.0,
+   "origin": "Former USAID award",
+   "recipient": "EXCELLENCE COMMUNITY EDUCATION WELFARE SCHEME (ECEWS)",
+   "status": "active",
+   "title": "THE PRIMARY FOCUS OF ACE ACTIVITY IS TO SUPPORT RELEVANT HIV/AIDS/TB SERVICE DELIVERY, THROUGH A COMBINATION OF DIRECT SERVICE DELIVERY SUPPORT AND TECHNICAL ASSISTANCE IN NIGERIA,"
+  },
+  {
+   "award_id": "72062022CA00004",
+   "obligated_usd": 7276616.0,
+   "origin": "Former USAID award",
+   "recipient": "ACHIEVING HEALTH NIGERIA INITIATIVE",
+   "status": "active",
+   "title": "THE PRIMARY FOCUS OF ACE ACTIVITY IS TO SUPPORT RELEVANT HIV/AIDS/TB SERVICE DELIVERY, THROUGH A COMBINATION OF DIRECT SERVICE DELIVERY  SUPPORT AND TECHNICAL ASSISTANCE IN NIGERIA"
+  },
+  {
+   "award_id": "72062019CA00009",
+   "obligated_usd": 5767002.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIETY FOR FAMILY HEALTH",
+   "status": "ended",
+   "title": "KEY POPULATION COMMUNITY HIV SERVICES ACTION AND RESPONSE (KP-CARE 2)ACTIVITY TO REDUCE HIV INCIDENCE AND MITIGATE THE IMPACT OF HIV FOR KEY POPULATIONS (KPS) IN NIGERIA"
+  },
+  {
+   "award_id": "72062021CA00006",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "THE PROPOSED ACTIVITY WILL DIRECTLY CONTRIBUTE TO USAID/NIGERIA’S DEVELOPMENT OBJECTIVE 2—A HEALTHIER, BETTER EDUCATED POPULATION—VIA INTERMEDIATE RESULT 2"
+  },
+  {
+   "award_id": "72062025CA00002",
+   "obligated_usd": 4480336.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR CLINICAL CARE AND CLINICAL RESEARCH LTD GTE",
+   "status": "active",
+   "title": "USAID TRANSFORMING HEALTH AND RESILIENCE FOR INDIVIDUALS THROUGH VIBRANT EMPOWERMENT (THRIVE) SOUTH ACTIVITY"
+  },
+  {
+   "award_id": "72062020C00002",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "STATE ACCOUNTABILITY, TRANSPARENCY AND EFFECTIVENESS (STATE2STATE) ACTIVITY"
+  },
+  {
+   "award_id": "72062020CA00001",
+   "obligated_usd": 2259081.0,
+   "origin": "Former USAID award",
+   "recipient": "HEARTLAND ALLIANCE LTD-GTE",
+   "status": "ended",
+   "title": "KEY POPULATION COMMUNITY HIV SERVICES ACTION AND RESPONSE (KP-CARE 1) ACTIVITY"
+  },
+  {
+   "award_id": "72062022CA00003",
+   "obligated_usd": 1924593.0,
+   "origin": "Former USAID award",
+   "recipient": "HEALTH SYSTEMS CONSULT LIMITED",
+   "status": "active",
+   "title": "THE PRIMARY FOCUS OF ACE ACTIVITY IS TO SUPPORT RELEVANT HIV/AIDS/TB SERVICE DELIVERY, THROUGH A COMBINATION OF DIRECT SERVICE DELIVERY  SUPPORT AND TECHNICAL ASSISTANCE IN NIGERIA"
+  },
+  {
+   "award_id": "72062018IO00002",
+   "obligated_usd": 1224145.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL INSTITUTE OF TROPICAL AGRICULTURE",
+   "status": "active",
+   "title": "GRANT AWARD FOR THE IMPLEMENTATION OF FEED-THE-FUTURE NIGERIA INTEGRATED AGRICULTURE"
+  },
+  {
+   "award_id": "72062025FA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "RULE OF LAW AND EMPOWERMENT INITIATIVE",
+   "status": "active",
+   "title": "USAID JUSTICE BEYOND BORDERS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26809682.69,
+  "2026": 12491027.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 39300710.61,
+ "office": "USAID/NIGERIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-nigeria/",
+ "window": "FY2025-FY2027"
+}

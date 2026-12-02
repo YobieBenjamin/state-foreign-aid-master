@@ -1,0 +1,97 @@
+{
+ "awards": 103,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0015",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVISION OF LIFE-SAVING FOOD AND CASH ASSISTANCE TO CONFLICT-AFFECTED PEOPLE IN LEBANON"
+  },
+  {
+   "award_id": "SFEXFA26CA0018",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "PROVIDE \"LEBANON EMERGENCY RESPONSE\" "
+  },
+  {
+   "award_id": "SPRMCO26GR0022",
+   "obligated_usd": 7500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "REPUBLIC OF PALAU HUMANITARIAN AND MIGRATION-RELATED NEEDS TO BE USED FOR  \"ASSISTANCE TO OR ON BEHALF OF REFUGEES"
+  },
+  {
+   "award_id": "SPRMCO26GR0058",
+   "obligated_usd": 6500000.0,
+   "origin": "State award",
+   "recipient": "UNITED ISRAEL APPEAL, INC.",
+   "status": "ended",
+   "title": "TO RESPOND EFFECTIVELY TO THE EMERGENCY AND ONGOING MATERIAL ASSISTANCE NEEDS OF JEWISH HUMANITARIAN MIGRANTS FROM THE FORMER SOVIET UNION, EASTERN EUROPE, AFRICA, THE NEAR EAST AN"
+  },
+  {
+   "award_id": "SPRMCO25GR0003",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED ISRAEL APPEAL, INC.",
+   "status": "ended",
+   "title": "TO RESPOND EFFECTIVELY TO THE EMERGENCY AND ONGOING MATERIAL ASSISTANCE NEEDS OF JEWISH HUMANITARIAN MIGRANTS FROM THE FORMER SOVIET UNION, EASTERN EUROPE, AFRICA, THE NEAR EAST AN"
+  },
+  {
+   "award_id": "SFEXFA26GR0016",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "MEDAIR",
+   "status": "active",
+   "title": "CONFLICT AFFECTED POPULATIONS IN LEBANON HAVE EQUITABLE ACCESS TO TIMELY  LIFE SAVING AND PROTECTION SENSITIVE HUMANITARIAN ASSISTANCE THAT REDUCES IMMEDIATE RISKS MEETS BASIC NEED"
+  },
+  {
+   "award_id": "SFEXFA26GR0017",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL MEDICAL CORPS",
+   "status": "active",
+   "title": "TO REDUCE PREVENTABLE MORBIDITY AND MORTALITY AMONG CONFLICT-AFFECTED AND DISPLACED POPULATIONS IN LEBANON BY ENSURING?EQUITABLE?ACCESS TO LIFESAVING, INTEGRATED, COMPREHENSIVE AND"
+  },
+  {
+   "award_id": "SPRMCO24CA0226",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL MEDICAL CORPS",
+   "status": "ended",
+   "title": "IMPROVED HEALTH AND WELL-BEING OF SYRIAN REFUGEES AND VULNERABLE POPULATIONS IN LEBANON, INCLUDING PERSONS WITH DISABILITIES (PWDS) ACCESSING INTEGRATED HEALTH, MHPSS AND GBV SERVI"
+  },
+  {
+   "award_id": "SPRMCO25CA0004",
+   "obligated_usd": 1208106.15,
+   "origin": "State award",
+   "recipient": "RELIEF INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "NURTURING FUTURES FOR CHILDREN AND YOUTH (NFCY)"
+  },
+  {
+   "award_id": "SPRMCO24CA0108",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ACTION CONTRE LA FAIM",
+   "status": "ended",
+   "title": "ENHANCING SELF-RELIANCE OF VULNERABLE REFUGEES AND HOST COMMUNITIES THROUGH INTEGRATED LIVELIHOODS AND MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT IN JORDAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1044541.66,
+  "2026": 55854207.65,
+  "2027": 0.0
+ },
+ "obligated_usd": 56898749.31,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-program-for-middle-east-and-north-africa-program/",
+ "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAM FOR MIDDLE EAST AND NORTH AFRICA PROGRAM",
+ "window": "FY2025-FY2027"
+}

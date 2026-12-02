@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0001",
+   "obligated_usd": 7255.5,
+   "origin": "State award",
+   "recipient": "S365 INC",
+   "status": "ended",
+   "title": "HOTEL ACCOMMODATIONS AND CONFERENCE FEES FOR PARTICIPANTS OF THE INTERNATIONAL ASSOCIATION OF PROSECUTORS (IAP) CONFERENCE 2024"
+  },
+  {
+   "award_id": "19AQMM21D0062",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VERTICAL DE AVIACION U.S.A., INC",
+   "status": "unknown",
+   "title": "INL BOGOTA HELICOPTER WET LEASE MULTIPLE-AWARD IDIQ"
+  },
+  {
+   "award_id": "19AQMM21D0063",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HELISTAR S A S",
+   "status": "unknown",
+   "title": "INL BOGOTA HELICOPTER WET LEASE MULTIPLE-AWARD IDIQ"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7255.5,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 7255.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-passenger-air-charte/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: PASSENGER AIR CHARTER",
+ "window": "FY2025-FY2027"
+}

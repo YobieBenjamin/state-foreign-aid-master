@@ -1,0 +1,99 @@
+{
+ "awards": 51,
+ "awards_covering_other_countries": 0,
+ "country": "Botswana",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2395867.96,
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0326",
+   "obligated_usd": 2755778.0,
+   "origin": "State award",
+   "recipient": "TEBELOPELE VOLUNTARY COUNSELING AND TESTING CENTERS LIMITED",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT THE GOVERNMENT OF BOTSWANA IN STRENGTHENING INTEGRATED PRIMARY HEALTH CARE SYSTEMS AND SUSTAINING CONTROL OF THE HIV EPIDEMIC BY EXPANDING EQU"
+  },
+  {
+   "award_id": "72067424CA00004",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "STEPPING STONES INTERNATIONAL",
+   "status": "ended",
+   "title": "ACTIVITY TITLE: THE SUSTAINED HIV EPIDEMIC CONTROL AND IMPROVED HEALTH OUTCOMES THROUGH STRENGTHENED PRIMARY HEALTH CARE AND SOCIAL SERVICE PLATFORMS IN BOTSWANA ACTIVITY- COMPONEN"
+  },
+  {
+   "award_id": "72067424FA00003",
+   "obligated_usd": 915553.0,
+   "origin": "Former USAID award",
+   "recipient": "TEBELOPELE VOLUNTARY COUNSELING AND TESTING CENTERS LIMITED",
+   "status": "ended",
+   "title": "THE BOTSWANA'S COMPREHENSIVE COMMUNITY PREVENTION AND CONTINUUM OF CARE PROGRAM - COMPONENT B ACTIVITY - FOR THE SUSTAINED HIV EPIDEMIC CONTROL AND IMPROVED HEALTH OUTCOMES THROUGH"
+  },
+  {
+   "award_id": "SAQMMA26CA0323",
+   "obligated_usd": 500001.0,
+   "origin": "State award",
+   "recipient": "STEPPING STONES INTERNATIONAL",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT BOTSWANA IN SUSTAINING THE GAINS IN CONTROLLING THE HIV EPIDEMIC BY STRENGTHENING COMMUNITY-BASED TESTING, CARE AND TREATMENT SERVICES, INCLUD"
+  },
+  {
+   "award_id": "72063324S00004",
+   "obligated_usd": 185778.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "NEW TWO-YEAR CONTRACT FOR THE SENIOR ADOLESCENT & YOUTH ADVISOR FOR THE USAID OFFICE IN BOTSWANA"
+  },
+  {
+   "award_id": "72063325S00002",
+   "obligated_usd": 156350.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD A NEW TWO-YEAR USPSC CONTRACT FOR A  PEPFAR COORDINATOR FOR BOTSWANA PEPFAR OFFICE"
+  },
+  {
+   "award_id": "72063323S00002",
+   "obligated_usd": 136946.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC CONTRACT FOR A SENIOR HIV ADVISOR"
+  },
+  {
+   "award_id": "19BC4025P0968",
+   "obligated_usd": 43988.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HR - LE STAFF GROUP LIFE INSURANCE 2025-2026 - GAP PO"
+  },
+  {
+   "award_id": "19BC4025F0121",
+   "obligated_usd": 41744.16,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 2 | SEP 2025-AUG 2026"
+  },
+  {
+   "award_id": "19BC4026F0119",
+   "obligated_usd": 41016.25,
+   "origin": "State award",
+   "recipient": "DESERT ROAD (PTY) LTD",
+   "status": "ended",
+   "title": "ILEA: DEDICATED INTERNET- OPTION YEAR 3 | SEP 2026-AUG 2027"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2460401.26,
+  "2026": 1602800.5,
+  "2027": 39713.37
+ },
+ "obligated_usd": 4102915.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/botswana/",
+ "window": "FY2025-FY2027"
+}

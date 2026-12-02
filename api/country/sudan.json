@@ -1,0 +1,99 @@
+{
+ "awards": 77,
+ "awards_covering_other_countries": 2,
+ "country": "Sudan",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -15722729.05,
+ "former_usaid": 55,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0034",
+   "obligated_usd": 435000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED AS ANNEXES 1-4 AND INCORPORATED"
+  },
+  {
+   "award_id": "SFEXFA26VC0001",
+   "obligated_usd": 200000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "SUPPORT TO THE SUDAN HUMANITARIAN FUND (SHF)"
+  },
+  {
+   "award_id": "720BHA24IO00234",
+   "obligated_usd": 37500000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "WITH FUNDING, WFP WILL BE ABLE TO SUPPORT BENEFICIARIES ACROSS THE FOOD ASSISTANCE AND CBT ASSISTANCE MODALITIES"
+  },
+  {
+   "award_id": "720BHA25IO00013",
+   "obligated_usd": 30545283.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "NEW AWARD FOR PROVISION OF EMERGENCY FOOD ASSISTANCE IN SUDAN"
+  },
+  {
+   "award_id": "720BHA21GR00041",
+   "obligated_usd": 29719474.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "(AF20211254) HUMANITARIAN RESPONSE FOR CONFLICT-AFFECTED POPULATIONS IN AREA 1 FOR P1 USING IDA RESOURCES FOR A PERIOD OF 12 MONTHS (TOTAL FUNDING AMOUNT $18,709,946)"
+  },
+  {
+   "award_id": "720BHA24IO00023",
+   "obligated_usd": 29118284.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE IN SUDAN"
+  },
+  {
+   "award_id": "SBOIOA26AC0015",
+   "obligated_usd": 28653388.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM SECURITY FORCE FOR ABYEI (UNISFA)"
+  },
+  {
+   "award_id": "SBOIOA26AC0053",
+   "obligated_usd": 27344519.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM SECURITY FORCE FOR ABYEI (UNISFA)"
+  },
+  {
+   "award_id": "SFEXFA26GR0011",
+   "obligated_usd": 20000000.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "TO PROVIDE LIFE-SAVING FOOD ASSISTANCE TO THE PEOPLE OF SUDAN"
+  },
+  {
+   "award_id": "720BHA25GR00002",
+   "obligated_usd": 19839300.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL FOOD ASSISTANCE FOR CONFLICT-AFFECTED POPULATION IN SUDAN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 194626101.09,
+  "2026": 710780611.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 905406712.29,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/sudan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "7200AA21C00071",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "BMMI BSC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE WAREHOUSING AND OTHER LOGISTICS SERVICES IN DJIBOUTI"
+  },
+  {
+   "award_id": "7200AA25C00002",
+   "obligated_usd": 1350000.0,
+   "origin": "Former USAID award",
+   "recipient": "VENTURE LOGISTICS LLC",
+   "status": "ended",
+   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN MIAMI USA"
+  },
+  {
+   "award_id": "7200AA24C00006",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "APL CEVA GOVERNMENT LOGISTICS",
+   "status": "ended",
+   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN DUBAI, UAE"
+  },
+  {
+   "award_id": "7200AA22C00045",
+   "obligated_usd": 491500.0,
+   "origin": "Former USAID award",
+   "recipient": "CEVA AIR & OCEAN USA INC",
+   "status": "ended",
+   "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
+  },
+  {
+   "award_id": "19AQMM23F1738",
+   "obligated_usd": 443657.22,
+   "origin": "State award",
+   "recipient": "BABYLON TELECOMMUNICATIONS, INC",
+   "status": "ended",
+   "title": "CAS VOICE AND DATA SERVICES"
+  },
+  {
+   "award_id": "72001G25C00013",
+   "obligated_usd": 205579.6,
+   "origin": "Former USAID award",
+   "recipient": "AIR FREIGHT PLUS, INC.",
+   "status": "active",
+   "title": "WAREHOUSE SERVICES TO INCLUDE SHIPPING, RECEIVING, AND STORAGE"
+  },
+  {
+   "award_id": "19AQMM23F0126",
+   "obligated_usd": 41318.05,
+   "origin": "State award",
+   "recipient": "PERIKIN GPS, LLC",
+   "status": "ended",
+   "title": "INL BOGOTA FA4 (OPERATIONS, LOGISTICS, AND FACILITY SUPPORT SERVICES) MULTIPLE-AWARD IDIQ TASK ORDER 19AQMM23F0126 -- INL BOGOTA WAREHOUSING AND LOGISTICS SERVICES"
+  },
+  {
+   "award_id": "7200AA24P00077",
+   "obligated_usd": 39823.6,
+   "origin": "Former USAID award",
+   "recipient": "IRON MOUNTAIN INFORMATION MANAGEMENT LLC",
+   "status": "ended",
+   "title": "THIS AWARD WILL PROVIDE SERVICES THAT ENABLE THE UNITED STATES AGENCY FOR INTERNATIONAL DEVELOPMENT (USAID) TO TEMPORARILY STORE, RETRIEVE, MAINTAIN AUTOMATED INVENTORY ACCESS, AND"
+  },
+  {
+   "award_id": "19RP3824P2355",
+   "obligated_usd": 13721.03,
+   "origin": "State award",
+   "recipient": "EAGLE EXPRESS LINES, INC.",
+   "status": "ended",
+   "title": "RSO/ATA:  STORAGE AREA"
+  },
+  {
+   "award_id": "7200AA23C00115",
+   "obligated_usd": 5682.57,
+   "origin": "Former USAID award",
+   "recipient": "METROPOLITAN ARCHIVES LLC",
+   "status": "ended",
+   "title": "THIS AWARD WILL PROVIDE SERVICES THAT ENABLE THE UNITED STATES AGENCY FOR INTERNATIONAL DEVELOPMENT (USAID) TO TEMPORARILY STORE, RETRIEVE, MAINTAIN AUTOMATED INVENTORY ACCESS, AND"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6983367.54,
+  "2026": 963110.15,
+  "2027": 0.0
+ },
+ "obligated_usd": 7946477.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-warehousing-storage/",
+ "sector": "HOUSEKEEPING- WAREHOUSING/STORAGE",
+ "window": "FY2025-FY2027"
+}

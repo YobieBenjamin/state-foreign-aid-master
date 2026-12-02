@@ -1,0 +1,97 @@
+{
+ "awards": 41,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBH20026GR0004",
+   "obligated_usd": 206350.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "STABILIZE AND CONSERVE CAANA?BELIZE'S TALLEST ANCIENT MAYA STRUCTURE?AND THE BALLCOURT AT CARACOL ARCHAEOLOGICAL RESERVE, ONE OF THE COUNTRY'S MOST VISITED MAYA SITES, WHILE ENGAGI"
+  },
+  {
+   "award_id": "19BH2025P0314",
+   "obligated_usd": 60238.63,
+   "origin": "State award",
+   "recipient": "JAFRI BROTHERS LLC",
+   "status": "ended",
+   "title": "INL-AWARD-INLBMP: INFO SHARING LAPTOPS SERVERS & ACCESSORIES"
+  },
+  {
+   "award_id": "19BH2025P0155",
+   "obligated_usd": 33805.16,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "ended",
+   "title": "AWARD_INLBMP: CELLEBRITE TRAINING 2025"
+  },
+  {
+   "award_id": "19BH2025P0307",
+   "obligated_usd": 20546.09,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "ended",
+   "title": "AWARD-INLBMP: IRIS ID CAMERAS"
+  },
+  {
+   "award_id": "19BH2025P0301",
+   "obligated_usd": 16896.41,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19BH2025P0039",
+   "obligated_usd": 16725.93,
+   "origin": "State award",
+   "recipient": "BELIZE BILTMORE PLAZA LIMITED",
+   "status": "ended",
+   "title": "AWARD_INL_ANTI-CORRUPTION CONFERENCE PACKAGE"
+  },
+  {
+   "award_id": "19BH2025P0299",
+   "obligated_usd": 15809.12,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19BH2025P0121",
+   "obligated_usd": 13217.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TONERS REPLENISHMENT"
+  },
+  {
+   "award_id": "19BH2025P0080",
+   "obligated_usd": 13164.26,
+   "origin": "State award",
+   "recipient": "BELIZE BILTMORE PLAZA LIMITED",
+   "status": "ended",
+   "title": "NLBMP CONFERENCE- IRS/FINANCIAL INVESTIGATION IN PUBLIC CORU"
+  },
+  {
+   "award_id": "19BH2025P0132",
+   "obligated_usd": 11615.69,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELEPHONE SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 251892.7,
+  "2026": -302425.2,
+  "2027": 0.0
+ },
+ "obligated_usd": -50532.5,
+ "office": "U.S.EMBASSY BELMOPAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belmopan/",
+ "window": "FY2025-FY2027"
+}

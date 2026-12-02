@@ -1,0 +1,28 @@
+{
+ "data_date": "2026-12-02",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/",
+ "stats": {
+  "active_awards": 2187,
+  "awards": 14844,
+  "awards_linked_to_usaid_projects": 3217,
+  "built_utc": "2026-12-02 00:47",
+  "countries": 190,
+  "currently_funded_awards": 1779,
+  "ended_early_signals": 1972,
+  "foreign_aid_accounts": 31,
+  "former_usaid_awards": 6028,
+  "former_usaid_awards_active": 822,
+  "funding_notices": 0,
+  "health_compact_rows": 36,
+  "obligated_currently_funded_usd": 23670121557.36,
+  "obligated_fy2025_usd": 18240066942.98,
+  "obligated_fy2026_usd": 18887154684.45,
+  "obligated_fy2027_usd": 12600138.87,
+  "obligated_in_window_usd": 37139821766.3,
+  "obligated_since_transfer_usd": 22609454129.72,
+  "sources_missing_this_run": "none",
+  "state_awards": 8816,
+  "state_awards_with_inferred_usaid_predecessor": 801,
+  "window": "FY2025-FY2027 (transactions from 2024-10-01)"
+ }
+}

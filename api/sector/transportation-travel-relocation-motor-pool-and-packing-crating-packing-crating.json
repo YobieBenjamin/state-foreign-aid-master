@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19M16025P1103",
+   "obligated_usd": 25160.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "JOSEPHINE KITONGO REPATRIATION PACK OUT TO KAMPALA, UGANDA"
+  },
+  {
+   "award_id": "19DJ1025P0420",
+   "obligated_usd": 11549.67,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PACK-OUT FOR LAUREN GREUBEL"
+  },
+  {
+   "award_id": "19C01526P0012",
+   "obligated_usd": 11429.88,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "46/TRANSPORTATION SHELTERS DONATION TO PERU/1125"
+  },
+  {
+   "award_id": "19TS8025F0132",
+   "obligated_usd": 7357.26,
+   "origin": "State award",
+   "recipient": "DEMENAGEMENTS JAF",
+   "status": "ended",
+   "title": "GSO/C&S-OUTGOING HHE SHIPMENT FOR BRIAN KURZEJA/ CT"
+  },
+  {
+   "award_id": "19N15023A0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GPC FOREIGN CONTRACTOR CONSOLIDATED REPORTING",
+   "status": "unknown",
+   "title": "LAG IPC - POUCH PICKUP AND DELIVERY SERVICES - FEDEX"
+  },
+  {
+   "award_id": "19PE5025A0002",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "BPA SET UP TRANSPORTATION SERVICES - COTERA CARGO"
+  },
+  {
+   "award_id": "19PE5025A0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "BPA SET UP TRANSPORTATION SERVICES - LBC TRANSPORT"
+  },
+  {
+   "award_id": "19PE5025D0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JUST IN TIME SERVICES, INC",
+   "status": "unknown",
+   "title": "INL INTERNATIONAL FREIGHT FORWARDING, SHIPPING AND PACKING"
+  },
+  {
+   "award_id": "SINLEC17D0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT SECURITY LLC",
+   "status": "unknown",
+   "title": "IGF::OT::IGF FREIGHT FORWARDING SERVICES FOR INL BOGOTA"
+  },
+  {
+   "award_id": "19TS8024F0641",
+   "obligated_usd": -8227.21,
+   "origin": "State award",
+   "recipient": "DEMENAGEMENTS JAF",
+   "status": "ended",
+   "title": "PACKING AND CRATING OF HHE, UAB AND POV"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 20895.93,
+  "2026": 14429.88,
+  "2027": 0.0
+ },
+ "obligated_usd": 35325.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-motor-pool-and-packing-crating-packing-crating/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- MOTOR POOL AND PACKING/CRATING: PACKING/CRATING",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26C0828",
+   "obligated_usd": 2313120.48,
+   "origin": "State award",
+   "recipient": "DARKO CONSTRUCTIONS SAE",
+   "status": "active",
+   "title": "RAFAH BORDER CROSSING CIVIL WORKS"
+  },
+  {
+   "award_id": "19GE5024C0004",
+   "obligated_usd": 60819.6,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "CONSTRUCTION OF VIRTUAL SHOOTING HOUSE"
+  },
+  {
+   "award_id": "72065622D00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "unknown",
+   "title": "IDIQ # 1: NORTHERN REGION - DFSMO"
+  },
+  {
+   "award_id": "19GE5024C0029",
+   "obligated_usd": -171507.3,
+   "origin": "State award",
+   "recipient": "EAST COAST TECHNOLOGIES, LLC",
+   "status": "ended",
+   "title": "DESIGN/BUILD INSTALLATION OF SOLAR POWER SYSTEN"
+  },
+  {
+   "award_id": "19GE5024C0062",
+   "obligated_usd": -309020.0,
+   "origin": "State award",
+   "recipient": "EAST COAST TECHNOLOGIES, LLC",
+   "status": "ended",
+   "title": "DESIGN/BUILD SERVICES FOR POWER GENERATING SETS AND SOLAR ENERGY SYSTEMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -419707.7,
+  "2026": 2313120.48,
+  "2027": 0.0
+ },
+ "obligated_usd": 1893412.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-other-industrial-buildings/",
+ "sector": "CONSTRUCTION OF OTHER INDUSTRIAL BUILDINGS",
+ "window": "FY2025-FY2027"
+}

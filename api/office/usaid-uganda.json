@@ -1,0 +1,97 @@
+{
+ "awards": 91,
+ "currently_funded": 23,
+ "data_date": "2026-12-02",
+ "former_usaid": 91,
+ "largest_awards": [
+  {
+   "award_id": "72061723F00005",
+   "obligated_usd": 18698852.97,
+   "origin": "Former USAID award",
+   "recipient": "MEDICAL ACCESS UGANDA LIMITED",
+   "status": "ended",
+   "title": "PROCURE AND DELIVER A RANGE OF HIV COMMODITIES, INCLUDING, VOLUNTARY MEDICAL MALE CIRCUMCISION (VMMC) SEXUALLY TRANSMITTED INFECTIONS/OPPORTUNISTIC INFECTIONS COMMODITIES (STI/OI D"
+  },
+  {
+   "award_id": "72061725CA00003",
+   "obligated_usd": 9897770.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH, INC.",
+   "status": "active",
+   "title": "TO STRENGTHEN KEY ELEMENTS OF UGANDAN HEALTH SYSTEMS FOCUSING ON HEALTH CARE FINANCING , HUMAN RESOURCES FOR HEALTH , HEALTH MANAGEMENT INFORMATION SYSTEMS (HMIS) AND COMMUNITY HEA"
+  },
+  {
+   "award_id": "72061725CA00001",
+   "obligated_usd": 8507976.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO IMPROVE THE QUALITY, ACCESSIBILITY, AFFORDABILITY, AND UTILIZATION OF HEALTHCARE SERVICES AND ENHANCE COMMUNITY INVOLVEMENT IN THREE HIGHLY URBAN"
+  },
+  {
+   "award_id": "72061724CA00009",
+   "obligated_usd": 8260724.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PARTNER WITH THE GOVERNMENT OF UGANDA TO SUPPORT AN EDUCATION SYSTEM THAT ENABLES ALL CHILDREN AND YOUTH TO ACQUIRE THE EDUCATION AND SKILLS NEED"
+  },
+  {
+   "award_id": "72061724CA00009\"",
+   "obligated_usd": 8260724.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PARTNER WITH THE GOVERNMENT OF UGANDA TO SUPPORT AN EDUCATION SYSTEM THAT ENABLES ALL CHILDREN AND YOUTH TO ACQUIRE THE EDUCATION AND SKILLS NEED"
+  },
+  {
+   "award_id": "72061723F00003",
+   "obligated_usd": 7202870.0,
+   "origin": "Former USAID award",
+   "recipient": "JOINT MEDICAL STORE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE AND DELIVER A RANGE OF HIV COMMODITIES NAMELY ANTIRETROVIRAL (ARV) CO-TRIMOXAZOLE HIV/SYPHILIS DUO, 25 TESTS (E"
+  },
+  {
+   "award_id": "72061723CA00001",
+   "obligated_usd": 6800000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STREAMLINE INTEGRATED HEALTH SERVICES TO MORE EFFICIENTLY INCREASE THE SURVIVAL AND WELL-BEING OF VULNERABLE POPULATIONS AND TO IMPROVE HEALTH SY"
+  },
+  {
+   "award_id": "72061720CA00013",
+   "obligated_usd": 4947819.0,
+   "origin": "Former USAID award",
+   "recipient": "JOINT CLINICAL RESEARCH CENTRE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO SUPPORT THE PUBLIC HEALTH SECTOR TO INCREASE THE AVAILABILITY, ACCESSIBILITY AND UTILIZATION OF QUALITY INTEGRATED HIV AND TB SERVICES IN THE KIGEZI"
+  },
+  {
+   "award_id": "72061720CA00014",
+   "obligated_usd": 4608089.0,
+   "origin": "Former USAID award",
+   "recipient": "THE AIDS SUPPORT ORGANISATION (TASO)",
+   "status": "ended",
+   "title": "SUPPORT THE PUBLIC HEALTH SECTOR TO INCREASE THE AVAILABILITY, ACCESSIBILITY AND UTILIZATION OF QUALITY INTEGRATED HIV AND TB SERVICES IN THE ANKOLE SUB-REGION IN SOUTH WESTERN UGA"
+  },
+  {
+   "award_id": "72061722C00001",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "JOINT MEDICAL STORE",
+   "status": "ended",
+   "title": "USAID LOCAL PARTNER WAREHOUSING AND DISTRIBUTION ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 100759703.81,
+  "2026": 7810213.12,
+  "2027": 0.0
+ },
+ "obligated_usd": 108569916.93,
+ "office": "USAID/UGANDA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-uganda/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 12,
+ "awards_covering_other_countries": 0,
+ "country": "Cabo Verde",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -90148.27,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO25GR0052",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "TO CONTRIBUTE TO MEETING THE URGENT BASIC NEEDS AND RESTORE SAFE LIVING CONDITIONS FOR HOUSEHOLDS MOST AFFECTED BY THE FLOODS IN CAPE VERDE REDUCING HEALTH RISKS AND SUPPORTING EAR"
+  },
+  {
+   "award_id": "19CV1025P0503",
+   "obligated_usd": 11640.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 2025 IACP_INTERPRETATION SERVICES"
+  },
+  {
+   "award_id": "SCV10524GR0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVIDE TRAINING IN ARTS, PAINTING, RECYCLING, ENTREPRENEURSHIP, FINANCIAL EDUCATION, AND PROVIDE MATERIAL AND FURNITURE FOR THE CLASSES FOR THE PRODUCTION OF ART PRODUCTIONS BY YO"
+  },
+  {
+   "award_id": "SCV10524GR0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PREPARE EXISTING LAND FOR FARMING, PURCHASE AGRICULTURE MATERIAL AND SEEDS FOR DISTRIBUTION TO FARMERS, COLLECTION OF AGRICULTURAL SURPLUS AND DISTRIBUTION TO SCHOOLS AND KINDERGAR"
+  },
+  {
+   "award_id": "SCV10524GR0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACTIVITIES FUNDED BY THE PROJECT ARE THE PURCHASE OF COMPUTERS AND FURNITURE (SHELVES AND CHAIRS)"
+  },
+  {
+   "award_id": "SCV10524GR0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BUILD A RESERVOIR, TRAINING IN MANAGEMENT, WATER, CONSERVATION AND REUSE, PLANTING FRUIT TREES AT THE SCHOOL AND COMMUNITY AND CONSTRUCTION OF A GARDEN"
+  },
+  {
+   "award_id": "SCV10524GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRAINING AND WORKSHOP SESSIONS IN AREAS SUCH AS LITERACY, VISUAL ARTS, COOKING, CRAFTS, CERAMICS, PAINTING, PERSONAL AUTONOMY, GARDENING, HYGIENE, CLEANING AND ORGANIZATION, SEXUAL"
+  },
+  {
+   "award_id": "SCV10524GR0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF MATERIAL, EQUIPMENT AND RAW MATERIAL FOR THE PRODUCTION OF BREAD AND OTHER SIMILAR PRODUCTS"
+  },
+  {
+   "award_id": "SCV10524GR0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPORT TRAINING ACTIVITIES SUCH AS TRANSFORMATION OF AGRICULTURE PRODUCTS, ENTREPRENEURSHIP AND SMALL BUSINESS MANAGEMENT, INFORMATION AND AWARENESS SESSIONS ON SOFT AND SOCIAL SK"
+  },
+  {
+   "award_id": "SCV10524GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OMCV",
+   "status": "ended",
+   "title": "ECONOMICALLY EMPOWER AND INCREASE EMPLOYMENT OPPORTUNITIES FOR FOR AT LEAST 300 INFORMAL WORKERS, WITH A PARTICULAR FOCUS ON DOMESTIC WORKERS, THROUGH TARGET CAPACITY BUILDING AND "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 111640.21,
+  "2026": -90148.27,
+  "2027": 0.0
+ },
+ "obligated_usd": 21491.94,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cabo-verde/",
+ "window": "FY2025-FY2027"
+}

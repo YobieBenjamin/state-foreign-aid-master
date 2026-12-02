@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19M16025F0034",
+   "obligated_usd": 49950.0,
+   "origin": "State award",
+   "recipient": "AGS (LILONGWE) LIMITED",
+   "status": "ended",
+   "title": "SAMUEL KOUAME - PACK OUT TO WASHINGTON DC, USA AND LOME TOGO"
+  },
+  {
+   "award_id": "19M16025F0043",
+   "obligated_usd": 26935.0,
+   "origin": "State award",
+   "recipient": "AGS (LILONGWE) LIMITED",
+   "status": "ended",
+   "title": "BPA FOR UAB AND HHE LINDA ARMSTRONG - USAID"
+  },
+  {
+   "award_id": "19M16025F0006",
+   "obligated_usd": 26680.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BETTINA BOATENG PACK OUT TO MADAGASCAR"
+  },
+  {
+   "award_id": "19M16025F0042",
+   "obligated_usd": 23900.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ALPHA CHAPENDAMA PACK-OUT TO LUSAKA, ZAMBIA"
+  },
+  {
+   "award_id": "19DJ1025P0485",
+   "obligated_usd": 21223.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PACK-OUT FOR NANCY OSTROWSKI"
+  },
+  {
+   "award_id": "19VE3026P0251",
+   "obligated_usd": 17100.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRANSPORTATION SERVICES FO OFFICERS - RELIEF OPERATION"
+  },
+  {
+   "award_id": "19M16025F0041",
+   "obligated_usd": 11981.75,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "KILLIAN MUTIRO PACK OUT TO HARARE"
+  },
+  {
+   "award_id": "19M16024F0102",
+   "obligated_usd": 1800.0,
+   "origin": "State award",
+   "recipient": "AGS (LILONGWE) LIMITED",
+   "status": "ended",
+   "title": "UAB, HHE & POV SCOTT MCNIVEN USAID"
+  },
+  {
+   "award_id": "72061222P00068",
+   "obligated_usd": -0.19,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "REQUEST FOR THE PURCHASE OF UNIFORM FOR MOTOR POOL PERSONNEL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 162469.66,
+  "2026": 17100.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 179569.66,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-motor-pool-and-packing-crating-motor-pool-opera/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- MOTOR POOL AND PACKING/CRATING: MOTOR POOL OPERATIONS",
+ "window": "FY2025-FY2027"
+}

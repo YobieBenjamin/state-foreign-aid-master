@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19H08025P0076",
+   "obligated_usd": 39171.01,
+   "origin": "State award",
+   "recipient": "ERGO LIMITED SA DE CV",
+   "status": "ended",
+   "title": "INL CARSI - HNP INSPECTOR GENERAL FURNITURE"
+  },
+  {
+   "award_id": "19AR2026P0250",
+   "obligated_usd": 32997.44,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC/INL - NEW WORKSTATIONS"
+  },
+  {
+   "award_id": "19EC7525P0814",
+   "obligated_usd": 23862.5,
+   "origin": "State award",
+   "recipient": "STAR OFFICE Q&M S.A.",
+   "status": "ended",
+   "title": "INL_FURNITURE FOR POLYGRAPH UNIT_ECU NAVY"
+  },
+  {
+   "award_id": "720SEC19PC00081",
+   "obligated_usd": -139.04,
+   "origin": "Former USAID award",
+   "recipient": "HAWORTH INC",
+   "status": "ended",
+   "title": "3 UNIGROUP WORKSTATIONS FOR ANNEX-2"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 62894.47,
+  "2026": 32997.44,
+  "2027": 0.0
+ },
+ "obligated_usd": 95891.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-furniture/",
+ "sector": "INSTALLATION OF EQUIPMENT- FURNITURE",
+ "window": "FY2025-FY2027"
+}

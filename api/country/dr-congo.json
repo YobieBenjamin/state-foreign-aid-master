@@ -1,0 +1,99 @@
+{
+ "awards": 169,
+ "awards_covering_other_countries": 2,
+ "country": "DR Congo",
+ "currently_funded": 35,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -35385478.15,
+ "former_usaid": 97,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0002",
+   "obligated_usd": 750000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED  AND INCORPORATED IN THIS AGREE"
+  },
+  {
+   "award_id": "SFEXFA26GR0032",
+   "obligated_usd": 350000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE DEMOCRATIC REPUBLIC OF THE CONGO HUMANITARIAN FUND, THE REGIONAL H"
+  },
+  {
+   "award_id": "SAQMMA26CA0365",
+   "obligated_usd": 323688046.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "SUPPORT PARTNER COUNTRIES ACROSS DIVERSE GEOGRAPHIC AND EPIDEMIOLOGICAL CONTEXTS IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED HEALTH PROGRAMS THAT STRENGTHEN HEALTH SYSTE"
+  },
+  {
+   "award_id": "SBOIOA26AC0009",
+   "obligated_usd": 213996214.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS ORGANIZATION STABILIZATION MISSION IN THE DEMOCRATIC REPUBLIC OF THE CONGO (MONUSCO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0045",
+   "obligated_usd": 105137165.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS ORGANIZATION STABILIZATION MISSION IN THE DEMOCRATIC REPUBLIC OF THE CONGO (MONUSCO)"
+  },
+  {
+   "award_id": "SAQMMA26CA0375",
+   "obligated_usd": 95565571.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE GOAL OF THE PROGRAM IS TO SUPPORT THE AMERICA FIRST GLOBAL HEALTH STRATEGY AND STRENGTHEN HEALTH PROGRAMS THAT ADDRESS MATERNAL AND CHILD HEALTH, POLIO ERADICATION MALARIA, TUB"
+  },
+  {
+   "award_id": "SFEXFA26CA0109",
+   "obligated_usd": 70000000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "active",
+   "title": "THE IFRC MACROAWARD FOR RAPID RESPONSE IN CRISIS AND COMPLEXITY IS A USD 70 MILLION HUMANITARIAN ACCELERATION PLATFORM DESIGNED TO REDUCE THE TIME BETWEEN EMERGING CRISES AND THE \n"
+  },
+  {
+   "award_id": "SFEXFA26GR0033",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO SUPPORT CERF'S CRITICAL WORK TO MEET BOTH THE MOST CRITICAL HUMANITARIAN NEEDS WITHIN EMERGING CRISES AND SUPPORTING UNDERFUNDED EMERGENCY OPERATIONS WORLDWIDE"
+  },
+  {
+   "award_id": "SPRMCO26VC0039",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "UNHCR 2026 GLOBAL APPEAL FOR ITS OPERATIONS IN THE DEMOCRATIC REPUBLIC OF CONGO, IN SUPPORT OF THIRD COUNTRY NATIONAL ARRANGEMENT (TCNA) NEGOTIATIONS"
+  },
+  {
+   "award_id": "SAQMMA26CA0386",
+   "obligated_usd": 40000000.0,
+   "origin": "State award",
+   "recipient": "PERIMETER KNIGHTWORKS, LLC.",
+   "status": "active",
+   "title": "IN LINE WITH THE AFGHS, THE GOAL OF THIS PROJECT IS TO ENABLE RAPID, EFFECTIVE, AND COORDINATED OUTBREAK RESPONSE ACTIONS THAT CONTAIN INFECTIOUS DISEASE THREATS, REDUCE MORBIDITY "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 84684169.9,
+  "2026": 2307274929.25,
+  "2027": 0.0
+ },
+ "obligated_usd": 2391959099.15,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/dr-congo/",
+ "window": "FY2025-FY2027"
+}

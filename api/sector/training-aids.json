@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "191NLE22F0024",
+   "obligated_usd": 1495664.08,
+   "origin": "State award",
+   "recipient": "ONE FEDERAL SOLUTION CORPORATION",
+   "status": "ended",
+   "title": "AWARD OF CONTRACTOR SUPPORT FOR VETTING AND POLYGRAPHING TO STRENGTHEN HAITIAN NATIONAL POLICE (HNP)"
+  },
+  {
+   "award_id": "19AQMM25F1917",
+   "obligated_usd": 494356.36,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE  ATA TN24TACMEDEO01 TUNISIA TACMEDEO   THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19AQMM25F1802",
+   "obligated_usd": 247178.18,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT ORDER FOR ANTI-TERRORISM ASSISTANCE  ATA LY24TACMEDTTT0102 LIBYA TACMED    THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19TH2026P0840",
+   "obligated_usd": 241767.49,
+   "origin": "State award",
+   "recipient": "SETCAN CORP",
+   "status": "ended",
+   "title": "03161409412 ILEA-TACTICAL TRAINING EQUIPMENT AND ACCESSORIES"
+  },
+  {
+   "award_id": "72064125P00009",
+   "obligated_usd": 143732.34,
+   "origin": "Former USAID award",
+   "recipient": "ALIGNMENT, LLC",
+   "status": "ended",
+   "title": "PURCHASE REQUEST FOR CAREER SERVICES CONSULTANCY TRAINING"
+  },
+  {
+   "award_id": "72062025P00042",
+   "obligated_usd": 141475.37,
+   "origin": "Former USAID award",
+   "recipient": "NEW HORIZONS LEARNING, LLC",
+   "status": "ended",
+   "title": "FSN CERTIFICATION TRAINING"
+  },
+  {
+   "award_id": "191NLE25F0024",
+   "obligated_usd": 128346.15,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "INL-G R M&LI SCENTS, EQUIPMENT AND SUPPLIES FOR K9"
+  },
+  {
+   "award_id": "19AQMM25F1922",
+   "obligated_usd": 56072.76,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT FOR ANTITERRORISM TRAINING  ATA TN24SUSTAINMENTEO01 TUNISIA EO  THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19AQMM25F1800",
+   "obligated_usd": 33508.89,
+   "origin": "State award",
+   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "EQUIPMENT FOR ANTI-TERRORISM TRAINING  ATA PH24TACMED01 PHILIPPINES TACMED  THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
+  },
+  {
+   "award_id": "19C01527P0019",
+   "obligated_usd": 24102.52,
+   "origin": "State award",
+   "recipient": "CUKOLICE LLC",
+   "status": "ended",
+   "title": "45/SILHOUETTE TARGETS FOR JUNGLA OPERATIONAL TRAINING/1026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2701990.53,
+  "2026": 171876.49,
+  "2027": 24102.52
+ },
+ "obligated_usd": 2897969.54,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/training-aids/",
+ "sector": "TRAINING AIDS",
+ "window": "FY2025-FY2027"
+}

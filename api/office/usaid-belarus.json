@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72011324LA00001",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CIVIL SOCIETY SUPPORT"
+  },
+  {
+   "award_id": "72011324S00001",
+   "obligated_usd": 2696.23,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "DEVELOPMENT, OUTREACH AND COMMUNICATIONS (DOC) SPECIALIST, USAID/BELARUS"
+  },
+  {
+   "award_id": "72011323F50004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT FOR USAID/BELARUS FROM COUNTERTRADE"
+  },
+  {
+   "award_id": "72011323P00001",
+   "obligated_usd": -37705.34,
+   "origin": "Former USAID award",
+   "recipient": "VASTINT LITHUANIA, UAB",
+   "status": "ended",
+   "title": "TO PROCURE FURNITURE FOR THE VILNIUS PROJECT"
+  },
+  {
+   "award_id": "72011322P00002",
+   "obligated_usd": -92315.4,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "LOGISTICS SUPPORT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 372675.49,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 372675.49,
+ "office": "USAID/BELARUS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-belarus/",
+ "window": "FY2025-FY2027"
+}

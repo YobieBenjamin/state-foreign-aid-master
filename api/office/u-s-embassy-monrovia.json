@@ -1,0 +1,97 @@
+{
+ "awards": 45,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19L16025P0206",
+   "obligated_usd": 39973.98,
+   "origin": "State award",
+   "recipient": "SAAR INSURANCE LIBERIA INC",
+   "status": "ended",
+   "title": "HR-LE STAFF HEALTH INSURANCE FOR FEB 11-MARCH 31, 2025"
+  },
+  {
+   "award_id": "19L16025F0007",
+   "obligated_usd": 33311.65,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HR-LE STAFF HEALTH INSURANCE PREMIUM JANUARY 1 - FEBRUARY 10, 2025"
+  },
+  {
+   "award_id": "SLI60025IN0005",
+   "obligated_usd": 32237.5,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19L16025F0020",
+   "obligated_usd": 23435.35,
+   "origin": "State award",
+   "recipient": "SAAR INSURANCE LIBERIA INC",
+   "status": "ended",
+   "title": "HRO: APRIL 2025 LE MEDICAL INSURANCE"
+  },
+  {
+   "award_id": "19L16025F0049",
+   "obligated_usd": 23358.88,
+   "origin": "State award",
+   "recipient": "SAAR INSURANCE LIBERIA INC",
+   "status": "ended",
+   "title": "HRO: LE MEDICAL INSURANCE (STATE + OTHER AGENCIES) FOR THE BI-WEEKLY PERIOD (09/17 - 10/14) 2025"
+  },
+  {
+   "award_id": "19L16025F0029",
+   "obligated_usd": 23275.33,
+   "origin": "State award",
+   "recipient": "SAAR INSURANCE LIBERIA INC",
+   "status": "ended",
+   "title": "HRO: LE MEDICAL INSURANCE (STATE + OTHER AGENCIES) FOR THE BI-WEEKLY PERIOD (04/29 - 05/26) 2025"
+  },
+  {
+   "award_id": "SLI60025IN0019",
+   "obligated_usd": 3806.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLI60025IN0020",
+   "obligated_usd": 3806.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SLI60025IN0006",
+   "obligated_usd": 3792.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "19L16024F0046",
+   "obligated_usd": 3561.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HR-LE STAFF HEALTH INSURANCE PREMIUM FOR JUL - SEP 2024"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 232185.82,
+  "2026": -15491.89,
+  "2027": 1857.0
+ },
+ "obligated_usd": 218550.93,
+ "office": "U.S. EMBASSY MONROVIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-monrovia/",
+ "window": "FY2025-FY2027"
+}

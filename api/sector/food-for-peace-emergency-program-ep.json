@@ -1,0 +1,97 @@
+{
+ "awards": 53,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 53,
+ "largest_awards": [
+  {
+   "award_id": "720BHA25IO00013",
+   "obligated_usd": 30545283.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "NEW AWARD FOR PROVISION OF EMERGENCY FOOD ASSISTANCE IN SUDAN"
+  },
+  {
+   "award_id": "720BHA24IO00023",
+   "obligated_usd": 29118284.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE IN SUDAN"
+  },
+  {
+   "award_id": "SFEXFA26CA0192",
+   "obligated_usd": 28316559.38,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO AWARD CRS ETHIOPIA (APS 72DFFP20APS00003) JOINT EMERGENCY OPERATION (JEOP) FOR FOOD ASSISTANCE IN ETHIOPIA"
+  },
+  {
+   "award_id": "720BHA25IO00007",
+   "obligated_usd": 25187848.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO PROVIDE SUPPORT FOR WFP’S PROGRAM IN SOMALIA"
+  },
+  {
+   "award_id": "720BHA25IO00044",
+   "obligated_usd": 21732221.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE AWARD WILL PROVIDE SUPPORT TO WFP'S WORLDWIDE FOOD AND NUTRITION ASSISTANCE HUMANITARIAN PROGRAM TO HAITI, DJIBOUTI, DRC AND ETHIOPIA CONSISTING OF TRANSFER OF 12,702 MT OF FY "
+  },
+  {
+   "award_id": "720BHA25GR00002",
+   "obligated_usd": 19839300.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL FOOD ASSISTANCE FOR CONFLICT-AFFECTED POPULATION IN SUDAN"
+  },
+  {
+   "award_id": "720BHA25IO00011",
+   "obligated_usd": 18013620.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "NEW FY25 TII AWARD FOR $18,013,620"
+  },
+  {
+   "award_id": "SFEXFA26GR0182",
+   "obligated_usd": 15137565.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE VITAL FOOD ASSISTANCE FOR CONFLICT-AFFECTED POPULATION IN SUDAN"
+  },
+  {
+   "award_id": "720BHA25IO00023",
+   "obligated_usd": 15013618.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD AND NUTRITION ASSISTANCE TO CONFLICTED-AFFECTED POPULATIONS IN BURKINA FASO"
+  },
+  {
+   "award_id": "720BHA24IO00110",
+   "obligated_usd": 12298684.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO ALLOCATE FY24 TII RESOURCES TO CHAD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 214354011.0,
+  "2026": 28545057.93,
+  "2027": 0.0
+ },
+ "obligated_usd": 242899068.93,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/food-for-peace-emergency-program-ep/",
+ "sector": "FOOD FOR PEACE EMERGENCY PROGRAM (EP)",
+ "window": "FY2025-FY2027"
+}

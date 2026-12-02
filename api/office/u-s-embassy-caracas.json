@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19VE3026P0237",
+   "obligated_usd": 39500.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRUCKS AND BATHROOMS FOR THE EARTHQUAKE SUPPORT MISSION"
+  },
+  {
+   "award_id": "19VE3026P0243",
+   "obligated_usd": 24048.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DHR - MEALS AND WATER FOR DART OPERATION SUPPORT"
+  },
+  {
+   "award_id": "19VE3026P0251",
+   "obligated_usd": 17100.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRANSPORTATION SERVICES FO OFFICERS - RELIEF OPERATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 80648.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 80648.0,
+ "office": "U.S. EMBASSY CARACAS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-caracas/",
+ "window": "FY2025-FY2027"
+}

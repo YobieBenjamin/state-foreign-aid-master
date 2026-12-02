@@ -1,0 +1,43 @@
+{
+ "awards": 3,
+ "awards_covering_other_countries": 0,
+ "country": "Maldives",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -975654.18,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "720BHA25GR00006",
+   "obligated_usd": 449994.0,
+   "origin": "Former USAID award",
+   "recipient": "MALDIVIAN RED CRESCENT",
+   "status": "active",
+   "title": "DISASTER RISK REDUCTION AND CAPACITY BUILDING ACTIVITIES IN THE MALDIVES"
+  },
+  {
+   "award_id": "19CE2025F0274",
+   "obligated_usd": 33573.9,
+   "origin": "State award",
+   "recipient": "OOREDOO MALDIVES PLC",
+   "status": "ended",
+   "title": "USEM OOREDOO CELL PHONE CONTRACT BASE YEAR 2025/2026"
+  },
+  {
+   "award_id": "19AQMM18F5300",
+   "obligated_usd": -975654.18,
+   "origin": "State award",
+   "recipient": "MICHAEL STAPLETON ASSOCIATES, LTD.",
+   "status": "ended",
+   "title": "AWARD FOR EXPLOSIVE DETECTION CANINES TRAINING SERVICES  OFFICE OF ANTI-TERRORISM ASSISTANCE BUREAU OF DIPLOMATIC SECURITY US DEPARTMENT OF STATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -496210.22,
+  "2026": 4123.94,
+  "2027": 0.0
+ },
+ "obligated_usd": -492086.28,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/maldives/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72001G21M00004",
+   "obligated_usd": 984151.01,
+   "origin": "Former USAID award",
+   "recipient": "RMA ASSOCIATES LLC",
+   "status": "ended",
+   "title": "RMA-MCC AUDIT"
+  },
+  {
+   "award_id": "72062023A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE & TOUCHE",
+   "status": "unknown",
+   "title": "BLANKET PURCHASE AGREEMENT (BPA) FOR FINANCIAL MANAGEMENT AND OVERSIGHT SUPPORT SERVICES TO STRENGTHEN PROGRAM EXECUTION"
+  },
+  {
+   "award_id": "72062023A00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "RUMPH & ASSOCIATES, P.C.",
+   "status": "unknown",
+   "title": "BLANKET PURCHASE AGREEMENT (BPA) FOR FINANCIAL MANAGEMENT AND OVERSIGHT SUPPORT SERVICES TO STRENGTHEN PROGRAM EXECUTION"
+  },
+  {
+   "award_id": "72062023A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SUSTAINABILITY SOLUTIONS PC",
+   "status": "unknown",
+   "title": "BLANKET PURCHASE AGREEMENT (BPA) FOR FINANCIAL MANAGEMENT AND OVERSIGHT SUPPORT SERVICES TO STRENGTHEN PROGRAM EXECUTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 987453.6,
+  "2026": -3302.59,
+  "2027": 0.0
+ },
+ "obligated_usd": 984151.01,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/special-studies-analysis-accounting-financial-management/",
+ "sector": "SPECIAL STUDIES/ANALYSIS- ACCOUNTING/FINANCIAL MANAGEMENT",
+ "window": "FY2025-FY2027"
+}

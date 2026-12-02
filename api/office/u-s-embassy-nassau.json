@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBF50026GR0004",
+   "obligated_usd": 245000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS AFCP PROJECT WILL EXECUTE THE CONSERVATION OF FORT MONTAGU, AN ACTIVE PUBLIC PARK AND THE HISTORIC SITE OF THE FIRST AMPHIBIOUS ASSAULT BY THE NEWLY CREATED CONTINENTAL MARINE"
+  },
+  {
+   "award_id": "SBF50024GR0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "ended",
+   "title": "TO PROMOTE ACCESS TO PROTECTION MECHANISMS FOR UNDOCUMENTED AND STATELESS HAITIANS IN THE BAHAMAS"
+  },
+  {
+   "award_id": "SBF50024GR0002",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MARRIAGE CHILDREN FAMILY ALLIANCE MOVEMENT (MCFAM)",
+   "status": "ended",
+   "title": "TO PROVIDE A RANGE OF SUPPORT SERVICES TO TEN (10) AT-RISK, RECENTLY DISPLACE HIGH SCHOOL YOUTH AND THEIR FAMILIES AMONG THE HAITIAN COMMUNITY OF NEW PROVIDENCE"
+  },
+  {
+   "award_id": "SBF50024GR0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROGRAM SEEKS TO EDUCATE, MENTOR, AND EMPOWER GIRLS AND WOMEN TO ADVOCATE FOR DEMOCRATIC PRINCIPLES AND INCREASED POLITICAL PARTICIPATION"
+  },
+  {
+   "award_id": "19BF5023P0469",
+   "obligated_usd": -3911.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DRIVER'S MEDICAL EXAM"
+  },
+  {
+   "award_id": "19BF5024P0431",
+   "obligated_usd": -9669.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MEDICAL SCREENING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 231419.79,
+  "2027": 0.0
+ },
+ "obligated_usd": 231419.79,
+ "office": "U.S. EMBASSY NASSAU",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nassau/",
+ "window": "FY2025-FY2027"
+}

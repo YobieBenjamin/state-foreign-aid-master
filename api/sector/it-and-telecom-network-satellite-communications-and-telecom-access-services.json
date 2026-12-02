@@ -1,0 +1,97 @@
+{
+ "awards": 89,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "19MZ5025F0021",
+   "obligated_usd": 446212.8,
+   "origin": "State award",
+   "recipient": "VODACOM MOCAMBIQUE, S.A.",
+   "status": "ended",
+   "title": "MISSION CELLPHONE SERVICES JAN1-DEC 31 2025 BASE YEAR"
+  },
+  {
+   "award_id": "19GE5024C0019",
+   "obligated_usd": 423531.0,
+   "origin": "State award",
+   "recipient": "JINNY TELECOM SAL",
+   "status": "active",
+   "title": "EXPANSION OF EXISTING LAND MOBILE RADIO IN LEBANON ON BEHALF OF BUREAU OF INTERNATIONAL NARCOTICS AND LAW ENFORCEMENT AFFAIRS"
+  },
+  {
+   "award_id": "19SF7525F0261",
+   "obligated_usd": 376301.56,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "STATE PTA MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19TD5526F0159",
+   "obligated_usd": 120975.22,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ALL AGENCIES MOBILE PHONE SERVICES-07/01/2026 TO 06/30/2029"
+  },
+  {
+   "award_id": "19SF7525F0252",
+   "obligated_usd": 118257.59,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "CONGEN JHB MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19CG5025P0136",
+   "obligated_usd": 109664.93,
+   "origin": "State award",
+   "recipient": "AIRTEL CONGO RDC SA",
+   "status": "ended",
+   "title": "DT-CE: AIRTEL POSTPAID SERVICE FOR AGENCIES -DEC"
+  },
+  {
+   "award_id": "19SF7525F0250",
+   "obligated_usd": 104734.63,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "CONGEN CPT MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19C01525P0087",
+   "obligated_usd": 73186.74,
+   "origin": "State award",
+   "recipient": "COMUNICACION CELULAR S A COMCEL S A",
+   "status": "ended",
+   "title": "38- CELLPHONESERVICESFORSIUGROUPSMAY2025-MAY2026/0525026"
+  },
+  {
+   "award_id": "19TU4626F1086",
+   "obligated_usd": 61899.41,
+   "origin": "State award",
+   "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES ISTANBUL ALL"
+  },
+  {
+   "award_id": "19SF7525F0249",
+   "obligated_usd": 53490.68,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "STATE DBN MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1815795.21,
+  "2026": 1094375.88,
+  "2027": 0.0
+ },
+ "obligated_usd": 2910171.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-satellite-communications-and-telecom-access-services/",
+ "sector": "IT AND TELECOM - NETWORK: SATELLITE COMMUNICATIONS AND TELECOM ACCESS SERVICES",
+ "window": "FY2025-FY2027"
+}

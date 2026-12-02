@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GV1026P0150",
+   "obligated_usd": 47254.41,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONAK-INL WAREHOUSE CONSTRUCTION AT POLICE SHOOTING RANGE"
+  },
+  {
+   "award_id": "19GV1026A0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "CONAK - BPA SETUP FOR VEHICLES MAINTENANCE - CMA"
+  },
+  {
+   "award_id": "SGV10023GR0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTER FOR JOURNALISTS INC",
+   "status": "ended",
+   "title": "THIS PROGRAM AIMS TO TRAIN MORE THAN 40 JOURNALISTS FROM AREAS VULNERABLE TO CONFLICT AND INSTABILITY TO PROMOTE REPORTING ON VIOLENT EXTREMISM, MISINFORMATION, AND THE GOVERNMENT "
+  },
+  {
+   "award_id": "SGV10023GR0014",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO RAISE AWARENESS, TRAIN AND EDUCATE THE POPULATION FOR A SUCCESSFUL TRANSITION THROUGH SOCIAL COHESION, RESPECT FOR HUMAN RIGHTS AND GOOD GOVERNANCE IN THE FORE"
+  },
+  {
+   "award_id": "SGV10024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JEUNES ACTIFS POUR LA SOLIDARITE ET LE DEVELOPPEMENT",
+   "status": "ended",
+   "title": "SUPPORT FOR COMMUNITY INFRASTRUCTURAL DEVELOPMENT <<A PUBLIC TOILET SAVES LIVES>>"
+  },
+  {
+   "award_id": "SGV10024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION GUINEENNE POUR LE DEVELOPPEMENT COMMUNAUTAIRE",
+   "status": "ended",
+   "title": "PROJECT FOR THE INSTALLATION OF TWO (2) CEREAL HULLING CENTERS AND FLOUR MILLS IN THE SUB-PREFECTURE OF POREDAKA, PREFECTURE OF MAMOU"
+  },
+  {
+   "award_id": "SGV10024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION POUR LE DEVELOPPEMENT DE LA GUINEE",
+   "status": "ended",
+   "title": "CONTRIBUTE TO THE ECONOMIC AND SOCIAL EMPOWERMENT OF DISABLED WOMEN IN KINDIA THROUGH EQUIPMENT AND SKILLS TRAINING IN THE DYEING AND SOAP MAKING TRADES"
+  },
+  {
+   "award_id": "SGV10024GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION MINES SANS PAUVRETE",
+   "status": "ended",
+   "title": "THE MINING COMMUNITY SOCIO-ECONOMIC SUSTAINABILITY PROJECT"
+  },
+  {
+   "award_id": "SGV10024GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASSOCIATION MINES SANS PAUVRETE",
+   "status": "ended",
+   "title": "THE GOAL OF THIS PROJECT IS TO INCREASE LOCAL CAPACITY AND WILL TO PROTECT AND REBUILD SUSTAINABLE LANDSCAPES IN GUINEA"
+  },
+  {
+   "award_id": "SGV10024GR0014",
+   "obligated_usd": -7350.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "VOICES OF TOMORROW: UNITING FOR PEACE POETRY SLAM EMPOWERS GUINEAN YOUTH TO SHAPE THE FUTURE DURING DEMOCRATIC TRANSITION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 14904.41,
+  "2027": 0.0
+ },
+ "obligated_usd": 14904.41,
+ "office": "U.S. EMBASSY CONAKRY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-conakry/",
+ "window": "FY2025-FY2027"
+}

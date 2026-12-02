@@ -1,0 +1,97 @@
+{
+ "awards": 36,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191D3225F0074",
+   "obligated_usd": 152330.06,
+   "origin": "State award",
+   "recipient": "ASURANSI JASA INDONESIA (PERSERO), PT",
+   "status": "ended",
+   "title": "HRO - TO JASINDO GMC 2ND INSTALLMENT FEB - JUL 2025 PART 2"
+  },
+  {
+   "award_id": "191D3226C0008",
+   "obligated_usd": 19208.77,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONTRACT - MOSQUITO TREATMENT VARIOUS GO RES"
+  },
+  {
+   "award_id": "191D3226P0416",
+   "obligated_usd": 11893.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EVENT PRODUCTION, MANAGEMENT, SERVICES AND LEGAL INTERPRETATION FOR  HALF-DAY ON JANUARY 29, 2026"
+  },
+  {
+   "award_id": "191D3226P0273",
+   "obligated_usd": 11392.14,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MEETING VENUE:  ECON: VENUE SERVICE FOR CYBER BRIEFING DISCUSSION JAN 2026"
+  },
+  {
+   "award_id": "191D3225F0017",
+   "obligated_usd": 7918.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3225F0077",
+   "obligated_usd": 7759.72,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "191D3225F0053",
+   "obligated_usd": 7319.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15066926"
+  },
+  {
+   "award_id": "191D3226P0355",
+   "obligated_usd": 7239.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSE FEB 2026"
+  },
+  {
+   "award_id": "191D3226P0126",
+   "obligated_usd": 6934.4,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSES DEC 2025"
+  },
+  {
+   "award_id": "191D3225P1694",
+   "obligated_usd": 6861.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS TANK CONSUMPTION FOR RESIDENCES AND WAREHOUSE OCT 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 284834.74,
+  "2026": -63105.59,
+  "2027": 0.0
+ },
+ "obligated_usd": 221729.15,
+ "office": "U.S. EMBASSY JAKARTA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-jakarta/",
+ "window": "FY2025-FY2027"
+}

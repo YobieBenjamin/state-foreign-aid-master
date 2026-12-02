@@ -1,0 +1,97 @@
+{
+ "awards": 219,
+ "currently_funded": 13,
+ "data_date": "2026-12-02",
+ "former_usaid": 215,
+ "largest_awards": [
+  {
+   "award_id": "AIDOAATO1500009",
+   "obligated_usd": 551780881.02,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "IGF::CL::IGF - GHSC IDIQ - MALARIA TASK ORDER"
+  },
+  {
+   "award_id": "AIDOAATO1500007",
+   "obligated_usd": 551069272.86,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF - GHSC IDIQ - HIV/AIDS TO"
+  },
+  {
+   "award_id": "7200AA23C00111",
+   "obligated_usd": 163003235.18,
+   "origin": "Former USAID award",
+   "recipient": "PATH",
+   "status": "active",
+   "title": "REACHING EVERY AT-RISK COMMUNITY AND HOUSEHOLD WITH MALARIA SERVICES (REACH)"
+  },
+  {
+   "award_id": "7200AA23C00012",
+   "obligated_usd": 156392326.68,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "PREVENTION OF MALARIA THROUGH VECTOR CONTROL"
+  },
+  {
+   "award_id": "7200AA21N00004",
+   "obligated_usd": 77689394.75,
+   "origin": "Former USAID award",
+   "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "THE PURPOSE OF GHTASC IS TO PROMOTE EFFECTIVE GLOBAL HEALTH PROGRAMMING AND ADVANCE THE MISSION OF THE U"
+  },
+  {
+   "award_id": "7200AA23M00003",
+   "obligated_usd": 46903520.71,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL SOLUTIONS VENTURES, LLC",
+   "status": "active",
+   "title": "LEAP GLOBAL"
+  },
+  {
+   "award_id": "AIDOAATO1500010",
+   "obligated_usd": 20380627.29,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF - GHSC IDIQ - PRH TASK ORDER"
+  },
+  {
+   "award_id": "72027821C00006",
+   "obligated_usd": 12497421.42,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "WATER GOVERNANCE ACTIVITY"
+  },
+  {
+   "award_id": "7200AA21F00007",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "INITIAL FUNDING FOR OTI/COLOMBIA"
+  },
+  {
+   "award_id": "72048622F00001",
+   "obligated_usd": 9309832.25,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "USAID/RDMA SOUTHEAST ASIA'S SMART POWER PROGRAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1718184813.98,
+  "2026": 33589416.77,
+  "2027": 0.0
+ },
+ "obligated_usd": 1751774230.75,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-engineering-technical/",
+ "sector": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 132,
+ "currently_funded": 53,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0103",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "THE NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN",
+   "status": "active",
+   "title": "NCMEC WILL BUILD THE CAPACITY OF THE GOVERNMENT OF ARGENTINA TO PREVENT CHILD SEX TRAFFICKING, PROTECT CHILD VICTIMS, AND PROSECUTE TRAFFICKERS IN A COORDINATED MANNER"
+  },
+  {
+   "award_id": "SSJTIP25GR0009",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "SEED",
+   "status": "active",
+   "title": "THIS PROGRAM WILL PROTECT VICTIMS OF TRAFFICKING AND THOSE AT RISK THROUGH STRENGTHENED IDENTIFICATION OF VICTIMS AND IMPROVED ACCESS TO JUSTICE AND SERVICES"
+  },
+  {
+   "award_id": "SFEXFA26CA0130",
+   "obligated_usd": 4750000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS PROGRAM IS TO COUNTER FORCED CHILD RECRUITMENT INTO ILLEGAL ARMED GROUPS IN COLOMBIA, SPECIFICALLY IN HIGH-RISK AREAS"
+  },
+  {
+   "award_id": "SSJTIP24CA0015",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "PROVIDE ON-DEMAND EMERGENCY ASSISTANCE TO VICTIMS OF HUMAN TRAFFICKING WORLDWIDE"
+  },
+  {
+   "award_id": "SFEXFA26CA0127",
+   "obligated_usd": 3825000.0,
+   "origin": "State award",
+   "recipient": "ISSARA INSTITUTE INC.",
+   "status": "active",
+   "title": "DOCUMENT LABOR ABUSES IN SUPPLY CHAINS AND REDUCES FORCED LABOR IN U"
+  },
+  {
+   "award_id": "SFEXFA26GR0110",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "COVENANT HOUSE",
+   "status": "active",
+   "title": "SHIELD WILL STRENGTHEN THE CAPACITY OF SERVICE PROVIDERS COMMUNITIES YOUTH AND TIP SURVIVORS TO IDENTIFY VICTIMS AND ADDRESS ENABLING CONDITIONS THAT PERPETUATE HUMAN TRAFFICKING C"
+  },
+  {
+   "award_id": "SFEXFA26GR0136",
+   "obligated_usd": 3000000.0,
+   "origin": "State award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "STRENGTHENING CAPACITIES TO INVESTIGATE AND PROSECUTE OSO CRIMES; IMPROVING SURVIVOR PROTECTION; INCREASING VICTIM IDENTIFICATION AND SUPPORT SERVICES TO PREVENT RE-VICTIMIZATION; "
+  },
+  {
+   "award_id": "SSJTIP19CA0031",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "THE FREEDOM FUND",
+   "status": "active",
+   "title": "EVIDENCE-LED ACTIONS TO CHALLENGE SYSTEMS OF SLAVERY"
+  },
+  {
+   "award_id": "SSJTIP24CA0026",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "SUPPORT THE US-ROMANIA CPC PARTNERSHIP WITH SUSTAINABLE INTERVENTIONS AGAINST CHILD TRAFFICKING"
+  },
+  {
+   "award_id": "SSJTIP25GR0005",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO IMPLEMENT AWARENESS CAMPAIGNS THROUGH A COMMUNITY LED SURVIVOR INFORMED APPROACH TO PROMOTE SOCIAL BEHAVIORAL CHANGE ON CHILD MARRIAGE AND OR FORCED MARRIAGE THAT COULD LEAD TO "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 53032758.0,
+  "2026": 49502861.9,
+  "2027": 0.0
+ },
+ "obligated_usd": 102535619.9,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-programs-to-combat-human-trafficking/",
+ "sector": "INTERNATIONAL PROGRAMS TO COMBAT HUMAN TRAFFICKING",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19RP3825F1434",
+   "obligated_usd": 19880.64,
+   "origin": "State award",
+   "recipient": "ALLIANCE GLOBAL TECH INC.",
+   "status": "ended",
+   "title": "INL - VESSEL BOARDING TEAM RADIOS"
+  },
+  {
+   "award_id": "191NLE18P0042",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LEAVITT COMMUNICATIONS LLC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO PROVIDE TACTICAL COMMUNICATION RADIOS IN SUPPORT OF THE HONDURAS NATIONAL POLICE"
+  },
+  {
+   "award_id": "19C01525P0056",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "43/2317 AIR BAND RADIO FOR DIRAN 0125"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 19880.64,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 19880.64,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/radio-navigation-equipment-except-airborne/",
+ "sector": "RADIO NAVIGATION EQUIPMENT, EXCEPT AIRBORNE",
+ "window": "FY2025-FY2027"
+}

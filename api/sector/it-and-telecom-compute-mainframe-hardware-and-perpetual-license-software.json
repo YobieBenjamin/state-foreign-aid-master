@@ -1,0 +1,97 @@
+{
+ "awards": 49,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "19C01526P0149",
+   "obligated_usd": 345980.33,
+   "origin": "State award",
+   "recipient": "VADEL S A S",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE25C0041",
+   "obligated_usd": 224100.0,
+   "origin": "State award",
+   "recipient": "COMERCIALIZADORA BGO, SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "NEW 191NLE25C0041 IN THE AMOUNT OF $224,100"
+  },
+  {
+   "award_id": "19C01526P0133",
+   "obligated_usd": 219782.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "37/ESAND/IT EQUIPMENT FOR ANTIDRUG PROSPECTIVE/0926"
+  },
+  {
+   "award_id": "19GT5026C0012",
+   "obligated_usd": 175677.0,
+   "origin": "State award",
+   "recipient": "STERLING COMPUTERS CORPORATION",
+   "status": "ended",
+   "title": "GUATEMALA INL-G BORDER SECURITY- DESKTOPS FOR IGM"
+  },
+  {
+   "award_id": "19GE5025P0073",
+   "obligated_usd": 149500.0,
+   "origin": "State award",
+   "recipient": "PT. PRIMO BUSINESS GROUP",
+   "status": "ended",
+   "title": "PROCUREMENT OF IT EQUIPMENT ON BEHALF OF INL AT THE U"
+  },
+  {
+   "award_id": "19PM0726F0215",
+   "obligated_usd": 130797.0,
+   "origin": "State award",
+   "recipient": "COMMUNICATIONS PROFESSIONALS INC.",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "19MX9026P0036",
+   "obligated_usd": 129058.9,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MXZV- IT EQUIPMENT UIN TASK FORCE WHP"
+  },
+  {
+   "award_id": "19PE5026P1324",
+   "obligated_usd": 129000.0,
+   "origin": "State award",
+   "recipient": "NEXT LEVEL COLLEGE ADMISSIONS EDUCATION CONSULTING LLC",
+   "status": "ended",
+   "title": "DEA[AIP RA INL FUNDS]LAPTOPS FOR JWIP CONST [GS GRAYSON]"
+  },
+  {
+   "award_id": "19MX9026P0013",
+   "obligated_usd": 104606.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN23MX66- IT EQUIPMENT FOR OAXACA FGE"
+  },
+  {
+   "award_id": "19C01525P0126",
+   "obligated_usd": 80992.97,
+   "origin": "State award",
+   "recipient": "INTELLIGENT SYSTEMS DIVISION SAS",
+   "status": "ended",
+   "title": "48/ COMPUTERS, TABLETS AND SCANNERS DIRAN SIU/0925"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 656706.2,
+  "2026": 1443414.96,
+  "2027": 0.0
+ },
+ "obligated_usd": 2100121.16,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-mainframe-hardware-and-perpetual-license-software/",
+ "sector": "IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

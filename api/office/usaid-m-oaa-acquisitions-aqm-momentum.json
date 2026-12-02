@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24F00004",
+   "obligated_usd": 31277080.21,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "active",
+   "title": "REFS/CEIC/INFRASTRUCTURE (I):  NEW TASK ORDER (TO) CALLED \"PARTNERSHIP FOR GLOBAL INFRASTRUCTURE AND INVESTMENT (PGI) FUND TASK ORDER\""
+  },
+  {
+   "award_id": "7200AA24F00007",
+   "obligated_usd": 11315745.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THIS REQ IS TO ESTABLISH A NEW TO UNDER THE OASIS IDIQ FOR THE FEWS NET 8 KNOWLEDGE BASE"
+  },
+  {
+   "award_id": "7200AA24C00095",
+   "obligated_usd": 9456610.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "QUALIFYING, TESTING, ISSUING PROJECT (QTI)"
+  },
+  {
+   "award_id": "7200AA22M00009",
+   "obligated_usd": 3693768.9,
+   "origin": "Former USAID award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "REGIONAL DISASTER ASSISTANCE PROGRAM RECOMPETE"
+  },
+  {
+   "award_id": "7200AA24C00006",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "APL CEVA GOVERNMENT LOGISTICS",
+   "status": "ended",
+   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN DUBAI, UAE"
+  },
+  {
+   "award_id": "7200AA22C00045",
+   "obligated_usd": 491500.0,
+   "origin": "Former USAID award",
+   "recipient": "CEVA AIR & OCEAN USA INC",
+   "status": "ended",
+   "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
+  },
+  {
+   "award_id": "7200AA22C00047",
+   "obligated_usd": 200000.0,
+   "origin": "Former USAID award",
+   "recipient": "BLACK & VEATCH SPECIAL PROJECTS CORP.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID INVESTMENTS IN DEVELOPING ENERGY ASSETS (IDEA) ACTIVITY IS TO IMPROVE REGIONAL ENERGY SUPPLY SECURITY, RELIABILITY AND EFFICIENCY THROUGH SUPPORTING INVEST"
+  },
+  {
+   "award_id": "7200AA21M00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE GLOBAL WATERS COMMUNICATION AND KNOWLEDGE MANAGEMENT II TASK ORDER IS TO PROVIDE USAID WITH COMMUNICATION AND KNOWLEDGE MANAGEMENT SERVICES TO SUPPORT THE US GLO"
+  },
+  {
+   "award_id": "7200AA23A00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SPARTAN RELIEF SUPPLIES LIMITED",
+   "status": "unknown",
+   "title": "SPARTAN RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS, KITCHEN SETS, AQUATABS"
+  },
+  {
+   "award_id": "7200AA23A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
+   "status": "unknown",
+   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 49032344.28,
+  "2026": 8402359.83,
+  "2027": 0.0
+ },
+ "obligated_usd": 57434704.11,
+ "office": "USAID M/OAA|ACQUISITIONS - AQM MOMENTUM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/",
+ "window": "FY2025-FY2027"
+}

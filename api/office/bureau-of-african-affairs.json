@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAFEXO22VC0002",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "CONTRIBUTION TO THE UNITED NATIONS INTEGRATED TRANSITION ASSISTANCE MISSION IN SUDAN"
+  },
+  {
+   "award_id": "SUSMAF20GR0008",
+   "obligated_usd": -13336.91,
+   "origin": "State award",
+   "recipient": "AFRICAN UNION COMMISSION",
+   "status": "ended",
+   "title": "SEE AWARD SPECIFICS"
+  },
+  {
+   "award_id": "SUSMAF20GR0002",
+   "obligated_usd": -84354.61,
+   "origin": "State award",
+   "recipient": "AFRICAN UNION COMMISSION",
+   "status": "ended",
+   "title": "SEE AWARD SPECIFICS"
+  },
+  {
+   "award_id": "SUSMAF20GR0007",
+   "obligated_usd": -104286.2,
+   "origin": "State award",
+   "recipient": "AFRICAN UNION COMMISSION",
+   "status": "ended",
+   "title": "SEE AWARD SPECIFICS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -201977.72,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -201977.72,
+ "office": "BUREAU OF AFRICAN AFFAIRS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-african-affairs/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SACVAC26AC0002",
+   "obligated_usd": 13239990.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "COMPREHENSIVE NUCLEAR TEST BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0001",
+   "obligated_usd": 13160000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAKE A SECOND PAYMENT ON OUR CY2024 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0004",
+   "obligated_usd": 12950924.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS REPRESENTS THE FIRST PAYMENT ON THE CY2025 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0002",
+   "obligated_usd": 4850126.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAKE A SECOND PAYMENT ON OUR CY2024 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC26AC0003",
+   "obligated_usd": 1760010.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "COMPREHENSIVE NUCLEAR TEST BAN TREATY ORGANIZATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 30961050.0,
+  "2026": 15000000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 45961050.0,
+ "office": "BUREAU OF ARMS CONTROL, VERIFICATI",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-arms-control-verificati/",
+ "window": "FY2025-FY2027"
+}

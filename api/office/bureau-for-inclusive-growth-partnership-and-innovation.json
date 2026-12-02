@@ -1,0 +1,97 @@
+{
+ "awards": 46,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 46,
+ "largest_awards": [
+  {
+   "award_id": "720DD122IO00003",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "WBG IS LAUNCHING A NEW WORK PROGRAM ON CHILDCARE"
+  },
+  {
+   "award_id": "7200AA19C00080",
+   "obligated_usd": 3947562.65,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "CATALYZE BLENDED CAPITAL INVESTMENT PLATFORM"
+  },
+  {
+   "award_id": "AIDEGEEIO1300004",
+   "obligated_usd": 3400000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL UNION FOR CONSERVATION OF NATURE AND NATURAL RESOURCES",
+   "status": "active",
+   "title": "TO SUPPORT A PROGRAM OF WORK NAMED GENDER EQUALITY FOR CLIMATE CHANGE OPPORTUNITIES"
+  },
+  {
+   "award_id": "7200AA23C00091",
+   "obligated_usd": 2259987.32,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "EPIC IDEAS"
+  },
+  {
+   "award_id": "7200AA21N00008",
+   "obligated_usd": 1006384.0,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL SOLUTIONS VENTURES, LLC",
+   "status": "ended",
+   "title": "THE INCLUSIVE DEVELOPMENT (ID) HUB REQUIRES A RANGE OF PROFESSIONAL AND TECHNICAL SUPPORT SERVICES TO ADVANCE ITS GOAL OF FULLY EMPOWERING MARGINALIZED POPULATIONS TO PARTICIPATE I"
+  },
+  {
+   "award_id": "7200AA22FA00008",
+   "obligated_usd": 543338.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH PERU - MSH PERU",
+   "status": "ended",
+   "title": "DDI/LFT - MSH PERU - THE EFFECT OF SOCIAL CAPITAL ON FAMILY WELLBEING IN VRAEM, PERU (NEW BAA AWARD)"
+  },
+  {
+   "award_id": "720DD122IO00001",
+   "obligated_usd": 420000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "THE GRANT WILL FUND THE PRODUCTION OF VALUABLE, GLOBAL-LEVEL KNOWLEDGE THAT INFORMS USAID ECONOMIC GROWTH INTERVENTIONS AND MAINTAIN A MULTILATERAL COLLABORATION SPACE (BETWEEN USA"
+  },
+  {
+   "award_id": "7200AA22N00006",
+   "obligated_usd": 282814.63,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, LLC",
+   "status": "ended",
+   "title": "TAP EG TECHNICAL ASSISTANCE PROJECT FOR ECONOMIC GROWTH"
+  },
+  {
+   "award_id": "AIDPPLIO1400002",
+   "obligated_usd": 100000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "CONSULTATIVE GROUP FOR THE POOR (CGAP) - SUPPORT MOBILE SOLUTIONS ACTIVITES"
+  },
+  {
+   "award_id": "7200AA19C00061",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "TO HELP PROTECT CYBERSPACE AND COMMUNICATIONS NETWORK DOMAINS TO BLOCK THE SPREAD OF INSECURE COMMUNICATION NETWORK TECHNOLOGY AND HELP ADOPT SECURE ALTERNATIVES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 20592103.07,
+  "2026": -15000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 20577103.07,
+ "office": "BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-inclusive-growth-partnership-and-innovation/",
+ "window": "FY2025-FY2027"
+}

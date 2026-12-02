@@ -1,0 +1,99 @@
+{
+ "awards": 10,
+ "awards_covering_other_countries": 0,
+ "country": "Nicaragua",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -128810.02,
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "72052419CA00001",
+   "obligated_usd": 196719.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO SUPPORT THROUGH A COOPERATIVE AGREEMENT THE “CENTRO PARA LA EDUCACIÓN Y PREVENCIÓN DEL SIDA (CEPRESI),” IN THE IMPLEMENTATION OF THE PEPFAR ACTI"
+  },
+  {
+   "award_id": "72052425S00001",
+   "obligated_usd": 124232.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR RESIDENT HIRE USPSC PROGRAM MANAGEMENT ADVISOR"
+  },
+  {
+   "award_id": "19NU7025P0020",
+   "obligated_usd": 21236.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SERVICE E1: CLARO SUBSCRIPTIONS NOV 20,24 TO NOV 19,25 - DT"
+  },
+  {
+   "award_id": "19NU7025P0023",
+   "obligated_usd": 10800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SERVICE E1: TIGO SUBSCRIPTIONS NOV 20,24 TO NOV 19,25 - DT"
+  },
+  {
+   "award_id": "19NU7024P0024",
+   "obligated_usd": 480.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IGF: OT:: IGF"
+  },
+  {
+   "award_id": "72ASHA18CA00023",
+   "obligated_usd": -24.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "2018 ASHA COOPERATIVE AGREEMENTS CONSTRUCTION PROJECT AND COMMODITIES"
+  },
+  {
+   "award_id": "72052422S00001",
+   "obligated_usd": -360.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72052419S00003",
+   "obligated_usd": -3607.56,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE A USPSC-LOCAL HIRE, DRG ADVISOR, FOR THE TECHNICAL OFFICE (TO) IN USAID/NICARAGUA"
+  },
+  {
+   "award_id": "72052421S00001",
+   "obligated_usd": -25644.79,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RESIDENT HIRE USPSC SUPERVISORY MANAGEMENT SPECIALIST"
+  },
+  {
+   "award_id": "72052420S00002",
+   "obligated_usd": -39016.67,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO CONTRACT THE SERVICES OF A RESIDENT HIRE USPCS FOR THE DEVELOPMENT OUTREACH AND COMMUNICATION SPECIALIST"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 284413.98,
+  "2026": 400.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 284813.98,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/nicaragua/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA23C00025",
+   "obligated_usd": 273882.4,
+   "origin": "Former USAID award",
+   "recipient": "KAIVA TECH, LLC",
+   "status": "active",
+   "title": "VETTING ANALYST, WATCH OFFICER, AND OTHER SUPPORT PERSONNEL SERVICES INSTITUTIONAL SUPPORT CONTRACT"
+  },
+  {
+   "award_id": "7200AA23C00121",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CAYUSE FEDERAL SERVICES LLC",
+   "status": "active",
+   "title": "USAID COMMAND CENTER - OPERATIONS SPECIALIST/SENIOR WATCH OFFICER"
+  },
+  {
+   "award_id": "7200AA23N00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHUGACH TECHNICAL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "INTELLIGENCE ANALYSTS, INFORMATION SECURITY, AND OTHER SUPPORT PERSONNEL SERVICES CONTRACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 273882.4,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 273882.4,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-intelligence/",
+ "sector": "SUPPORT- PROFESSIONAL: INTELLIGENCE",
+ "window": "FY2025-FY2027"
+}

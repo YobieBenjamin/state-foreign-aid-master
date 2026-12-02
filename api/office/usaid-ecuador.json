@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "72051823F00003",
+   "obligated_usd": 10059454.95,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO EXPAND CITIZENS' ACCESS TO CRITICAL PUBLIC SERVICES, INCLUDING TO WATER, SANITATION, AND HYGIENE (WASH), BY STRENGTHENING THE CAPACITY OF LOCAL G"
+  },
+  {
+   "award_id": "72051825CA00002",
+   "obligated_usd": 3456000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE NATURE CONSERVANCY",
+   "status": "active",
+   "title": "AMAZON BIOCORRIDOR INITIATIVE"
+  },
+  {
+   "award_id": "72051825CA00001",
+   "obligated_usd": 2800000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION ANDINA PARA LA OBSERVACION SOCIAL Y EL ESTUDIO DE MEDIOS, FUNDAMEDIOS",
+   "status": "active",
+   "title": "USAID ECUADOR - FOSTERING ACCOUNTABILITY THROUGH INVESTIGATIVE REPORTING (FAIR) ACTIVITY"
+  },
+  {
+   "award_id": "72051824CA00002",
+   "obligated_usd": 2470000.0,
+   "origin": "Former USAID award",
+   "recipient": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+   "status": "active",
+   "title": "THE GOAL OF THIS ACTIVITY IS TO REDUCE PLASTIC POLLUTION REACHING THE OCEAN BY CREATING IMPROVED  ISWM SYSTEMS IN THE GALAPAGOS AND MANABÍ PROVINCES OF ECUADOR"
+  },
+  {
+   "award_id": "72051823FA00002",
+   "obligated_usd": 2050616.0,
+   "origin": "Former USAID award",
+   "recipient": "IMPAQTO - ECUADOR CIA LTDA",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS BUILDING A MORE INCLUSIVE ECOSYSTEM WITHIN ECUADOR FOR MICRO AND SMALL ENTERPRISES (MSMES) IN WHICH TRADITIONALLY-UNDERSERVED WOMEN BUSINESS LEADERS"
+  },
+  {
+   "award_id": "72051823CA00002",
+   "obligated_usd": 1700000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION CHARLES DARWIN",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO DEVELOP AN INNOVATIVE GOVERNANCE FRAMEWORK OF FISHERIES TO IMPROVE THE LONG-TERM   VIABILITY OF SHARK AND RAY POPULATIONS IN THE EASTERN PACIFIC "
+  },
+  {
+   "award_id": "72051823FA00001",
+   "obligated_usd": 1250000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION RAIZ-ECUADOR",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS FOR THE FOLLOWING ORGANIZATIONS OF THE INDIGENOUS PEOPLES (FECCHE AND   CONFENIAE) TO BE ABLE TO LEAD THE RISK MANAGEMENT PROCESSES FOR THEIR BASE C"
+  },
+  {
+   "award_id": "72051823CA00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD WILDLIFE FUND, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS WORKING WITH LOCAL INDIGENOUS COMMUNITIES IN THE NORTHERN ECUADORIAN AMAZON   TARGET AREA LANDSCAPE TO PROTECT 213,631 HECTARES OF FORESTS AND ENGAG"
+  },
+  {
+   "award_id": "72051825FA00001",
+   "obligated_usd": 250000.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION CICLO ROSA EC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO STRENGTHEN THE DEMOCRATIC PARTICIPATION OF INDIGENOUS PEOPLES AND NATIONALITIES IN THE AMAZON AND CENTRAL HIGHLANDS, WITH A PARTICULAR FOCUS ON W"
+  },
+  {
+   "award_id": "72051824S00001",
+   "obligated_usd": 107752.38,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USAID/ECUADOR USPSC RESIDENT HIRE - COMMUNICATIONS AND KNOWLEDGE MANAGEMENT SPECIALIST"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 24506270.33,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 24506270.33,
+ "office": "USAID/ECUADOR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ecuador/",
+ "window": "FY2025-FY2027"
+}

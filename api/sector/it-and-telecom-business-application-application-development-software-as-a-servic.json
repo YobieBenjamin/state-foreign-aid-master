@@ -1,0 +1,97 @@
+{
+ "awards": 39,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0439",
+   "obligated_usd": 59040420.25,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "active",
+   "title": "DOS ELA RENEWAL AND PROVISIONING OF SALESFORCE PRODUCTS & RELATED SUPPT SVCS, UNDER ESTABLISHED AGENCY CATALOGUE UNDER VENDOR NASA SEWP CONTRACT NNG15SD27B"
+  },
+  {
+   "award_id": "19AQMM24F1069",
+   "obligated_usd": 32324769.51,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "active",
+   "title": "THE GLOBAL HEALTH SECURITY AND DIPLOMACY TASK ORDER IMPLEMENTS THE PRESIDENT EMERGENCY PLAN FOR AIDS RELIEF PROGRAM"
+  },
+  {
+   "award_id": "19GE5026F0494",
+   "obligated_usd": 1749744.0,
+   "origin": "State award",
+   "recipient": "ACCESSAGILITY LLC",
+   "status": "active",
+   "title": "SOFTWARE FOR DONATION TO THE UKRAINIAN NATIONAL POLICE"
+  },
+  {
+   "award_id": "19AQMM25F1764",
+   "obligated_usd": 565402.86,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "ended",
+   "title": "TABLEAU LICENSE RENEWALS UNDER ESTABLISHED NASA SEWP AGENCY CATALOGUE"
+  },
+  {
+   "award_id": "19GE5023C0017",
+   "obligated_usd": 557138.17,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "ended",
+   "title": "MODIFICATION OF CONTRACTOR CREATED ITAPS SOFTWARE DEPLOYED IN LEBANESE ISF FACILITIES"
+  },
+  {
+   "award_id": "19GE5026F0372",
+   "obligated_usd": 493046.44,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "active",
+   "title": "SOFTWARE FOR DONATION TO THE UKRAINIAN NATIONAL POLICE"
+  },
+  {
+   "award_id": "72001G25M00001",
+   "obligated_usd": 321153.0,
+   "origin": "Former USAID award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "active",
+   "title": "150 TEAMMATE AUDIT MANAGEMENT LICENSES"
+  },
+  {
+   "award_id": "19CS8025P1102",
+   "obligated_usd": 225000.0,
+   "origin": "State award",
+   "recipient": "S2 GLOBAL INC",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "72001G26C00010",
+   "obligated_usd": 200464.23,
+   "origin": "Former USAID award",
+   "recipient": "COHO CONSULTING GROUP LLC",
+   "status": "active",
+   "title": "CASE MANAGEMENT SYSTEM FOR IG/I"
+  },
+  {
+   "award_id": "19ES6026P0695",
+   "obligated_usd": 172000.0,
+   "origin": "State award",
+   "recipient": "MSAB INCORPORATED",
+   "status": "ended",
+   "title": "INL ES - CE - XRY MOBILE FORENSIC SOFTWARE FOR CIF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10152953.63,
+  "2026": 86507424.41,
+  "2027": 125184.0
+ },
+ "obligated_usd": 96785562.04,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-software-as-a-servic/",
+ "sector": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

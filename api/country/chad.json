@@ -1,0 +1,99 @@
+{
+ "awards": 57,
+ "awards_covering_other_countries": 0,
+ "country": "Chad",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -7166479.31,
+ "former_usaid": 17,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0138",
+   "obligated_usd": 145000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "UN-OCHA POOLED FUND CONTRIBUTION FOR EL SALVADOR, GUATEMALA, HONDURAS, AND CHAD"
+  },
+  {
+   "award_id": "720BHA24IO00206",
+   "obligated_usd": 24000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "NEW AWARD FOR 12 MONTHS FOR FOOD AND NUTRITION ASSISTANCE ACTIVITIES IN CHAD"
+  },
+  {
+   "award_id": "720BHA24IO00110",
+   "obligated_usd": 12298684.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO ALLOCATE FY24 TII RESOURCES TO CHAD"
+  },
+  {
+   "award_id": "720BHA24IO00030",
+   "obligated_usd": 4367647.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "AWARDING AGENCY: U"
+  },
+  {
+   "award_id": "19AQMM25C0151",
+   "obligated_usd": 2108682.93,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "GPOI CAPACITY BUILDING ASSISTANCE IN CHAD"
+  },
+  {
+   "award_id": "720BHA24GR00196",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "AGENCE D'AIDE A LA COOPERATION TECHNIQUE ET AU DEVELOPPEMENT",
+   "status": "ended",
+   "title": "ADDRESS THE BASIC NEEDS AND REDUCING THE SUFFERING OF VULNERABLE COMMUNITIES AFFECTED BY CONFLICTS RESULTING IN DISPLACEMENTS IN THE LAKE CHAD PROVINCE BY PROVIDING EMERGENCY MULTI"
+  },
+  {
+   "award_id": "720BHA24IO00074",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNFPA",
+   "status": "active",
+   "title": "TO ALLOCATE FY24 IDA RESOURCES TO UNFPA CHAD FOR HEALTH, HCIMA AND PROTECTION ACTIVITIES"
+  },
+  {
+   "award_id": "SPRMCO24CA0241",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "PREVENT MORTALITY AND MORBIDITY CAUSED BY WATER- AND SANITATION-RELATED DISEASES AT INDIVIDUAL/HOUSEHOLD AND INSTITUTIONAL LEVELS FOR THE MOST VULNERABLE POPULATIONS OF CONCERN TO "
+  },
+  {
+   "award_id": "SPRMCO24CA0187",
+   "obligated_usd": 1426251.0,
+   "origin": "State award",
+   "recipient": "DANSK FLYGTNINGEHJAELP",
+   "status": "ended",
+   "title": "TO ADDRESS CRITICAL SERVICE GAPS IN THE WASH, PROTECTION, AND PROTECTION THAT CONTRIBUTE TO REDUCING RISKS OF GBV, THEREBY ENSURING A DIGNIFIED AND SECURE ENVIRONMENT FOR REFUGEES,"
+  },
+  {
+   "award_id": "720BHA24IO00166",
+   "obligated_usd": 1200000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "NEW AWARD TO IOM TO SUPPORT MULTI-SECTORAL ASSISTANCE TO DISPLACED POPULATIONS IN CHAD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 41135748.32,
+  "2026": 149899819.59,
+  "2027": 0.0
+ },
+ "obligated_usd": 191035567.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/chad/",
+ "window": "FY2025-FY2027"
+}

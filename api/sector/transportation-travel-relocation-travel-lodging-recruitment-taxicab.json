@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0124",
+   "obligated_usd": 24874.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "01/TAXI SERVICE INL STAFF /0925-0826"
+  },
+  {
+   "award_id": "72051424P00039",
+   "obligated_usd": 7208.03,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PURCHASE ORDER FOR TRANSPORTATION SERVICES WITH CABIFY (EXECUTIVE VEHICLES)"
+  },
+  {
+   "award_id": "19C01524P0364",
+   "obligated_usd": 5034.24,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "01/TAXI SERVICE INL STAFF SEPT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 38032.81,
+  "2026": -916.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 37116.53,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-taxicab/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: TAXICAB",
+ "window": "FY2025-FY2027"
+}

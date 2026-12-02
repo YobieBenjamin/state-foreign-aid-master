@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19M16025P0153",
+   "obligated_usd": 23057.82,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TRASH COLLECTION AT RESIDENCES"
+  },
+  {
+   "award_id": "19RC1125D0211",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "DAMASCUS GARDENING SERVICES AWARD"
+  },
+  {
+   "award_id": "72067423P00185",
+   "obligated_usd": -6494.14,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GARDEN, LANDSCAPING &POOL SERVICES AT THE OFFICIAL MISSION DIRECTORS RESIDENCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16563.68,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 16563.68,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-landscaping-groundskeeping/",
+ "sector": "HOUSEKEEPING- LANDSCAPING/GROUNDSKEEPING",
+ "window": "FY2025-FY2027"
+}

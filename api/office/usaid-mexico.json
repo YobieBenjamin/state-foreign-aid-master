@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 21,
+ "largest_awards": [
+  {
+   "award_id": "72052324FA00002",
+   "obligated_usd": 3500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FONDO MEXICANO PARA LA CONSERVACION DE LA NATURALEZA, A.C.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE KALAN ACTIVITY IS TO IMPROVE THE HABITAT AND POPULATIONS OF KEY BIODIVERSITY SPECIES, AND TO ENSURE THE LONG-TERM CONSERVATION OF THE RICH BIODIVERSITY, ENVIRONM"
+  },
+  {
+   "award_id": "72052321CA00001",
+   "obligated_usd": 2199119.0,
+   "origin": "Former USAID award",
+   "recipient": "THE NATURE CONSERVANCY",
+   "status": "ended",
+   "title": "SUSTAINABLE PROSPEROUS COMMUNITIES"
+  },
+  {
+   "award_id": "72052322C00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ALLIANCE FOR ROOT CAUSES AND OPPORTUNITIES (ARCO) IN MEXICO"
+  },
+  {
+   "award_id": "72052324F00001",
+   "obligated_usd": 900000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, LLC",
+   "status": "ended",
+   "title": "GOVERNMENT OF MEXICO TRANSITION ACTIVITY (GMTA)"
+  },
+  {
+   "award_id": "72052319C00001",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "FORTIS CONSULTORÍA SC",
+   "status": "ended",
+   "title": "CENTERED ON THE RIGHTS OF THE ACCUSED AND VICTIMS, JAVA WILL HELP LOCAL ACTORS TACKLE THE UNDERLYING FACTORS THAT INHIBIT INSTITUTIONS FROM MINIMIZING DUE PROCESS VIOLATIONS AND AR"
+  },
+  {
+   "award_id": "72052325CA00002",
+   "obligated_usd": 600000.0,
+   "origin": "Former USAID award",
+   "recipient": "REINSERTA UN MEXICANO AC",
+   "status": "active",
+   "title": "THE ACTIVITY WILL PARTNER WITH LOCAL ACTORS TO DISRUPT YOUTH RECRUITMENT, SUBSTANCE ABUSE, AND CYCLES OF VIOLENCE IN MEXICO BY EXPANDING EFFECTIVE REINSERTION MODELS AND INCORPORAT"
+  },
+  {
+   "award_id": "72052325CA00001",
+   "obligated_usd": 315000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOCUMENTA. ANALISIS Y ACCION PARA LA JUSTICIA SOCIAL, A.C",
+   "status": "active",
+   "title": "THE IMPLEMENTING PARTNER WILL LEAD EFFORTS TO ADDRESS TORTURE IN MEXICO, THROUGH INITIATIVES THAT INCLUDE, BUT ARE NOT LIMITED TO, LEGAL ASSISTANCE FOR VICTIMS, DIRECT GOVERNMENT E"
+  },
+  {
+   "award_id": "72052322C00004",
+   "obligated_usd": 305286.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "USAID/MEXICO PARTNERSHIP FOR NET ZERO CITIES ACTIVITY"
+  },
+  {
+   "award_id": "72052319CA00004",
+   "obligated_usd": 252000.0,
+   "origin": "Former USAID award",
+   "recipient": "MEXICO EVALUA. CENTRO DE ANALISIS DE POLITICAS PUBLICAS, A.C.",
+   "status": "ended",
+   "title": "THE ACTIVITY SEEKS TO SUPPORT CIVIL SOCIETY EFFORTS TO COLLECT, ANALYZE, AND DISSEMINATE DATA RELATING TO JUSTICE SECTOR PERFORMANCE"
+  },
+  {
+   "award_id": "72052321C00003",
+   "obligated_usd": 153462.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "PROMOVIENDO LA INTEGRIDAD Y LA TRANSPARENCIA EN LOS NEGOCIOS (PROINTEGRIDAD) IN MEXICO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10710578.29,
+  "2026": -21191.58,
+  "2027": 0.0
+ },
+ "obligated_usd": 10689386.71,
+ "office": "USAID/MEXICO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mexico/",
+ "window": "FY2025-FY2027"
+}

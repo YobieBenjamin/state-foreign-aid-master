@@ -1,0 +1,99 @@
+{
+ "awards": 23,
+ "awards_covering_other_countries": 0,
+ "country": "United Kingdom",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -45878.5,
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "SINTOA26VC0003",
+   "obligated_usd": 4399000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL MARITIME ORGANIZATION",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE INTERNATIONAL MARITIME ORGANIZATION IMO"
+  },
+  {
+   "award_id": "SINLEC24CA5317",
+   "obligated_usd": 3972846.76,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL SOCIETY OF SUBSTANCE USE PREVENTION AND TREATMENT PROFESSIONALS",
+   "status": "active",
+   "title": "TO PROMOTE COOPERATION AMONG THE DRUG DEMAND REDUCTION WORKFORCE, INCLUDING PROFESSIONALS, VOLUNTEERS, AND ACADEMICS THROUGH ONLINE NETWORKS AND TO PROVIDE TRAINING, SHARING OF BES"
+  },
+  {
+   "award_id": "SAQMMA26CA0479",
+   "obligated_usd": 2960039.0,
+   "origin": "State award",
+   "recipient": "THE JOBS FOUNDATION",
+   "status": "active",
+   "title": "THIS PROJECT?WILL SUPPORT?THE DEVELOPMENT OF?A COMMON GOOD CAPITALISM INDEX, INCLUDING?TARGETED RESEARCH, DATA ANALYSIS, AND STAKEHOLDER ENGAGEMENT TO GENERATE ACTIONABLE INSIGHTS "
+  },
+  {
+   "award_id": "7200AA23CA00025",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "IVCC",
+   "status": "ended",
+   "title": "ACCELERATE TO ELIMINATE MALARIA"
+  },
+  {
+   "award_id": "SBOIOA26AC0028",
+   "obligated_usd": 1322581.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2026 FOR THE INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0028",
+   "obligated_usd": 1231169.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR CY 2025 FOR THE INTERNATIONAL MARITIME ORGANIZATION (IMO)"
+  },
+  {
+   "award_id": "SINTOA26VC0004",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL MARITIME ORGANIZATION",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE INTERNATIONAL MARITIME ORGANIZATION IMO JUNIOR PROFESSIONAL OFFICER PROGRAM (JPO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0037",
+   "obligated_usd": 449635.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2025-2026 FOR INTERNATIONAL GRAINS COUNCIL (IGC)"
+  },
+  {
+   "award_id": "SBOIOA25AC0015",
+   "obligated_usd": 438506.46,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2024-2025 FOR INTERNATIONAL GRAINS COUNCIL (IGC)"
+  },
+  {
+   "award_id": "7200AA24GR00002",
+   "obligated_usd": 352032.0,
+   "origin": "Former USAID award",
+   "recipient": "GFI PMO LTD",
+   "status": "active",
+   "title": "TASKFORCE ON NATURE-RELATED FINANCIAL DISCLOSURES (TNFD) ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6337124.49,
+  "2026": 12323544.47,
+  "2027": 0.0
+ },
+ "obligated_usd": 18660668.96,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-kingdom/",
+ "window": "FY2025-FY2027"
+}

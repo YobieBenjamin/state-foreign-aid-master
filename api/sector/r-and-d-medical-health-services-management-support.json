@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72066018C00001",
+   "obligated_usd": 8801486.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "OTHER FUNCTIONS:STRENGTHENING THE CAPACITY OF CONGOLESE INSTITUTIONS AND COMMUNITIES TO DELIVER QUALITY, INTEGRATED HEALTH SERVICES TO SUSTAINABLY IMPROVE THE HEALTH STATUS OF THE "
+  },
+  {
+   "award_id": "72011520C00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE HEALTHY MOTHER, HEALTHY BABY ACTIVITY IS TO IMPROVE THE NUTRITIONAL STATUS AND PREVENT MORBIDITY AND MORTALITY OF MOTHERS AND CHILDREN UNDER TWO AS WELL AS IMPRO"
+  },
+  {
+   "award_id": "72062020S00013",
+   "obligated_usd": -48272.64,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC RMNCH TEAM LEAD FOR THE HPN TEAM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8753213.36,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 8753213.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/r-and-d-medical-health-services-management-support/",
+ "sector": "R&D- MEDICAL: HEALTH SERVICES (MANAGEMENT/SUPPORT)",
+ "window": "FY2025-FY2027"
+}

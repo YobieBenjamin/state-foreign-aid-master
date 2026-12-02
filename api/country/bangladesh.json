@@ -1,0 +1,99 @@
+{
+ "awards": 106,
+ "awards_covering_other_countries": 1,
+ "country": "Bangladesh",
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -14966904.42,
+ "former_usaid": 54,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26VC0005",
+   "obligated_usd": 275000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE REGIONAL HUMANITARIAN POOLED FUND FOR EASTERN AND SOUTHERN AFRICA,"
+  },
+  {
+   "award_id": "SAQMMA26CA0344",
+   "obligated_usd": 8597880.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTRE FOR DIARRHOEAL DISEASE RESEARCH, BANGLADESH",
+   "status": "active",
+   "title": "SUPPORT HOST COUNTRY IN STRENGTHENING AN INTEGRATED, COUNTRY-LED HEALTH SYSTEM?IMPROVING INFECTIOUS DISEASE CONTROL (INCLUDING TB), LABORATORY CAPACITY, HEALTH INFORMATION SYSTEMS,"
+  },
+  {
+   "award_id": "72038825CA00001",
+   "obligated_usd": 8334428.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN CENTER FOR INTERNATIONAL LABOR SOLIDARITY",
+   "status": "active",
+   "title": "SHAKTI: BUILDING WORKER POWER FOR EQUITY AND JUSTICE ACTIVITY"
+  },
+  {
+   "award_id": "72038818CA00005",
+   "obligated_usd": 8195034.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "THE FEED THE FUTURE BANGLADESH NUTRITION ACTIVITY WILL IMPROVE NUTRITION OUTCOMES FOR CHILDREN UNDER FIVE, PREGNANT AND LACTATING WOMEN AND ADOLESCENT GIRLS IN THE SOUTH WEST REGIO"
+  },
+  {
+   "award_id": "72038824CA00008",
+   "obligated_usd": 7180000.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "URBAN HEALTH ACTIVITY"
+  },
+  {
+   "award_id": "72038822LA00001",
+   "obligated_usd": 6044000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "USAID’S AMAR VOTE AMAR (AVA) ACTIVITY"
+  },
+  {
+   "award_id": "72038821CA00004",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID PROTIBESH (ECOSYSTEMS IN BENGALI) ACTIVITY SEEKS TO IMPROVE ECOSYSTEM CONSERVATION IN BANGLADESH BY STRENGTHENING ENVIRONMENTAL GOVERNANCE AND MANAGEMENT, REDUCING KEY THREAT"
+  },
+  {
+   "award_id": "AID388A1600004",
+   "obligated_usd": 4130000.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIAL MARKETING COMPANY",
+   "status": "ended",
+   "title": "MARKETING INNOVATIONS FOR SUSTAINABLE HEALTH DEVELOPMENT"
+  },
+  {
+   "award_id": "SPRMCO24VC0199",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "TO ENSURE VULNERABLE REFUGEE AND HOST COMMUNITIES ARE EFFECTIVELY PREPARED FOR AND BETTER ABLE TO RESPOND TO DISASTERS AND HEALTH EMERGENCIES AS WELL AS STRENGTHEN THE CAPACITIES O"
+  },
+  {
+   "award_id": "SPRMCO24CA0233",
+   "obligated_usd": 3936006.0,
+   "origin": "State award",
+   "recipient": "TERRE DES HOMMES - AIDE À L'ENFANCE DANS LE MONDE - FONDATION",
+   "status": "ended",
+   "title": "ENHANCE THE SAFETY AND DIGNITY OF REFUGEES AND HOST COMMUNITIES IN THE TARGETED AREAS THROUGH AN INTEGRATED MULTI SECTORIAL HUMANITARIAN RESPONSE THAT WILL CONTINUE TO INCREASE ACC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 80189655.71,
+  "2026": 276680214.1,
+  "2027": 0.0
+ },
+ "obligated_usd": 356869869.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bangladesh/",
+ "window": "FY2025-FY2027"
+}

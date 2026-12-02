@@ -1,0 +1,99 @@
+{
+ "awards": 34,
+ "awards_covering_other_countries": 0,
+ "country": "Jamaica",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -123177.66,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26GR0026",
+   "obligated_usd": 6000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO DELIVER LIFE-SAVING DISASTER ASSISTANCE TO PEOPLE AFFECTED BY HURRICANE MELISSA IN JAMAICA, EMERGENCY RESPONSE AND ASSISTANCE TO DISPLACED PERSONS (DP)"
+  },
+  {
+   "award_id": "SPRMCO26GR0012",
+   "obligated_usd": 4500000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FOOD ASSISTANCE AND LOGISTICS SUPPORT TO AFFECTED COMMUNITIES IN JAMAICA"
+  },
+  {
+   "award_id": "SPRMCO26GR0021",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "ended",
+   "title": "TO PROVIDE COORDINATED HUMANITARIAN ASSISTANCE THAT ADDRESSES THE IMMEDIATE NEEDS OF COMMUNITIES AFFECTED BY HURRICANE MELISSA IN JAMAICA AND THE BAHAMAS, WITH A SPECIFIC FOCUS ON "
+  },
+  {
+   "award_id": "SPRMCO26GR0028",
+   "obligated_usd": 3500000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO DELIVER LIFE-SAVING DISASTER ASSISTANCE TO PEOPLE AFFECTED BY HURRICANE MELISSA IN JAMAICA"
+  },
+  {
+   "award_id": "SPRMCO26GR0014",
+   "obligated_usd": 3499532.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "ended",
+   "title": "TO SAVE LIVES AND REDUCE THE SUFFERING OF AFFECTED POPULATIONS THROUGH THE DELIVERY OF CRITICAL SHELTER SUPPORT, NON-FOOD ITEMS (NFIS), AND WATER, SANITATION AND HYGIENE (WASH) SER"
+  },
+  {
+   "award_id": "SPRMCO26GR0019",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "PROJECT HOPE - THE PEOPLE-TO-PEOPLE HEALTH FOUNDATION INC",
+   "status": "ended",
+   "title": "EMERGENCY HEALTH, MHPSS, AND WASH SERVICES IN PARISHES OF JAMAICA AFFECTED BY HURRICANE MELISSA"
+  },
+  {
+   "award_id": "SAQMMA26CA0321",
+   "obligated_usd": 1570637.0,
+   "origin": "State award",
+   "recipient": "JAMAICA AIDS SUPPORT FOR LIFE",
+   "status": "active",
+   "title": "TO STRENGTHEN JAMAICA'S RESPONSE TO HIV BY EXPANDING ACCESS TO PREVENTION, TESTING, TREATMENT, AND CARE WHILE BUILDING A MORE RESILIENT HEALTH SYSTEM THAT IS BETTER EQUIPPED TO RES"
+  },
+  {
+   "award_id": "72053223CA00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "THE USAID SUPPORTING VICTIMS OF VIOLENCE ACTIVITY WILL STRENGTHEN AWARENESS OF AND ACCESS TO TRAUMA-INFORMED SERVICES FOR SURVIVORS, WITNESSES, AND PERPETRATORS OF VIOLENCE, LEADIN"
+  },
+  {
+   "award_id": "191NLE25C0050",
+   "obligated_usd": 1248695.0,
+   "origin": "State award",
+   "recipient": "DILIGENT ESECURITY INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "CONTRACT IN THE AMOUNT $521,437"
+  },
+  {
+   "award_id": "19AQMM21C0008",
+   "obligated_usd": 1209362.88,
+   "origin": "State award",
+   "recipient": "GUARDIAN LIFE LIMITED",
+   "status": "ended",
+   "title": "AWARD HR LIFE AND HEALTH INSURANCE REQUIREMENT SUPPORT US MISSION JAMAICA TO GUARDIAN LIFE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3206341.39,
+  "2026": 27078589.21,
+  "2027": 0.0
+ },
+ "obligated_usd": 30284930.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/jamaica/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 118,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GT5026C0008",
+   "obligated_usd": 227087.65,
+   "origin": "State award",
+   "recipient": "TORRES IN SITU SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "GUATEMALA - INL-G MRI IBI CHAHAL ALTA VERAPAZ CHECKPOINT"
+  },
+  {
+   "award_id": "19GT5026C0012",
+   "obligated_usd": 175677.0,
+   "origin": "State award",
+   "recipient": "STERLING COMPUTERS CORPORATION",
+   "status": "ended",
+   "title": "GUATEMALA INL-G BORDER SECURITY- DESKTOPS FOR IGM"
+  },
+  {
+   "award_id": "19GT5026C0011",
+   "obligated_usd": 163800.0,
+   "origin": "State award",
+   "recipient": "CONVERUS, INC",
+   "status": "ended",
+   "title": "GUATEMALA INL-G EYEDETECT LICENSES"
+  },
+  {
+   "award_id": "19GT5026C0006",
+   "obligated_usd": 157650.15,
+   "origin": "State award",
+   "recipient": "KWOLYEWM SERVICES LLC",
+   "status": "ended",
+   "title": "GUATEMALA-INL-G MRI IP-ANTIGANG TASK FORCE- 1 IBIS CLEARCASE"
+  },
+  {
+   "award_id": "19GT5025C0014",
+   "obligated_usd": 131767.0,
+   "origin": "State award",
+   "recipient": "VOSMEDIA SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "GUATEMALA INL-G BORDER SEC  BCC (VIDEO WALL EQUIPMENT)"
+  },
+  {
+   "award_id": "19GT5025F0194",
+   "obligated_usd": 131198.53,
+   "origin": "State award",
+   "recipient": "COMUNICACIONES CELULARES S.A.",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19GT5026F0201",
+   "obligated_usd": 119774.54,
+   "origin": "State award",
+   "recipient": "COMUNICACIONES CELULARES S.A.",
+   "status": "active",
+   "title": "CELL PHONE SERVICES"
+  },
+  {
+   "award_id": "19GT5025F0188",
+   "obligated_usd": 107747.87,
+   "origin": "State award",
+   "recipient": "COMUNICACIONES CELULARES S.A.",
+   "status": "ended",
+   "title": "CELLPHONE CONTRACT YEAR 2 (INL)"
+  },
+  {
+   "award_id": "19GT5025P1121",
+   "obligated_usd": 102500.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "ended",
+   "title": "INL-G MRI JSR UFED 04 GETAC LICENSE RENEWAL -CICANG"
+  },
+  {
+   "award_id": "19GT5026C0005",
+   "obligated_usd": 95157.0,
+   "origin": "State award",
+   "recipient": "COMERCIALIZADORA BGO, SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "GUATEMALA INL-G MRI-RMLI SERVER FOR GIO EXCHANGE TOOL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 974641.38,
+  "2026": 2266064.97,
+  "2027": 111227.56
+ },
+ "obligated_usd": 3351933.91,
+ "office": "U.S.EMBASSY GUATEMALA CITY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-guatemala-city/",
+ "window": "FY2025-FY2027"
+}

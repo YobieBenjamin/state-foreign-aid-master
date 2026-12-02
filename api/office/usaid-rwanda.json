@@ -1,0 +1,97 @@
+{
+ "awards": 50,
+ "currently_funded": 14,
+ "data_date": "2026-12-02",
+ "former_usaid": 50,
+ "largest_awards": [
+  {
+   "award_id": "72069625F00002",
+   "obligated_usd": 29712680.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-10 BY $12,185,969 FOR COP24 HIV COMMODITY  PROCUREMENT"
+  },
+  {
+   "award_id": "72069623CA00004",
+   "obligated_usd": 28001439.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE PURPOSE OF INTEGRATED SERVICE DELIVERY ACTIVITY (ISDA) IS TO ACCELERATE REDUCTIONS IN MATERNAL, NEWBORN, AND CHILD MORBIDITY AND MORTALITY BY PARTNERING WITH THE GOVERNMENT OF "
+  },
+  {
+   "award_id": "72069625F00001",
+   "obligated_usd": 11721461.0,
+   "origin": "Former USAID award",
+   "recipient": "RWANDA MEDICAL SUPPLY (RMS) LTD",
+   "status": "active",
+   "title": "TO FUND TRMS TO-9 BASE YEAR BY $5,558,171 FOR THE COMMODITY  PROCUREMENT  OF MOP22 AND MOP23  COMMODITIES"
+  },
+  {
+   "award_id": "72069621CA00006",
+   "obligated_usd": 5571707.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "INCLUSIVE NUTRITION AND EARLY CHILDHOOD DEVELOPMENT (INECD) ACTIVITY WILL SUPPORT THE GOVERNMENT OF RWANDA (GOR) IN HELPING EVERY RWANDAN CHILD REALIZE THEIR POTENTIAL IN LINE WITH"
+  },
+  {
+   "award_id": "72069623CA00001",
+   "obligated_usd": 5424268.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "active",
+   "title": "MODERNIZING AGRICULTURE ACTIVITY WILL INCREASE INCOMES AND IMPROVE NUTRITIONAL OUTCOMES, BY SUSTAINABLY INCREASING   AGRICULTURAL PRODUCTIVITY, AND STRENGTHENING DOMESTIC CONSUMPTI"
+  },
+  {
+   "award_id": "72069622C00001",
+   "obligated_usd": 4096504.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "EMPLOYMENT AND ENTREPRENEURSHIP (E&E) ACTIVITY WILL ADDRESS THE PROBLEM OF INSUFFICIENT EMPLOYMENT OPPORTUNITIES AND LIMITED ENTREPRENEURIAL SUCCESS FOR RWANDANS WHICH NEGATIVELY I"
+  },
+  {
+   "award_id": "72069621CA00002",
+   "obligated_usd": 3869453.0,
+   "origin": "Former USAID award",
+   "recipient": "WATER FOR PEOPLE",
+   "status": "ended",
+   "title": "THRIVE WATER, SANITATION AND HYGIENE (WASH) ACTIVITY WILL IMPROVE THE UTILIZATION OF SAFE DRINKING WATER AND SANITATION SERVICES AND WILL FOCUS ON THREE OBJECTIVES:  1"
+  },
+  {
+   "award_id": "72069622CA00004",
+   "obligated_usd": 3846855.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICAN EVANGELISTIC ENTERPRISE",
+   "status": "active",
+   "title": "THRIVE ORPHANS AND VULNERABLE CHILDREN (OVC) - DETERMINED, RESILIENT, EMPOWERED, AIDS-FREE, MENTORED, AND SAFE (DREAMS) ACTIVITY (ODA)"
+  },
+  {
+   "award_id": "72069622CA00001",
+   "obligated_usd": 3385403.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF HOMES AND COMMUNITIES ACTIVITY IS TO ENSURE THAT ALL RWANDAN CHILDREN HAVE LITERACY-SUPPORTIVE, STIMULATING AND SAFE HOME AND COMMUNITY ENVIRONMENTS"
+  },
+  {
+   "award_id": "72069621CA00003",
+   "obligated_usd": 2896741.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "THE SCHOOLS AND SYSTEMS ACTIVITY AIMS TO STRENGTHEN THE GOVERNMENT OF RWANDA'S EDUCATION SYSTEM TO ENSURE THAT PRE-PRIMARY AND LOWER PRIMARY SCHOOL AND CLASSROOM ENVIRONMENTS ARE H"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 94401275.3,
+  "2026": 25444521.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 119845796.3,
+ "office": "USAID/RWANDA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rwanda/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 44,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CM8026F0018",
+   "obligated_usd": 35940.09,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS-PROG-DS-CONS MOBILE COMMUNICATION SERVICES NOV & DEC"
+  },
+  {
+   "award_id": "19CM8026F0022",
+   "obligated_usd": 23783.44,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS-PROG-DS-CONS MOBILE COMMUNICATION SERVICES NOV & DEC"
+  },
+  {
+   "award_id": "19CM8025F0037",
+   "obligated_usd": 22163.5,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS/PROG/DS/MSG/CONS-MOBILE PHONE BILL FOR JULY & AUGUST"
+  },
+  {
+   "award_id": "19CM8025F0023",
+   "obligated_usd": 21911.16,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS/PROG/DS/MSG/CONS - MOBILE PHONE BILL MAY  TO JUNE 2025"
+  },
+  {
+   "award_id": "19CM8025P0305",
+   "obligated_usd": 20668.12,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELEPHONE BILLS"
+  },
+  {
+   "award_id": "19CM8025F0010",
+   "obligated_usd": 19693.15,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS/PROG/DS/MSG/CONS - MOBILE PHONE BILL JAN TO FEB 2025"
+  },
+  {
+   "award_id": "19CM8025P0044",
+   "obligated_usd": 16535.74,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TELEPHONE BILL"
+  },
+  {
+   "award_id": "19CM8025P0368",
+   "obligated_usd": 13863.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "YDE- EXERCISE OY3 CONTRACT319CM8022C0009- GARBAGE CONTRACT"
+  },
+  {
+   "award_id": "SCM80025GR0004",
+   "obligated_usd": 11016.71,
+   "origin": "State award",
+   "recipient": "CARE AND HEALTH PROGRAM",
+   "status": "ended",
+   "title": "DEVELOP A POLICY BRIEF ON THE  EXPANSION OF PREP IMPLEMENTATION TO PREVENT AND CONTROL HIV INFECTION IN CAMEROON"
+  },
+  {
+   "award_id": "19CM8025F0052",
+   "obligated_usd": 10825.13,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "TELEPHONE ORANGE BILLS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -265658.54,
+  "2026": -51724.66,
+  "2027": 0.0
+ },
+ "obligated_usd": -317383.2,
+ "office": "U.S. EMBASSY YAOUNDE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-yaounde/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 153,
+ "awards_covering_other_countries": 0,
+ "country": "South Sudan",
+ "currently_funded": 16,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -21978342.42,
+ "former_usaid": 108,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0054",
+   "obligated_usd": 218803713.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MISSION IN THE REPUBLIC OF SOUTH SUDAN (UNMISS)"
+  },
+  {
+   "award_id": "SBOIOA26AC0019",
+   "obligated_usd": 100774634.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MISSION IN THE REPUBLIC OF SOUTH SUDAN (UNMISS)"
+  },
+  {
+   "award_id": "720BHA24IO00021",
+   "obligated_usd": 99072500.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVISION OF EMERGENCY FOOD AND NUTRITION ASSISTANCE AS WELL AS COMMON SERVICES TO THE MOST VULNERABLE AND FOOD INSECURE PEOPLE AND ORGANIZATIONS AFFECTED BY THE DIRE HUMANITARIAN "
+  },
+  {
+   "award_id": "72066821C00001",
+   "obligated_usd": 27071557.83,
+   "origin": "Former USAID award",
+   "recipient": "INTRAHEALTH INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE EDUCATION FOR SOUTH SUDAN ADVANCING HIV & AIDS EPIDEMIC CONTROL (AHEC) ACTIVITY IS TO DECREASE MORBIDITY AND MORTALITY AMONG SOUTH SUDANESE BY INCREASING PREVENT"
+  },
+  {
+   "award_id": "19AQMM26C0204",
+   "obligated_usd": 17356815.2,
+   "origin": "State award",
+   "recipient": "RA INTERNATIONAL FZCO",
+   "status": "active",
+   "title": "PROVISION OF LIFE SUPPORT SERVICES TO USAID SOUTH SUDAN"
+  },
+  {
+   "award_id": "SPRMCO25VC0012",
+   "obligated_usd": 15335000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO SUPPORT UNICEF'S ACTIVITIES OUTLINED IN THE 2025 SUDAN REGIONAL REFUGEE RESPONSE PLAN"
+  },
+  {
+   "award_id": "720BHA25GR00011",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DANSK FLYGTNINGEHJAELP",
+   "status": "ended",
+   "title": "NEW $8M IDA FUNDED AWARD TO DANISH REFUGEE COUNCIL (DRC) FOR ACTIVITIES IN SOUTH SUDAN UNDER THE PROTECTION, HCIMA, SHELTER & SETTLEMENTS, AND WASH SECTORS"
+  },
+  {
+   "award_id": "7200AA24CA00020",
+   "obligated_usd": 5068824.0,
+   "origin": "Former USAID award",
+   "recipient": "ENGENDERHEALTH, INC.",
+   "status": "active",
+   "title": "ACCELERATING CHOICE, EQUITY, AND SUSTAINABILITY FOR SERVICES (ACCESS) PROGRAM - TO STRENGTHEN   REPRODUCTIVE  EMPOWERMENT, REDUCE MATERNAL MORTALITY, AND IMPROVE HEALTH OUTCOMES AM"
+  },
+  {
+   "award_id": "SPRMCO24CA0096",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "RELIEF INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "INTEGRATED RESPONSE FOR EMERGENCY ASSISTANCE AND RESILIENCE BUILDING: PROVISION OF HEALTH AND NUTRITION SERVICES FOR REFUGEES, RETURNEES, AND HOST COMMUNITIES IN RENK AND MABAN, UP"
+  },
+  {
+   "award_id": "72066820C00003",
+   "obligated_usd": 4950000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "FUND THE ACTIVITY BY $5,877,918"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 125279576.61,
+  "2026": 409603935.54,
+  "2027": -672.31
+ },
+ "obligated_usd": 534882839.84,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/south-sudan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1364",
+   "obligated_usd": 11520762.0,
+   "origin": "State award",
+   "recipient": "TRIBALCO LLC",
+   "status": "active",
+   "title": "INL MOHJA RADIO COMMUNICATION MODERNIZATION"
+  },
+  {
+   "award_id": "19AQMR26F5001",
+   "obligated_usd": 3807712.66,
+   "origin": "State award",
+   "recipient": "TRIBALCO LLC",
+   "status": "active",
+   "title": "P25 TELECOMMUNICATIONS TRAINING AND WORKSHOP REPAIR TOOLS AS A DONATION TO THE GOVERNMENT OF MEXICO"
+  },
+  {
+   "award_id": "191V1021C0003",
+   "obligated_usd": 204272.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MISSION MOBILE PHONES SERVICES CONTRACT"
+  },
+  {
+   "award_id": "19C01526P0125",
+   "obligated_usd": 130304.44,
+   "origin": "State award",
+   "recipient": "PULSAR SOLUTIONS INC.",
+   "status": "ended",
+   "title": "SPOT IRIDIUM PTT SERVICE"
+  },
+  {
+   "award_id": "19C01526P0075",
+   "obligated_usd": 100810.61,
+   "origin": "State award",
+   "recipient": "PROCALCULO PROSIS S A S",
+   "status": "ended",
+   "title": "43/ISR/HIGH-RES SATELLITE IMAGERY SERVICE/062026-27"
+  },
+  {
+   "award_id": "72066825P00026",
+   "obligated_usd": 76298.0,
+   "origin": "Former USAID award",
+   "recipient": "TARGET MEDIA GROUP LIMITED",
+   "status": "ended",
+   "title": "DSTV SUBSCRIPTION, REPLACEMENT, MAINTENANCE AND REPAIR COSTS FOR SIX MONTHS"
+  },
+  {
+   "award_id": "19C01525P0141",
+   "obligated_usd": 31225.06,
+   "origin": "State award",
+   "recipient": "GLOBALSAT COLOMBIA TELECOMUNICACIONES SAS",
+   "status": "ended",
+   "title": "46/ SPOT SERVICE DICAR/09250926"
+  },
+  {
+   "award_id": "19PM0726F0012",
+   "obligated_usd": 24553.78,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "CELLEBRITE LICENSE RENEWAL"
+  },
+  {
+   "award_id": "72049723P00066",
+   "obligated_usd": 1105.01,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MULTIPLE FUNDS PT"
+  },
+  {
+   "award_id": "72049224P00062",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "INTERNET SERVICE PROVIDER, DIRECT INTERNET, 100MBPS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 278737.97,
+  "2026": 15581742.03,
+  "2027": 0.0
+ },
+ "obligated_usd": 15860480.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-satellite-and-rf-communications-products-hw-perpetual-lic/",
+ "sector": "IT AND TELECOM - NETWORK: SATELLITE AND RF COMMUNICATIONS PRODUCTS (HW, PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

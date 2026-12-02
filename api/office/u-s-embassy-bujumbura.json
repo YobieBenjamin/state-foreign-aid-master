@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBY70024GR0009",
+   "obligated_usd": -11000.0,
+   "origin": "State award",
+   "recipient": "BURUNDI SHINING STAR UNIVERSITY",
+   "status": "ended",
+   "title": "THE PROJECT TITLED INNOVATION HEATING SOLUTION  SOLAR INTEGRATION AT BURUNDI SHINING STAR UNIVERSITY  AIMS TO ADDRESS ISSUES OF ELECTRICITY SHORTAGE BY INSTALLING SOLAR PANELS"
+  },
+  {
+   "award_id": "SBY70024GR0007",
+   "obligated_usd": -12000.0,
+   "origin": "State award",
+   "recipient": "UNITED PARTNERS FOR HUMANITARIAN WELFARE(UPHWO)",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO ADDRESS THE CRITICAL CHALLENGE OF EDUCATIONAL ACCESS IN BURUNDI BY ESTABLISHING 5 SCHOOL LIBRARIES IN 5 PROVINCES"
+  },
+  {
+   "award_id": "SBY70024GR0008",
+   "obligated_usd": -12000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT WILL ESTABLISH A SEWING WORKSHOP TO TRAIN 30 DEAF WOMEN IN BURUNDI WITHIN A YEAR EQUIPPING THEM WITH VALUABLE SEWING SKILLS, EMPLOYMENT OPPORTUNITIES AND THE ABILITY T"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -35000.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -35000.0,
+ "office": "U.S.  EMBASSY BUJUMBURA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bujumbura/",
+ "window": "FY2025-FY2027"
+}

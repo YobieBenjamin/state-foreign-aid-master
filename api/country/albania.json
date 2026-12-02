@@ -1,0 +1,99 @@
+{
+ "awards": 86,
+ "awards_covering_other_countries": 1,
+ "country": "Albania",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5735023.11,
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "7200AA22CA00028",
+   "obligated_usd": 7700000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED STATES ENERGY ASSOCIATION INC",
+   "status": "active",
+   "title": "TO SUPPORT UTILITIES, REGULATORY AGENCIES, AND ENERGY SECTOR STAKEHOLDERS  IN THE EUROPE AND EURASIA REGION IN PROGRESSING THROUGH THE CLEAN ENERGY TRANSITION WHILE ALSO  MAINTAINI"
+  },
+  {
+   "award_id": "SPMWRA24CA0041",
+   "obligated_usd": 1232239.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $500,000 FOR PSSM ACTIVITIES IN ALBANIA FOR 16 MONTHS"
+  },
+  {
+   "award_id": "SAL60026GR0014",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "CULTURAL HERITAGE WITHOUT BORDERS ALBANIA",
+   "status": "active",
+   "title": "THE DRINO VALLEY MONASTERIES CULTURAL ROUTES: DEVELOPING AN ECONOMICALLY SUSTAINABLE MODEL FOR HERITAGE PRESERVATION ? PHASE II"
+  },
+  {
+   "award_id": "7200AA22CA00009",
+   "obligated_usd": 200000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORT THE ROLE OF INVESTIGATIVE JOURNALISM IN PROMOTING GREATER GOVERNMENT ACCOUNTABILITY AND TRANSPARENCY IN EUROPE AND EURASIA, INCLUDING BUILDING RESILIENCE AGAINST AUTHORI"
+  },
+  {
+   "award_id": "19AL6026P0423",
+   "obligated_usd": 122412.94,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS CHROMATOGRAPH MASS SPECTROMETER FOR DRUG LABORATORY OF THE ASP"
+  },
+  {
+   "award_id": "72018222S00001",
+   "obligated_usd": 96823.93,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AWARD A LOCAL HIRE U"
+  },
+  {
+   "award_id": "72018225GR00001",
+   "obligated_usd": 50000.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER OF EXCELLENCE IN FINANCE",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS SIMPLIFIED GRANT AGREEMENT IS TO PROVIDE SUPPORT FOR ESTABLISHING LOCAL CAPACITY TO   RUN A CERTIFICATION PROGRAM FOR PUBLIC INTERNAL AUDITORS WITH ADVANCED SKI"
+  },
+  {
+   "award_id": "19AL6023C0005",
+   "obligated_usd": 47285.18,
+   "origin": "State award",
+   "recipient": "PASTRIME SILVIO",
+   "status": "active",
+   "title": "TRASH COLLECTION SERVICE"
+  },
+  {
+   "award_id": "19AL6026P0386",
+   "obligated_usd": 28985.51,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - LABORATORY GLASSWARE WASHER - ASP DRUG LAB"
+  },
+  {
+   "award_id": "19AL6026P0401",
+   "obligated_usd": 27931.0,
+   "origin": "State award",
+   "recipient": "SAMYAK SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "INL - HANDHELD RAMAN FOR ASP DRUG LAB"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5305787.19,
+  "2026": -1028441.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 4277345.27,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/albania/",
+ "window": "FY2025-FY2027"
+}

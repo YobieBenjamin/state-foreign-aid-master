@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191V1021C0003",
+   "obligated_usd": 204272.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MISSION MOBILE PHONES SERVICES CONTRACT"
+  },
+  {
+   "award_id": "SIV10024GR0033",
+   "obligated_usd": 121136.0,
+   "origin": "State award",
+   "recipient": "AFRICAN MEDIA AGENCY, LLC",
+   "status": "ended",
+   "title": "LA COTE D'IVOIRE, C'EST TOI, C'EST MOI, C'EST LE GBONHI INITIATIVE BY AMA PROMOTES STABILITY AND RESILIENCE IN NORTHERN COTE D'IVOIRE THROUGH TRAINING, CIVIC ENGAGEMENT, MEDIA CAMP"
+  },
+  {
+   "award_id": "191V1025P0086",
+   "obligated_usd": 26061.45,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONFERENCE PACKAGE FOR THE 2-DAY MEETING / PEPFAR"
+  },
+  {
+   "award_id": "191V1025P0540",
+   "obligated_usd": 20731.71,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OUTPLACEMENT SERVICES FOR USAID STAFF"
+  },
+  {
+   "award_id": "191V1025P0112",
+   "obligated_usd": 12277.87,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USAID_FURNISHED RESIDENCE FOR KITTY ANDANG"
+  },
+  {
+   "award_id": "191V1025P0768",
+   "obligated_usd": 10792.79,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "R09: DECOMMISSIONING WORKS"
+  },
+  {
+   "award_id": "SIV10024GR0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COMITE INTERNATIONAL POUR L'AIDE D'URGENCE ET LE DEVELOPPEMENT (CIAUD)",
+   "status": "ended",
+   "title": "CONTRIBUTE TO REDUCING THE VULNERABILITY OF COMMUNITIES LIVING IN THREE LOCALITIES HOSTING BURKINABE REFUGEES IN THE DEPARTMENT OF DOROPO AT THE END OF DECEMBER 2024"
+  },
+  {
+   "award_id": "SIV10024GR0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONTRIBUTING TO COMMUNITY STABILITY AND RESILIENCE THROUGH THE IMPLEMENTATION OF MICROPROJECTS TO MEET THE SPECIFIC SOCIO-ECONOMIC NEEDS OF YOUNG PEOPLE AND WOMEN"
+  },
+  {
+   "award_id": "SIV10024GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPORT INCOME-GENERATING ACTIVITIES FOR INTER-RELIGIOUS AND MULTI-FAITH DIALOGUE PLATFORMS IN THE LOCALITIES OF KAFOLO, BOLE, MOROMORO, TOUGBO"
+  },
+  {
+   "award_id": "SIV10024GR0016",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INTEGRATE RETURNED REFUGEES AND STATELESS PERSONS BY IMPROVING ACCESS TO INCOME GENERATING ACTIVITIES AND EDUCATION AND RAISING AWARENESS ABOUT THE RIGHTS OF WOMEN, GBV PROTECTION,"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 391049.45,
+  "2026": -533710.75,
+  "2027": 0.0
+ },
+ "obligated_usd": -142661.3,
+ "office": "U.S. EMBASSY ABIDJAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-abidjan/",
+ "window": "FY2025-FY2027"
+}

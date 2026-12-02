@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPL90026GR0021",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "KOMITET KOPCA KOSCIUSZKI W KRAKOWIE",
+   "status": "active",
+   "title": "TO CREATE POLISH-AMERICAN CENTER TO BE OPENED AT RENOVATED CAPONIER AT KOSCIUSZKO MOUND"
+  },
+  {
+   "award_id": "SPL90026GR0018",
+   "obligated_usd": 90000.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA WIRTUALIZACJI NARODOWEGO DZIEDZICTWA KULTUROWEGO",
+   "status": "active",
+   "title": "TO FUND PROJECT ENTITLED: \"BRIDGES OF FREEDOM: DIGITAL PRESERVATION OF KOSCIUSZKO'S HERITAGE AT WEST POINT\" THROUGH U"
+  },
+  {
+   "award_id": "SPL90023GR0047",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE PERFORMING JUSTICE PROJECT: A DEVISED THEATER PERFORMANCE WITH POLISH YOUTH WITH DISABILITIES"
+  },
+  {
+   "award_id": "SPL90023GR0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA KULAWA WARSZAWA",
+   "status": "ended",
+   "title": "TO CONDUCT A PROGRAM: DEVISED THEATER PROJECT- WORKSHOPS AND FINAL PERFORMANCE WITH POLISH YOUTH WITH DISABILITIES"
+  },
+  {
+   "award_id": "SPL90024GR0058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ZYWIECKA FUNDACJA ROZWOJU",
+   "status": "ended",
+   "title": "TO PROVIDE PSYCHOLOGICAL AND EDUCATIONAL SUPPORT TO THE UKRAINIAN REFUGEE CHILDREN LIVING IN THE ZYWIEC DISTRICT OF SOUTHERN POLAND; A JULIA TAFT FUND PROJECT"
+  },
+  {
+   "award_id": "SPL90024GR0071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA GALICIA JEWISH HERITAGE INSTITUTE",
+   "status": "active",
+   "title": "TO SUPPORT THE THREE YEAR-LONG EDUCATION PROJECT: EDUCATING, REMEMBERING, ACTING"
+  },
+  {
+   "award_id": "SPL90024GR0077",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENHANCING ENGAGEMENT ACTIVITIES IN SUPPORT OF UKRAINE'S ECONOMIC RESILIENCE AND UPSKILLING OF UKRAINIAN REFUGEES IN POLAND"
+  },
+  {
+   "award_id": "SPL90024GR0080",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FUNDACJA SZKOLA Z KLASA",
+   "status": "active",
+   "title": "TO COVER THE COST OF THE PROJECT: \"YOUTH DESIGNING FOR SOCIETY\""
+  },
+  {
+   "award_id": "SPL90023GR0052",
+   "obligated_usd": -374.45,
+   "origin": "State award",
+   "recipient": "FUNDACJA WSPOMAGANIA WSI",
+   "status": "ended",
+   "title": "TO COVER THE COST OF THE PROJECT: BUILDING SUPPORTIVE COMMUNITIES FOR LGBT+ PEOPLE IN RURAL AREAS"
+  },
+  {
+   "award_id": "SPL90023GR0046",
+   "obligated_usd": -1014.35,
+   "origin": "State award",
+   "recipient": "FUNDACJA DAJEMY DZIECIOM SILE",
+   "status": "ended",
+   "title": "COST OF THE PROJECT: LGBT PLUS ME: EMPOWERING POLISH YOUTH AS LGBT+ ALLIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -65437.79,
+  "2026": 173428.74,
+  "2027": 0.0
+ },
+ "obligated_usd": 107990.95,
+ "office": "U.S. EMBASSY WARSAW",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-warsaw/",
+ "window": "FY2025-FY2027"
+}

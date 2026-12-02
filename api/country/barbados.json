@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 0,
+ "country": "Barbados",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1140350.43,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "72053822IO00002",
+   "obligated_usd": 4376442.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "THIS COST-TYPE PIO AGREEMENT WITH UNDP SEEKS TO STRENGTHEN EVIDENCE BASED DECISION MAKING AMONG AGENCIES RESPONSIBLE FOR REDUCING AND RESPONDING TO YOUTH CRIME"
+  },
+  {
+   "award_id": "191NLE24C0001",
+   "obligated_usd": 2731478.04,
+   "origin": "State award",
+   "recipient": "HIVE INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "INL BRIDGETOWN SUPPORT CONTRACT"
+  },
+  {
+   "award_id": "72053822F00002",
+   "obligated_usd": 2599264.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT GROUP ADVISORY SERVICES, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY WOULD BE TO STRENGTHEN THE BUSINESS ENABLING ENVIRONMENT IN OUR AREAS OF RESPONSIBILITY"
+  },
+  {
+   "award_id": "SFEXFA26GR0053",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THIS AWARD WILL ENABLE IOM TO DELIVER RAPID EMERGENCY RESPONSE BY UTILIZING ITS PRE-POSITIONED EMERGENCY SHELTER AND WATER AND SANITATION RELIEF SUPPLIES, STRATEGICALLY STORED AT T"
+  },
+  {
+   "award_id": "72053822M00001",
+   "obligated_usd": 1526148.0,
+   "origin": "Former USAID award",
+   "recipient": "THE CADMUS GROUP LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS POLICY AND REGULATORY REFORM FOR RESILIENCE ACTIVITY (PROSE) TASK ORDER (TO) IS TO SUPPORT NATIONAL GOVERNMENTS WITHIN THE EASTERN AND SOUTHERN CARIBBEAN IN STR"
+  },
+  {
+   "award_id": "SINLEC25LA0063",
+   "obligated_usd": 810000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "UK HIGH COMMISSION CRIMINAL JUSTICE REFORM PROGRAM TO BUILD CAPACITY OF EC JUSTICE OFFICIALS TO STREAMLINE POLICIES AND PROCEDURES INTO AN OPERATIONAL FRAMEWORK ACHIEVING SUSTAINAB"
+  },
+  {
+   "award_id": "19BB2126P0619",
+   "obligated_usd": 39857.0,
+   "origin": "State award",
+   "recipient": "GEM SUPPLIES LLC",
+   "status": "ended",
+   "title": "VENDOR TO PROVIDE AND INSTALL OFFICE IT EQUIPMENT"
+  },
+  {
+   "award_id": "72053823S00004",
+   "obligated_usd": 31556.18,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "TO SOLICIT FOR THE USPSC IN GUYANA"
+  },
+  {
+   "award_id": "19BB2126P0125",
+   "obligated_usd": 19815.9,
+   "origin": "State award",
+   "recipient": "NATIONAL BUSINESS FURNITURE, LLC",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  },
+  {
+   "award_id": "72053822F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BIXAL SOLUTIONS INCORPORATED",
+   "status": "ended",
+   "title": "THE CONTRACTOR WILL PROVIDE TECHNICAL SERVICES TO DESIGN AND CARRY OUT MONITORING, EVALUATION AND LEARNING SERVICES FOR THE USAID/ EASTERN AND SOUTHERN CARIBBEAN REGION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10496797.74,
+  "2026": 2665573.77,
+  "2027": 0.0
+ },
+ "obligated_usd": 13162371.51,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/barbados/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 33,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 33,
+ "largest_awards": [
+  {
+   "award_id": "72061123C00003",
+   "obligated_usd": 19617367.78,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID ZAMBIA INTEGRATED HEALTH IS TO IMPROVE HEALTH OUTCOMES OF ZAMBIANS THROUGH EQUITABLE ACCESS TO HIGH-QUALITY, CLIENT-CENTERED HIV, TB/HIV, MNCH, AND FP/RH SERVI"
+  },
+  {
+   "award_id": "72061121C00006",
+   "obligated_usd": 19581434.3,
+   "origin": "Former USAID award",
+   "recipient": "RIGHT TO CARE ZAMBIA LIMITED",
+   "status": "active",
+   "title": "THE PRIMARY PURPOSE OF USAID MECH IS TO REDUCE HIV MORTALITY, MORBIDITY AND TRANSMISSION BY ACHIEVING THE UNAIDS AND PEPFAR GOAL OF 95/95/95 HIV TREATMENT COVERAGE AND PROVIDING CO"
+  },
+  {
+   "award_id": "72061121C00004",
+   "obligated_usd": 10356310.82,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "ended",
+   "title": "FAMILY HEALTH AND NUTRITION ACTIVITY"
+  },
+  {
+   "award_id": "72061121C00002",
+   "obligated_usd": 6807026.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "USAID/ZAMBIA DRG OFFICE PLANS TO IMPLEMENT ACTIVITIES THAT SUPPORT GOOD GOVERNANCE, SOUND DEMOCRATIC PRINCIPLES AND PROMOTE HUMAN RIGHTS THROUGH CITIZEN ENGAGEMENT AND GOVERNMENT R"
+  },
+  {
+   "award_id": "72061121LA00002",
+   "obligated_usd": 2845020.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "THE USAID OPEN SPACES PROJECT AIMS TO STRENGTHEN THE DEMOCRATIC FOUNDATIONS OF FREEDOM OF SPEECH AND ASSEMBLY, INDEPENDENT AND NEW MEDIA, AND SAFEGUARDING A SPACE FOR ACTIVISTS, HU"
+  },
+  {
+   "award_id": "72061123C00001",
+   "obligated_usd": 2687634.42,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "PASCO IS A COMMODITY DISTRIBUTION PROGRAM WHOSE OBJECTIVE IS TO IMPROVE LIFESAVING COMMODITY AVAILABILITY AT SDPS THROUGH ZAMMSA"
+  },
+  {
+   "award_id": "72061121C00005",
+   "obligated_usd": 2442041.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "ended",
+   "title": "THE PROPOSED ACTIVITY WILL HELP ZAMBIA IMPROVE DOMESTIC REVENUE MOBILIZATION (DRM) AND EXPAND THE FISCAL SPACE FOR PUBLIC SPENDING AND INVESTMENTS IN SERVICE DELIVERY AND POVERTY R"
+  },
+  {
+   "award_id": "72061121CA00001",
+   "obligated_usd": 2025000.0,
+   "origin": "Former USAID award",
+   "recipient": "COALITION HEALTH ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "USAID/ZAMBIA WILL IMPLEMENT A FIVE YEAR, $36"
+  },
+  {
+   "award_id": "72061120C00003",
+   "obligated_usd": 1545640.52,
+   "origin": "Former USAID award",
+   "recipient": "COALITION HEALTH ZAMBIA LIMITED",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO CREATE AN EFFICIENT AND RELIABLE HEALTH SUPPLY CHAIN, SUPPORTED BY A WELL-DESIGNED AND FUNCTIONAL LOGISTICS MANAGEMENT INFORMATION SYSTEM"
+  },
+  {
+   "award_id": "72061119C00002",
+   "obligated_usd": 1415271.78,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "THE SCALING UP NUTRITION PROGRAM IS A CROSS-MINISTRY AND MULTI-DONOR PROGRAM TO REDUCE STUNTING IN ZAMBIA THROUGH IMPLEMENTATION OF THE GOVERNMENT OF THE REPUBLIC OF ZAMBIA (GRZ) 1"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 49098274.21,
+  "2026": 24622094.54,
+  "2027": -0.18
+ },
+ "obligated_usd": 73720368.57,
+ "office": "USAID/ZAMBIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-zambia/",
+ "window": "FY2025-FY2027"
+}

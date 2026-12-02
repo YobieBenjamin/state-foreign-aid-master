@@ -1,0 +1,97 @@
+{
+ "awards": 78,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026F0431",
+   "obligated_usd": 2015518.5,
+   "origin": "State award",
+   "recipient": "NEW SUDAN INSURANCE COMPANY LTD",
+   "status": "active",
+   "title": "LOCALLY EMPLOYED STAFF HEALTH INSURANCE FOR US EMBASSY JUBA, SOUTH SUDAN-OPTION YEAR 3"
+  },
+  {
+   "award_id": "19GE5025F0461",
+   "obligated_usd": 1833701.74,
+   "origin": "State award",
+   "recipient": "ASSURIA GENERAL (GY) INC.",
+   "status": "ended",
+   "title": "LOCALLY EMPLOYED STAFF HEALTH INSURANCE FOR US EMBASSY JUBA, SOUTH SUDAN - OPTION YEAR 2"
+  },
+  {
+   "award_id": "19GE5026F0349",
+   "obligated_usd": 1626702.24,
+   "origin": "State award",
+   "recipient": "BRITAM - COMPANHIA DE SEGUROS DE MOCAMBIQUE, S.A",
+   "status": "active",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0408",
+   "obligated_usd": 1107346.44,
+   "origin": "State award",
+   "recipient": "FIDELITY LIFE MEDICAL AID SOCIETY",
+   "status": "ended",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19GE5025F0445",
+   "obligated_usd": 963237.81,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "ended",
+   "title": "BASE YEAR - STATE, LES  HEALTH IN"
+  },
+  {
+   "award_id": "19UG5026F0033",
+   "obligated_usd": 795645.11,
+   "origin": "State award",
+   "recipient": "JUBILEE HEALTH INSURANCE COMPANY OF UGANDA LIMITED",
+   "status": "active",
+   "title": "LES HEALTH INSURANCE SERVICES-BASE YEAR"
+  },
+  {
+   "award_id": "19GE5026F0150",
+   "obligated_usd": 710881.6,
+   "origin": "State award",
+   "recipient": "RAYNAL ASSURANCES IARD",
+   "status": "active",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19C02026F0315",
+   "obligated_usd": 545155.83,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
+   "status": "ended",
+   "title": "PR15795550: INL HEALTH INSURANCE 03/29/2026-05/28/2026"
+  },
+  {
+   "award_id": "19PK3325F1149",
+   "obligated_usd": 461821.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES"
+  },
+  {
+   "award_id": "19C02025F0746",
+   "obligated_usd": 420307.46,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
+   "status": "ended",
+   "title": "INL HEALTH INSURANCE 04/20/2025-03/28/2026"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8558143.73,
+  "2026": 7448196.05,
+  "2027": 0.0
+ },
+ "obligated_usd": 16006339.78,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-health-insurance-programs/",
+ "sector": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
+ "window": "FY2025-FY2027"
+}

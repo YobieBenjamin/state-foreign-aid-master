@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SHU20022GR0025",
+   "obligated_usd": -532.02,
+   "origin": "State award",
+   "recipient": "MENEDEK -MIGRANSOKAT SEGITO EGYESULET",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP IN SUPPORTING THE EDUCATIONAL INTEGRATION OF REFUGEE AND OTHER MIGRANT CHILDREN INTO THE HUNGARIAN PUBLIC SCHOOL SYSTEM"
+  },
+  {
+   "award_id": "SHU20021GR3021",
+   "obligated_usd": -806.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPERLASER PROJECT FOR THE BALKAN - PROVIDING ACCESS TO ELI FOR SCIENTISTS IN SERBIA, MONTENEGRO, NORTH MACEDONIA, KOSOVO AND BOSNIA-HERZEGOVINA"
+  },
+  {
+   "award_id": "SHU20023GR0037",
+   "obligated_usd": -933.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP IN SUPPORTING LGBTQI+ REFUGEES WHO HAVE FLED UKRAINE TO HUNGARY SINCE RUSSIA'S FULL-SCALE INVASION AS WELL AS LGBTQI+ REFUGEES AND ASYLUM SEEKERS COMING TO HUNG"
+  },
+  {
+   "award_id": "SHU20024GR0061",
+   "obligated_usd": -5227.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FILL A CRITICAL GAP FOR REFUGEES BY SUPPORTING  AN ENGAGING SUMMER CAMP FOR 130 UKRAINIAN REFUGEE CHILDREN IN SUMMER 2024 AND IN THE SECOND STEP, UREC WILL BOLSTER THEIR EDUCATION "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -2271.52,
+  "2026": -5227.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -7498.52,
+ "office": "U.S. EMBASSY BUDAPEST",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-budapest/",
+ "window": "FY2025-FY2027"
+}

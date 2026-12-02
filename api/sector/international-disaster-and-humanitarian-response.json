@@ -1,0 +1,97 @@
+{
+ "awards": 45,
+ "currently_funded": 43,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0105",
+   "obligated_usd": 723073000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "DELIVERY OF LIFE-SAVING FOOD AND NUTRITION ASSISTANCE WHILE IMPROVING COORDINATION, REDUCING FUNDING FRAGMENTATION, AND STRENGTHENING ACCOUNTABILITY AND PERFORMANCE OVERSIGHT"
+  },
+  {
+   "award_id": "SFEXFA26GR0034",
+   "obligated_usd": 435000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED AS ANNEXES 1-4 AND INCORPORATED"
+  },
+  {
+   "award_id": "SFEXFA26CA0102",
+   "obligated_usd": 218744229.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "THE PROJECT AIMS TO SAVE LIVES AND PROTECT THE WELLBEING OF CRISIS-AFFECTED CHILDREN, WOMEN, AND FAMILIES BY DELIVERING TIMELY, EQUITABLE, AND COORDINATED LIFESAVING ASSISTANCE ACR"
+  },
+  {
+   "award_id": "SFEXFA26GR0138",
+   "obligated_usd": 145000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "UN-OCHA POOLED FUND CONTRIBUTION FOR EL SALVADOR, GUATEMALA, HONDURAS, AND CHAD"
+  },
+  {
+   "award_id": "SFEXFA26GR0060",
+   "obligated_usd": 100000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING VENEZUELA POOLED FUND IN RESPONSE TO THE EARTHQUAKES"
+  },
+  {
+   "award_id": "SFEXFA26GR0135",
+   "obligated_usd": 100000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSAL FOR LEBANON AND INCORPORATED IN THIS AGRE"
+  },
+  {
+   "award_id": "SFEXFA26CA0109",
+   "obligated_usd": 70000000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "active",
+   "title": "THE IFRC MACROAWARD FOR RAPID RESPONSE IN CRISIS AND COMPLEXITY IS A USD 70 MILLION HUMANITARIAN ACCELERATION PLATFORM DESIGNED TO REDUCE THE TIME BETWEEN EMERGING CRISES AND THE \n"
+  },
+  {
+   "award_id": "SFEXFA26CA0070",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "CRS/CARITAS CUBA CRISIS-RESPONSE"
+  },
+  {
+   "award_id": "SFEXFA26CA0098",
+   "obligated_usd": 40000000.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "TO PROVIDE EMERGENCY HUMANITARIAN ASSISTANCE IN ORDER TO ALLEVIATE CRITICAL FOOD INSECURITY, HEALTH AND WASH NEEDS OF VULNERABLE POPULATIONS IN CUBA AND MITIGATE THE IMPACTS OF EXT"
+  },
+  {
+   "award_id": "SFEXFA26GR0061",
+   "obligated_usd": 17000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "RESPONSE TO THE 2026 EARTHQUAKES IN VENEZUELA - PROVIDING IMMEDIATE MULTISECTORAL ASSISTANCE TO EARTHQUAKE AFFECTED COMMUNITIES IN VENEZUELA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 2118221750.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 2118221750.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/international-disaster-and-humanitarian-response/",
+ "sector": "INTERNATIONAL DISASTER AND HUMANITARIAN RESPONSE",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 14,
+ "largest_awards": [
+  {
+   "award_id": "72066923C00002",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID LIBERIA ESSA SEEKS TO BUILD A MORE CAPABLE EDUCATION SYSTEM THAT FUNCTIONS BETTER AT COUNTY AND DISTRICT LEVELS TO DRIVE, MEASURE AND INCENTIVIZE DELIVERY OF QUALITY AND INCL"
+  },
+  {
+   "award_id": "7200AA22M00008",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "TO ISSUE AN AWARD FOR A NEW ACTIVITY TITLED \"TEACHING AND LEARNING FOR EXCELLENCE EDUCATION IN THE MIDDLE EAST\" (AKA TALEEM)"
+  },
+  {
+   "award_id": "72012125P00013",
+   "obligated_usd": 72000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CAREER SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72062025P00041",
+   "obligated_usd": 67455.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROCURE CAREER SUPPORT PACKAGE"
+  },
+  {
+   "award_id": "72066025P00022",
+   "obligated_usd": 62973.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOB HELPERS, LLC",
+   "status": "ended",
+   "title": "SERVICES RENDERED FOR USAID_CAREER TRANSITION SERVICES"
+  },
+  {
+   "award_id": "7200AA21C00083",
+   "obligated_usd": 14214.0,
+   "origin": "Former USAID award",
+   "recipient": "THE TRAINING CONNECTION INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE REQUISITION IS TO PROCURE A 5-YEAR (BASE + 4 OPTION YEARS) CONTRACT FOR MENTORING PROGRAM SYSTEM AND SERVICES"
+  },
+  {
+   "award_id": "72027823F50002",
+   "obligated_usd": 1000.0,
+   "origin": "Former USAID award",
+   "recipient": "AL BAHER TRAINING CENTER",
+   "status": "ended",
+   "title": "BPA CALL FOR SUPPLEMENTAL LANGUAGE PROGRAM FOR ELIGIBLE CANDIDATES WITH THE ARABIC LANGUAGE TUTOR AL BAHER TRAINING CENTER"
+  },
+  {
+   "award_id": "72051424P00003",
+   "obligated_usd": -18.26,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FO/DOCS MISSION MEDIA TRAINING AND CRISIS TRAINING FOR 35 USAID STAFF"
+  },
+  {
+   "award_id": "72027824P00022",
+   "obligated_usd": -1364.4,
+   "origin": "Former USAID award",
+   "recipient": "INJAZ FOR DEVELOPMENT AND INVESTMENT CO. LLC",
+   "status": "ended",
+   "title": "FINANCIAL MANAGEMENT OVERVIEW TRAINING"
+  },
+  {
+   "award_id": "72027822F50014",
+   "obligated_usd": -4259.88,
+   "origin": "Former USAID award",
+   "recipient": "GREENLEAF INTEGRATIVE STRATEGIES LLC",
+   "status": "ended",
+   "title": "TO ESTABLISH A BLANKET PURCHASE AGREEMENT CALL WITH GREENLEAF INTEGRATIVE TO PROVIDE INDIVIDUAL COACHING SESSIONS TO SUPPORT USAID/JORDAN MISSION STAFF (AS DETAILED IN THE SOW)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9144725.52,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 9144725.52,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-employment-and-social-svcs-r-and-d-svcs-education-svcs-r-and/",
+ "sector": "EDUCATION, TRAINING, EMPLOYMENT, & SOCIAL SVCS R&D SVCS; EDUCATION SVCS R&D; BASIC RESEARCH",
+ "window": "FY2025-FY2027"
+}

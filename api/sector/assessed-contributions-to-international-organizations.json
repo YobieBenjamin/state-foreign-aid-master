@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0060",
+   "obligated_usd": 83530345.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR 2025-2026 FOR THE NORTH ATLANTIC TREATY ORGANIZATION (NATO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0010",
+   "obligated_usd": 80980738.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR 2024-2025 FOR THE NORTH ATLANTIC TREATY ORGANIZATION (NATO)"
+  },
+  {
+   "award_id": "SACVAC26AC0002",
+   "obligated_usd": 13239990.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "COMPREHENSIVE NUCLEAR TEST BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0001",
+   "obligated_usd": 13160000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAKE A SECOND PAYMENT ON OUR CY2024 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0004",
+   "obligated_usd": 12950924.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS REPRESENTS THE FIRST PAYMENT ON THE CY2025 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACVAC25AC0002",
+   "obligated_usd": 4850126.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO MAKE A SECOND PAYMENT ON OUR CY2024 ASSESSMENT FROM THE PREPARATORY COMMISSION FOR THE COMPREHENSIVE NUCLEAR-TEST-BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SBOIOA26AC0041",
+   "obligated_usd": 4452284.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "2026 ASSESSED CONTRIBUTION FOR 2025-2026 FOR THE CUSTOMS COOPERATION COUNCIL (CCC) - WORLD CUSTOMS ORGANIZATION (WCO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0024",
+   "obligated_usd": 4321779.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR 2024-2025 FOR THE CUSTOMS COOPERATION COUNCIL (CCC) - WORLD CUSTOMS ORGANIZATION (WCO)"
+  },
+  {
+   "award_id": "SACVAC26AC0003",
+   "obligated_usd": 1760010.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "COMPREHENSIVE NUCLEAR TEST BAN TREATY ORGANIZATION"
+  },
+  {
+   "award_id": "SACNCR26AC0001",
+   "obligated_usd": 808265.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR DISARMAMENT AFFAIRS",
+   "status": "ended",
+   "title": "U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 118407368.25,
+  "2026": 105652993.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 224060361.25,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/assessed-contributions-to-international-organizations/",
+ "sector": "ASSESSED CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS",
+ "window": "FY2025-FY2027"
+}

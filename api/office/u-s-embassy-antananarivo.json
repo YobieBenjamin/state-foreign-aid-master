@@ -1,0 +1,97 @@
+{
+ "awards": 21,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MA1026F0024",
+   "obligated_usd": 28708.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES MAY26 - JUL26"
+  },
+  {
+   "award_id": "19MA1026F0052",
+   "obligated_usd": 28169.01,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES AUG26 - OCT26"
+  },
+  {
+   "award_id": "19MA1025F0044",
+   "obligated_usd": 26845.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES AUG25 - OCT25"
+  },
+  {
+   "award_id": "19MA1026F0004",
+   "obligated_usd": 26845.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES NOV25 - JAN26"
+  },
+  {
+   "award_id": "19MA1026F0015",
+   "obligated_usd": 26845.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES FEB26 - APR26"
+  },
+  {
+   "award_id": "SMA10022GR0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSIST WITH A PILOT PROJECT TO HIGHLIGHT THE IMPORTANT ROLE MOSS CAN PLAY IN ADDRESSING AIR QUALITY IN MADAGASCAR AND BUILDING SCIENTIFIC AND COMMUNITY COLLABORATIONS"
+  },
+  {
+   "award_id": "SMA10023GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO CREATE AND OPERATIONALIZE A WEB-BASED PLATFORM FOR DATA COLLECTION AND PUBLICATION OF EXTRACTIVE INDUSTRIES REVENUES IN MADAGASCAR, IN COMPLIANCE WITH THE LATEST INTERNATIONAL S"
+  },
+  {
+   "award_id": "SMA10024GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PURCHASE EQUIPMENT FOR FOOD PRESERVATION"
+  },
+  {
+   "award_id": "SMA10024GR0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO TRAIN VULNERABLE WOMEN AND YOUNG COMORIANS ON ENVIRONMENT AND ENTREPRENEURSHIP AND PURCHASE OF AGRICULTURAL EQUIPMENT AND VARIOUS SEEDS"
+  },
+  {
+   "award_id": "SMA10024GR0047",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PURCHASE MATERIAL, SUPPLIES AND EQUIPMENT FOR SOLAR ENERGY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 20245.64,
+  "2026": 109888.42,
+  "2027": 0.0
+ },
+ "obligated_usd": 130134.06,
+ "office": "U.S. EMBASSY ANTANANARIVO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-antananarivo/",
+ "window": "FY2025-FY2027"
+}

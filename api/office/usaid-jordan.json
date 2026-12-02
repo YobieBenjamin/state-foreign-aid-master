@@ -1,0 +1,97 @@
+{
+ "awards": 102,
+ "currently_funded": 13,
+ "data_date": "2026-12-02",
+ "former_usaid": 102,
+ "largest_awards": [
+  {
+   "award_id": "72027823F00002",
+   "obligated_usd": 16888814.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM INTERNATIONAL INC",
+   "status": "active",
+   "title": "BUILDING WATER INFRASTRUCTURE"
+  },
+  {
+   "award_id": "72027822F00001",
+   "obligated_usd": 16467191.65,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "FAIR COMPETITION PROCUREMENT OPPORTUNITY FOR TASK ORDER 1 UNDER ECONOMIC REFORM ACTIVITY  IDIQ"
+  },
+  {
+   "award_id": "72027824D00001",
+   "obligated_usd": 16000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "unknown",
+   "title": "THE GOAL OF THE HIMAYA ACTIVITY IS TO ENHANCE THE AVAILABILITY AND QUALITY OF ESSENTIAL SERVICE1 AND PROTECTION FOR SURVIVORS OF GENDER-BASED VIOLENCE (GBV) IN JORDAN"
+  },
+  {
+   "award_id": "72027825IO00001",
+   "obligated_usd": 14000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "USAID/JORDAN AIMS TO INCREASE THE CAPACITY AND COMMITMENT OF THE GOVERNMENT OF JORDAN (GOJ) TO BOOST HEALTH OUTCOMES OF FAMILIES AND COMMUNITIES, IMPROVE LEARNING OUTCOMES OF SCHOO"
+  },
+  {
+   "award_id": "72027822C00005",
+   "obligated_usd": 9676413.07,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "active",
+   "title": "WATER EFFICIENCY AND CONSERVATION (WEC) ACTIVITY"
+  },
+  {
+   "award_id": "72027822CA00002",
+   "obligated_usd": 8809975.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "THE INFORMAL LIVELIHOODS ADVANCEMENT ACTIVITY IQLAA IS A FIVE-YEAR ACTIVITY THAT  AIMS TO PUT JORDANIAN MICRO AND SMALL ENTERPRISES (MSES) ON A PATH TO RECOVERY AFTER THE EXTRAORDI"
+  },
+  {
+   "award_id": "72027822F00005",
+   "obligated_usd": 6500000.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "active",
+   "title": "TASK ORDER 2 UNDER ECONOMIC REFORM ACTIVITY IDIQ-ENERGY SECTOR SUPPORT ACTIVITY TO PROVIDE TECHNICAL ASSISTANCE TO THE GOVERNMENT OF JORDAN TO IMPLEMENT THE KINGDOMS ECONOMIC REFOR"
+  },
+  {
+   "award_id": "72027823LA00001",
+   "obligated_usd": 6000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "active",
+   "title": "USAID CIVIC AND POLITICAL STRENGTHENING ACTIVITY (CAPS): THE ACTIVITY WILL HAVE THREE MAIN OBJECTIVES:  1"
+  },
+  {
+   "award_id": "72027822C00004",
+   "obligated_usd": 5500000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "TO CREATE SELF-RELIANT MUNICIPALITIES THROUGH CONTINUED SUPPORT TO SERVICE DELIVERY AND INDEPENDENT REVENUE GENERATION, DOMESTIC RESOURCE MOBILIZATION, AND PROMOTING RESPONSIVENESS"
+  },
+  {
+   "award_id": "72027823CA00003",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE QED GROUP LLC",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS ACTIVITY IS TO INCREASE THE MEANINGFUL PARTICIPATION OF THE YOUTH OF JORDAN, AGED 15-29, WITHIN THEIR COMMUNITIES AND IN THE ECONOMY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 82899783.26,
+  "2026": 50509727.3,
+  "2027": 3181052.87
+ },
+ "obligated_usd": 136590563.43,
+ "office": "USAID/JORDAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-jordan/",
+ "window": "FY2025-FY2027"
+}

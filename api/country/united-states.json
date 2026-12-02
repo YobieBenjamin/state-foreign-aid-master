@@ -1,0 +1,99 @@
+{
+ "awards": 2972,
+ "awards_covering_other_countries": 45,
+ "country": "United States",
+ "currently_funded": 396,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -819117141.03,
+ "former_usaid": 1424,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0022",
+   "obligated_usd": 850000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR THE UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "AIDOAATO1500009",
+   "obligated_usd": 551780881.02,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "IGF::CL::IGF - GHSC IDIQ - MALARIA TASK ORDER"
+  },
+  {
+   "award_id": "AIDOAATO1500007",
+   "obligated_usd": 551069272.86,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::CL::IGF - GHSC IDIQ - HIV/AIDS TO"
+  },
+  {
+   "award_id": "SBOIOA25AC0012",
+   "obligated_usd": 327002414.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR THE CY 2024 UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SAQMIP25GR0022",
+   "obligated_usd": 315860780.03,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT NED WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "SAQMMA26GR0011",
+   "obligated_usd": 315000000.0,
+   "origin": "State award",
+   "recipient": "NATIONAL ENDOWMENT FOR DEMOCRACY",
+   "status": "active",
+   "title": "THIS CORE FUNDING WILL SUPPORT THE NED 'S WORLDWIDE PROJECTS PER THE NED ACT"
+  },
+  {
+   "award_id": "19AQMM24F0570",
+   "obligated_usd": 265136052.35,
+   "origin": "State award",
+   "recipient": "MINBURN TECHNOLOGY GROUP, LLC",
+   "status": "active",
+   "title": "MICROSOFT LICENSES"
+  },
+  {
+   "award_id": "7200AA24C00092",
+   "obligated_usd": 264610314.94,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "STRENGTHENING INFECTIOUS DISEASE DETECTION SYSTEM (STRIDES) ACTIVITY"
+  },
+  {
+   "award_id": "SAQMMA26CA0036",
+   "obligated_usd": 250500000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "active",
+   "title": "DELIVER COST-EFFECTIVE, HIGH-QUALITY INTEGRATED HEALTH SERVICES THROUGH STRENGTHENED COMMUNITY AND FACILITY-BASED HEALTH WORKERS USING FAITH- AND COMMUNITY-BASED PLATFORMS, WITH A "
+  },
+  {
+   "award_id": "SAQMMA26CA0353",
+   "obligated_usd": 156713782.0,
+   "origin": "State award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "TO SUSTAIN MALARIA VECTOR CONTROL, HIV PREVENTION AND TREATMENT AND LAB STRENGTHENING ACTIVITIES ACROSS 14 PRIORITY COUNTRIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4343881043.32,
+  "2026": 3760647493.5,
+  "2027": 5949262.92
+ },
+ "obligated_usd": 8110477799.74,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/united-states/",
+ "window": "FY2025-FY2027"
+}

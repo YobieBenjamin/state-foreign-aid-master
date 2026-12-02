@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MU3025F0026",
+   "obligated_usd": 342766.94,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-HR-METLIFE TASK ORDER (SEP 01, 2025- NOV 30, 2025)"
+  },
+  {
+   "award_id": "19MU3025F0006",
+   "obligated_usd": 327851.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-HR-METLIFE TASK ORDER (DEC 01, 2024- FEB 28, 2025)"
+  },
+  {
+   "award_id": "19MU3025F0015",
+   "obligated_usd": 312055.04,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-HR-METLIFE TASK ORDER (MAR 01, 2025- MAY 31, 2025)"
+  },
+  {
+   "award_id": "19MU3025F0017",
+   "obligated_usd": 248400.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT| DTO| OOREDOO OPTION YEAR 2 MOBILE PHONE CONTRACT"
+  },
+  {
+   "award_id": "19MU3026F0016",
+   "obligated_usd": 232592.73,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-DT-THIRD OPTION YEAR OOREDOO TELECOM CONTRACT 2026"
+  },
+  {
+   "award_id": "19MU3024F0022",
+   "obligated_usd": 2455.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-HRO-METLIFE TASK ORDER (JUNE 01, 2024 - AUGUST 31, 2024)"
+  },
+  {
+   "award_id": "19MU3024F0026",
+   "obligated_usd": 2250.08,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-HR-METLIFE TASK ORDER (SEP 01, 2024- NOV 30, 2024)"
+  },
+  {
+   "award_id": "19MU3024F0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MCT-IRM-MOBILE COMMUNICATION MAY 1,2024 TO APRIL 30, 2025"
+  },
+  {
+   "award_id": "SMU30023GR0002",
+   "obligated_usd": -14924.64,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE OMAN AMERICAN BUSINESS CENTER SEEKS TO PARTNER WITH THE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1218949.23,
+  "2026": 234497.25,
+  "2027": 0.0
+ },
+ "obligated_usd": 1453446.48,
+ "office": "U.S. EMBASSY MUSCAT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-muscat/",
+ "window": "FY2025-FY2027"
+}

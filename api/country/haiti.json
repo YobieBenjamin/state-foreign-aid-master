@@ -1,0 +1,99 @@
+{
+ "awards": 193,
+ "awards_covering_other_countries": 3,
+ "country": "Haiti",
+ "currently_funded": 44,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -18016100.24,
+ "former_usaid": 78,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0044",
+   "obligated_usd": 102649625.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS SUPPORT OFFICE IN HAITI (UNSOH)"
+  },
+  {
+   "award_id": "SBOIOA26AC0018",
+   "obligated_usd": 67832175.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS SUPPORT OFFICE IN HAITI (UNSOH)"
+  },
+  {
+   "award_id": "19AQMM24F0009",
+   "obligated_usd": 14636716.21,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "active",
+   "title": "INL HAITI HNP TRAINING, LOGISTICAL, AND FACILITIES SUPPORT"
+  },
+  {
+   "award_id": "SAQMMA26GR0245",
+   "obligated_usd": 12183275.0,
+   "origin": "State award",
+   "recipient": "THE FRIENDS OF ACTED INC",
+   "status": "active",
+   "title": "PROVIDE LIFE-SAVING ASSISTANCE TO IDPS AND HOST COMMUNITIES IN THE OUEST, ARTIBONITE AND CENTRE DEPARTMENTS TO REDUCE MORTALITY AND MORBIDITY AMONG CRISIS-AFFECTED POPULATIONS IN H"
+  },
+  {
+   "award_id": "SFEXFA26VC0134",
+   "obligated_usd": 10628429.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "RETURN AND REINTEGRATION ASSISTANCE FOR MIGRANTS"
+  },
+  {
+   "award_id": "72052123N00001",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "USAID/HAITI - CITIZEN SECURITY PROGRAM"
+  },
+  {
+   "award_id": "19AQMM22C0072",
+   "obligated_usd": 9963718.52,
+   "origin": "State award",
+   "recipient": "SHIELDS POINT LLC",
+   "status": "ended",
+   "title": "HAITIAN NATIONAL POLICE SUPPORT"
+  },
+  {
+   "award_id": "19AQMM26C0590",
+   "obligated_usd": 9789276.85,
+   "origin": "State award",
+   "recipient": "SHIELDS POINT LLC",
+   "status": "active",
+   "title": "THIS CONTRACT WILL ACQUIRE SUBJECT MATTER EXPERTISE AND LOGISTICAL SUPPORT FOR INL IN HAITI"
+  },
+  {
+   "award_id": "720BHA24IO00049",
+   "obligated_usd": 9502211.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE EMERGENCY ASSISTANCE TO FOOD-INSECURE CRISIS-AFFECTED HAITIANS, INCLUDING NUTRITION ASSISTANCE TO TARGETED GROUPS, BEFORE, DURING, AND AFTER"
+  },
+  {
+   "award_id": "SFEXFA26CA0191",
+   "obligated_usd": 9344000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "FIVE-YEAR HAITI RESILIENCE AND FOOD SECURITY ACTIVITY TO HELP IMPROVE AND SUSTAIN VULNERABLE POPULATIONS' FOOD AND NUTRITION SECURITY IN THE NORTH EAST AND SOUTH DEPARTMENTS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 124158545.54,
+  "2026": 336326596.67,
+  "2027": 5846634.69
+ },
+ "obligated_usd": 466331776.9,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/haiti/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "72062322C00001",
+   "obligated_usd": 9800000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "LOCALLY LEGITIMATE STABILIZATION-LLS"
+  },
+  {
+   "award_id": "72062322FA00002",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "TRADEMARK AFRICA",
+   "status": "active",
+   "title": "TO SUPPORT EAST AFRICA’S RECOVERY FROM THE ECONOMIC IMPACTS OF COVID-19 BY ACCELERATING  POLICY REFORM AND   ENHANCING BUSINESS COMPETITIVENESS, GROWTH, INVESTMENT, AND JOB   CREAT"
+  },
+  {
+   "award_id": "72062321LA00001",
+   "obligated_usd": 2600000.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "RESILIENCE POPULATION-LEVEL MEASUREMENT ACTIVITY"
+  },
+  {
+   "award_id": "72062323S00001",
+   "obligated_usd": 154374.05,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRE U"
+  },
+  {
+   "award_id": "72064923S00003",
+   "obligated_usd": 46047.58,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RESIDENT HIRE U"
+  },
+  {
+   "award_id": "72062324F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTEGRA GOVERNMENT SERVICES INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "FTF PROJECT EVALUATION FOR PROGRAM DEVELOPMENT AND LEARNING (PD&L)"
+  },
+  {
+   "award_id": "72062324F00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ME&A, INC.",
+   "status": "ended",
+   "title": "USAID/KENYA AND EAST AFRICA YETU INITIATIVE ENDLINE EVALUATION"
+  },
+  {
+   "award_id": "72062322S00003",
+   "obligated_usd": -18000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE SENIOR TRADE ADVISOR WILL SERVE AS A TECHNICAL SPECIALIST FOR OEGI ON TRADE ISSUES INCLUDING TRADE AGREEMENTS, TARIFFS AND NON-TARIFF BARRIERS, REGIONAL INTEGRATION, TRADE POLI"
+  },
+  {
+   "award_id": "72062320S00001",
+   "obligated_usd": -18022.7,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HIRE AN EXISTING OFFSHORE HIRE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 16564398.93,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 16564398.93,
+ "office": "AMERICAN EMBASSY-NAIROBI/USAID/KEA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-nairobi-usaid-kea/",
+ "window": "FY2025-FY2027"
+}

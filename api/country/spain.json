@@ -1,0 +1,83 @@
+{
+ "awards": 8,
+ "awards_covering_other_countries": 0,
+ "country": "Spain",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -202402.24,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0128",
+   "obligated_usd": 2350000.0,
+   "origin": "State award",
+   "recipient": "PRODIE SANTE HUMAN RESOURCE CONSULTANCY CO",
+   "status": "active",
+   "title": "TO PROTECT CUBAN MEDICAL PROFESSIONALS FROM FORCED LABOR AND EXPLOITATION BY EXPANDING ACCESS TO ETHICAL EMPLOYMENT CREDIBLE CREDENTIAL VERIFICATION DURABLE LAWFUL RESIDENCE AND SU"
+  },
+  {
+   "award_id": "SOESCI26AC0013",
+   "obligated_usd": 483317.56,
+   "origin": "State award",
+   "recipient": "COMISION INTERNACIONAL PARA LA CONSERVACION DEL ATUN ATLANTICO",
+   "status": "ended",
+   "title": "FY26 ICCAT (INTERNATIONAL COMMISSION FOR THE CONSERVATION OF ATLANTIC TUNAS) ASSESSED CONTRIBUTION PAYMENT AND EBCD"
+  },
+  {
+   "award_id": "SOESCI25AC0011",
+   "obligated_usd": 365000.0,
+   "origin": "State award",
+   "recipient": "COMISION INTERNACIONAL PARA LA CONSERVACION DEL ATUN ATLANTICO",
+   "status": "ended",
+   "title": "FY25 ICCAT (INTERNATIONAL COMMISSION FOR THE CONSERVATION OF ATLANTIC TUNAS) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SOESCI25VC0033",
+   "obligated_usd": 160000.0,
+   "origin": "State award",
+   "recipient": "COMISION INTERNACIONAL PARA LA CONSERVACION DEL ATUN ATLANTICO",
+   "status": "ended",
+   "title": "ICCAT (INTERNATIONAL COMMISSION FOR THE CONSERVATION OF ATLANTIC TUNAS) VOLUNTARY CONTRIBUTION PAYMENT FOR FY25 - EXTRA BUDGETARY FUNDS"
+  },
+  {
+   "award_id": "SSP50026GR0014",
+   "obligated_usd": 65000.0,
+   "origin": "State award",
+   "recipient": "DIPUTACION PROVINCIAL DE MALAGA",
+   "status": "active",
+   "title": "PRESERVE, DOCUMENT, AND MAKE ACCESSIBLE HISTORICAL AND INTERPRETIVE MATERIALS RELATED TO BERNARDO DE GALVEZ AND SPAIN 'S CONTRIBUTION TO THE INDEPENDENCE OF THE UNITED STATES IN CO"
+  },
+  {
+   "award_id": "SOESCI26VC0029",
+   "obligated_usd": 47000.0,
+   "origin": "State award",
+   "recipient": "COMISION INTERNACIONAL PARA LA CONSERVACION DEL ATUN ATLANTICO",
+   "status": "ended",
+   "title": "ICCAT (INTERNATIONAL COMMISSION FOR THE CONSERVATION OF ATLANTIC TUNAS) VOLUNTARY CONTRIBUTION PAYMENT FOR FY26 - EXTRA BUDGETARY FUNDS"
+  },
+  {
+   "award_id": "72051924F50020",
+   "obligated_usd": 6348.37,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "REQUEST FOR BPA CALL ORDER TO PROVIDE SUPPORT UNDER THE FOLLOWING CATEGORIES: 1) PROCUREMENT AND CONTRACT MANAGEMENT SUPPORT SERVICES; 2) HUMAN RESOURCES MANAGEMENT SUPPORT SERVICE"
+  },
+  {
+   "award_id": "SLMAQM18CA2016",
+   "obligated_usd": -116246.17,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "ended",
+   "title": "TO DEVELOP A MECHANISM THAT WILL DESIGN AND IMPLEMENT GLOBAL PROJECTS TO ADVANCE HUMAN RIGHTS AND DEMOCRACY THROUGH PRIVATE ENTERPRISE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 415102.2,
+  "2026": 2945317.56,
+  "2027": 0.0
+ },
+ "obligated_usd": 3360419.76,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/spain/",
+ "window": "FY2025-FY2027"
+}

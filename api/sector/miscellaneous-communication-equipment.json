@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "72MC1024C00007",
+   "obligated_usd": 683012.83,
+   "origin": "Former USAID award",
+   "recipient": "EXPLORE DIGITS INC",
+   "status": "ended",
+   "title": "8(A) DIRECTED AWARD TO EXPLORE DIGITS TO PROVIDE VIRTRU IMPLEMENTATION SUPPORT"
+  },
+  {
+   "award_id": "19CS8026P0729",
+   "obligated_usd": 107377.53,
+   "origin": "State award",
+   "recipient": "MOTOROLA SOLUTIONS, INC.",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19C01527P0024",
+   "obligated_usd": 64772.58,
+   "origin": "State award",
+   "recipient": "ENFORCEMENT TECHNOLOGY GROUP INC",
+   "status": "ended",
+   "title": "37/DIASE/CRISIS RESPONSE EQUIPMENT FOR ANTI-KIDNAPPING/1126"
+  },
+  {
+   "award_id": "19CS8026P0779",
+   "obligated_usd": 46291.0,
+   "origin": "State award",
+   "recipient": "FALCOM, LLC",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19MX9025P0062",
+   "obligated_usd": 45650.47,
+   "origin": "State award",
+   "recipient": "TECNOLOGIA EN SISTEMAS DE APOYO",
+   "status": "ended",
+   "title": "IN23MX66- RADIOS FOR FBI VETTED UNIT_AWARD"
+  },
+  {
+   "award_id": "19JM3725P0244",
+   "obligated_usd": 13096.09,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - PURCHASE OF COMPUTERS"
+  },
+  {
+   "award_id": "191NLE24P0134",
+   "obligated_usd": 2000.0,
+   "origin": "State award",
+   "recipient": "KIJERO, LLC",
+   "status": "ended",
+   "title": "INL SARAJEVO CAR CAMERAS & TABLETS"
+  },
+  {
+   "award_id": "19MZ5024P1103",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MAINLAND SUPPLY, INC",
+   "status": "ended",
+   "title": "USAID - IT ACCESSORIES Q4"
+  },
+  {
+   "award_id": "72038824P00063",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SATTRANS USA, LLC",
+   "status": "ended",
+   "title": "17 UNITS OF SAT PHONE RENEWAL SERVICE FOR A YEAR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 743759.39,
+  "2026": 153668.53,
+  "2027": 64772.58
+ },
+ "obligated_usd": 962200.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-communication-equipment/",
+ "sector": "MISCELLANEOUS COMMUNICATION EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

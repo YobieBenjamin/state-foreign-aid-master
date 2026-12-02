@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 14,
+ "largest_awards": [
+  {
+   "award_id": "72068324CA00002",
+   "obligated_usd": 5460753.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE ACTIVITY IS TO INCREASE SAFE AND EQUITABLE NON-FORMAL LEARNING OPPORTUNITIES FOR OUT-OF-SCHOOL YOUTH TO DEVELOP THE FOUNDATIONAL OR VOCATIONAL SKILLS NEEDED TO T"
+  },
+  {
+   "award_id": "72068324GR00002",
+   "obligated_usd": 600000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": ": HHS AFFECTED BY FLOODING IN MARADI AND DOSSO REGIONS LIVE IN DIGNIFIED AND SECURE SHELTERS WITH THEIR BASIC NEEDS MET     CRS WILL WORK WITH LOCAL PARTNER CARITAS DEVELOPMENT NIG"
+  },
+  {
+   "award_id": "72068324GR00001",
+   "obligated_usd": 400000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "HHS AFFECTED BY FLOODING IN MARADI AND DOSSO REGIONS LIVE IN DIGNIFIED AND SECURE SHELTERS WITH THEIR BASIC NEEDS MET     CRS WILL WORK WITH LOCAL PARTNER CARITAS DEVELOPMENT NIGER"
+  },
+  {
+   "award_id": "72068325S00002",
+   "obligated_usd": 220614.07,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SOLICITATION FOR A US/TCN PSC OFFSHORE HIRE GLOBAL HEALTH SECURITY SENIOR ADVISOR GS-14 IN NIGER"
+  },
+  {
+   "award_id": "72068324S00001",
+   "obligated_usd": 177820.38,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE A US PERSONAL SERVICE CONTRACTOR OR THIRD COUNTRY NATIONAL AS SENIOR HUMANITARIAN PROGRAM OFFICER AT GS-13 LEVEL AT USAID/NIGER'S BUREAU FOR HUMANITARIAN ASSISTANCE"
+  },
+  {
+   "award_id": "72068325P00005",
+   "obligated_usd": 42210.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT EXTENSION FOR IT SYSTEMS' MANAGER"
+  },
+  {
+   "award_id": "72068325P00007",
+   "obligated_usd": 38830.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "IT CONSULTANT - ASSOUA ASSOUMOU"
+  },
+  {
+   "award_id": "72068325P00001",
+   "obligated_usd": 35450.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "IT CONSULTANT - ASSOUA ASSOUMOU"
+  },
+  {
+   "award_id": "72068324F50001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "ASSISTANCE 201 COURSE (IN PERSON) FOR USAID NIGER"
+  },
+  {
+   "award_id": "72068324P00013",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHARISSE AKUA ADAMSON",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO PROCURE THE SERVICES OF A QUALIFIED CONTRACTOR TO PROVIDE PROFESSIONAL SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 6975677.45,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 6975677.45,
+ "office": "USAID/NIGER",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-niger/",
+ "window": "FY2025-FY2027"
+}

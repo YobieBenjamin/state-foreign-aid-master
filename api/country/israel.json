@@ -1,0 +1,99 @@
+{
+ "awards": 140,
+ "awards_covering_other_countries": 3,
+ "country": "Israel",
+ "currently_funded": 14,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -17502279.17,
+ "former_usaid": 56,
+ "largest_awards": [
+  {
+   "award_id": "72029423CA00006",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL COMMUNITIES, INC.",
+   "status": "ended",
+   "title": "THE PIONEERS RAEDAT ACTIVITY"
+  },
+  {
+   "award_id": "SPRMCO26GR0058",
+   "obligated_usd": 6500000.0,
+   "origin": "State award",
+   "recipient": "UNITED ISRAEL APPEAL, INC.",
+   "status": "ended",
+   "title": "TO RESPOND EFFECTIVELY TO THE EMERGENCY AND ONGOING MATERIAL ASSISTANCE NEEDS OF JEWISH HUMANITARIAN MIGRANTS FROM THE FORMER SOVIET UNION, EASTERN EUROPE, AFRICA, THE NEAR EAST AN"
+  },
+  {
+   "award_id": "SPRMCO25GR0003",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED ISRAEL APPEAL, INC.",
+   "status": "ended",
+   "title": "TO RESPOND EFFECTIVELY TO THE EMERGENCY AND ONGOING MATERIAL ASSISTANCE NEEDS OF JEWISH HUMANITARIAN MIGRANTS FROM THE FORMER SOVIET UNION, EASTERN EUROPE, AFRICA, THE NEAR EAST AN"
+  },
+  {
+   "award_id": "19GE5026F7025",
+   "obligated_usd": 4205651.58,
+   "origin": "State award",
+   "recipient": "PRO-TELLIGENT, LLC",
+   "status": "active",
+   "title": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME"
+  },
+  {
+   "award_id": "19GE5027F0010",
+   "obligated_usd": 2208751.9,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "active",
+   "title": "SUPPORT CONTRACT"
+  },
+  {
+   "award_id": "19GE5024C0015",
+   "obligated_usd": 2200756.8,
+   "origin": "State award",
+   "recipient": "PRO-TELLIGENT, LLC",
+   "status": "ended",
+   "title": "ACQUISITION OF SERVICES FOR JUSTICE SECTOR ASSISTANCE PROGRAM (JSAP) ON BEHALF OF U"
+  },
+  {
+   "award_id": "19GE5026F0006",
+   "obligated_usd": 2066982.36,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "SUPPORT SERVICES FOR PASF"
+  },
+  {
+   "award_id": "72029422FA00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIETY OF FRIENDS OF THE EDITH WOLFSON MEDICAL CENTER ASSOCIATION",
+   "status": "active",
+   "title": "ADVANCED TRAUMA CARE SUPPORT"
+  },
+  {
+   "award_id": "SIS70025GR0016",
+   "obligated_usd": 1656885.0,
+   "origin": "State award",
+   "recipient": "THE WILLIAM FOXWELL ALBRIGHT INSTITUTE OF ARCHAEOLOGICAL RESEARCH IN JERUSALEM",
+   "status": "active",
+   "title": "ADVANCE THE PRESERVATION AND PROTECTION OF THE CULTURAL HERITAGE IN ISRAEL VIA PROJECTS THAT IMPROVE THE STATES OF CONSERVATION OF ARCHEOLOGICAL SITES, HISTORIC SITES AND ARCHIVES "
+  },
+  {
+   "award_id": "191NLE22F7052",
+   "obligated_usd": 1032609.34,
+   "origin": "State award",
+   "recipient": "TOTALLY JOINED FOR ACHIEVING COLLABORATIVE TECHNIQUES (TJFACT), LLC",
+   "status": "active",
+   "title": "BPA CALL AWARD FOR THE SERVICES OF A JUSTICE ADVISOR IN JERUSALEM AND WEST BANK FOR THE INL SECTION AT THE US EMBASSY WITH A PERIOD OF PERFORMANCE 21-SEPT-2022 THROUGH 20-SEPT-2023"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 10358655.42,
+  "2026": 12627133.22,
+  "2027": 2208751.9
+ },
+ "obligated_usd": 25194540.54,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/israel/",
+ "window": "FY2025-FY2027"
+}

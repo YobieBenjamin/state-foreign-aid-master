@@ -1,0 +1,99 @@
+{
+ "awards": 81,
+ "awards_covering_other_countries": 0,
+ "country": "Madagascar",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -15546328.46,
+ "former_usaid": 57,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00162",
+   "obligated_usd": 3149000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO APPROVE A NEW AWARD TO UNICEF FOR EMERGENCY NUTRITION WORK IN MADAGASCAR AND OBLIGATE $3"
+  },
+  {
+   "award_id": "72068722IO00001",
+   "obligated_usd": 2400000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "USAID RINDRA PROGRAM FOR THE PROVISION OF ASSISTANCE TO THE IMPLEMENTER IN SUPPORTING THE GOVERNMENT OF MADAGASCAR TO ACHIEVE ENHANCED ACCOUNTABILITY AND EFFECTIVENESS TO THE MALAG"
+  },
+  {
+   "award_id": "72068723CA00001",
+   "obligated_usd": 1454964.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "FOUNDATIONAL SKILLS FOR A BETTER FUTURE OR USAID LOVA"
+  },
+  {
+   "award_id": "SPRMCO26GR0054",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS GRANT TO THE WORLD FOOD PROGRAMME (WFP) IS TO ENHANCE HUMANITARIAN LOGISTICS AFTER TROPICAL CYCLONE GEZANI IN MADAGASCAR"
+  },
+  {
+   "award_id": "72068725S00002",
+   "obligated_usd": 214294.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE A USPSC DOC ADVISOR AT GS-14 LEVEL"
+  },
+  {
+   "award_id": "72068724S00001",
+   "obligated_usd": 207396.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE SENIOR DIGITAL HEALTH ADVISOR SERVES AS AN EXPERT ADVISOR AND TECHNICAL AUTHORITYIN HPN OFFICE, USAID/MADAGASCAR, ON COMPLEX AND PRECEDENT-SETTING PROGRAMMATIC AND POLICY ISSUE"
+  },
+  {
+   "award_id": "72068721S00001",
+   "obligated_usd": 205933.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RECRUITMENT OF PMI ADVISOR FOR FIVE YEARS AT GRADE GS14"
+  },
+  {
+   "award_id": "72068725S00003",
+   "obligated_usd": 173735.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRING A SIX-MONTH USPSC CONTRACTING OFFICER IN USAID MADAGASCAR"
+  },
+  {
+   "award_id": "72068724S00004",
+   "obligated_usd": 138934.92,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC SENIOR DEVELOPMENT ADVISOR WITH USAID MADAGASCAR"
+  },
+  {
+   "award_id": "72068724S00002",
+   "obligated_usd": 114629.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT WITH A USPSC WATER & SANITATION ADVISOR, GS-13 WITH USAID/MADAGASCAR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -10336492.79,
+  "2026": 3556659.34,
+  "2027": 0.0
+ },
+ "obligated_usd": -6779833.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/madagascar/",
+ "window": "FY2025-FY2027"
+}

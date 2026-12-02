@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72MC1020N00011",
+   "obligated_usd": 383055.69,
+   "origin": "Former USAID award",
+   "recipient": "COPPER RIVER INFORMATION TECHNOLOGY, LLC",
+   "status": "ended",
+   "title": "FIREEYE PRODUCTS"
+  },
+  {
+   "award_id": "191NLE19P0038",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OPEN TEXT INC.",
+   "status": "ended",
+   "title": "OPENTEXT METASTORM LICENSES FOR THE INL BUREAU"
+  },
+  {
+   "award_id": "72MC1020C00012",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "EAGLE HARBOR SOLUTIONS LLC",
+   "status": "ended",
+   "title": "ARCGIS LICENSES IN SUPPORT OF THE DIS PROJECT"
+  },
+  {
+   "award_id": "72MC1020N00004",
+   "obligated_usd": -81.06,
+   "origin": "Former USAID award",
+   "recipient": "ADG-REI TECHNOLOGY VENTURES, LLC",
+   "status": "ended",
+   "title": "DIS CONTINUATION OF SERVICES"
+  },
+  {
+   "award_id": "72001G20P00011",
+   "obligated_usd": -3890.62,
+   "origin": "Former USAID award",
+   "recipient": "WEST PUBLISHING CORPORATION",
+   "status": "ended",
+   "title": "CLEAR SUBSCRIPTION (RENEWAL)"
+  },
+  {
+   "award_id": "72MC1020N00005",
+   "obligated_usd": -325784.31,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "THIS IS A NO COST ACTION TO AWARD THE CISCO BPA TO COUNTER TRADE PRODUCTS PER THE ATTACHED PRICE MATRIX UNDER RFQ NO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 53380.76,
+  "2026": -81.06,
+  "2027": 0.0
+ },
+ "obligated_usd": 53299.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-web-based-subscription/",
+ "sector": "IT AND TELECOM- WEB-BASED SUBSCRIPTION",
+ "window": "FY2025-FY2027"
+}

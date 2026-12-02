@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SNI01423GR0045",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL COUNCIL ON MONUMENTS AND SITES IN NIGERIA",
+   "status": "ended",
+   "title": "TO PROMOTE COLLABORATIONS IN DOCUMENTING, CONSERVING, AND IMPROVING THE CULTURAL HERITAGE OF THE SUKUR THROUGH INFRASTRUCTURE ENHANCEMENTS TO ADDRESS THE THREAT OF TERRORIST ATTACK"
+  },
+  {
+   "award_id": "SNI01424GR0073",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MOREHOUSE COLLEGE INC",
+   "status": "ended",
+   "title": "CONDUCT A THREE-PHASE CULTURAL PRESERVATION PROCESS OF 50 ETHNOLINGUISTIC CULTURES IN NIGERIA MIDDLE BELT, PRODUCE EXTENSIVE AUDIOVISUAL DOCUMENTATION OF INTANGIBLE CULTURAL HERITA"
+  },
+  {
+   "award_id": "SNI01424GR0076",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WATERWINS COMMUNITY DEVELOPMENT ASSOCIATION",
+   "status": "ended",
+   "title": "ECONOMIC DIVERSIFICATION AND THE CREATION OF OPPORTUNITIES FOR IMPROVED LIVELIHOODS, JOB AND WEALTH CREATION THROUGH IMPROVED SURFACE IRRIGATION AND WATER ACCESS"
+  },
+  {
+   "award_id": "SNI01424GR0078",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UMUCHUKWU SELF-HELP GROUP",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PROJECT IS TO IMPROVE ECONOMIC PRODUCTIVITY IN THE COMMUNITY, COMBAT HUNGER/POVERTY, AND REDUCE POST-HARVEST LOSSES THROUGH THE INSTALLATION OF A COMBINED MICRO"
+  },
+  {
+   "award_id": "SNI01424GR0079",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE CENTRE FOR FAMILY HEALTH INITIATIVES",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS PROJECT IS TO EMPOWER WOMEN AND YOUTH, ENHANCE COMMUNITY BUSINESS, AND PROMOTE FINANCIAL LITERACY IN THE COMMUNITY THROUGH THE IMPLEMENTATION OF GROUNDNUT OIL P"
+  },
+  {
+   "award_id": "SNI01424GR0050",
+   "obligated_usd": -7.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FACILITATE AT 15,000 REFERRALS TO LOCAL HEALTH FACILITIES, OSS, OR YOUTH RESPONSE LOCATIONS FOR HIV TESTING AND TREATMENT WITHIN ONE YEAR"
+  },
+  {
+   "award_id": "SNI01424GR0071",
+   "obligated_usd": -2704.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO BRIDGE THE GAP IN HIV EDUCATION AND SERVICE DELIVERY AMONG ADOLESCENTS AND YOUNG KEY POPULATIONS (AYKP) AGED 15-24 IN LAGOS STATE, NIGERIA"
+  },
+  {
+   "award_id": "SNI01424GR0054",
+   "obligated_usd": -2995.34,
+   "origin": "State award",
+   "recipient": "GATEFIELD NIG LTD",
+   "status": "ended",
+   "title": "THEY AIMED AT ENHANCING THE COMPREHENSIVE KNOWLEDGE OF HIV PREVENTION AND INCREASING THE RATES OF HIV TESTING AMONG ADOLESCENT AND YOUTH 15-24, WITHIN PRIORITY POPULATIONS"
+  },
+  {
+   "award_id": "SNI01424GR0062",
+   "obligated_usd": -4000.0,
+   "origin": "State award",
+   "recipient": "CARITAS FOUNDATION FOR JUSTICE AND PEACE GBOKO",
+   "status": "ended",
+   "title": "PROJECT TO LEVERAGE THE USAGE OF MOBILE DEVICES AND SOCIAL MEDIA AMONG YOUNG PEOPLE TO IMPROVE ACCESS TO COMPREHENSIVE HIV SERVICES AND CREATION OF  MOBILE CARE APP"
+  },
+  {
+   "award_id": "SNI01424GR0069",
+   "obligated_usd": -5578.36,
+   "origin": "State award",
+   "recipient": "PREMIUM CARE INITIATIVE (PCI)",
+   "status": "ended",
+   "title": "TO INCREASE ACCESS TO QUALITY, CONCISE, AND ACCURATE HIV AND HEALTH-RELATED MESSAGING FOR ADOLESCENTS AND YOUNG PERSONS (AYP) AND KEY POPULATIONS (KP) BY LEVERAGING VIRTUAL SPACES "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -11518.59,
+  "2026": -63234.39,
+  "2027": 0.0
+ },
+ "obligated_usd": -74752.98,
+ "office": "DEPT OF STATE, GSO OFFICE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/dept-of-state-gso-office/",
+ "window": "FY2025-FY2027"
+}

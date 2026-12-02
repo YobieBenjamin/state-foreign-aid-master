@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19KZ2025P0240",
+   "obligated_usd": 39490.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DIPLOMATIC POUCH SHIPPING OF USAID/RMCA'S OFFICIAL RECORDS"
+  },
+  {
+   "award_id": "SKZ20023CA0006",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OBYEDINENIE YURIDICHESKIKH LITS V FORME ASSOTSIATSII UCHITELEI I PREPODOVATELEI ANGLIISKOGO YAZYKA RESPUBLIKI KAZAKHSTAN",
+   "status": "ended",
+   "title": "TO IMPLEMENT THE ENGLISH ACCESS MICROSCHOLARSHIP PROGRAM AIMED AT PROVIDING A FOUNDATION OF ENGLISH LANGUAGE SKILLS TO 30 STUDENTS AGED 13-15 FROM ECONOMICALLY DISADVANTAGED FAMILI"
+  },
+  {
+   "award_id": "SKZ20023CA0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TALGAR MARATHON",
+   "status": "ended",
+   "title": "INCREASE ENGLISH LANGUAGE SKILLS OF APPROXIMATELY 30 TALENTED TEENAGERS FROM ECONOMICALLY DISADVANTAGED SECTORS AT 1 SITE (TALGAR) THROUGH AFTER-SCHOOL CLASSES AND INTENSIVE SESSIO"
+  },
+  {
+   "award_id": "SKZ20023CA0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OO ZHMABYL ZHASTARY",
+   "status": "ended",
+   "title": "CONDUCT ENGLISH LANGUAGE COURSES FOR APPROXIMATELY 30 BRIGHT STUDENTS IN TARAZ UNDER THE ACCESS PROGRAM"
+  },
+  {
+   "award_id": "SKZ20023GR0004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VLAST MEDIA GROUP",
+   "status": "ended",
+   "title": "TRAIN APPROXIMATELY 15 REGIONAL MEDIA PROFESSIONALS IN MEDIA ETHICS, FACT-CHECKING AND OTHER MEDIA SKILLS AND INVESTIGATIVE JOURNALISM, IMPROVE THEIR OUTLETS' EDITORIAL PRACTICES A"
+  },
+  {
+   "award_id": "SKZ20024CA0054",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PUBLIC ASSOCIATION  \"ZHALYNDA ZHASTAR\"",
+   "status": "ended",
+   "title": "TO IMPLEMENT THE ENGLISH ACCESS SCHOLARSHIP PROGRAM AIMED AT CONDUCTING ENGLISH LANGUAGE LESSONS AND EXPLORING AMERICAN CULTURE FOR 32 STUDENTS AGED 13-15 FROM ECONOMICALLY DISADVA"
+  },
+  {
+   "award_id": "SKZ20024CA0067",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OBSHTESTVENNYY FOND MEZHDUNARODNAYA OBRAZOVATELNAYA ASSOTSIATSIYA DEBATOV V TSENTRALNOY AZII",
+   "status": "ended",
+   "title": "TO IMPROVE REGIONAL CONNECTIVITY, PROMOTE DIVERSIFIED ECONOMIC GROWTH, AND STRENGTHEN CIVIL SOCIETY BY IMPLEMENTING THE CENTRAL ASIAN GO VIRAL FESTIVAL AND NETWORK IN KAZAKHSTAN, T"
+  },
+  {
+   "award_id": "SKZ20024GR0062",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO TRAIN 50 YOUNG FEMALE ENTREPRENEURS FROM KAZAKHSTAN ON BUSINESS SUSTAINABILITY, STRATEGIC PLANNING, INVESTMENTS, SCALING, SALES, FINANCE AND TECHNOLOGY IN BUSINESS"
+  },
+  {
+   "award_id": "SKZ20021CA3032",
+   "obligated_usd": -12285.93,
+   "origin": "State award",
+   "recipient": "INSTITUTE FOR WAR AND PEACE REPORTING -US",
+   "status": "ended",
+   "title": "ENHANCE REGIONAL CONNECTIVITY, SUPPORT ECONOMIC DEVELOPMENT, AND STRENGTHEN CIVIL SOCIETY IN CENTRAL ASIA BY CREATING AND SUSTAINING DEEP PARTNERSHIPS AMONG AN EMERGING GENERATION "
+  },
+  {
+   "award_id": "SKZ20024IN0061",
+   "obligated_usd": -22000.0,
+   "origin": "State award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -3420.0,
+  "2026": -219051.84,
+  "2027": 0.0
+ },
+ "obligated_usd": -222471.84,
+ "office": "AMERICAN CONSULATE GENERAL  ALMATY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-consulate-general-almaty/",
+ "window": "FY2025-FY2027"
+}

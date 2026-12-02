@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE24P0116",
+   "obligated_usd": 125625.17,
+   "origin": "State award",
+   "recipient": "V3GATE, LLC",
+   "status": "active",
+   "title": "INL COLOMBIA FIREWALL AND SWITCHES"
+  },
+  {
+   "award_id": "191NLE26F0003",
+   "obligated_usd": 17799.75,
+   "origin": "State award",
+   "recipient": "BAHFED CORP",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $17,799"
+  },
+  {
+   "award_id": "191NLE18P0096",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "RRDS INC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO PROVIDE PRISON VIDEO LINK TO BELIZE"
+  },
+  {
+   "award_id": "191NLE24F0061",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "VAE, INC.",
+   "status": "ended",
+   "title": "INL/CARSI NETWORK SWITCHES FOR TELEMATICS DIRECTORATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 143424.92,
+  "2027": 0.0
+ },
+ "obligated_usd": 143424.92,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/switches/",
+ "sector": "SWITCHES",
+ "window": "FY2025-FY2027"
+}

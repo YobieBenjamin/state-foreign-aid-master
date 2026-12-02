@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MG1025P0010",
+   "obligated_usd": 83797.21,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE FOR ONE YEAR 2024-2025"
+  },
+  {
+   "award_id": "19MG1026F0017",
+   "obligated_usd": 35761.8,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR DECEMBER 2025"
+  },
+  {
+   "award_id": "19MG1026F0075",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR MARCH 2026"
+  },
+  {
+   "award_id": "19MG1026F0100",
+   "obligated_usd": 19639.6,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR APRIL 2026"
+  },
+  {
+   "award_id": "19MG1026F0043",
+   "obligated_usd": 17904.39,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR JANUARY 2026"
+  },
+  {
+   "award_id": "19MG1026F0061",
+   "obligated_usd": 14307.42,
+   "origin": "State award",
+   "recipient": "GEBET LLC",
+   "status": "ended",
+   "title": "LES WINTER SHUTTLE SERVICE FOR FEBRUARY 2026"
+  },
+  {
+   "award_id": "19MG1023C0001",
+   "obligated_usd": 102.8,
+   "origin": "State award",
+   "recipient": "VIP BUS CAR LLC",
+   "status": "ended",
+   "title": "CONTRACT FOR LES WINTER TRANSPORTATION SERVICE"
+  },
+  {
+   "award_id": "SMG10022GR0031",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ASIAN LEGACY LIBRARY US, INC.",
+   "status": "ended",
+   "title": "2022 AFCP GRANTS PROGRAM: CONSERVATION OF ANCIENT TIBETAN MANUSCRIPTS AND WOODBLOCK PRINTS AT THE NATIONAL LIBRARY OF MONGOLIA"
+  },
+  {
+   "award_id": "SMG10023GR0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO IDENTIFY STRATEGIES FOR SAFEGUARDING AND PRESERVING DUUT KHAD HISTORIC SITE IN MONGOLIA"
+  },
+  {
+   "award_id": "SMG10024GR0046",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UVGUN KHIID NGO",
+   "status": "ended",
+   "title": "TO RESTORE AND PRESERVE THE ORIGINAL STRUCTURE AND DESIGN OF THE TWO TEMPLES BUILT IN THE 17TH CENTURY LOCATED IN RASHAANT SOUM, BULGAN PROVINCE, MONGOLIA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 83900.01,
+  "2026": 107252.81,
+  "2027": 0.0
+ },
+ "obligated_usd": 191152.82,
+ "office": "U.S. EMBASSY ULAANBAATAR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ulaanbaatar/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEAPRS26AC0001",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "active",
+   "title": "YEAR 3 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SEAPPD26CA0001",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "VELOS SOLUTIONS, LLC",
+   "status": "active",
+   "title": "THIS THREE YEAR PROGRAM PROVIDES ESSENTIAL CAPABILITIES TO INDONESIAN CYBER OFFICIALS TO BE ABLE TO 1"
+  },
+  {
+   "award_id": "SEAPPD25GR0002",
+   "obligated_usd": 4694722.95,
+   "origin": "State award",
+   "recipient": "CQR INC.",
+   "status": "active",
+   "title": "PAYING FOR CONTINUATION OF WORK OF AUS CYBERCX PROJECT WHERE CYBERSECURITY ADVISOR WILL BE ON SITE IN PALAU FOR AN ADDITIONAL 7 MONTHS"
+  },
+  {
+   "award_id": "SEAPRS26GR0002",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "CAMBRIDGE GLOBAL ADVISORS, LLC",
+   "status": "active",
+   "title": "ASSIST U"
+  },
+  {
+   "award_id": "SEAPPD26GR0002",
+   "obligated_usd": 1406933.97,
+   "origin": "State award",
+   "recipient": "CYBERLITE BOOKS PTE. LTD.",
+   "status": "active",
+   "title": "PROJECT WILL CREATE A MORE INFORMED CYBERSECURITY WORKFORCE TO REDUCE ALLIES AND PARTNERS VULNERABILITY TO CYBER-ATTACKS FROM THE GROUND UP AND WILL HIGHLIGHT PREVALENT CYBERSECURI"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 296003.95,
+  "2026": 72239051.97,
+  "2027": 0.0
+ },
+ "obligated_usd": 72535055.92,
+ "office": "BUREAU OF EAST ASIAN AND PACIFIC",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-east-asian-and-pacific/",
+ "window": "FY2025-FY2027"
+}

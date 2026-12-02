@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMR25C5003",
+   "obligated_usd": 4519336.88,
+   "origin": "State award",
+   "recipient": "NOBLE SUPPLY & LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PERSONAL PROTECTIVE EQUIPMENT FOR DONATION TO GOV"
+  },
+  {
+   "award_id": "19AQMR25F5006",
+   "obligated_usd": 4377148.0,
+   "origin": "State award",
+   "recipient": "FEDERAL RESOURCES SUPPLY COMPANY, LLC",
+   "status": "active",
+   "title": "THERMO FISHER SCIENTIFIC GEMINI HANDHELD CHEMICAL IDENTIFICATION ANALYZERS FOR MEXICAN ARMY AND MEXICAN NAVY"
+  },
+  {
+   "award_id": "19AQMR22F5010",
+   "obligated_usd": 209370.29,
+   "origin": "State award",
+   "recipient": "RMGS INC",
+   "status": "ended",
+   "title": "BASIC STREET LEVEL NARCOTICS COURSES"
+  },
+  {
+   "award_id": "19AQMR23F5013",
+   "obligated_usd": 31247.36,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "ended",
+   "title": "PREFABRICATED KENNEL FOR SONORA STATE POLICE"
+  },
+  {
+   "award_id": "19AQMR22F5009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SGI GLOBAL LLC",
+   "status": "ended",
+   "title": "STAFFING TASK ORDER FOR INL MEXICO CITY"
+  },
+  {
+   "award_id": "19AQMR23D5003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "COAST TO COAST K9 TEAMS, LLC",
+   "status": "unknown",
+   "title": "TRAINED CANINES, BASIC CANINE HANDLER TRAINING CERTIFICATION, CANINE INSTRUCTOR CERTIFICATION, ACCREDITATION, AND SUPPLIES FOR THE GOVERNMENT OF MEXICO"
+  },
+  {
+   "award_id": "19AQMR24D0002",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OLGOONIK TECHNICAL SERVICES, LLC",
+   "status": "unknown",
+   "title": "INL/WHP STAFFING IDIQ"
+  },
+  {
+   "award_id": "19AQMR24D0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "unknown",
+   "title": "INL/WHP STAFFING IDIQ"
+  },
+  {
+   "award_id": "19AQMR25F5003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OLGOONIK TECHNICAL SERVICES, LLC",
+   "status": "ended",
+   "title": "POLICE AND JUSTICE SECTOR ADVISORY AND ASSISTANCE SERVICES FOR INL HONDURAS"
+  },
+  {
+   "award_id": "19AQMR23F5007",
+   "obligated_usd": -6995.88,
+   "origin": "State award",
+   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
+   "status": "ended",
+   "title": "FGR MOBILE BALLISTICS LABORATORY PROJECT - MEXICO CITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8325054.98,
+  "2026": -1549635.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 6775419.76,
+ "office": "ACQUISITIONS – AQM MOMENTUM RFMS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms/",
+ "window": "FY2025-FY2027"
+}

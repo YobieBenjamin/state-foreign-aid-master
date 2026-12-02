@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEUACE26GR0002",
+   "obligated_usd": 201000000.0,
+   "origin": "State award",
+   "recipient": "TRIPP+ ENTERPRISE FUND",
+   "status": "active",
+   "title": "TRIPP+ TRANS-CASPIAN ENTERPRISE FUND"
+  },
+  {
+   "award_id": "SEUACE26GR0005",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL FUND FOR IRELAND",
+   "status": "active",
+   "title": "THE PURPOSE OF THE INTERNATIONAL FUND FOR IRELAND (IFI) IS TO PROMOTE ECONOMIC AND SOCIAL ADVANCE AND TO ENCOURAGE DIALOGUE AND RECONCILIATION BETWEEN NATIONALISTS AND UNIONISTS TH"
+  },
+  {
+   "award_id": "SEUACE26GR0010",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "FÉDÉRATION INTERNATIONALE DES SOCIÉTÉS DE LA CROIX-ROUGE ET DU CROISSANT ROUGE",
+   "status": "active",
+   "title": "TO IMPROVE THE WELL-BEING, LIVING CONDITIONS, AND SOCIAL ENGAGEMENT OF VULNERABLE DISPLACED POPULATIONS AND HIGHLY VULNERABLE HOST COMMUNITY FAMILIES IN ARMENIA THROUGH INTEGRATED "
+  },
+  {
+   "award_id": "SEUACE25GR0007",
+   "obligated_usd": 1600000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "ended",
+   "title": "2024-2025 OPERATING BUDGET OF THE OFFICE OF THE HIGH REPRESENTATIVE (OHR)"
+  },
+  {
+   "award_id": "SEUACE26GR0012",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "OFFICE OF THE HIGH REPRESENTATIVE",
+   "status": "active",
+   "title": "THIS GRANT IS TO SUPPORT THE ACTIVITIES AND PRIORITIES OF OHR AS OUTLINED IN THE 2026-2027 OPERATING BUDGET ADOPTED BY THE PEACE IMPLEMENTATION COUNCIL (PIC) STEERING BOARD AMBASSA"
+  },
+  {
+   "award_id": "SEUACE25VC0002",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE L EUROPE",
+   "status": "ended",
+   "title": "THIS CONTRIBUTION IS FOR THE ACTIVITIES AND PRIORITIES OF THE REGISTER OF DAMAGE IN SUPPORT OF DOCUMENTATION AND COLLECTION OF EVIDENCE AND CLAIMS, LOSS AND/OR INJURY  CAUSED BY TH"
+  },
+  {
+   "award_id": "SEUACE25VC0005",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROGRAM TO INCREASE KNOWLEDGE OF THE HOLOCAUST BY CREATING AND DISPLAYING AN EXHIBIT OF PRISONER ART"
+  },
+  {
+   "award_id": "SEUACE24VC0052",
+   "obligated_usd": 63510.39,
+   "origin": "State award",
+   "recipient": "EUROOPAN HYBRIDIUHKIEN TORJUNNAN OSAAMISKESKUS",
+   "status": "ended",
+   "title": "U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3165000.0,
+  "2026": 208998510.39,
+  "2027": 0.0
+ },
+ "obligated_usd": 212163510.39,
+ "office": "BUREAU OF EUROPEAN AND EURASIAN AFF",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-european-and-eurasian-aff/",
+ "window": "FY2025-FY2027"
+}

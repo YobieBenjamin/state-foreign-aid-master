@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19UP3026P0104",
+   "obligated_usd": 38831.36,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PR15715559: INL: BIGDATAPEOPLE 2 SOFTWARE SUBSCRIPTION FOR NABU, 01/15/26-01/14/27"
+  },
+  {
+   "award_id": "19UP3025P0072",
+   "obligated_usd": 28186.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BIGDATASECURITY"
+  },
+  {
+   "award_id": "SUP30025GR0019",
+   "obligated_usd": 24991.0,
+   "origin": "State award",
+   "recipient": "THE HENRY M. JACKSON FOUNDATION FOR THE ADVANCEMENT OF MILITARY MEDICINE, INC.",
+   "status": "ended",
+   "title": "THE AWARD FOCUSES ON PROVIDING PROGRAMMATIC SUPPORT FOR THE ASSESSMENT WORKSHOP TO IDENTIFY GAPS IN CURRENT TRAINING AND PROPOSE TAILORED, STRATEGIC SOLUTIONS TO IMPROVE THE CAPABI"
+  },
+  {
+   "award_id": "19UP3026P0457",
+   "obligated_usd": 23855.12,
+   "origin": "State award",
+   "recipient": "BIG STEP, TOV",
+   "status": "ended",
+   "title": "PR15942274: PROG/FA: UPSS AND BATTERIES"
+  },
+  {
+   "award_id": "19UP3025P0941",
+   "obligated_usd": 11812.31,
+   "origin": "State award",
+   "recipient": "VERTEKS IT TOV",
+   "status": "ended",
+   "title": "PR15549343: FA/ICASS/PROG: CELLPHONE ACCESSORIES FOR STOCK"
+  },
+  {
+   "award_id": "19UP3025P0838",
+   "obligated_usd": 10576.88,
+   "origin": "State award",
+   "recipient": "BIG STEP, TOV",
+   "status": "ended",
+   "title": "PR15520292: INL: UPS AND EXTRA BATTERIES FOR OFFICE"
+  },
+  {
+   "award_id": "19UP3022P1072",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "APPLE INC",
+   "status": "ended",
+   "title": "ICASS/PROG: IPHONE 13 PRO/PRO MAX, UNLOCKED 128 GB, 256 GB"
+  },
+  {
+   "award_id": "19UP3023P0883",
+   "obligated_usd": -1373.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR11699796: INL: RENT OF SHOOTING RANGE FOR PP_JUNE-AUGUST 2023"
+  },
+  {
+   "award_id": "19UP3024P0856",
+   "obligated_usd": -5850.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12558926: PEPFAR: PEPFAR: TRANSLATION AND PUBLISHING OF THE BOOK"
+  },
+  {
+   "award_id": "19UP3024F0271",
+   "obligated_usd": -16451.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INDIVIDUAL LANGUAGE CLASSES (STANDARD): 09/01-10-31/2024"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 51892.62,
+  "2026": 62686.48,
+  "2027": 0.0
+ },
+ "obligated_usd": 114579.1,
+ "office": "U.S. EMBASSY KYIV",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kyiv/",
+ "window": "FY2025-FY2027"
+}

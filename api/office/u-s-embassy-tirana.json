@@ -1,0 +1,97 @@
+{
+ "awards": 61,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAL60026GR0014",
+   "obligated_usd": 350000.0,
+   "origin": "State award",
+   "recipient": "CULTURAL HERITAGE WITHOUT BORDERS ALBANIA",
+   "status": "active",
+   "title": "THE DRINO VALLEY MONASTERIES CULTURAL ROUTES: DEVELOPING AN ECONOMICALLY SUSTAINABLE MODEL FOR HERITAGE PRESERVATION ? PHASE II"
+  },
+  {
+   "award_id": "19AL6026P0423",
+   "obligated_usd": 122412.94,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GAS CHROMATOGRAPH MASS SPECTROMETER FOR DRUG LABORATORY OF THE ASP"
+  },
+  {
+   "award_id": "19AL6023C0005",
+   "obligated_usd": 47285.18,
+   "origin": "State award",
+   "recipient": "PASTRIME SILVIO",
+   "status": "active",
+   "title": "TRASH COLLECTION SERVICE"
+  },
+  {
+   "award_id": "19AL6026P0386",
+   "obligated_usd": 28985.51,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - LABORATORY GLASSWARE WASHER - ASP DRUG LAB"
+  },
+  {
+   "award_id": "19AL6026P0401",
+   "obligated_usd": 27931.0,
+   "origin": "State award",
+   "recipient": "SAMYAK SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "INL - HANDHELD RAMAN FOR ASP DRUG LAB"
+  },
+  {
+   "award_id": "19AL6026P0345",
+   "obligated_usd": 25348.54,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL PROCUREMENT OF A HYDROGEN GENERATOR FOR ASP DRUG LAB"
+  },
+  {
+   "award_id": "19AL6026P0425",
+   "obligated_usd": 24614.62,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL - PROCUREMENT ONE FUME HOOD SYSTEM FOR ASP DRUG LAB"
+  },
+  {
+   "award_id": "19AL6025P0087",
+   "obligated_usd": 18720.0,
+   "origin": "State award",
+   "recipient": "MATO EDUARD",
+   "status": "ended",
+   "title": "INTERPRETER SERVICE FOR U"
+  },
+  {
+   "award_id": "19AL6025F0113",
+   "obligated_usd": 12796.16,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MOBILE SERVICE SEPTEMBER AND OCTOBER 2025 19AL6024D0001"
+  },
+  {
+   "award_id": "19AL6025F0003",
+   "obligated_usd": 12481.18,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MOBILE SERVICE NOVEMBER 2024 19AL6024D0001"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -245219.37,
+  "2026": 24409.16,
+  "2027": 0.0
+ },
+ "obligated_usd": -220810.21,
+ "office": "U.S. EMBASSY TIRANA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tirana/",
+ "window": "FY2025-FY2027"
+}

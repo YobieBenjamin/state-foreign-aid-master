@@ -1,0 +1,97 @@
+{
+ "awards": 96,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 96,
+ "largest_awards": [
+  {
+   "award_id": "72012124C00003",
+   "obligated_usd": 856251058.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIAB"
+  },
+  {
+   "award_id": "72012118C00003",
+   "obligated_usd": 42878942.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72012120CA00001",
+   "obligated_usd": 37500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72012118CA00001",
+   "obligated_usd": 20125000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72012125C00001",
+   "obligated_usd": 10615547.02,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "FURTHERING HEALTH REFORM AND RECOVERY NEW AWARD"
+  },
+  {
+   "award_id": "72012125C00003",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "USAID REVENUE AND EXPENDITURE GOVERNANCE REFORMS OPERATIONALIZED (REVGRO) ACTIVITY"
+  },
+  {
+   "award_id": "72012118C00006",
+   "obligated_usd": 6780679.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "AID121A1600011",
+   "obligated_usd": 3066467.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OVERSEAS ASSISTANCE"
+  },
+  {
+   "award_id": "72012121C00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72012125C00002",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS CONTRACT IS TO PROVIDE USAID/UKRAINE IMPLEMENTING PARTNERS (IPS) RESOURCES, SECURITY INFORMATION, AND OPPORTUNITIES TO REDUCE THEIR SECURITY RISK PROFILE WITH"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 513063514.37,
+  "2026": 462305945.47,
+  "2027": 0.0
+ },
+ "obligated_usd": 975369459.84,
+ "office": "USAID/UKRAINE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ukraine/",
+ "window": "FY2025-FY2027"
+}

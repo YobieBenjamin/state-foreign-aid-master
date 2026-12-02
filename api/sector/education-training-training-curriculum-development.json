@@ -1,0 +1,97 @@
+{
+ "awards": 41,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 14,
+ "largest_awards": [
+  {
+   "award_id": "7200AA22F50017",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "GLOBAL LEARNING SOLUTIONS & SERVICES (GLSS) CALL ORDER"
+  },
+  {
+   "award_id": "19AQMR24C5005",
+   "obligated_usd": 685054.85,
+   "origin": "State award",
+   "recipient": "ASSOCIATION OF CERTIFIED ANTI-MONEY LAUNDERING SPECIALISTS, LLC",
+   "status": "active",
+   "title": "CERTIFIED ANTI-MONEY LAUNDERING SPECIALIST (CAMS) BOOTCAMP TRAINING AND CERTIFICATION IN MEXICO"
+  },
+  {
+   "award_id": "19AQMM26F1017",
+   "obligated_usd": 604844.75,
+   "origin": "State award",
+   "recipient": "COAST TO COAST K9 TEAMS, LLC",
+   "status": "ended",
+   "title": "TRAINED CANINES, BASIC HANDLER TRAINING CERTIFICATION, CANINE INSTRUCTOR CERTIFICATION, ACCREDITATION, AND SUPPLIES TO BE DONATED TO THE GOVERNMENT OF MEXICO"
+  },
+  {
+   "award_id": "19AQMM25F1252",
+   "obligated_usd": 378310.14,
+   "origin": "State award",
+   "recipient": "COAST TO COAST K9 TEAMS, LLC",
+   "status": "ended",
+   "title": "TRAINED CANINES AND HANDLERS IN THE DETECTION OF EXPLOSIVES"
+  },
+  {
+   "award_id": "19GE5025F0490",
+   "obligated_usd": 362638.45,
+   "origin": "State award",
+   "recipient": "US21 INC",
+   "status": "ended",
+   "title": "LANGUAGE ASSISTANT SERVICES FOR US EMBASSY JERUSALEM"
+  },
+  {
+   "award_id": "19AQMM26F0597",
+   "obligated_usd": 280104.93,
+   "origin": "State award",
+   "recipient": "COAST TO COAST K9 TEAMS, LLC",
+   "status": "ended",
+   "title": "TRAINED CANINES, BASIC HANDLER TRAINING CERTIFICATION, CANINE INSTRUCTOR CERTIFICATION, ACCREDITATION, AND SUPPLIES TO BE DONATED TO THE GOVERNMENT OF MEXICO"
+  },
+  {
+   "award_id": "19AQMR22F5010",
+   "obligated_usd": 209370.29,
+   "origin": "State award",
+   "recipient": "RMGS INC",
+   "status": "ended",
+   "title": "BASIC STREET LEVEL NARCOTICS COURSES"
+  },
+  {
+   "award_id": "19GE5025F0044",
+   "obligated_usd": 206523.0,
+   "origin": "State award",
+   "recipient": "KASOTC SPECIAL OPERATIONS TRAINING CENTER",
+   "status": "ended",
+   "title": "ACCESS TO TRAINING FACILITY FOR SWAT TEAM"
+  },
+  {
+   "award_id": "19AQMM25F0712",
+   "obligated_usd": 158946.02,
+   "origin": "State award",
+   "recipient": "COAST TO COAST K9 TEAMS, LLC",
+   "status": "ended",
+   "title": "PHASE II HUMAN REMAINS TRAINING"
+  },
+  {
+   "award_id": "19EC7527C0001",
+   "obligated_usd": 94000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL POLYGRAPH STUDIES",
+   "status": "ended",
+   "title": "PR16323308: CERT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3531448.23,
+  "2026": -511328.82,
+  "2027": 94000.0
+ },
+ "obligated_usd": 3114119.41,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-training-curriculum-development/",
+ "sector": "EDUCATION/TRAINING- TRAINING/CURRICULUM DEVELOPMENT",
+ "window": "FY2025-FY2027"
+}

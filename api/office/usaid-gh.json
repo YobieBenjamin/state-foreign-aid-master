@@ -1,0 +1,97 @@
+{
+ "awards": 36,
+ "currently_funded": 13,
+ "data_date": "2026-12-02",
+ "former_usaid": 36,
+ "largest_awards": [
+  {
+   "award_id": "AIDGHIO1700003",
+   "obligated_usd": 1300000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "GLOBAL FUNDS CONTRIBUTION"
+  },
+  {
+   "award_id": "7200GH24IO00001",
+   "obligated_usd": 59027214.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "NEW PIO ASSISTANT AGREEMENT FOR UNOPS STOP TB II"
+  },
+  {
+   "award_id": "7200GH21IO00005",
+   "obligated_usd": 58773412.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "WHO"
+  },
+  {
+   "award_id": "7200GH22IO00003",
+   "obligated_usd": 53571949.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "WHO POLIO AND IMMUNIZATION II"
+  },
+  {
+   "award_id": "7200AA22CA00005",
+   "obligated_usd": 14000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY",
+   "status": "active",
+   "title": "THE PROJECT WILL DEVELOP EFFECTIVE NEW TOOLS AND APPROACHES TO FIND, TREAT AND PREVENT TB, AS WELL AS TESTING NOVEL   STRATEGIES FOR IMPLEMENTING THE DELIVERY OF NEW DRUGS AND DIAG"
+  },
+  {
+   "award_id": "7200GH22IO00005",
+   "obligated_usd": 11052398.0,
+   "origin": "Former USAID award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "active",
+   "title": "NEW FAO II PIO"
+  },
+  {
+   "award_id": "7200AA19CA00004",
+   "obligated_usd": 10266286.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THE OVERALL GOAL OF THE TRANSLATING DATA FOR IMPLEMENTATION (DFI) PROJECT IS TO IMPROVE GLOBAL, REGIONAL AND NATIONAL IN-DEPTH ANALYSES OF HIV EPIDEMIOLOGIC AND PROGRAM DATA THAT C"
+  },
+  {
+   "award_id": "7200AA24CA00020",
+   "obligated_usd": 5068824.0,
+   "origin": "Former USAID award",
+   "recipient": "ENGENDERHEALTH, INC.",
+   "status": "active",
+   "title": "ACCELERATING CHOICE, EQUITY, AND SUSTAINABILITY FOR SERVICES (ACCESS) PROGRAM - TO STRENGTHEN   REPRODUCTIVE  EMPOWERMENT, REDUCE MATERNAL MORTALITY, AND IMPROVE HEALTH OUTCOMES AM"
+  },
+  {
+   "award_id": "7200AA24CA00002",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE TASK FORCE FOR GLOBAL HEALTH, INC.",
+   "status": "ended",
+   "title": "UNDER THIS FIVE-YEAR COOPERATIVE AGREEMENT, USAID INTENDS TO TRANSFER FEDERAL GLOBAL HEALTH (GH) ASSISTANCE FUNDS BY AWARDING ONE COOPERATIVE AGREEMENT TO AN ORGANIZATION OR TO A C"
+  },
+  {
+   "award_id": "7200GH25IO00002",
+   "obligated_usd": 5000000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS NEW AGREEMENT IS TO STRENGTHEN DISEASE SURVEILLANCE AND EMERGENCY OR OUTBREAK PREVENTION, DETECTION, AND RESPONSE ACTIVITIES, WHILE CONCURRENTLY INITIATING OR S"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1544144278.92,
+  "2026": 7278037.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1551422315.92,
+ "office": "USAID GH",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-gh/",
+ "window": "FY2025-FY2027"
+}

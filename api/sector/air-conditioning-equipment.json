@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19ES6026P0590",
+   "obligated_usd": 53832.24,
+   "origin": "State award",
+   "recipient": "GRUPO AZUL S.A. DE C.V",
+   "status": "ended",
+   "title": "AIR CONDITIONING EQUIPMENT"
+  },
+  {
+   "award_id": "19CS8025P0141",
+   "obligated_usd": 39440.18,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "72066825P00039",
+   "obligated_usd": 19700.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRI GENERAL TRADING CO LTD",
+   "status": "ended",
+   "title": "REQUEST FOR A/CS SPLIT UNITS (3123 FAP)"
+  },
+  {
+   "award_id": "19PM0725P0010",
+   "obligated_usd": 13602.14,
+   "origin": "State award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "AIR CONDITIONING UNIT"
+  },
+  {
+   "award_id": "19H08025K0150",
+   "obligated_usd": 13040.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/CARSI BORDER SECURITY - AC FOR TAMARA GRIA UNIT"
+  },
+  {
+   "award_id": "191NLE24P0128",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ELCON S. DE R.L. DE C.V.",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $170,005"
+  },
+  {
+   "award_id": "19PM0724P0836",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CONSTRUCCIONES Y MANTENIMIENTOS EFICIENTES S.A.",
+   "status": "ended",
+   "title": "AIR CONDITIONERS, INSTALLATION AND MATERIALS"
+  },
+  {
+   "award_id": "19ES6024P0500",
+   "obligated_usd": -1422.0,
+   "origin": "State award",
+   "recipient": "FREUND DE EL SALVADOR, LTDA DE C.V.",
+   "status": "ended",
+   "title": "INL - AIR CONDITIONERS FOR DCI/ PNC"
+  },
+  {
+   "award_id": "19ES6024P1096",
+   "obligated_usd": -3063.61,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - AIR CONDITIONERS FOR MEDICAL EXAMINERS OFFICE (IML)"
+  },
+  {
+   "award_id": "19CS8024P0756",
+   "obligated_usd": -34381.0,
+   "origin": "State award",
+   "recipient": "CONSTRUCCIONES COLOMBO COSTARRICENSE SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 49979.69,
+  "2026": 50768.63,
+  "2027": 0.0
+ },
+ "obligated_usd": 100748.32,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/air-conditioning-equipment/",
+ "sector": "AIR CONDITIONING EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

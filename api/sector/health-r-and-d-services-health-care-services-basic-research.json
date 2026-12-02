@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72064122C00002",
+   "obligated_usd": 5063371.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "RESILIENCY IN NORTHERN GHANA RING II SYSTEM STRENGTHENING AWARD"
+  },
+  {
+   "award_id": "72066922S00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "GLOBAL HEALTH SECURITY AGENDA (GHSA) SENIOR ADVISOR"
+  },
+  {
+   "award_id": "72066922S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THE OFFICE OF HEALTH REQUESTS YOUR APPROVAL TO RECRUIT AND HIRE A USPSC OR TCNPSC PMI SENIOR ADVISOR TO FILL THE UPCOMING VACANCY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5063371.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 5063371.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/health-r-and-d-services-health-care-services-basic-research/",
+ "sector": "HEALTH R&D SERVICES; HEALTH CARE SERVICES; BASIC RESEARCH",
+ "window": "FY2025-FY2027"
+}

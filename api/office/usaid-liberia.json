@@ -1,0 +1,97 @@
+{
+ "awards": 45,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 45,
+ "largest_awards": [
+  {
+   "award_id": "72066923C00002",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID LIBERIA ESSA SEEKS TO BUILD A MORE CAPABLE EDUCATION SYSTEM THAT FUNCTIONS BETTER AT COUNTY AND DISTRICT LEVELS TO DRIVE, MEASURE AND INCENTIVIZE DELIVERY OF QUALITY AND INCL"
+  },
+  {
+   "award_id": "72066923CA00004",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "EDU-NEW AWARD- THE INCENTIVIZE LEARNING ACTIVITY: THE PURPOSE OF THE INCENTIVIZE LEARNING ACTIVITY IS TO INCREASE   ENROLLMENT AND ATTENDANCE FOR VULNERABLE AND UNDERSERVED SCHOOL-"
+  },
+  {
+   "award_id": "72066923C00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "ended",
+   "title": "HLT: NEW AWARD - CLEAN DRINKING WATER"
+  },
+  {
+   "award_id": "72066921CA00005",
+   "obligated_usd": 2700000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "ended",
+   "title": "TO SUPPORT THE DEVELOPMENT OF HIGH-QUALITY, RESPONSIBLE JOURNALISM AND SUSTAINABLE MEDIA OUTLETS"
+  },
+  {
+   "award_id": "72066923CA00002",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF GEORGIA RESEARCH FOUNDATION, INC.",
+   "status": "active",
+   "title": "CENTER OF EXCELLENCE FOR FORESTRY, BIODIVERSITY, AND CONSERVATION LEADERSHIP AND GREEN ENTERPRISE DEVELOPMENT IN LIBERIA"
+  },
+  {
+   "award_id": "72066921CA00003",
+   "obligated_usd": 1004810.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "ended",
+   "title": "DRG NEW AWARD: ELECTIONS AND DEMOCRACY , DRG COOPERATIVE AGREEMENT ON ELECTIONS AND CIVIC EDUCATION"
+  },
+  {
+   "award_id": "72066925P00002",
+   "obligated_usd": 56000.0,
+   "origin": "Former USAID award",
+   "recipient": "TELECEL LIBERIA",
+   "status": "ended",
+   "title": "INTERNET CONTRACT RENEWAL: BACK-UP INTERNET SERVICE PROVIDER (ISP)FOR USAID-LIBERIA FOR THE PERIOD JANUARY 1 TO DECEMBER 31, 2025"
+  },
+  {
+   "award_id": "72066923FA00001",
+   "obligated_usd": 20000.0,
+   "origin": "Former USAID award",
+   "recipient": "ELECTIONS COORDINATING COMMITTEE",
+   "status": "ended",
+   "title": "THE LIBERIA DOMESTIC ELECTION OBSERVATION (LIDEO) ACTIVITY ENHANCE VOTER CONFIDENCE IN ELECTORAL PROCESSES AND RESULTS TO THE EXTENT WARRANTED, AND TO MITIGATE ELECTORAL VIOLENCE A"
+  },
+  {
+   "award_id": "72066924P00037",
+   "obligated_usd": 15750.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FSN $50 PREPAID VOICE & DATA BUNDLE"
+  },
+  {
+   "award_id": "72066924S00002",
+   "obligated_usd": 4140.41,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "FO: USPSC DEVELOPMENT OUTREACH AND COMMUNICATIONS SPECIALIST POSITION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 23397015.34,
+  "2026": -938302.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 22458713.34,
+ "office": "USAID/LIBERIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-liberia/",
+ "window": "FY2025-FY2027"
+}

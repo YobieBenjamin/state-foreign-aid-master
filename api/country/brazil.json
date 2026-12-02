@@ -1,0 +1,99 @@
+{
+ "awards": 59,
+ "awards_covering_other_countries": 0,
+ "country": "Brazil",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -68158268.65,
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "72051225IO00002",
+   "obligated_usd": 9170728.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRO INTERNACIONAL DE AGRICULTURA TROPICAL",
+   "status": "active",
+   "title": "USAID/BRAZIL WILL WORK WITH CIAT TO LEVERAGE PRIVATE SECTOR INVESTMENT TO ADDRESS BIODIVERSITY CONSERVATION DEVELOPMENT PRIORITIES IN THE BRAZILIAN AMAZON THROUGH THE 5-YEAR \"ALLIA"
+  },
+  {
+   "award_id": "SFEXFA26CA0025",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+   "status": "active",
+   "title": "BRIDGE AI COMBATS HUMAN TRAFFICKING NETWORKS IN BRAZIL THROUGH A STRONGER INTERAGENCY PLATFORM, PROTECTING U"
+  },
+  {
+   "award_id": "720BHA24GR00010",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "ADVENTIST DEVELOPMENT AND RELIEF AGENCY INTERNATIONAL",
+   "status": "ended",
+   "title": "THIS IS A FOLLOW-ON AWARD TO PROVIDE FINANCIAL SUPPORT FOR THE PROGRAM ENTITLED PROVIDENCIA: CONTINUED FOOD   ASSISTANCE TO VENEZUELAN MIGRANTS IN BRAZIL"
+  },
+  {
+   "award_id": "SSJTIP21CA3030",
+   "obligated_usd": 1025000.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "THE PURPOSE IS TO REDUCE FORCED LABOR IN THE CATTLE INDUSTRY IN PARA, BRAZIL"
+  },
+  {
+   "award_id": "SINLEC25GR0184",
+   "obligated_usd": 800000.0,
+   "origin": "State award",
+   "recipient": "ASSOCIACAO TRANSPARENCIA E INTEGRIDADE",
+   "status": "active",
+   "title": "COMBAT ILLEGAL GOLD TRAFFICKING IN THE AMAZON BY ADDRESSING FACILITATORS OF CORRUPTION THROUGH SPECIALIZED TRAINING, TECHNICAL SUPPORT, AND THE DEVELOPMENT OF TOOLS LIKE THE AMAZON"
+  },
+  {
+   "award_id": "SSJTIP21CA3034",
+   "obligated_usd": 680000.0,
+   "origin": "State award",
+   "recipient": "THE FREEDOM FUND",
+   "status": "active",
+   "title": "THE PURPOSE IS TO REDUCE CHILD SEX TRAFFICKING IN RECIFE AND OLINDA, BRAZIL"
+  },
+  {
+   "award_id": "19BR2526F0342",
+   "obligated_usd": 618441.78,
+   "origin": "State award",
+   "recipient": "PLUXEE INSTITUICAO DE PAGAMENTO BRASIL S.A.",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL|PLUXEE MEAL VOUCHERS APR-MAY/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0733",
+   "obligated_usd": 202530.46,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO AUG-SEPT 2025 - STATE"
+  },
+  {
+   "award_id": "19BR2526F0115",
+   "obligated_usd": 99359.38,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JAN-FEB/2026 - STATE"
+  },
+  {
+   "award_id": "19BR2525F0616",
+   "obligated_usd": 74691.58,
+   "origin": "State award",
+   "recipient": "SODEXO PASS DO BRASIL SERVICOS E COMERCIO S/A",
+   "status": "ended",
+   "title": "BSB|HR PAYROLL| SODEXO JUNE-JULY 2025 - STATE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1257933.22,
+  "2026": 1545409.75,
+  "2027": 0.0
+ },
+ "obligated_usd": 2803342.97,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/brazil/",
+ "window": "FY2025-FY2027"
+}

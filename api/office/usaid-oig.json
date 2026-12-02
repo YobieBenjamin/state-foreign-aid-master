@@ -1,0 +1,97 @@
+{
+ "awards": 89,
+ "currently_funded": 36,
+ "data_date": "2026-12-02",
+ "former_usaid": 89,
+ "largest_awards": [
+  {
+   "award_id": "72001G22M00002",
+   "obligated_usd": 3562773.81,
+   "origin": "Former USAID award",
+   "recipient": "PREMIER ENTERPRISE SOLUTIONS, LLC",
+   "status": "active",
+   "title": "INFORMATION ASSURANCE SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72001G25M00006",
+   "obligated_usd": 2826627.17,
+   "origin": "Former USAID award",
+   "recipient": "WILLIAMS, ADLEY & COMPANY DC LLP",
+   "status": "active",
+   "title": "FINANCIAL STATEMENT GMRA AUDIT SERVICES (FY25 & FY26)"
+  },
+  {
+   "award_id": "72001G22C00010",
+   "obligated_usd": 2145942.99,
+   "origin": "Former USAID award",
+   "recipient": "JSTP JV, LLC",
+   "status": "active",
+   "title": "JSTP OIG APPLICATION DEVELOPMENT AND NETWORK SUPPORT"
+  },
+  {
+   "award_id": "72001G23C00019",
+   "obligated_usd": 1810413.71,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "MICROSOFT LICENSES"
+  },
+  {
+   "award_id": "72001G22F00003",
+   "obligated_usd": 1536820.08,
+   "origin": "Former USAID award",
+   "recipient": "CLOUDSHAPE LLC",
+   "status": "active",
+   "title": "SUPPORT SERVICES FOR AN ON PREMISE, CITRIX BASED VDI, MANAGED, DAAS INFRASTRUCTURE THAT WILL ACCOMMODATE 400 VDI DESKTOPS"
+  },
+  {
+   "award_id": "72001G24C00028",
+   "obligated_usd": 1046485.0,
+   "origin": "Former USAID award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "active",
+   "title": "SUPPORT SERVICES FOR MICROSOFT PRODUCTS AND SOLUTIONS"
+  },
+  {
+   "award_id": "72001G21M00004",
+   "obligated_usd": 984151.01,
+   "origin": "Former USAID award",
+   "recipient": "RMA ASSOCIATES LLC",
+   "status": "ended",
+   "title": "RMA-MCC AUDIT"
+  },
+  {
+   "award_id": "72001G26C00017",
+   "obligated_usd": 897163.8,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "active",
+   "title": "MICROSOFT LICENSES (M365, PROJECT, VISIO, DEFENDER, AZURE, & SERVER MGMT)"
+  },
+  {
+   "award_id": "72001G26M00002",
+   "obligated_usd": 871177.48,
+   "origin": "Former USAID award",
+   "recipient": "WILLIAMS, ADLEY & COMPANY DC LLP",
+   "status": "active",
+   "title": "MCC FINANCIAL STATEMENT AUDIT (FY26-FY30)"
+  },
+  {
+   "award_id": "72001G25M00005",
+   "obligated_usd": 860650.95,
+   "origin": "Former USAID award",
+   "recipient": "ATT MOBILITY LLC",
+   "status": "active",
+   "title": "CELLULAR SERVICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7757030.68,
+  "2026": 8989246.45,
+  "2027": 125184.0
+ },
+ "obligated_usd": 16871461.13,
+ "office": "USAID OIG",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-oig/",
+ "window": "FY2025-FY2027"
+}

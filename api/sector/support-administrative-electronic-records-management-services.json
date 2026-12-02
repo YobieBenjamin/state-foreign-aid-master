@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM23C0150",
+   "obligated_usd": 118335.2,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE INC.",
+   "status": "active",
+   "title": "NDF PIMS"
+  },
+  {
+   "award_id": "72049722P00003",
+   "obligated_usd": -3913.66,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "PRO-PT"
+  },
+  {
+   "award_id": "191NLE24P0124",
+   "obligated_usd": -6740.0,
+   "origin": "State award",
+   "recipient": "HORIZON GLOBAL PARTNERS LLC",
+   "status": "ended",
+   "title": "INL PAKISTAN CELLULAR SERVICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 107681.54,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 107681.54,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-electronic-records-management-services/",
+ "sector": "SUPPORT - ADMINISTRATIVE: ELECTRONIC RECORDS MANAGEMENT SERVICES",
+ "window": "FY2025-FY2027"
+}

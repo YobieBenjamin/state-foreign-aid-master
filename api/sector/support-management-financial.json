@@ -1,0 +1,97 @@
+{
+ "awards": 24,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 24,
+ "largest_awards": [
+  {
+   "award_id": "7200AA23C00092",
+   "obligated_usd": 777370.48,
+   "origin": "Former USAID award",
+   "recipient": "COHO CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "FINANCIAL MANAGEMENT CONTRACT TO REVIEW AND IMPLEMENT NEW SYSTEM PROCESSES"
+  },
+  {
+   "award_id": "72039125P00008",
+   "obligated_usd": 249903.35,
+   "origin": "Former USAID award",
+   "recipient": "THE KAIZEN COMPANY, LLC",
+   "status": "ended",
+   "title": "THE CONTRACTOR WILL PROVIDE THE FOLLOWING SERVICES TO THE GOMAL ZAM DAM COMMAND AREA DEVELOPMENT PROJECT"
+  },
+  {
+   "award_id": "7200AA23S00036",
+   "obligated_usd": 149779.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC/CFO FINANCIAL MANAGEMENT OFFICER (FMO)"
+  },
+  {
+   "award_id": "72026324S00007",
+   "obligated_usd": 95459.89,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BUDGET FOR USPSC, COMING TO OFM AS DEPUTY CONTROLLER FROM 10/1/2024 UNTIL 3/31/2025"
+  },
+  {
+   "award_id": "72061725F50006",
+   "obligated_usd": 51573.56,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE (UGANDA) LIMITED",
+   "status": "ended",
+   "title": "CONDUCT A FORENSIC AUDIT OF USAID RESOURCES MANAGED BY UWESO, UNDER THE USAID UGANDA ORPHANS AND VULNERABLE CHILDREN NORTH-EAST (OVC-NE) ACTIVITY, COOPERATIVE AGREEMENT NO"
+  },
+  {
+   "award_id": "7200AA24S00059",
+   "obligated_usd": 916.53,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CREATE AWARD FOR CFO TIGER TEAM MEMBER"
+  },
+  {
+   "award_id": "72061724F50011",
+   "obligated_usd": 498.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE (UGANDA) LIMITED",
+   "status": "ended",
+   "title": "USAID/UGANDA AWARDED A FIVE-YEAR COOPERATIVE AGREEMENT TO IDIL TO IMPLEMENT THE USAID LOCAL PARTNER HEALTH SERVICES-TB ACTIVITY"
+  },
+  {
+   "award_id": "7200AA23C00051",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ELITEBCO LLC",
+   "status": "ended",
+   "title": "ADMINISTRATIVE AND FINANCIAL SUPPORT SERVICES FOR SEC"
+  },
+  {
+   "award_id": "7200AA23N00010",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "GARTNER, INC.",
+   "status": "ended",
+   "title": "TO PROVIDE SUBSCRIPTION SERVICES LICENSING IN THE AREA OF FINANCIAL MANAGEMENT"
+  },
+  {
+   "award_id": "7200AA24S00054",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO CREATE AND FUND AWARD FOR USPSC/CFO FOR TIGER TEAM SUPPORT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1185080.96,
+  "2026": -7961.31,
+  "2027": 0.0
+ },
+ "obligated_usd": 1177119.65,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-financial/",
+ "sector": "SUPPORT- MANAGEMENT: FINANCIAL",
+ "window": "FY2025-FY2027"
+}

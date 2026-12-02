@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24M00015",
+   "obligated_usd": 3428120.45,
+   "origin": "Former USAID award",
+   "recipient": "ENVIRONMENTAL INCENTIVES, INC.",
+   "status": "ended",
+   "title": "SERVICES WILL DIRECTLY ENHANCE THE ENVE ABILITY TO PROVIDE MISSION SUPPORT ACROSS MULTIPLE TECHNICAL AREAS INCLUDING: 1) BIODIVERSITY CONSERVATION, 2) ADAPTATION AND CLIMATE RESILI"
+  },
+  {
+   "award_id": "7200AA25N00002",
+   "obligated_usd": 2608874.0,
+   "origin": "Former USAID award",
+   "recipient": "ECODIT LLC",
+   "status": "ended",
+   "title": "THIS CONTRACTS CORE GOAL IS TO PROVIDE SUPPORT SERVICES TO USAID TO STRENGTHEN NATURAL RESOURCE SAFEGUARDS AND SECURITY IN THE COUNTRIES COVERED BY THE ASIA BUREAU WHICH INCLUDES B"
+  },
+  {
+   "award_id": "72060521C00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "THE CEERC ACTIVITY WILL HELP TO STEER ECONOMIC DEVELOPMENT IN ROC ON A GREEN PATH AND TO DEVELOP ENTERPRISES THAT REDUCE THREATS TO BIODIVERSITY AND FORESTS"
+  },
+  {
+   "award_id": "72062121N00001",
+   "obligated_usd": 1676818.13,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE MAJI NA USAFI WA MAZINGIRA ACTIVITY IS TO EXPAND AND SUSTAIN THE PROVISION AND GOVERNANCE OF WASH SERVICES BY (1) INCREASING ACCESS TO SUSTAINABLE WATER SERVICES"
+  },
+  {
+   "award_id": "72044024P00059",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCIAL ENTERPRISE OF ENVIRONMENT AND COMMUNITY DEVELOPMENT LIMITED COMPANY",
+   "status": "ended",
+   "title": "BIODIVERSITY INVENTORY ACTIVITY"
+  },
+  {
+   "award_id": "72060520C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "THIS ACTIVITY AIMS TO FILL IDENTIFIED GAPS IN ENVIRONMENTAL POLICY AND CAPACITY, BROADENS PARTICIPATION, AND PROVIDES OVERALL SUPPORT AND COHESION TO THE PROGRAM, WHICH IS COMPLEX,"
+  },
+  {
+   "award_id": "19PM0718P0669",
+   "obligated_usd": -5290.0,
+   "origin": "State award",
+   "recipient": "FIDANQUE HERMANOS E HIJOS S.A.",
+   "status": "ended",
+   "title": "IGF::OT::IGF RADIO FREQUENCY SERVICES"
+  },
+  {
+   "award_id": "AIDOAATO1500034",
+   "obligated_usd": -377209.83,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "IGF::CL::IGF \"WATER FOR AFRICA THROUGH LEADERSHIP AND INSTITUTIONAL SUPPORT (WALIS)\" SUPPORT FOR AFRICA REGIONAL WATER INSTITUTIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9331312.75,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 9331312.75,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/other-environmental-services/",
+ "sector": "OTHER ENVIRONMENTAL SERVICES",
+ "window": "FY2025-FY2027"
+}

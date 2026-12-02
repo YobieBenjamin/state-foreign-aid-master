@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8025P0013",
+   "obligated_usd": 26600.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025A0003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025A0004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025A0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "unknown",
+   "title": "INL 1930"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 26600.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 26600.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/games-toys-and-wheeled-goods/",
+ "sector": "GAMES, TOYS, AND WHEELED GOODS",
+ "window": "FY2025-FY2027"
+}

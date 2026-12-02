@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72066825P00022",
+   "obligated_usd": 126488.42,
+   "origin": "Former USAID award",
+   "recipient": "EMAHA GENERAL CONSTRUCTION AND TRADING CO.LTD",
+   "status": "active",
+   "title": "PROCURE RENOVATION FOR LGF BATHROOM"
+  },
+  {
+   "award_id": "19C01526P0074",
+   "obligated_usd": 90730.28,
+   "origin": "State award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "ended",
+   "title": "43/ARINT/PECAT/HESCOS (BARRIES) BARRANCABERMEJA/062026"
+  },
+  {
+   "award_id": "72066823P00104",
+   "obligated_usd": 80787.63,
+   "origin": "Former USAID award",
+   "recipient": "BANARISS CONSTRUCTION & SUPPLY (AFRICA) CO. LTD",
+   "status": "ended",
+   "title": "USAID SOUTH SUDAN - FSN GYM REHABILITATION ACTIVITY AT THE US EMBASSY OFFICE COMPOUND"
+  },
+  {
+   "award_id": "19TD5526P0066",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "SUPPLIES FOR COMPOUND SECURITY UPGRADES"
+  },
+  {
+   "award_id": "72026324P00063",
+   "obligated_usd": -586.85,
+   "origin": "Former USAID award",
+   "recipient": "CBRE EGYPT LLC",
+   "status": "ended",
+   "title": "CAFETERIA RENOVATION PROJECT AT USAID BUILDING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 206689.2,
+  "2026": 90730.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 297419.48,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/building-components-prefabricated/",
+ "sector": "BUILDING COMPONENTS, PREFABRICATED",
+ "window": "FY2025-FY2027"
+}

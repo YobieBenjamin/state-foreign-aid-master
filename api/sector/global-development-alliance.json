@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "72067422CA00003",
+   "obligated_usd": 12250000.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "A GLOBAL DEVELOPMENT ALLIANCE ACTIVITY WORKING WITH A SET OF STAKEHOLDERS—INCLUDING OTHER DONOR ORGANIZATIONS,   PRIVATE SECTOR, AND NON-GOVERNMENTAL ORGANIZATIONS—TO ELECTRIFY AND"
+  },
+  {
+   "award_id": "7200AA22CA00008",
+   "obligated_usd": 2377757.0,
+   "origin": "Former USAID award",
+   "recipient": "OUTRIGHT INTERNATIONAL",
+   "status": "active",
+   "title": "THE ALLIANCE FOR GLOBAL EQUALITY (ALLIANCE) SEEKS TO ADVANCE THE HUMAN RIGHTS AND SOCIAL INCLUSION OF LESBIAN, GAY,   BISEXUAL, TRANSGENDER, QUEER, AND INTERSEX (LGBTQI+) PEOPLE IN"
+  },
+  {
+   "award_id": "72027822CA00004",
+   "obligated_usd": 1537533.0,
+   "origin": "Former USAID award",
+   "recipient": "AL - ALAMIAH LIL KHADAMAT WA AL TASHGHEEL WA AL SIANA",
+   "status": "active",
+   "title": "ESHIDIYA INDUSTRIAL WASTEWATER TREATMENT PLANT"
+  },
+  {
+   "award_id": "7200AA24CA00003",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "SSG-ADVISORS LLC",
+   "status": "active",
+   "title": "REFS/CEIC/GREEN CITIES TEAM (GC): FY 24 NEW AWARD CALLED 'THE CIRCLE ALLIANCE: CATALYZING INCLUSIVE,   RESILIENT, AND CIRCULAR LOCAL ECONOMIES\" (CIRCLE ALLIANCE): THE CIRCLE ALLIAN"
+  },
+  {
+   "award_id": "72051419CA00001",
+   "obligated_usd": 1173086.0,
+   "origin": "Former USAID award",
+   "recipient": "BANCO DE LAS MICROFINANZAS BANCAMIA S A",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS THE IMPLEMENTATION OF A RURAL, INNOVATIVE AND SELF-SUSTAINABLE FINANCIAL INCLUSION MODEL THAT CONTRIBUTES TO THE SOCIAL, ECONOMIC AND ENVIRONMENTAL "
+  },
+  {
+   "award_id": "72011122FA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "NOVICA UNITED INC",
+   "status": "ended",
+   "title": "THE ARTISAN ONLINE EXPORT HUB PARTNERSHIP WILL: 1"
+  },
+  {
+   "award_id": "AIDOAAA1600069",
+   "obligated_usd": -336.0,
+   "origin": "Former USAID award",
+   "recipient": "OPPORTUNITIES INDUSTRIALIZATION CENTERS INTERNATIONAL",
+   "status": "ended",
+   "title": "BEYLA DEVELOPMENT PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 18838376.0,
+  "2026": -336.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 18838040.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/global-development-alliance/",
+ "sector": "GLOBAL DEVELOPMENT ALLIANCE",
+ "window": "FY2025-FY2027"
+}

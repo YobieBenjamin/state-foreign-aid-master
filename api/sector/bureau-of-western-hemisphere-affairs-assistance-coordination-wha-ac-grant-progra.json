@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0259",
+   "obligated_usd": 20720276.0,
+   "origin": "State award",
+   "recipient": "AGROPECUARIA POPOYAN, S.A.",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SAQMMA26GR0245",
+   "obligated_usd": 12183275.0,
+   "origin": "State award",
+   "recipient": "THE FRIENDS OF ACTED INC",
+   "status": "active",
+   "title": "PROVIDE LIFE-SAVING ASSISTANCE TO IDPS AND HOST COMMUNITIES IN THE OUEST, ARTIBONITE AND CENTRE DEPARTMENTS TO REDUCE MORTALITY AND MORBIDITY AMONG CRISIS-AFFECTED POPULATIONS IN H"
+  },
+  {
+   "award_id": "SAQMMA26GR0243",
+   "obligated_usd": 8903162.5,
+   "origin": "State award",
+   "recipient": "GOAL",
+   "status": "active",
+   "title": "PROVIDES LIFE-SAVING ASSISTANCE TO REDUCE FOOD INSECURITY, ACUTE MALNUTRITION, AND WATERBORNE DISEASE AMONG POPULATIONS AFFECTED BY GANG VIOLENCE IN HAITI"
+  },
+  {
+   "award_id": "SAQMMA26GR0246",
+   "obligated_usd": 8903162.5,
+   "origin": "State award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "PROVIDES FOOD, WATER, SANITATION, AND HYGIENE ASSISTANCE TO IDPS AND HOST COMMUNITIES IN HAITI'S GRAND SUD REGION AND OUEST DEPARTMENT"
+  },
+  {
+   "award_id": "SAQMMA26CA0270",
+   "obligated_usd": 6906758.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "EXPAND ACCESS TO CLEAN WATER AND IMPROVES SCHOOL INFRASTRUCTURE IN UP TO 50 COMMUNITIES ACROSS STRATEGICALLY IMPORTANT PANAMANIAN PROVINCES, INCLUDING COLON, WORKING THROUGH PUBLIC"
+  },
+  {
+   "award_id": "SAQMMA26CA0260",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "KANSAS STATE UNIVERSITY",
+   "status": "active",
+   "title": "DEPLOY AMERICAN AGRICULTURAL TECHNOLOGIES AND ENHANCE CURRENT GUATEMALA 'S EXISTING EXTENSION SERVICES BY INTEGRATING PROVEN U"
+  },
+  {
+   "award_id": "SAQMMA26GR0287",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "CARIBBEAN COMMUNITY IMPLEMENTATION AGENCY FOR CRIME AND SECURITY",
+   "status": "active",
+   "title": "THIS PROJECT WILL HELP CARIBBEAN NATIONS CLOSE THESE GAPS BY: 1) PROVIDING LEGAL AND REGULATORY FRAMEWORKS TO COUNTER IUU FISHING, SUCH AS FRAMEWORKS FOCUSING ON MEANS OF DETECTION"
+  },
+  {
+   "award_id": "SAQMMA26GR0247",
+   "obligated_usd": 4685875.0,
+   "origin": "State award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "THE GOAL OF THIS PROJECT IS TO IMPROVE THE SAFETY, WELL-BEING AND FOOD SECURITY OF CHILDREN AND THEIR CARETAKERS AMONG DISPLACED POPULATIONS AND HOST COMMUNITIES IN THE GRAND SUD R"
+  },
+  {
+   "award_id": "SAQMMA26CA0308",
+   "obligated_usd": 740009.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "active",
+   "title": "STRENGTHENS CRISIS PREPAREDNESS, MANAGEMENT, AND RESPONSE CAPABILITIES AMONG MID-TO-SENIOR PANAMANIAN AUTHORITIES RESPONSIBLE FOR CANAL OPERATIONS, INCLUDING TABLETOP EXERCISES AND"
+  },
+  {
+   "award_id": "SAQMMA26GR0237",
+   "obligated_usd": 700000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO SUPPORT THE OPERATION OF HUMANITARIAN AIR CARGO BRIDGES INTO BOLIVIA DURING A POLITICAL CRISIS, WHICH MAY INCLUDE SUPPORT RENDERED BY MILITARY AND/OR OTHER AIRCRAFT OPERATED BY "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 73599069.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 73599069.82,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/bureau-of-western-hemisphere-affairs-assistance-coordination-wha-ac-grant-progra/",
+ "sector": "BUREAU OF WESTERN HEMISPHERE AFFAIRS ASSISTANCE COORDINATION (WHA/AC) GRANT PROGRAMS",
+ "window": "FY2025-FY2027"
+}

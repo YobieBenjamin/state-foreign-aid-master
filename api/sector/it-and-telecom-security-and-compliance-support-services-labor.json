@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F2036",
+   "obligated_usd": 23315462.6,
+   "origin": "State award",
+   "recipient": "THE PROSPECTIVE GROUP, LLC",
+   "status": "ended",
+   "title": "IT SERVICES AND SUPPORT"
+  },
+  {
+   "award_id": "19AQMM26F0502",
+   "obligated_usd": 3490596.48,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "status": "active",
+   "title": "CYBER SECURE SERVICES"
+  },
+  {
+   "award_id": "19AQMM25F0812",
+   "obligated_usd": 12540.0,
+   "origin": "State award",
+   "recipient": "FCN, INC.",
+   "status": "ended",
+   "title": "ELASTICSEARCH PROFESSIONAL SUPPORT"
+  },
+  {
+   "award_id": "19PM0725P0005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LINEV SYSTEMS US INC",
+   "status": "ended",
+   "title": "RELOCATION/ CONFIGURATION OF SECURITY BODY SCANNER AND TRAINING SESSIONS"
+  },
+  {
+   "award_id": "72MC1024C00003",
+   "obligated_usd": -922793.12,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG DATA SOLUTIONS LLC",
+   "status": "ended",
+   "title": "SA&A SUPPORT SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 13687771.48,
+  "2026": 12208034.48,
+  "2027": 0.0
+ },
+ "obligated_usd": 25895805.96,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-security-and-compliance-support-services-labor/",
+ "sector": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

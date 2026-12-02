@@ -1,0 +1,99 @@
+{
+ "awards": 26,
+ "awards_covering_other_countries": 0,
+ "country": "Central African Republic",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3255956.19,
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0012",
+   "obligated_usd": 113480208.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MULTIDIMENSIONAL INTEGRATED STABILIZATION MISSION IN THE CENTRAL AFRICAN REPUBLIC (MINUSCA)"
+  },
+  {
+   "award_id": "SBOIOA26AC0047",
+   "obligated_usd": 99044124.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MULTIDIMENSIONAL INTEGRATED STABILIZATION MISSION IN THE CENTRAL AFRICAN REPUBLIC (MINUSCA)"
+  },
+  {
+   "award_id": "SFEXFA26VC0009",
+   "obligated_usd": 85000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "CONTRIBUTION IN SUPPORT OF IOM'S 2026 GLOBAL APPEAL, TO SUPPORT CENTRAL AFRICAN REPUBLIC OPERATIONS THAT DRIVE SOLUTIONS TO DISPLACEMENT THROUGH PROVIDING ASSISTANCE TO MIGRANTS ($"
+  },
+  {
+   "award_id": "720BHA24IO00111",
+   "obligated_usd": 3250000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "NEW IOM AWARD TO PROVIDE HCIMA, SHELTER AND SETTLEMENTS, WASH, AND ERMS ASSISTANCE IN THE CENTRAL AFRICAN REPUBLIC"
+  },
+  {
+   "award_id": "720BHA23GR00160",
+   "obligated_usd": 360000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE ALLIANCE FOR INTERNATIONAL MEDICAL ACTION",
+   "status": "ended",
+   "title": "NEW 12-MONTH AWARD TO ALIMA FOR HEALTH AND NUTRITION INTERVENTIONS TO CRISIS AFFECTED POPULATIONS IN HAUT-MBOMOU PREFECTURE IN CAR"
+  },
+  {
+   "award_id": "19GE5026F0143",
+   "obligated_usd": 79987.03,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "19GE5026F0058",
+   "obligated_usd": 75492.04,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "19GE5026F0445",
+   "obligated_usd": 74642.31,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "19GE5026F0285",
+   "obligated_usd": 74506.85,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "720BHA21S00106",
+   "obligated_usd": 54332.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SENIOR HUMANITARIAN ADVISOR, AFR, YEAR 1"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2858784.53,
+  "2026": 295378511.57,
+  "2027": 39.94
+ },
+ "obligated_usd": 298237336.04,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/central-african-republic/",
+ "window": "FY2025-FY2027"
+}

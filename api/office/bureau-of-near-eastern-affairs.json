@@ -1,0 +1,97 @@
+{
+ "awards": 86,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "SNEAAC25VC0002",
+   "obligated_usd": 34000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2025 CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SNEAAC26CA0009",
+   "obligated_usd": 33618746.49,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "active",
+   "title": "HIGHER EDUCATION SCHOLARSHIPS PHASE 2, AMERICAN UNIVERSITY OF BEIRUT"
+  },
+  {
+   "award_id": "SNEAAC26VC0001",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY 2026 VOLUNTARY CONTRIBUTION TO THE MULTINATIONAL FORCE AND OBSERVERS (MFO) MISSION IN THE SINAI"
+  },
+  {
+   "award_id": "SNEAAC23CA0036",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "LEBANESE AMERICAN UNIVERSITY",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC23CA0038",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY IN CAIRO, THE",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC23CA0040",
+   "obligated_usd": 5100000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "active",
+   "title": "THE TLU PROGRAM PROVIDES SCHOLARSHIPS FOR STUDENTS IN MENA COUNTRIES WITH SIGNIFICANT MUSLIM POPULATIONS TO ATTEND AMERICAN, HIGHER EDUCATIONAL INSTITUTIONS BASED IN THE REGION AND"
+  },
+  {
+   "award_id": "SNEAAC25GR0003",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR PROJECT SERVICES",
+   "status": "active",
+   "title": "THIS AWARD SUPPORTS THE UN VERIFICATION AND INSPECTION MECHANISM (UNVIM)"
+  },
+  {
+   "award_id": "SNEAAC26CA0008",
+   "obligated_usd": 3646929.04,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "active",
+   "title": "HIGHER EDUCATION SCHOLARSHIPS PROGRAM (HES)"
+  },
+  {
+   "award_id": "SNEAAC22CA0009",
+   "obligated_usd": 2880000.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO RECRUIT QUALIFIED STUDENTS FOR THE TOMORROW'S LEADERS UNDERGRADUATE AND GRADUATE PROGRAMS"
+  },
+  {
+   "award_id": "SNEAAC23CA0013",
+   "obligated_usd": 2425000.0,
+   "origin": "State award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "THE TOMORROWS LEADERS UNDERGRADUATE STUDY ABROAD PROGRAM PROVIDES APPROXIMATELY 60 QUALIFIED STUDENTS WITH THE OPPORTUNITY TO CONDUCT ONE SEMESTER OF STUDY AT AN U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 56985162.86,
+  "2026": 53399925.76,
+  "2027": 0.0
+ },
+ "obligated_usd": 110385088.62,
+ "office": "BUREAU OF NEAR EASTERN AFFAIRS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-near-eastern-affairs/",
+ "window": "FY2025-FY2027"
+}

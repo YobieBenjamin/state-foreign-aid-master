@@ -1,0 +1,97 @@
+{
+ "awards": 16,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 14,
+ "largest_awards": [
+  {
+   "award_id": "72052325P00004",
+   "obligated_usd": 38961.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOB HELPERS, LLC",
+   "status": "ended",
+   "title": "TO PROVIDE COMPREHENSIVE CAREER TRANSITION SUPPORT TO USAID MEXICO STAFF OF FOREIGN SERVICE OFFICERS AND LOCALLY ENGAGED STAFF"
+  },
+  {
+   "award_id": "72001G26P00035",
+   "obligated_usd": 31961.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN SERVICE INSTITUTE",
+   "status": "ended",
+   "title": "FOREIGN AFFAIRS COUNTER THREAT (FACT) TRAINING (COURSE: CT650/2026/TRNG/0037)"
+  },
+  {
+   "award_id": "72001G26P00030",
+   "obligated_usd": 19700.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY",
+   "status": "active",
+   "title": "AMERICAN UNIVERSITY TRAININGS (SELP-2601, EL, EML)"
+  },
+  {
+   "award_id": "19JM3725P0301",
+   "obligated_usd": 18900.0,
+   "origin": "State award",
+   "recipient": "LAFAYETTE INSTRUMENT COMPANY, LLC",
+   "status": "ended",
+   "title": "INL - REGISTRATION FEE FOR BASIC POLYGRAPH EXAMINER'S COURSE"
+  },
+  {
+   "award_id": "72MC1024M00010",
+   "obligated_usd": 15000.0,
+   "origin": "Former USAID award",
+   "recipient": "SKILLSOFT (US) LLC",
+   "status": "ended",
+   "title": "SKILLSOFT FOR THE USAID FSN TRAINING PROGRAM"
+  },
+  {
+   "award_id": "72049725P00016",
+   "obligated_usd": 11580.8,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OE PT SELECT HEADHUNTER INDONESIA TO PROCURE OUTPLACEMENT AND CAREER TRANSITION SERVICES FOR 104 USAID INDONESIA LOCALLY EMPLOYED STAFF"
+  },
+  {
+   "award_id": "19TD5525P0113",
+   "obligated_usd": 10645.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACTUARIAL FEES (TATIL) - HR"
+  },
+  {
+   "award_id": "7200AA24PC00033",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PUBLIC CONTRACTING INSTITUTE, LLC",
+   "status": "ended",
+   "title": "M/OAA/PDT TO PURCHASE FOUR CLASS SESSIONS FROM PUBLIC  CONTRACTING INSTITUTE (PCI) WHICH COMPRISE OF ONE CONTRACT  CHANGES CLAUSE TRAINING CLASSES, ONE CONTRACT CHANGES CLAUSE  TRA"
+  },
+  {
+   "award_id": "7200AA24PC00040",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PUBLIC CONTRACTING INSTITUTE, LLC",
+   "status": "ended",
+   "title": "4 ADDITIONAL CLASS SESSIONS TO BE PURCHASED FROM PCI: TWO  SESSIONS OF CONTRACT CHANGES CLAUSE CLASS, ONE SESSION OF  INTELLECTUAL PROPERTY AND DATA RIGHTS CLASS AND ONE SESSION OF"
+  },
+  {
+   "award_id": "72065624P00039",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "LYNDEN LANGUAGE SCHOOL",
+   "status": "ended",
+   "title": "PORTUGUESE LANGUAGE TRAINING FOR NICHOLAS COX AT LYNDEN LANGUAGE SOLUTIONS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 60793.39,
+  "2026": 51661.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 112454.39,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-tuition-registration-membership-fees/",
+ "sector": "EDUCATION/TRAINING- TUITION/REGISTRATION/MEMBERSHIP FEES",
+ "window": "FY2025-FY2027"
+}

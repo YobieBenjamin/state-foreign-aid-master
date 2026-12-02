@@ -1,0 +1,97 @@
+{
+ "awards": 104,
+ "currently_funded": 10,
+ "data_date": "2026-12-02",
+ "former_usaid": 104,
+ "largest_awards": [
+  {
+   "award_id": "72066323C00003",
+   "obligated_usd": 17000000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "TO AWARD NEW CONTRACT FOR USAID/ETHIOPIA FEED THE FUTURE ETHIOPIA FOOD & AGRICULTURE SYSTEM TRANSFORMATION (FAST) ACTIVITY"
+  },
+  {
+   "award_id": "72066324C00004",
+   "obligated_usd": 14043878.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH, INC.",
+   "status": "active",
+   "title": "CONTRACT FOR USAID SUPPLY CHAIN STRENGTHENING ACTIVITY WITH A TOTAL ESTIMATED BUDGET OF $ 42,699,619 OVER FIVE YEARS"
+  },
+  {
+   "award_id": "72066323CA00005",
+   "obligated_usd": 11000000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "PROVIDE SUPPORT TO ADDRESS THE PUBLIC PURPOSE OF IMPROVING NUTRITIONAL OUTCOMES TO IMPROVE THE NUTRITIONAL STATUS OF   WOMEN AND CHILDREN THROUGH IMPROVING APPROPRIATE NUTRITIONAL "
+  },
+  {
+   "award_id": "72066323CA00004",
+   "obligated_usd": 10175340.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE USAID/ETHIOPIA QUALITY HEALTHCARE ACTIVITY IS TO BUILD THE CAPACITY OF URBAN AND PERI-URBAN PHCUS AND REFERRAL HEALTH FACILITIES IN PLANNING AND DELIVERING CLIEN"
+  },
+  {
+   "award_id": "72066323CA00009",
+   "obligated_usd": 9132489.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "USAID/ETHIOPIA HIGHLANDS RESILIENCE ACTIVITY"
+  },
+  {
+   "award_id": "72066321CA00001",
+   "obligated_usd": 9012225.0,
+   "origin": "Former USAID award",
+   "recipient": "AMREF HEALTH AFRICA",
+   "status": "ended",
+   "title": "INTEGRATED YOUTH ACTIVITY (IYA)"
+  },
+  {
+   "award_id": "72066324CA00001",
+   "obligated_usd": 6052732.0,
+   "origin": "Former USAID award",
+   "recipient": "ENGENDERHEALTH, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS USAID/ETHIOPIA FIVE-YEAR ASSISTANCE ACTIVITY, ENTITLED USAID LOWLANDS HEALTH, IS TO SUPPORT AN ORGANIZATION OR A GROUP OF ORGANIZATIONS, FROM HERE ON KNOWN AS “"
+  },
+  {
+   "award_id": "72066325CA00002",
+   "obligated_usd": 4372104.0,
+   "origin": "Former USAID award",
+   "recipient": "PROJECT HOPE - THE PEOPLE-TO-PEOPLE HEALTH FOUNDATION INC",
+   "status": "active",
+   "title": "HEALTH SECURITY ACTIVITY"
+  },
+  {
+   "award_id": "72066323CA00001",
+   "obligated_usd": 3955186.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "ended",
+   "title": "THIS ACTIVITY WILL BE JOINTLY FUNDED BY USAID/ETHIOPIA AND THE LEGO FOUNDATION"
+  },
+  {
+   "award_id": "72066318CA00005",
+   "obligated_usd": 3922381.0,
+   "origin": "Former USAID award",
+   "recipient": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+   "status": "ended",
+   "title": "MALARIA DIAGNOSIS AND TREATMENT ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 128679253.98,
+  "2026": 9894560.18,
+  "2027": 0.0
+ },
+ "obligated_usd": 138573814.16,
+ "office": "USAID/ETHIOPIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-ethiopia/",
+ "window": "FY2025-FY2027"
+}

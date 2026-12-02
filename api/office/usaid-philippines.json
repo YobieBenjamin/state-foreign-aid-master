@@ -1,0 +1,97 @@
+{
+ "awards": 96,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 96,
+ "largest_awards": [
+  {
+   "award_id": "72049225CA00002",
+   "obligated_usd": 6480574.0,
+   "origin": "Former USAID award",
+   "recipient": "TROPICAL DISEASE FOUNDATION INC.",
+   "status": "active",
+   "title": "TUBERCULOSIS-FREE VISAYAS AND MINDANAO"
+  },
+  {
+   "award_id": "72049225CA00001",
+   "obligated_usd": 4739101.0,
+   "origin": "Former USAID award",
+   "recipient": "ATENEO DE MANILA UNIVERSITY INC",
+   "status": "active",
+   "title": "USAID/PHILIPPINES LOCAL HEALTH SYSTEMS EMPOWERMENT AND ACCESS TOWARDS UNIVERSAL HEALTHCARE (LEAD UHC)"
+  },
+  {
+   "award_id": "72049225CA00003",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "JHPIEGO CORP",
+   "status": "active",
+   "title": "THE COOPERATIVE AGREEMENT AIMS TO IMPROVE FAMILY PLANNING AND ADOLESCENT REPRODUCTIVE HEALTH IN THE PHILIPPINES"
+  },
+  {
+   "award_id": "72049221CA00002",
+   "obligated_usd": 3700346.0,
+   "origin": "Former USAID award",
+   "recipient": "THE PACIFIC COMMUNITY",
+   "status": "ended",
+   "title": "PROJECT GOVERNANCE ACTIVITY"
+  },
+  {
+   "award_id": "72049221CA00005",
+   "obligated_usd": 3600000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE ASIA FOUNDATION",
+   "status": "ended",
+   "title": "THE PACIFIC RISE CTIP FOCUSES ON DOMESTIC AND REGIONAL TRAFFICKING IN PERSONS ISSUES IN THE PACIFIC ISLAND   COUNTRIES"
+  },
+  {
+   "award_id": "72043823LA00001",
+   "obligated_usd": 2325000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "THIS ACTIVITY AIMS TO CONTRIBUTE TO THE WIDER OBJECTIVE OF STRENGTHENING DEMOCRATIC GOVERNANCE BY SUPPORTING AND   BOLSTERING SOCIAL ACCOUNTABILITY MECHANISMS AND IMPROVING PUBLIC "
+  },
+  {
+   "award_id": "72049218CA00004",
+   "obligated_usd": 2014627.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF RHODE ISLAND",
+   "status": "active",
+   "title": "FISH RIGHT"
+  },
+  {
+   "award_id": "72049225GR00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "EMERGENCY RESPONSE TO STS KRISTINE IN THE PHILIPPINES"
+  },
+  {
+   "award_id": "72049220IO00002",
+   "obligated_usd": 1010800.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "DISASTER RESILIENCE IN THE COMPACT NATIONS (RESILIENCE)"
+  },
+  {
+   "award_id": "72049222CA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNILAB FOUNDATION, INC.",
+   "status": "active",
+   "title": "ADVANCED MANUFACTURING WORKFORCE DEVELOPMENT ALLIANCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 30202495.51,
+  "2026": -334867.62,
+  "2027": 0.0
+ },
+ "obligated_usd": 29867627.89,
+ "office": "USAID/PHILIPPINES",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-philippines/",
+ "window": "FY2025-FY2027"
+}

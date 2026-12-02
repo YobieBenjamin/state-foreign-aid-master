@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CD3025F0073",
+   "obligated_usd": 120852.68,
+   "origin": "State award",
+   "recipient": "ASCOMA TCHAD",
+   "status": "ended",
+   "title": "MEDICAL HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19CD3025F0070",
+   "obligated_usd": 120251.27,
+   "origin": "State award",
+   "recipient": "ASCOMA TCHAD",
+   "status": "ended",
+   "title": "MEDICAL"
+  },
+  {
+   "award_id": "19CD3025F0072",
+   "obligated_usd": 60367.19,
+   "origin": "State award",
+   "recipient": "ASCOMA TCHAD",
+   "status": "ended",
+   "title": "NDJAM-HRO-LE MEDICAL LIST FOR ASCOMA SEPT 16-SEPT 30, 2025"
+  },
+  {
+   "award_id": "19CD3025P0028",
+   "obligated_usd": 24141.15,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NO"
+  },
+  {
+   "award_id": "19CD3024P0830",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FPDS-NG IS REQUIRED"
+  },
+  {
+   "award_id": "19CD3024P1071",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FPDS-NG IS REQUIRED"
+  },
+  {
+   "award_id": "SCD30024GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROMOTE LOCAL DEVELOPMENT THROUGH COMMUNITY RADIO"
+  },
+  {
+   "award_id": "SCD30024GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO DIVERSIFY THE GROUP'S ACTIVITIES, WHICH IS ESSENTIAL FOR ACHIEVING FOOD SELF-SUFFICIENCY, REDUCING POVERTY, AND IMPROVING THE FINANCIAL STABILITY OF ITS MEMBERS"
+  },
+  {
+   "award_id": "SCD30024GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENHANCE THE BREEDING OF SMALL RUMINANTS, WHICH WILL ENABLE THE COOPERATIVE TO INCREASE ANIMAL PRODUCTION, THEREBY BOOSTING THEIR INCOMES"
+  },
+  {
+   "award_id": "SCD30024GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "BUILD A MINI-FARM FOR COMMUNITY MEMBERS, EMPOWERING THEM AND STRENGTHENING THEIR ECONOMIC INDEPENDENCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 300397.29,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 300397.29,
+ "office": "U.S. EMBASSY NDJAMENA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-ndjamena/",
+ "window": "FY2025-FY2027"
+}

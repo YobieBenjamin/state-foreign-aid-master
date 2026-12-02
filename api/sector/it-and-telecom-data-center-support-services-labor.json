@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72MC1023M00001",
+   "obligated_usd": 44286568.85,
+   "origin": "Former USAID award",
+   "recipient": "CLOUDSHAPE LLC",
+   "status": "active",
+   "title": "DATACENTER"
+  },
+  {
+   "award_id": "72001G26C00015",
+   "obligated_usd": 463389.8,
+   "origin": "Former USAID award",
+   "recipient": "HCC CONSULTING LLC",
+   "status": "active",
+   "title": "PUBLIC KEY INFRASTRUCTURE (PKI) ENVIRONMENT"
+  },
+  {
+   "award_id": "72001G26C00004",
+   "obligated_usd": 23589.4,
+   "origin": "Former USAID award",
+   "recipient": "JTEK DATA SOLUTIONS LLC",
+   "status": "active",
+   "title": "DELL-POWEREDGE-R740_HARDWARE/SUPPORT RENEWAL ASH SITES DATA CENTERS / CP-20286 REQUESTOR: AZIZ HATAMI DESCRIPTION: SUPPORT RENEWAL FOR: - SERVICE TAG#: 18KZ673  - MODEL#: POWEREDGE"
+  },
+  {
+   "award_id": "72048624P00147",
+   "obligated_usd": -5722.79,
+   "origin": "Former USAID award",
+   "recipient": "LANTRO THAILAND CO., LTD.",
+   "status": "ended",
+   "title": "[EXO0088785] CRAC MA - LIEBERT AIR FOR SERVER ROOM - COMBINE WITH ARTC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 25843102.38,
+  "2026": 18924722.88,
+  "2027": 0.0
+ },
+ "obligated_usd": 44767825.26,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-support-services-labor/",
+ "sector": "IT AND TELECOM - DATA CENTER SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

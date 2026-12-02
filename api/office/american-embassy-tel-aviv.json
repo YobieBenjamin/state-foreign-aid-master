@@ -1,0 +1,97 @@
+{
+ "awards": 46,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SIS70025GR0016",
+   "obligated_usd": 1656885.0,
+   "origin": "State award",
+   "recipient": "THE WILLIAM FOXWELL ALBRIGHT INSTITUTE OF ARCHAEOLOGICAL RESEARCH IN JERUSALEM",
+   "status": "active",
+   "title": "ADVANCE THE PRESERVATION AND PROTECTION OF THE CULTURAL HERITAGE IN ISRAEL VIA PROJECTS THAT IMPROVE THE STATES OF CONSERVATION OF ARCHEOLOGICAL SITES, HISTORIC SITES AND ARCHIVES "
+  },
+  {
+   "award_id": "SIS70024GR0006",
+   "obligated_usd": 236738.0,
+   "origin": "State award",
+   "recipient": "THE GALILEE SOCIETY - THE ARAB NATIONAL SOCIETY FOR RESEARCH AND HEALTH SERVICES",
+   "status": "active",
+   "title": "TO AWARD PROJECT M42-011 TITLED: INTENSIVE SALINE AQUACULTURE SYSTEMS COUPLING ELECTROCHEMICAL AMMONIA RECOVERY, DISINFECTION AND NUTRIENT UTILIZATION"
+  },
+  {
+   "award_id": "SIS70026GR0008",
+   "obligated_usd": 130000.0,
+   "origin": "State award",
+   "recipient": "THE WILLIAM FOXWELL ALBRIGHT INSTITUTE OF ARCHAEOLOGICAL RESEARCH IN JERUSALEM",
+   "status": "active",
+   "title": "CREATE A PERMANENT, ACCESSIBLE INTERPRETIVE INFRASTRUCTURE THAT COMMUNICATES SEPPHORIS 'S JUDEO-CHRISTIAN SIGNIFICANCE, ITS MULTI-RELIGIOUS URBAN CHARACTER, AND ITS ROLE IN THE INT"
+  },
+  {
+   "award_id": "SIS70024GR0520",
+   "obligated_usd": 2500.0,
+   "origin": "State award",
+   "recipient": "INJAZ CENTER FOR PROFESSIONAL ARAB LOCAL GOVERNANCE",
+   "status": "active",
+   "title": "ESTABLISHING ECONOMIC DEVELOPMENT DEPARTMENTS WITHIN ARAB LOCALITIES IN ISRAEL, TARGETING LOCAL OFFICIALS, ENTREPRENEURS AND COMMUNITY LEADERS"
+  },
+  {
+   "award_id": "191S7024F0097",
+   "obligated_usd": 159.81,
+   "origin": "State award",
+   "recipient": "PARTNER COMMUNICATIONS COMPANY LTD",
+   "status": "ended",
+   "title": "PARTNER MOBILE - ICASS-PROG-PD-LGF-RSC-MERC - CY2024"
+  },
+  {
+   "award_id": "SIS70022CA0053",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CREATION OF AN ONLINE DIGITIZED MOTIF LIBRARY OF TRADITIONAL EMBROIDERY PATTERNS OF JEWISH, PALESTINIAN AND MOROCCAN WOMEN"
+  },
+  {
+   "award_id": "SIS70022CA0055",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PERES CENTER FOR PEACE AND INNOVATION",
+   "status": "ended",
+   "title": "AN INNOVATION AND ENTREPRENEURSHIP CAPACITY-BUILDING PROGRAM FOR YOUNG PEOPLE FROM ACROSS THE MIDDLE EAST THAT INCLUDES ONLINE LEARNING AND PERSON-TO-PERSON DIALOGUE ADDRESSING SHA"
+  },
+  {
+   "award_id": "SIS70023CA0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INCREASE COMMITMENT TO, AND APPRECIATION OF, DEMOCRATIC PRINCIPLES IN SUPPORT OF A HEALTHY INCLUSIVE ECONOMY AND VIBRANT CIVIL SOCIETY THAT UNDERGIRD SHARED US-ISRAEL VALUES"
+  },
+  {
+   "award_id": "SIS70023CA0054",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ROPES ASSOCIATION",
+   "status": "ended",
+   "title": "TO ESTABLISH A NEW MEDIA STRATEGY THAT HIGHLIGHTS THE DYNAMICS OF THE ABRAHAM ACCORDS AND REGIONAL AFFAIRS IN THE MIDDLE EAST BY FEATURING DIVERSE FEMALE VOICES FROM ISRAEL PALESTI"
+  },
+  {
+   "award_id": "SIS70023CA0065",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO EXPAND LGBTQ+ PROGRAMMING, INCLUDING CROSS CAMPUS AND CAMPUS SPECIFIC MEETINGS TO BUILD LEADERSHIP AND ADVOCACY FOR A COMMUNITY AT SIGNIFICANT RISK"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1067687.1,
+  "2026": 12008.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1079695.1,
+ "office": "AMERICAN EMBASSY TEL AVIV",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-tel-aviv/",
+ "window": "FY2025-FY2027"
+}

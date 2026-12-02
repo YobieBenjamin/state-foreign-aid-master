@@ -1,0 +1,99 @@
+{
+ "awards": 34,
+ "awards_covering_other_countries": 0,
+ "country": "Canada",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -7734047.67,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SINTOA24VC0051",
+   "obligated_usd": 48835353.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FY 2024 IOP VOLUNTARY CONTRIBUTION FOR THE MULTILATERAL FUND FOR THE IMPLEMENTATION OF THE MONTREAL PROTOCOL MLF"
+  },
+  {
+   "award_id": "SINTOA26VC0022",
+   "obligated_usd": 36405000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE MULTILATERAL FUND FOR THE IMPLEMENTATION OF THE MONTREAL PROTOCOL"
+  },
+  {
+   "award_id": "SBOIOA25AC0026",
+   "obligated_usd": 19001553.46,
+   "origin": "State award",
+   "recipient": "ORGANISATION DE L'AVIATION CIVILE INTERNATIONALE",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2024 - 2025 FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO)"
+  },
+  {
+   "award_id": "SBOIOA26AC0024",
+   "obligated_usd": 18983078.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR 2025 - 2026 FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION (ICAO)"
+  },
+  {
+   "award_id": "SINTOA26VC0014",
+   "obligated_usd": 4399000.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION DE L'AVIATION CIVILE INTERNATIONALE",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION ICAO"
+  },
+  {
+   "award_id": "SINLEC26LA0170",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO PROVIDE ADVANCED ANTI-MONEY LAUNDERING INTELLIGENCE TRAINING TO FINANCIAL INTELLIGENCE UNITS"
+  },
+  {
+   "award_id": "SOESCI25AC0020",
+   "obligated_usd": 1851595.12,
+   "origin": "State award",
+   "recipient": "PACIFIC SALMON COMMISSION",
+   "status": "ended",
+   "title": "PACIFIC SALMON COMMISSION (PSC) ASSESSED CONTRIBUTION FOR FY25"
+  },
+  {
+   "award_id": "19AQMM24F1367",
+   "obligated_usd": 1543001.25,
+   "origin": "State award",
+   "recipient": "STANDARD AERO LIMITED",
+   "status": "ended",
+   "title": "PANAMA TWIN PACK PCE TA0048"
+  },
+  {
+   "award_id": "SOESCI26AC0020",
+   "obligated_usd": 1036885.64,
+   "origin": "State award",
+   "recipient": "PACIFIC SALMON COMMISSION",
+   "status": "ended",
+   "title": "PACIFIC SALMON COMMISSION (PSC) ASSESSED CONTRIBUTION FOR FY26"
+  },
+  {
+   "award_id": "SINTOA26VC0019",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "ORGANISATION DE L'AVIATION CIVILE INTERNATIONALE",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR INTERNATIONAL CIVIL AVIATION ORGANIZATION ICAO JUNIOR PROFESSIONAL OFFICER PROGRAM (JPO)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 70284709.24,
+  "2026": 62151610.74,
+  "2027": 0.0
+ },
+ "obligated_usd": 132436319.98,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/canada/",
+ "window": "FY2025-FY2027"
+}

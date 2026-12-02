@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19JM3726F0002",
+   "obligated_usd": 62389.77,
+   "origin": "State award",
+   "recipient": "JUTA EXCLUSIVE TOURS LIMITED",
+   "status": "ended",
+   "title": "MGT - TRANSPORTATION FOR SCHOOL BUS SERVICES SEMESTER 2 2026"
+  },
+  {
+   "award_id": "SJM37025GR0005",
+   "obligated_usd": 60000.0,
+   "origin": "State award",
+   "recipient": "INSTITUTE OF JAMAICA",
+   "status": "active",
+   "title": "TO PARTNER WITH THE INSTITUTE OF JAMAICA TO PRESERVE JAMAICA?S NATIONAL COLLECTION OF HISTORICAL, ARCHAEOLOGICAL, AND ETHNOGRAPHIC ARTEFACTS IN STORAGE AND OUTSTATIONS"
+  },
+  {
+   "award_id": "19JM3726P0931",
+   "obligated_usd": 38859.0,
+   "origin": "State award",
+   "recipient": "TOYOTA JAMAICA LIMITED",
+   "status": "ended",
+   "title": "INL - SUPPLY AND DELIVERY OF 2027 MID SIZE SUV"
+  },
+  {
+   "award_id": "19JM3725P0301",
+   "obligated_usd": 18900.0,
+   "origin": "State award",
+   "recipient": "LAFAYETTE INSTRUMENT COMPANY, LLC",
+   "status": "ended",
+   "title": "INL - REGISTRATION FEE FOR BASIC POLYGRAPH EXAMINER'S COURSE"
+  },
+  {
+   "award_id": "19JM3725P0753",
+   "obligated_usd": 17110.4,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - RENTAL OF CONFERENCE ROOM FACILITIES"
+  },
+  {
+   "award_id": "19JM3725P0862",
+   "obligated_usd": 14280.83,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "INL - SUBSCRIPTION FOR MOBILE FORENSICS SOFTWARE LICENSE"
+  },
+  {
+   "award_id": "19JM3725P0244",
+   "obligated_usd": 13096.09,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - PURCHASE OF COMPUTERS"
+  },
+  {
+   "award_id": "19JM3724P1297",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JUTA EXCLUSIVE TOURS LIMITED",
+   "status": "ended",
+   "title": "MPOOL - SCHOOL BUS SERVICES 2024 - 2025 ACADEMIC YEAR"
+  },
+  {
+   "award_id": "SJM37021GR3018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF THE WEST INDIES",
+   "status": "ended",
+   "title": "ESTABLISH A REAL-TIME SENSOR NETWORK TO MAP GREENHOUSE GAS EMISSIONS IN URBAN CENTERS ACROSS JAMAICA"
+  },
+  {
+   "award_id": "SJM37022GR0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "JAMAICA CONSERVATION AND DEVELOPMENT TRUST LIMITED",
+   "status": "ended",
+   "title": "TO MONITOR BLUE AND JOHN CROW MOUNTAINS NATIONAL PARK (BJCMNP) SPECIES (BIRDS, HUTIA, FRESHWATER MACROINVERTEBRATES) TO UNDERSTAND ECOSYSTEM HEALTH AND CONTRIBUTE TO CONSERVATION S"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 63387.32,
+  "2026": 101248.77,
+  "2027": 0.0
+ },
+ "obligated_usd": 164636.09,
+ "office": "U.S. EMBASSY KINGSTON",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kingston/",
+ "window": "FY2025-FY2027"
+}

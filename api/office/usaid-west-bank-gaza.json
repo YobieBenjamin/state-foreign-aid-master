@@ -1,0 +1,97 @@
+{
+ "awards": 109,
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "former_usaid": 109,
+ "largest_awards": [
+  {
+   "award_id": "72029423LA00002",
+   "obligated_usd": 14500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "active",
+   "title": "EFFECTIVE MANAGEMENT OF IRRIGATION WATER ACTIVITY"
+  },
+  {
+   "award_id": "72029424F00005",
+   "obligated_usd": 12984348.33,
+   "origin": "Former USAID award",
+   "recipient": "BLUMONT ENGINEERING SOLUTIONS INC",
+   "status": "ended",
+   "title": "BUILD 4 TOMORROW - JENIN WASTEWATER MANAGEMENT SYSTEM AND REUSE PROJECT"
+  },
+  {
+   "award_id": "72029423CA00011",
+   "obligated_usd": 12000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CREATIVE ASSOCIATES INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THE BASIC EDUCATION ACTIVITY IS TO STRENGTHEN NON-GOVERNMENTAL EDUCATION SERVICES FOR PALESTINIAN CHILDREN OF KG 1 THROUGH GRADE 6 THAT ENABLE THEM TO THRIVE AND R"
+  },
+  {
+   "award_id": "72029424CA00004",
+   "obligated_usd": 10325000.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN NEAR EAST REFUGEE AID",
+   "status": "active",
+   "title": "\"GAZA HEALTH RECOVERY ACTIVITY\" (GHRA)"
+  },
+  {
+   "award_id": "72029422C00003",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "WBG/EGI - MEPPA - BUILDING REGIONAL ECONOMIC BRIDGES (BREB) ACTIVITY"
+  },
+  {
+   "award_id": "72029424C00001",
+   "obligated_usd": 8675000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THE TIF ACTIVITY IS A FIVE-YEAR INITIATIVE AIMED AT PROMOTING PRIVATE SECTOR GROWTH IN THE WEST BANK AND GAZA (WBG)"
+  },
+  {
+   "award_id": "72029423CA00006",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL COMMUNITIES, INC.",
+   "status": "ended",
+   "title": "THE PIONEERS RAEDAT ACTIVITY"
+  },
+  {
+   "award_id": "72029424F00004",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "DG: SOLICIT, NEGOTIATE AND AWARD THE NEW ACCOUNTABLE LOCAL GOVERNANCE ACTIVITY FOR WEST BANK AND GAZA"
+  },
+  {
+   "award_id": "72029424F00008",
+   "obligated_usd": 7075000.67,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "ended",
+   "title": "USAID WEST BANK & GAZA ARCHITECT & ENGINEERING SERVICES ACTIVITY - DESIGN AND MANAGEMENT SERVICES"
+  },
+  {
+   "award_id": "72029421CA00004",
+   "obligated_usd": 6000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "USAID/WETS BANK AND GAZA POSITIVE YOUTH ENGAGEMENT ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 96740754.82,
+  "2026": -1913444.45,
+  "2027": 0.0
+ },
+ "obligated_usd": 94827310.37,
+ "office": "USAID/WEST BANK GAZA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-west-bank-gaza/",
+ "window": "FY2025-FY2027"
+}

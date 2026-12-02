@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19KE5026P1411",
+   "obligated_usd": 17530.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DOJ/OPDAT: AUDIO RECORDING & TRANSCRIPTION EQUIPMENT"
+  },
+  {
+   "award_id": "19H08025K0072",
+   "obligated_usd": 13601.03,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL CARSI FEN IONSCAN MAINTENANCE AND REPAIR"
+  },
+  {
+   "award_id": "72036724P00010",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "NETWORK CABLE (CAT-6) - TO PROCURE NETWORKING CABLE FOR RESTRUCTURING OF CUBICLES"
+  },
+  {
+   "award_id": "72036724P00027",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "TO PROCURE NETWORKING CABLES (CAT-6) AND OTHER ACCESSORIES WHICH WE NEED FOR UPCOMING PROJECT TO RESTRUCTURE CUBICLES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 13601.03,
+  "2026": 17530.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 31131.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cable-cord-and-wire-assemblies-communication-equipment/",
+ "sector": "CABLE, CORD, AND WIRE ASSEMBLIES: COMMUNICATION EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 50,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 49,
+ "largest_awards": [
+  {
+   "award_id": "7200AA26P00002",
+   "obligated_usd": 81560.0,
+   "origin": "Former USAID award",
+   "recipient": "RESOLUTION SERVICES, L.L.C",
+   "status": "active",
+   "title": "PROCURE 10 INVESTIGATIONS AND 2 FINAL AGENCY DECISIONS IN CONFORMANCE WITH THE STANDARDS ESTABLISHED BY THE EEOC FOR AGENCIES"
+  },
+  {
+   "award_id": "19GH1025P0951",
+   "obligated_usd": 11205.02,
+   "origin": "State award",
+   "recipient": "PEN-LINK, LTD",
+   "status": "ended",
+   "title": "PEN-LINK SUBSCRIPTION RENEWAL"
+  },
+  {
+   "award_id": "7200AA20M00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "LEXISNEXIS SPECIAL SERVICES INC",
+   "status": "ended",
+   "title": "CREDIT&INVESTIGATOR SUBSCRIPTION SERVICES"
+  },
+  {
+   "award_id": "7200AA21G00051",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "VANGUARD INTELLIGENCE & TRAINING RESOURCES, INC.",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00052",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BLUE EAGLE SECURITY SOLUTIONS LLC",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00053",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "JANIE BORDELON",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00054",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "4-STAR CONSULTING SOLUTIONS, LLC",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00057",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BROWN JENNIFER R",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00059",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BUTZ JOEL",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  },
+  {
+   "award_id": "7200AA21G00060",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CAMPBELL & COMPANY INVESTIGATORS, LLC",
+   "status": "unknown",
+   "title": "BASIC ORDERING AGREEMENTS FOR FIELD INVESTIGATORS FOR BACKGROUND INVESTIGATIONS FOR EMPLOYMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11205.02,
+  "2026": 81560.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 92765.02,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-background-investigation/",
+ "sector": "SUPPORT- ADMINISTRATIVE: BACKGROUND INVESTIGATION",
+ "window": "FY2025-FY2027"
+}

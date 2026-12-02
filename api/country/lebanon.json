@@ -1,0 +1,99 @@
+{
+ "awards": 164,
+ "awards_covering_other_countries": 2,
+ "country": "Lebanon",
+ "currently_funded": 30,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -61410178.41,
+ "former_usaid": 44,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0010",
+   "obligated_usd": 139620372.0,
+   "origin": "State award",
+   "recipient": "JPMORGAN CHASE BANK NA",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM FORCE IN LEBANON (UNIFIL)"
+  },
+  {
+   "award_id": "720BHA24IO00007",
+   "obligated_usd": 110400000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE FOR SYRIAN REFUGEES AND VULNERABLE LEBANESE IN LEBANON"
+  },
+  {
+   "award_id": "SBOIOA26AC0052",
+   "obligated_usd": 105459505.0,
+   "origin": "State award",
+   "recipient": "JPMORGAN CHASE BANK NA",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM FORCE IN LEBANON (UNIFIL)"
+  },
+  {
+   "award_id": "SFEXFA26GR0135",
+   "obligated_usd": 100000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSAL FOR LEBANON AND INCORPORATED IN THIS AGRE"
+  },
+  {
+   "award_id": "SNEAAC26CA0009",
+   "obligated_usd": 33618746.49,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "active",
+   "title": "HIGHER EDUCATION SCHOLARSHIPS PHASE 2, AMERICAN UNIVERSITY OF BEIRUT"
+  },
+  {
+   "award_id": "SFEXFA26GR0015",
+   "obligated_usd": 30000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVISION OF LIFE-SAVING FOOD AND CASH ASSISTANCE TO CONFLICT-AFFECTED PEOPLE IN LEBANON"
+  },
+  {
+   "award_id": "SPRMCO25VC0023",
+   "obligated_usd": 29000000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "ended",
+   "title": "TO SUPPORT UNICEF'S 2025 HUMANITARIAN ACTION FOR CHILDREN (HAC) FOR LEBANON TO ADDRESS THE HUMANITARIAN ASSISTANCE NEEDS FOR SYRIAN REFUGEES AND HOST COMMUNITIES IN LEBANON"
+  },
+  {
+   "award_id": "19GE5026C0049",
+   "obligated_usd": 19000000.0,
+   "origin": "State award",
+   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
+   "status": "active",
+   "title": "IT INFRASTRUCTURE UPGRADE"
+  },
+  {
+   "award_id": "72026823CA00001",
+   "obligated_usd": 18780000.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "active",
+   "title": "QUALITY INSTRUCTION TOWARDS BASIC EDUCATION IMPROVEMENT AND ACCESS 3 ACTIVITY (QITABI 3)"
+  },
+  {
+   "award_id": "72026822CA00001",
+   "obligated_usd": 13400000.0,
+   "origin": "Former USAID award",
+   "recipient": "LEBANESE AMERICAN UNIVERSITY",
+   "status": "ended",
+   "title": "HIGHER EDUCATION SCHOLARSHIPS PHASE 2 WITH THE LEBANESE AMERICAN UNIVERSITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 293764413.64,
+  "2026": 438458023.43,
+  "2027": -2500000.0
+ },
+ "obligated_usd": 729722437.07,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lebanon/",
+ "window": "FY2025-FY2027"
+}

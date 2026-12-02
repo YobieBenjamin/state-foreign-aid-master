@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72026820C00001",
+   "obligated_usd": 11000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "THIS REQUISITION IS TO INITIALLY FUND THE NEW EG AGRICULTURE AND RURAL EMPOWERMENT (ARE) ACTIVITY TO SUPPORT RURAL ECONOMIES IN LEBANON"
+  },
+  {
+   "award_id": "7200AA20C00041",
+   "obligated_usd": 2195175.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "THE WATER AND ENERGY FOR FOOD (WE4F) S/SE ASIA REGIONAL INNOVATION HUB (HEREBY REFERRED TO AS THE RIH) IS AN ESSENTIAL COMPONENT OF WATER AND ENERGY FOR FOOD: A GRAND CHALLENGE FOR"
+  },
+  {
+   "award_id": "7200AA20C00040",
+   "obligated_usd": -1367983.53,
+   "origin": "Former USAID award",
+   "recipient": "BERYTECH FOUNDATION",
+   "status": "ended",
+   "title": "THE WATER AND ENERGY FOR FOOD (WE4F) MENA REGIONAL INNOVATION HUB (HEREBY REFERRED TO AS THE RIH) IS AN ESSENTIAL COMPONENT OF WATER AND ENERGY FOR FOOD: A GRAND CHALLENGE FOR DEVE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11827191.47,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 11827191.47,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/r-and-d-agriculture-other-advanced-development/",
+ "sector": "R&D- AGRICULTURE: OTHER (ADVANCED DEVELOPMENT)",
+ "window": "FY2025-FY2027"
+}

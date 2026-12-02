@@ -1,0 +1,97 @@
+{
+ "awards": 70,
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "former_usaid": 35,
+ "largest_awards": [
+  {
+   "award_id": "72062323N00002",
+   "obligated_usd": 2569000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AWARD IS TO SUPPORT THE IMPLEMENTATION OF OUTREACH, COMMUNICATION STRATEGIES, CORPORATE AND REGIONAL COMMUNICATIONS TO THE USAID/KENYA AND USAID/SOMALIA MISSION"
+  },
+  {
+   "award_id": "72011124C00001",
+   "obligated_usd": 1400000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID STRATEGIC COMMUNICATIONS SUPPORT ACTIVITY"
+  },
+  {
+   "award_id": "191NLE26C0042",
+   "obligated_usd": 349880.0,
+   "origin": "State award",
+   "recipient": "GLOBAL VENTURE CONSULTING LLC",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $349,880"
+  },
+  {
+   "award_id": "7200AA24M00011",
+   "obligated_usd": 230000.0,
+   "origin": "Former USAID award",
+   "recipient": "ZEMITEK LLC",
+   "status": "active",
+   "title": "LPA INSTITUTIONAL SUPPORT SERVICES (LPAISS)"
+  },
+  {
+   "award_id": "72038323S00001",
+   "obligated_usd": 188687.05,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "US PERSONAL SERVICES CONTRACT FOR RECRUITING A SENIOR DEVELOPMENT OUTREACH COMMUNICATIONS (DOC) ADVISOR"
+  },
+  {
+   "award_id": "72026725F50001",
+   "obligated_usd": 175150.0,
+   "origin": "Former USAID award",
+   "recipient": "BUSINESS INSIGHT",
+   "status": "ended",
+   "title": "COMMUNICATION AND OUTREACH SUPPORT SERVICES - BPA CALL 2025"
+  },
+  {
+   "award_id": "72011725S00002",
+   "obligated_usd": 147710.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "PRO WRITER/EDITOR USPSC-LH"
+  },
+  {
+   "award_id": "19GE5026F0004",
+   "obligated_usd": 134844.0,
+   "origin": "State award",
+   "recipient": "VIETTEL BURUNDI SA",
+   "status": "active",
+   "title": "CELL PHONE SERVICES FOR US MISSION BURUNDI"
+  },
+  {
+   "award_id": "19MZ5026F0026",
+   "obligated_usd": 123903.94,
+   "origin": "State award",
+   "recipient": "VODACOM MOCAMBIQUE, S.A.",
+   "status": "active",
+   "title": "MISSION CELLPHONE SERVICES JAN1-DEC 31 2026 OPTION YEAR 1"
+  },
+  {
+   "award_id": "19HA7026P0215",
+   "obligated_usd": 106769.7,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "DT-CELL PHONE BILLS FOR THE MONTHS OF JANUARY/FEBRUARY/MARCH"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4891093.04,
+  "2026": 1075930.1,
+  "2027": 0.0
+ },
+ "obligated_usd": 5967023.14,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-communications/",
+ "sector": "SUPPORT- PROFESSIONAL: COMMUNICATIONS",
+ "window": "FY2025-FY2027"
+}

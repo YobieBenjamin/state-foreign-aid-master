@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F0983",
+   "obligated_usd": 134192489.58,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "active",
+   "title": "WORLDWIDE AVIATION SUPPORT SERVICES OY6"
+  },
+  {
+   "award_id": "19AQMM18F0052",
+   "obligated_usd": 36557190.45,
+   "origin": "State award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "ended",
+   "title": "AVIATION SERVICES FOR THE COLOMBIAN NATIONAL POLICE AVIATION FLEET OF FIXED WING AND HELICOPTER"
+  },
+  {
+   "award_id": "19AQMM25F0722",
+   "obligated_usd": 6525616.0,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "WASS PERU H60 TRANSITION"
+  },
+  {
+   "award_id": "19DR8625P0750",
+   "obligated_usd": 5929.99,
+   "origin": "State award",
+   "recipient": "XTREME AVIONICS, LLC",
+   "status": "ended",
+   "title": "AIRCRAFT REPAIR"
+  },
+  {
+   "award_id": "19MX9024P0078",
+   "obligated_usd": 3500.0,
+   "origin": "State award",
+   "recipient": "FIDELITAD, INC.",
+   "status": "ended",
+   "title": "INL-IN23MX83- REPAIR SERVICE FOR SEMAR VIDAR_ AWARD"
+  },
+  {
+   "award_id": "19AQMM18F3860",
+   "obligated_usd": -13551.36,
+   "origin": "State award",
+   "recipient": "PRECISION AIR INC",
+   "status": "ended",
+   "title": "COSTA RICA NVG MODS"
+  },
+  {
+   "award_id": "19AQMM22F0953",
+   "obligated_usd": -49891.33,
+   "origin": "State award",
+   "recipient": "ARISTA AVIATION SERVICES, LLC.",
+   "status": "ended",
+   "title": "UH-1 HELICOPTER PROGRAMMED DEPOT MAINTENANCE - TRANSPORTATION , AIRCRAFT CONDITION INSPECTION, AND NON-FLYABLE STORAGE FOR 3 PERU AIRCRAFT"
+  },
+  {
+   "award_id": "19AQMM21F1511",
+   "obligated_usd": -2936868.4,
+   "origin": "State award",
+   "recipient": "AAR GOVERNMENT SERVICES, INC.",
+   "status": "ended",
+   "title": "ESTABLISHED OPTION YEAR THREE AVIATION SERVICE CONTRACTOR LINE ITEM NUMBERS (CLINS) FOR EACH WORLDWIDE LOCATION---LABOR, OTHER DIRECT COST (ODC) AND MATERIAL LINE ITEMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 94750891.4,
+  "2026": 76051727.37,
+  "2027": 3481796.16
+ },
+ "obligated_usd": 174284414.93,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/maint-repair-rebuild-of-equipment-aircraft-and-airframe-structural-components/",
+ "sector": "MAINT/REPAIR/REBUILD OF EQUIPMENT- AIRCRAFT AND AIRFRAME STRUCTURAL COMPONENTS",
+ "window": "FY2025-FY2027"
+}

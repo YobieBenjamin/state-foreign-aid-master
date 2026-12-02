@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "AIDOAAA1500065",
+   "obligated_usd": 375000.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD WILDLIFE FUND, INC.",
+   "status": "ended",
+   "title": "GLOBAL DEVELOPMENT ALLIANCE   TROPICAL FOREST ALLIANCE 2020 IN PARAGUAY"
+  },
+  {
+   "award_id": "72052624FA00001",
+   "obligated_usd": 138250.0,
+   "origin": "Former USAID award",
+   "recipient": "ORGANIZACION DE RECURSOS Y ENERGIA S.A.",
+   "status": "ended",
+   "title": "USAID WILL PROVIDE SUPPORT TO COLMENA TO SUPPORT EFFORTS OUTSIDE OF ASUNCION THAT SEEK TO MAINTAIN TRADITIONAL AND HERITAGE-BASED ECONOMIC ACTIVITIES IN POOR COMMUNITIES, IN A SUST"
+  },
+  {
+   "award_id": "72052623FA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ECONSULT CONSULTING GROUP SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "THE GOAL OF THIS 18-MONTH ACTIVITY IS TO STRENGTHEN THE CAPACITY OF THE ELECTORAL TRIBUNAL TO PREVENT, DETECT,  EXPOSE AND CONTRIBUTE TO THE SANCTIONING OF THE ILLEGAL FLOW OF MONE"
+  },
+  {
+   "award_id": "72052623P00006",
+   "obligated_usd": -482.48,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TECHNICAL SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72052624P00022",
+   "obligated_usd": -1178.97,
+   "origin": "Former USAID award",
+   "recipient": "GOVCONNECTION INC",
+   "status": "ended",
+   "title": "PURCHASE OF IT ACCESSORIES AND SUPPLIES"
+  },
+  {
+   "award_id": "72052624P00012",
+   "obligated_usd": -1395.3,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONSULTATION WORKSHOP TO DESIGN NEW RULE OF LAW AND GOVERNANCE PROGRAM"
+  },
+  {
+   "award_id": "72052624P00016",
+   "obligated_usd": -61082.33,
+   "origin": "Former USAID award",
+   "recipient": "FCA US LLC",
+   "status": "ended",
+   "title": "PURCHASE OF VEHICLE FOR THE OFFICE"
+  },
+  {
+   "award_id": "72052624CA00003",
+   "obligated_usd": -757032.0,
+   "origin": "Former USAID award",
+   "recipient": "TIERRA LIBRE - INSTITUTO SOCIAL Y AMBIENTAL",
+   "status": "ended",
+   "title": "SUPPORT POTABLE WATER FOR INDIGENOUS COMMUNITIES IN THE PARAGUAYAN CHACO"
+  },
+  {
+   "award_id": "72052624FA00004",
+   "obligated_usd": -1876250.0,
+   "origin": "Former USAID award",
+   "recipient": "FUNDACION MOISES BERTONI PARA LA CONSERVACION DE LA NATURALEZA",
+   "status": "ended",
+   "title": "FUNDACION MOISES BERTONI WILL PROVIDE CUSTOMIZED TECHNICAL ASSISTANCE AND TRAINING TO A RANGE OF PARTNERS TO PROMOTE ALTERNATE AND ENVIRONMENTALLY FRIENDLY WASTE MANAGEMENT SYSTEMS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -2184171.08,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -2184171.08,
+ "office": "USAID/PARAGUAY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-paraguay/",
+ "window": "FY2025-FY2027"
+}

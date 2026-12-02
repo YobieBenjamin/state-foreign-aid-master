@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "72MC1022C00011",
+   "obligated_usd": 25168.0,
+   "origin": "Former USAID award",
+   "recipient": "PAGE AFTER PAGE BUSINESS SYSTEMS, INC.",
+   "status": "ended",
+   "title": "MFD (MULTI-FUNCTIONAL DEVICES) CONTRACT"
+  },
+  {
+   "award_id": "191S4024P0491",
+   "obligated_usd": 24000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19RP3825P0357",
+   "obligated_usd": 10349.29,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR INL-DEA CATERING SERVICES TO PDEA ACADEMY TRAINING EVENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 59517.29,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 59517.29,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-or-rental-of-equipment-miscellaneous/",
+ "sector": "LEASE OR RENTAL OF EQUIPMENT- MISCELLANEOUS",
+ "window": "FY2025-FY2027"
+}

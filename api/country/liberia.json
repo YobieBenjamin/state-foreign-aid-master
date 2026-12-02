@@ -1,0 +1,99 @@
+{
+ "awards": 76,
+ "awards_covering_other_countries": 0,
+ "country": "Liberia",
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -4940936.39,
+ "former_usaid": 48,
+ "largest_awards": [
+  {
+   "award_id": "72066923C00002",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID LIBERIA ESSA SEEKS TO BUILD A MORE CAPABLE EDUCATION SYSTEM THAT FUNCTIONS BETTER AT COUNTY AND DISTRICT LEVELS TO DRIVE, MEASURE AND INCENTIVIZE DELIVERY OF QUALITY AND INCL"
+  },
+  {
+   "award_id": "72066923CA00004",
+   "obligated_usd": 8500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "EDU-NEW AWARD- THE INCENTIVIZE LEARNING ACTIVITY: THE PURPOSE OF THE INCENTIVIZE LEARNING ACTIVITY IS TO INCREASE   ENROLLMENT AND ATTENDANCE FOR VULNERABLE AND UNDERSERVED SCHOOL-"
+  },
+  {
+   "award_id": "SPRMCO26GR0037",
+   "obligated_usd": 5000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "MIGRATION MANAGEMENT ACTIVITIES AND BUILDING CAPACITY FOR THE REPUBLIC OF LIBERIA"
+  },
+  {
+   "award_id": "72066923C00001",
+   "obligated_usd": 3000000.0,
+   "origin": "Former USAID award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "ended",
+   "title": "HLT: NEW AWARD - CLEAN DRINKING WATER"
+  },
+  {
+   "award_id": "72066921CA00005",
+   "obligated_usd": 2700000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNEWS NETWORK",
+   "status": "ended",
+   "title": "TO SUPPORT THE DEVELOPMENT OF HIGH-QUALITY, RESPONSIBLE JOURNALISM AND SUSTAINABLE MEDIA OUTLETS"
+  },
+  {
+   "award_id": "72066923CA00002",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY OF GEORGIA RESEARCH FOUNDATION, INC.",
+   "status": "active",
+   "title": "CENTER OF EXCELLENCE FOR FORESTRY, BIODIVERSITY, AND CONSERVATION LEADERSHIP AND GREEN ENTERPRISE DEVELOPMENT IN LIBERIA"
+  },
+  {
+   "award_id": "72066921CA00003",
+   "obligated_usd": 1004810.0,
+   "origin": "Former USAID award",
+   "recipient": "DEMOCRACY INTERNATIONAL, INC",
+   "status": "ended",
+   "title": "DRG NEW AWARD: ELECTIONS AND DEMOCRACY , DRG COOPERATIVE AGREEMENT ON ELECTIONS AND CIVIC EDUCATION"
+  },
+  {
+   "award_id": "SAQMMA26GR0165",
+   "obligated_usd": 938302.38,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS FOR THE WORLD FOOD PROGRAMME (WFP) TO ASSUME CONTROL AND RESPONSIBILITY OF THE MANAGEMENT OF THE CENTRAL MEDICAL STORES OF LIBERIA FROM THE LIBERIA"
+  },
+  {
+   "award_id": "72066925P00002",
+   "obligated_usd": 56000.0,
+   "origin": "Former USAID award",
+   "recipient": "TELECEL LIBERIA",
+   "status": "ended",
+   "title": "INTERNET CONTRACT RENEWAL: BACK-UP INTERNET SERVICE PROVIDER (ISP)FOR USAID-LIBERIA FOR THE PERIOD JANUARY 1 TO DECEMBER 31, 2025"
+  },
+  {
+   "award_id": "19L16025P0206",
+   "obligated_usd": 39973.98,
+   "origin": "State award",
+   "recipient": "SAAR INSURANCE LIBERIA INC",
+   "status": "ended",
+   "title": "HR-LE STAFF HEALTH INSURANCE FOR FEB 11-MARCH 31, 2025"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 22338400.25,
+  "2026": 4883161.47,
+  "2027": 0.0
+ },
+ "obligated_usd": 27221561.72,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/liberia/",
+ "window": "FY2025-FY2027"
+}

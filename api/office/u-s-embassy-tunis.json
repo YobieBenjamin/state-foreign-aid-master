@@ -1,0 +1,97 @@
+{
+ "awards": 162,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TS8026P1064",
+   "obligated_usd": 152189.3,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA PEDAGOGICAL BLOCK FURNITURE"
+  },
+  {
+   "award_id": "19TS8026P1193",
+   "obligated_usd": 138907.17,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA SERVER ROOM IT EQUIPMENT"
+  },
+  {
+   "award_id": "STS80026GR0056",
+   "obligated_usd": 95000.0,
+   "origin": "State award",
+   "recipient": "CYARK",
+   "status": "active",
+   "title": "TO PRESERVE TUNISIAN HERITAGE SITES FEATURED IN THE STAR WARS FILM FRANCHISE, A 50-YEAR AMERICAN CULTURAL PHENOMENON, THROUGH 3D DOCUMENTATION, VIRTUAL TOURS , RESTORATION, AND DIG"
+  },
+  {
+   "award_id": "19TS8026P0832",
+   "obligated_usd": 72000.0,
+   "origin": "State award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "A&E SERVICES - PRESIDENTIAL GUARD TACTICAL ZONE CONSTRUCTION"
+  },
+  {
+   "award_id": "19TS8025P1380",
+   "obligated_usd": 44938.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR15576690: INL - JUS - PROBATION OFFICE IT EQUIPMENT"
+  },
+  {
+   "award_id": "19TS8025P1233",
+   "obligated_usd": 44183.98,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/ POL STUDY AND REPAIR OF DRAINAGE SYSTEM AT ENFIDHA ACAD"
+  },
+  {
+   "award_id": "19TS8025P1234",
+   "obligated_usd": 30480.15,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL POL 500 RAIN DRAINAGE COVERS FOR ENFIDHA ACADEMY"
+  },
+  {
+   "award_id": "19TS8026P0487",
+   "obligated_usd": 29731.06,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - ENFIDHA SERVER ROOM SAFETY AND SECURITY"
+  },
+  {
+   "award_id": "19TS8025P1372",
+   "obligated_usd": 23084.88,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - JUS - PROBATION OFFICE FURNITURE"
+  },
+  {
+   "award_id": "19TS8026P1437",
+   "obligated_usd": 18941.98,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - POL - TPASS ELECTRICITY REMEDIATION & SAFETY COMPLIANC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 122775.01,
+  "2026": 516991.58,
+  "2027": 0.0
+ },
+ "obligated_usd": 639766.59,
+ "office": "U.S. EMBASSY TUNIS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tunis/",
+ "window": "FY2025-FY2027"
+}

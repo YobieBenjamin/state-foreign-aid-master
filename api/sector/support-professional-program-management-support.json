@@ -1,0 +1,97 @@
+{
+ "awards": 1095,
+ "currently_funded": 202,
+ "data_date": "2026-12-02",
+ "former_usaid": 464,
+ "largest_awards": [
+  {
+   "award_id": "72012124C00003",
+   "obligated_usd": 856251058.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIAB"
+  },
+  {
+   "award_id": "19AQMM22F3911",
+   "obligated_usd": 113049801.64,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "OFFICE OF WEAPONS REMOVAL AND ABATEMENT HAS A HUMANITARIAN DEMINING REQUEST FOR INTERNATIONAL ASSISTANCE TO UKRAINE/CONVENTIONAL WEAPONS DESTRUCTION (CWD)"
+  },
+  {
+   "award_id": "7200AA24N00002",
+   "obligated_usd": 69643295.24,
+   "origin": "Former USAID award",
+   "recipient": "IT CONCEPTS, INC.",
+   "status": "ended",
+   "title": "NEW PERSONNEL AWARD FOR HCTM"
+  },
+  {
+   "award_id": "72065619C00008",
+   "obligated_usd": 54363545.01,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "active",
+   "title": "EFFICIENCIES FOR CLINICAL HIV OUTCOMES (ECHO) ACTIVITY IN MOZAMBIQUE"
+  },
+  {
+   "award_id": "72MC1019M00011",
+   "obligated_usd": 49462751.49,
+   "origin": "Former USAID award",
+   "recipient": "NTT DATA FEDERAL SERVICES, INC.",
+   "status": "ended",
+   "title": "THIS IS TO ESTABLISH FUNDING FOR THE NEW O&M CONTRACT IN THE AMOUNT OF  $4,254,495"
+  },
+  {
+   "award_id": "72061521C00003",
+   "obligated_usd": 45929505.15,
+   "origin": "Former USAID award",
+   "recipient": "MISSION FOR ESSENTIAL DRUGS AND SUPPLIES",
+   "status": "active",
+   "title": "USAID SUPPLY CHAIN STRENGTHENING"
+  },
+  {
+   "award_id": "19AQMM24F0007",
+   "obligated_usd": 44412551.8,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "LAOS HUMANITARIAN MINE ACTION/UXO RESPONSE TASK ORDER WITH A BASE YR AND 4-OPTION YEARS"
+  },
+  {
+   "award_id": "19AQMM23F0993",
+   "obligated_usd": 40591622.63,
+   "origin": "State award",
+   "recipient": "V2X SYSTEMS LLC",
+   "status": "active",
+   "title": "COMMUNITY ORDER SERVICE SECTION-COS3 IN DOHA, QATAR"
+  },
+  {
+   "award_id": "19AQMM24F2426",
+   "obligated_usd": 38734268.84,
+   "origin": "State award",
+   "recipient": "MG FACILITY SERVICES, LLC",
+   "status": "active",
+   "title": "TASK ORDER FOR LABOR, COURSE SUPPORT, AND RTC FOR THE OVERSEAS TRAINING AND FACILITIES MANAGEMENT PROGRAM IN SUPPORT OF ATA"
+  },
+  {
+   "award_id": "19AQMM24F1878",
+   "obligated_usd": 37807959.07,
+   "origin": "State award",
+   "recipient": "SOS INTERNATIONAL LLC",
+   "status": "active",
+   "title": "THE CONTRACTOR WILL PROVIDE ALL-INCLUSIVE OPERATIONS, MAINTENANCE AND PROJECT SUPPORT SERVICES NEEDED AT CAMP AS-SAYLIYAH IN DOHA, QATAR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1268088991.9,
+  "2026": 920168725.91,
+  "2027": -2460171.7
+ },
+ "obligated_usd": 2185797546.11,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-program-management-support/",
+ "sector": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+ "window": "FY2025-FY2027"
+}

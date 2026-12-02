@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGA10024GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVISION OF A BOREHOLE WITH TEN (10) STAND TAPS"
+  },
+  {
+   "award_id": "SGA10024GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FENCING OF WOMEN GARDEN"
+  },
+  {
+   "award_id": "SGA10024GR0029",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ENHANCING EASY ACCESS TO PRIMARY HEALTH CARE SERVICE TO THE RESIDENCE OF THREE CLUSTER COMMUNITIES IN TUMANA"
+  },
+  {
+   "award_id": "SGA10024GR0030",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RENEWAL OF WARD TOILET AND SHOWER FACILITIES"
+  },
+  {
+   "award_id": "SGA10024GR0033",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACCESS TO CLEAN AND PORTABLE WATER"
+  },
+  {
+   "award_id": "SGA10024GR0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF RICE MILLING MACHINE"
+  },
+  {
+   "award_id": "SGA10024GR0039",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVISION OF A BOREHOLE AND RESERVOIRS FOR THE WOMEN'S COMMUNITY GARDEN"
+  },
+  {
+   "award_id": "SGA10024GR0041",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DEVELOPMENT OF A POULTRY FARM"
+  },
+  {
+   "award_id": "SGA10024GR0043",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "POULTRY DEVELOPMENT PROJECT FOR THE WOMEN IN KUNTAYA"
+  },
+  {
+   "award_id": "SGA10024GR0044",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVIDING PERIMETER FENCE FOR THE KOMBO KEREWAN JOLA KUNDA WOMEN COMMUNITY GARDEN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "office": "U.S. EMBASSY BANJUL",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-banjul/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SACCBC26GR0004",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THIS GRANT WILL SUPPORT THE ACTIVITIES OF ORGANIZATION FOR THE PROHIBITION OF CHEMICAL WEAPONS ' (OPCW) SYRIA MISSION RELATED TO THE IDENTIFICATION, ASSESSMENT, AND DECLARATION, LE"
+  },
+  {
+   "award_id": "SACNCR26AC0001",
+   "obligated_usd": 808265.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR DISARMAMENT AFFAIRS",
+   "status": "ended",
+   "title": "U"
+  },
+  {
+   "award_id": "SACCBC26AC0001",
+   "obligated_usd": 780000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "CY 2026 FUNDS FOR THE WASSENAAR ARRANGEMENT"
+  },
+  {
+   "award_id": "SACCBC26AC0002",
+   "obligated_usd": 491599.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "ACN PAYMENT OF CY 2026 TO THE BIOLOGICAL WEAPONS CONVENTION"
+  },
+  {
+   "award_id": "SACNDF26CA0001",
+   "obligated_usd": 127671.75,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "ended",
+   "title": "CRDF GLOBAL WILL SUPPORT ACN/NDF AND ACN/CTC ON THE 2026 MAST PLENARY WITH FACILITATION AND TECHNICAL EXPERTISE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 3207535.75,
+  "2027": 0.0
+ },
+ "obligated_usd": 3207535.75,
+ "office": "BUREAU OF ARMS CONTROL AND NONPROLIFERATION",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-arms-control-and-nonproliferation/",
+ "window": "FY2025-FY2027"
+}

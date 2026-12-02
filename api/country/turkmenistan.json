@@ -1,0 +1,99 @@
+{
+ "awards": 35,
+ "awards_covering_other_countries": 0,
+ "country": "Turkmenistan",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -375217.61,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSJTIP25GR0010",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "TO ERADICATE FORCED AND CHILD LABOR IN TURKMENISTANS COTTON SECTOR BY ALIGNING NATIONAL LAWS AND PRACTICES WITH INTERNATIONAL LABOR STANDARDS STRENGTHENING ENFORCEMENT AND PROSECUT"
+  },
+  {
+   "award_id": "STX10023CA0014",
+   "obligated_usd": 299985.32,
+   "origin": "State award",
+   "recipient": "THE QED GROUP LLC",
+   "status": "active",
+   "title": "THIS AWARD AIMS TO CONTRIBUTE TO INCREASING ENGLISH LANGUAGE PROFICIENCY IN TURKMENISTAN THROUGH BUILDING THE CAPACITY OF LOCAL TEACHERS AND ENHANCING ENGLISH LANGUAGE PROFICIENCY "
+  },
+  {
+   "award_id": "STX10021GR3003",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "ended",
+   "title": "SUPPORT P4S, A PROGRAM THAT PREPARES STUDENTS IN TURKMENISTAN TO MATRICULATE TO, AND SUCCEED WITHIN, QUALITY HIGHER EDUCATION INSTITUTIONS ABROAD"
+  },
+  {
+   "award_id": "STX10022GR0018",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING A BILINGUAL BOOK WITH A PRINT RUN 2,000 COPIES"
+  },
+  {
+   "award_id": "STX10022GR0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING A BILINGUAL BOOK WITH A PRINT RUN 2,000 COPIES"
+  },
+  {
+   "award_id": "STX10022GR0020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "SUPPORT P4S, A PROGRAM THAT PREPARES STUDENTS IN TURKMENISTAN TO MATRICULATE TO, AND SUCCEED WITHIN, QUALITY HIGHER EDUCATION INSTITUTIONS ABROAD"
+  },
+  {
+   "award_id": "STX10022GR0021",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING A BILINGUAL BOOK WITH A PRINT RUN 2,000 COPIES"
+  },
+  {
+   "award_id": "STX10022GR0022",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING BILINGUAL VERSION BOOK WITH A PRINT RUN 2,000 COPIES"
+  },
+  {
+   "award_id": "STX10022GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING A BILINGUAL BOOK WITH A PRINT RUN 2,000 COPIES"
+  },
+  {
+   "award_id": "STX10022GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GANUN PUBLISHING HOUSE LIMITED LIABILITY COMPANY",
+   "status": "ended",
+   "title": "PRINTING A BILINGUAL BOOK WITH A PRINT RUN 2,000 COPIES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2605429.51,
+  "2026": -180661.8,
+  "2027": 0.0
+ },
+ "obligated_usd": 2424767.71,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/turkmenistan/",
+ "window": "FY2025-FY2027"
+}

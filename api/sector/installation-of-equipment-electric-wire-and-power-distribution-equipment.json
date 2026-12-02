@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19SF7526P0893",
+   "obligated_usd": 61185.09,
+   "origin": "State award",
+   "recipient": "WESTERN CAPE RUBICON ELECTRICAL (PTY) LTD",
+   "status": "active",
+   "title": "FAC - PRM - SUPPLY AND INSTALL TESLA / SOLAR PV SYSTEM"
+  },
+  {
+   "award_id": "19GT5025C0012",
+   "obligated_usd": 14745.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "GUATEMALA - INL-G BORDER SEC  BCC (NETWORK CABLING)"
+  },
+  {
+   "award_id": "19SF7526P0181",
+   "obligated_usd": 13098.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALLATION OF A 250A AUTOMATIC TRANSFER SWITCH"
+  },
+  {
+   "award_id": "19EC7524P1306",
+   "obligated_usd": -18963.96,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12464789-EMBASSY EXPANS 2&3 FLOOR-TECH INFRASTRUCTURE-LAB"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -4218.96,
+  "2026": 74283.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 70064.26,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electric-wire-and-power-distribution-equipment/",
+ "sector": "INSTALLATION OF EQUIPMENT- ELECTRIC WIRE AND POWER DISTRIBUTION EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

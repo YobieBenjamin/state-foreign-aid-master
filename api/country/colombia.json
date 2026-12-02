@@ -1,0 +1,99 @@
+{
+ "awards": 518,
+ "awards_covering_other_countries": 3,
+ "country": "Colombia",
+ "currently_funded": 52,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -47046844.66,
+ "former_usaid": 78,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM18F0052",
+   "obligated_usd": 36557190.45,
+   "origin": "State award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "ended",
+   "title": "AVIATION SERVICES FOR THE COLOMBIAN NATIONAL POLICE AVIATION FLEET OF FIXED WING AND HELICOPTER"
+  },
+  {
+   "award_id": "19AQMM26F1429",
+   "obligated_usd": 18203544.0,
+   "origin": "State award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "COLOMBIAN NATIONAL POLICE (CNP) AVIATION (ARAVI) SUPPORT SERVICES"
+  },
+  {
+   "award_id": "72051423IO00001",
+   "obligated_usd": 12126694.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "USAID/COLOMBIA RESTORING OUR FUTURE ACTIVITY AIMS TO ADVANCE RECONCILIATION AND PREVENT REPETITION OF THE CONFLICT BY PROTECTING VICTIMS RIGHTS; SUPPORTING COMPREHENSIVE MEMORY, TR"
+  },
+  {
+   "award_id": "72051422CA00001",
+   "obligated_usd": 11200018.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE INDIGENOUS PEOPLES AND AFRO-COLOMBIAN EMPOWERMENT ACTIVITY IS TO CONTRIBUTE TO INDIGENOUS PEOPLES AND AFRO-COLOMBIANS' SELF-DETERMINED DEVELOPMENT, BY STRENGTHEN"
+  },
+  {
+   "award_id": "72051421CA00001",
+   "obligated_usd": 10910306.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "YRA SEEKS TO SUPPORT THE EFFORTS OF AN ORGANIZATION TO  EQUIP YOUTH IN HIGH RISK ENVIRONMENTS, INCLUDING RETURNED COLOMBIANS AND VENEZUELANS, DISENGAGED CHILD SOLDIERS, AND FORMER "
+  },
+  {
+   "award_id": "SPMWRA23GR0044",
+   "obligated_usd": 10784286.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,000,000 IN COLOMBIA"
+  },
+  {
+   "award_id": "7200AA21F00007",
+   "obligated_usd": 10000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "INITIAL FUNDING FOR OTI/COLOMBIA"
+  },
+  {
+   "award_id": "SINLEC24CA5007",
+   "obligated_usd": 9912179.43,
+   "origin": "State award",
+   "recipient": "NATIONAL CENTER FOR STATE COURTS",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS FOR THE RECIPIENT TO PROVIDE OVERALL SUPPORT FOR PROGRAMMATIC, LOGISTICAL, AND ADMINISTRATIVE ASSISTANCE WITH THE INL SECTION COLOMBIA'S OPERATIONAL AN"
+  },
+  {
+   "award_id": "SPMWRA24GR0039",
+   "obligated_usd": 9769551.0,
+   "origin": "State award",
+   "recipient": "HANDICAP INTERNATIONAL INC A/K/A HANDICAP INTERNATIONAL",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $5,862,105 IN COLOMBIA"
+  },
+  {
+   "award_id": "7200AA21CA00003",
+   "obligated_usd": 9000000.0,
+   "origin": "Former USAID award",
+   "recipient": "PARTNERS OF THE AMERICAS, INC.",
+   "status": "active",
+   "title": "IMPROVE EDUCATION SYSTEMS AND EXPERTISE TO ACHIEVE THE GOVERNMENT OF COLOMBIA'S GOAL OF PROVIDING SUSTAINABLE AND INCLUSIVE QUALITY EDUCATION TO ALL SCHOOL-AGED CHILDREN RESIDING I"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 179095553.34,
+  "2026": 115488047.03,
+  "2027": 1727402.75
+ },
+ "obligated_usd": 296311003.12,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/colombia/",
+ "window": "FY2025-FY2027"
+}

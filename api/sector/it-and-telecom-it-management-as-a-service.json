@@ -1,0 +1,65 @@
+{
+ "awards": 6,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F0487",
+   "obligated_usd": 16794523.34,
+   "origin": "State award",
+   "recipient": "ASTRAEUS OPERATIONS, LLC",
+   "status": "active",
+   "title": "INL/AIRWING IT SUPPORT SERVICES"
+  },
+  {
+   "award_id": "19AQMM23F3419",
+   "obligated_usd": 13435374.09,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "INTEGRATED LOGISTICS MANAGEMENT SYSTEM (ILMS) SYSTEMS INTEGRATION SERVICES - POOL 05 - CRITICAL MODULE SUPPORT"
+  },
+  {
+   "award_id": "72001G24C00028",
+   "obligated_usd": 1046485.0,
+   "origin": "Former USAID award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "active",
+   "title": "SUPPORT SERVICES FOR MICROSOFT PRODUCTS AND SOLUTIONS"
+  },
+  {
+   "award_id": "7200AA21M00010",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PIONEER CORPORATE SERVICES, INC.",
+   "status": "ended",
+   "title": "PROCURE INFORMATION TECHNOLOGY SERVICES TO PERFORM WEBSITE DESIGN OF THE USAID GENERAL COUNSEL OFFICE (GC) USAID INTRANET PAGES (ON DRUPAL 7 PLATFORM), ORGANIZATION OF A NEW GOOGLE"
+  },
+  {
+   "award_id": "19ES6024P0830",
+   "obligated_usd": -15000.0,
+   "origin": "State award",
+   "recipient": "TECNASA ES. S.A. DE C.V.",
+   "status": "ended",
+   "title": "INL - NETWORK POINTS AND OPTICAL FIBER FOR ANSP (COMALAPA)"
+  },
+  {
+   "award_id": "19AQMM23F3431",
+   "obligated_usd": -152339.73,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "INTEGRATED LOGISTICS MANAGEMENT SYSTEM (ILMS) SYSTEMS INTEGRATION SERVICES - POOL 15 - GHSD"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 21956979.01,
+  "2026": 9152063.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 31109042.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-as-a-service/",
+ "sector": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 62,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 15,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM25F0887",
+   "obligated_usd": 43537615.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "INL VEHICLE MULTIPLE-AWARD IDIQ ORDER: 135 TRAILERS, 900 PICK-UP TRUCKS, AND RELATED EQUIPMENT"
+  },
+  {
+   "award_id": "191NLE26P0001",
+   "obligated_usd": 6486375.0,
+   "origin": "State award",
+   "recipient": "TEYA DIVERSIFIED SERVICES LLC",
+   "status": "ended",
+   "title": "ROBOTIC ANTI DRONE SYSTEMS"
+  },
+  {
+   "award_id": "19AQMM26F0374",
+   "obligated_usd": 2259230.43,
+   "origin": "State award",
+   "recipient": "MIG GOV, LLC",
+   "status": "ended",
+   "title": "4WD PICKUP TRUCKS AS A DONATION TO THE STATE OF SONORA FOR USE ALONG THE U"
+  },
+  {
+   "award_id": "19AQMM26F0557",
+   "obligated_usd": 1893612.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "MID-SIZE SPORT UTILITY VEHICLES AND MID-SIZE PICKUP TRUCKS AS A DONATION TO MEXICAN FEDERAL AND STATE CANINE UNIT"
+  },
+  {
+   "award_id": "191NLE26F0012",
+   "obligated_usd": 1681234.0,
+   "origin": "State award",
+   "recipient": "MIG GOV, LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $1,681,234 FOR ARMORED PICKUP TRUCKS WITH A DELIVERY DATE OF 07/30/2026"
+  },
+  {
+   "award_id": "191NLE26F0002",
+   "obligated_usd": 631472.0,
+   "origin": "State award",
+   "recipient": "MIG GOV, LLC",
+   "status": "active",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $416,972"
+  },
+  {
+   "award_id": "191NLE26F0006",
+   "obligated_usd": 583500.0,
+   "origin": "State award",
+   "recipient": "MIG GOV, LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $583,500 FOR ARMORED PERSONNEL CARRIERS WITH A DELIVERY DATE OF 07/20/26"
+  },
+  {
+   "award_id": "191NLE25F0030",
+   "obligated_usd": 498648.0,
+   "origin": "State award",
+   "recipient": "ARCTICOM, LLC",
+   "status": "ended",
+   "title": "DELIVERY ORDER IN THE AMOUNT OF $498,648"
+  },
+  {
+   "award_id": "19AQMM26F0375",
+   "obligated_usd": 472833.24,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "ATVS AS A DONATION TO THE STATE OF SONORA FOR USE ALONG THE U"
+  },
+  {
+   "award_id": "191NLE25F0001",
+   "obligated_usd": 381954.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "ended",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $381,954"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 42686128.59,
+  "2026": 17703646.33,
+  "2027": 0.0
+ },
+ "obligated_usd": 60389774.92,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/passenger-motor-vehicles/",
+ "sector": "PASSENGER MOTOR VEHICLES",
+ "window": "FY2025-FY2027"
+}

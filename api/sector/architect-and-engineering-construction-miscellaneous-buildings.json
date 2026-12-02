@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72065623F00001",
+   "obligated_usd": 431221.56,
+   "origin": "Former USAID award",
+   "recipient": "CONSULTEC - CONSULTORES ASSOCIADOS, LDA",
+   "status": "ended",
+   "title": "TASK ORDER UNDER 7 A&E MISSION IDIQ HOLDERS"
+  },
+  {
+   "award_id": "19GE5024F0111",
+   "obligated_usd": 354750.0,
+   "origin": "State award",
+   "recipient": "HOLLINGSWORTH-PACK CORPORATION",
+   "status": "active",
+   "title": "SAN SALVADOR, EL SALVADOR - A+E SERVICES TO DESIGN ROOF REPLACEMENTS AND REPAIRS FOR MULTIPLE BUILDINGS"
+  },
+  {
+   "award_id": "19ES6025P0006",
+   "obligated_usd": 248362.68,
+   "origin": "State award",
+   "recipient": "TECHNOLOGY AND SERVICES SOLUTIONS S.A. DE C.V.",
+   "status": "ended",
+   "title": "BUILDING REMODEL"
+  },
+  {
+   "award_id": "19CS8026P0279",
+   "obligated_usd": 26300.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0078",
+   "obligated_usd": 17725.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P0071",
+   "obligated_usd": 10880.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025A0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TECNISERVICIOS FBV SRL",
+   "status": "unknown",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19GE5024P0048",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "H.K GLOBAL (PRIVATE) LIMITED",
+   "status": "ended",
+   "title": "INLP-PAP: PRE-FABRICATED BARRACKS FOR FCON AT CG PESHAWAR"
+  },
+  {
+   "award_id": "72012124F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMENTUM SERVICES, INC.",
+   "status": "active",
+   "title": "UKRAINE CRITICAL INFRASTRUCTURE SUPPORT (UCIS) ACTIVITY"
+  },
+  {
+   "award_id": "72065623F00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TECNICA ENGENHEIROS CONSULTORES LDA.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTION MEMO IS TO REQUEST APPROVAL FOR A FIXED-PRICE TASK ORDER FOR THE DESIGN REVIEW & CONSTRUCTION OVERSIGHT SERVICES OF TWO PROGRAMS NAMELY: 1) THE CONSTRUCT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 437761.19,
+  "2026": 32565.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 470326.19,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/architect-and-engineering-construction-miscellaneous-buildings/",
+ "sector": "ARCHITECT AND ENGINEERING- CONSTRUCTION: MISCELLANEOUS BUILDINGS",
+ "window": "FY2025-FY2027"
+}

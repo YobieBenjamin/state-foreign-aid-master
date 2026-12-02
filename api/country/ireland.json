@@ -1,0 +1,51 @@
+{
+ "awards": 5,
+ "awards_covering_other_countries": 1,
+ "country": "Ireland",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": 0.0,
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "SEUACE26GR0005",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL FUND FOR IRELAND",
+   "status": "active",
+   "title": "THE PURPOSE OF THE INTERNATIONAL FUND FOR IRELAND (IFI) IS TO PROMOTE ECONOMIC AND SOCIAL ADVANCE AND TO ENCOURAGE DIALOGUE AND RECONCILIATION BETWEEN NATIONALISTS AND UNIONISTS TH"
+  },
+  {
+   "award_id": "SEI30026GR0002",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "SIRIUS ARTS CENTRE",
+   "status": "active",
+   "title": "TO RESTORE AND ENHANCE A HISTORICALLY SIGNIFICANT BUILDING IN IRELAND WITH DEEP U"
+  },
+  {
+   "award_id": "7200AA24F50002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BUSINESS CONNECT L3C",
+   "status": "active",
+   "title": "PROCURE 928,000 67 MG OF AQUATABS"
+  },
+  {
+   "award_id": "SEI30024CA0052",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MERIDIAN INTERNATIONAL CENTER",
+   "status": "active",
+   "title": "RUN AN EXCHANGE PROGRAM ON INVESTMENT SCREENING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 4200000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 4200000.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ireland/",
+ "window": "FY2025-FY2027"
+}

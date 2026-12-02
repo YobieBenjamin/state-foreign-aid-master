@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19NS5025P0481",
+   "obligated_usd": 18944.99,
+   "origin": "State award",
+   "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
+   "status": "ended",
+   "title": "SOR INSURANCE"
+  },
+  {
+   "award_id": "19NS5025P0601",
+   "obligated_usd": 14580.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - COMPUTERS (IOS OPERATING SYSTEMS)"
+  },
+  {
+   "award_id": "19NS5025P0056",
+   "obligated_usd": 13560.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - SAFETY BOOTS"
+  },
+  {
+   "award_id": "19NS5024C0001",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "LE HEALTH INSURANCE CONTRACT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 34458.33,
+  "2026": 12626.66,
+  "2027": 0.0
+ },
+ "obligated_usd": 47084.99,
+ "office": "U.S. EMBASSY PARAMARIBO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-paramaribo/",
+ "window": "FY2025-FY2027"
+}

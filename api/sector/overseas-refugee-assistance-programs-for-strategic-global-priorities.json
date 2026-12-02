@@ -1,0 +1,97 @@
+{
+ "awards": 52,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26GR0032",
+   "obligated_usd": 350000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO MAKE FUNDS AVAILABLE TO THE UNITED NATIONS OFFICE OF THE COORDINATION OF HUMANITARIAN AFFAIRS (\"OCHA\") FOR THE DEMOCRATIC REPUBLIC OF THE CONGO HUMANITARIAN FUND, THE REGIONAL H"
+  },
+  {
+   "award_id": "SFEXFA26GR0043",
+   "obligated_usd": 160000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE FOOD AND CASH-BASED ASSISTANCE TO VULNERABLE POPULATIONS, PREVENT MALNUTRITION AMONG PREGNANT AND BREASTFEEDING WOMEN AND CHILDREN UNDER FIVE, AND SUPPORT LOGISTICS CLUSTER"
+  },
+  {
+   "award_id": "SFEXFA26GR0033",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO SUPPORT CERF'S CRITICAL WORK TO MEET BOTH THE MOST CRITICAL HUMANITARIAN NEEDS WITHIN EMERGING CRISES AND SUPPORTING UNDERFUNDED EMERGENCY OPERATIONS WORLDWIDE"
+  },
+  {
+   "award_id": "SFEXFA26GR0037",
+   "obligated_usd": 24292900.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE FOOD ASSISTANCE, NUTRITION AND LIVELIHOOD SUPPORT TO REFUGEES AND OTHER CRISIS-AFFECTED POPULATIONS"
+  },
+  {
+   "award_id": "SFEXFA26GR0156",
+   "obligated_usd": 15084668.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "REPUBLIC OF HONDURAS 'S HUMANITARIAN AND MIGRATION RELATED NEEDS BY FUNDING ASSISTANCE TO OR ON BEHALF OF REFUGEES AND MIGRANTS"
+  },
+  {
+   "award_id": "SFEXFA26GR0161",
+   "obligated_usd": 15000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "GOVERNMENT OF GUATEMALA'S  HUMANITARIAN AND MIGRATION RELATED NEEDS BY FUNDING ASSISTANCE TO OR ON BEHALF OF REFUGEES AND MIGRANTS"
+  },
+  {
+   "award_id": "SFEXFA26GR0036",
+   "obligated_usd": 12000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "PROVIDE HUMANITARIAN LOGISTICS AND SUPPLY CHAIN SUPPORT AND FOOD ASSISTANCE TO VULNERABLE POPULATIONS IN BOLIVIA"
+  },
+  {
+   "award_id": "SFEXFA26GR0042",
+   "obligated_usd": 7655997.0,
+   "origin": "State award",
+   "recipient": "SAMARITANS PURSE",
+   "status": "active",
+   "title": "TO REDUCE EBOLA-RELATED MORBIDITY AND MORTALITY IN ITURI PROVINCE THROUGH STRENGTHENED OUTBREAK PREPAREDNESS, INFECTION PREVENTION AND CONTROL (IPC), SAFE ISOLATION AND CLINICAL MA"
+  },
+  {
+   "award_id": "SFEXFA26GR0053",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "THIS AWARD WILL ENABLE IOM TO DELIVER RAPID EMERGENCY RESPONSE BY UTILIZING ITS PRE-POSITIONED EMERGENCY SHELTER AND WATER AND SANITATION RELIEF SUPPLIES, STRATEGICALLY STORED AT T"
+  },
+  {
+   "award_id": "SPL90024GR0058",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ZYWIECKA FUNDACJA ROZWOJU",
+   "status": "ended",
+   "title": "TO PROVIDE PSYCHOLOGICAL AND EDUCATIONAL SUPPORT TO THE UKRAINIAN REFUGEE CHILDREN LIVING IN THE ZYWIEC DISTRICT OF SOUTHERN POLAND; A JULIA TAFT FUND PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -632535.45,
+  "2026": 634160480.9,
+  "2027": 0.0
+ },
+ "obligated_usd": 633527945.45,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-programs-for-strategic-global-priorities/",
+ "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAMS FOR STRATEGIC GLOBAL PRIORITIES",
+ "window": "FY2025-FY2027"
+}

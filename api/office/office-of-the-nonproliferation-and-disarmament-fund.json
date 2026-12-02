@@ -1,0 +1,97 @@
+{
+ "awards": 19,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SISNDF23GR0004",
+   "obligated_usd": 212504.0,
+   "origin": "State award",
+   "recipient": "SAME JUSTICE",
+   "status": "ended",
+   "title": "CVDCS SHALL USE THE FUNDS PROVIDED BY THIS GRANT TO FUND THE CONTINUING ESTABLISHMENT OF ITS OPERATIONAL FACILITIES IN BELGIUM AND TURKEY, TO BACKSTOP ITS VOLUNTEER INVESTIGATIVE A"
+  },
+  {
+   "award_id": "SISNDF25GR0002",
+   "obligated_usd": 203147.0,
+   "origin": "State award",
+   "recipient": "NORTH CAROLINA STATE UNIVERSITY",
+   "status": "ended",
+   "title": "NORTH CAROLINA STATE UNIVERSITY (NCSU)  WILL MENTOR THE ACADEMIC AND PROFESSIONAL DEVELOPMENT OF A U"
+  },
+  {
+   "award_id": "SISNDF25GR0001",
+   "obligated_usd": 26321.0,
+   "origin": "State award",
+   "recipient": "PARLIAMENTARIANS FOR GLOBAL ACTION",
+   "status": "ended",
+   "title": "TO IMPROVE IMPLEMENTATION OF THE UN SECURITY COUNCIL RESOLUTION (UNSCR) 1540 (2004) IN THE INDO-PACIFIC REGION BY MOBILIZING PARLIAMENTARIANS FROM TARGETED COUNTRIES TO DEVELOP AND"
+  },
+  {
+   "award_id": "SISNDF22GR0004",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE COOPERATION DOUANIERE - CUSTOMS CO-OPERATION COUNCIL",
+   "status": "ended",
+   "title": "THIS LETTER GRANT WILL PROVIDE THE WORLD CUSTOMS ORGANIZATION WITH $1,400,000 TO EXPAND THE PROGRAMME GLOBAL SHIELD IN LINE WITH CRITICAL NDF-349 PRIORITIES"
+  },
+  {
+   "award_id": "SISNDF24CA0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NORTHWESTERN UNIVERSITY",
+   "status": "ended",
+   "title": "ISN/NDF  AWARDS THIS COOPERATIVE AGREEMENT TO  NORTHWESTERN UNIVERSITY TO CONVENE INTERNATIONAL EXPERTS TO DEVELOP CYBERSECURITY TRAINING AND RESOURCES WITH A PILOT IMPLEMENTATION "
+  },
+  {
+   "award_id": "SISNDF24CA0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "ended",
+   "title": "TO PROVIDE TECHNICAL ASSISTANCE AND ACCESS TO ITS ADVERSARIAL THREAT LANDSCAPE FOR ARTIFICIAL INTELLIGENCE SYSTEMS (ATLAS) PROGRAM TO INTERNATIONAL ARTIFICIAL INTELLIGENCE (AI) DEV"
+  },
+  {
+   "award_id": "SISNDF24GR0007",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR DISARMAMENT AFFAIRS",
+   "status": "ended",
+   "title": "SUPPORT THE IMPLEMENTATION OF UNSCR 1540 AND STEM WMD PROLIFERATION TO NON-STATE ACTORS IN AFRICA AND ASIA"
+  },
+  {
+   "award_id": "SISNDF24CA0009",
+   "obligated_usd": -196.37,
+   "origin": "State award",
+   "recipient": "ENGINEERING BIOLOGY RESEARCH CONSORTIUM",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO STRENGTHEN THE SECURITY OF THE GLOBAL NUCLEIC ACID SYNTHESIS (NAS) SCREENING INDUSTRY THROUGH THE DEVELOPMENT OF A SET OF INTERNATIONALLY RECOGNIZED BEST PRACT"
+  },
+  {
+   "award_id": "SISNDF22GR0009",
+   "obligated_usd": -2996.47,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "ended",
+   "title": "TO SYSTEMATICALLY ASSESS COORDINATION STRUCTURES AND ADDRESS GAPS TO STRENGTHEN MULTISECTORAL AND REGIONAL ONE HEALTH SYSTEMS"
+  },
+  {
+   "award_id": "SISNDF23CA0001",
+   "obligated_usd": -9182.96,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS INTERREGIONAL CRIME AND JUSTICE RESEARCH INSTITUTE",
+   "status": "ended",
+   "title": "TO EXPLORE THE CHALLENGES IN THE DAYS IMMEDIATELY FOLLOWING A CHEMICAL, BIOLOGICAL, RADIOLOGICAL, OR NUCLEAR (CBRN) EVENT AND DRAFT A TOOLKIT ON CBRN RESPONSE PLANS FOR POLICYMAKER"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1829955.05,
+  "2026": -294526.79,
+  "2027": 0.0
+ },
+ "obligated_usd": -2124481.84,
+ "office": "Office of the Nonproliferation and Disarmament Fund",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-the-nonproliferation-and-disarmament-fund/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72MC1023M00003",
+   "obligated_usd": 3342808.88,
+   "origin": "Former USAID award",
+   "recipient": "STEAMPUNK, INC.",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTION IS TO ESTABLISH NEW CONTRACT, CLIN STRUCTURE AND CEILINGS: PROVIDE INITIAL FUND CLIN 0001 IN THE AMOUNT OF $296,408, AND INCREMENTALLY FUND CLIN 2 IN THE"
+  },
+  {
+   "award_id": "72011721F00001",
+   "obligated_usd": 1601578.94,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "active",
+   "title": "MODEL COURTE INITIATIVE UNDER EFFECTIVE JUSTICE IDIQ"
+  },
+  {
+   "award_id": "72012120C00001",
+   "obligated_usd": 356747.23,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "19DR8626P0668",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PSC"
+  },
+  {
+   "award_id": "72011721D00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "unknown",
+   "title": "IDIQ MOLDOVA EFFECTIVE JUSTICE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5301135.05,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 5301135.05,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/technical-representative-miscellaneous/",
+ "sector": "TECHNICAL REPRESENTATIVE- MISCELLANEOUS",
+ "window": "FY2025-FY2027"
+}

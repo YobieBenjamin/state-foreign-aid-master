@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM24F0581",
+   "obligated_usd": 1233080.0,
+   "origin": "State award",
+   "recipient": "GARTNER, INC.",
+   "status": "active",
+   "title": "GARTNER FEDLINK SUBSCRIPTIONS"
+  },
+  {
+   "award_id": "19C01526P0041",
+   "obligated_usd": 334190.37,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "ended",
+   "title": "ISR/DIRAN / COMMON OPERATING PICTURE-COP MAINTENANCE /JOFOC/"
+  },
+  {
+   "award_id": "19AQMM21F0955",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GARTNER, INC.",
+   "status": "ended",
+   "title": "FEDLINK SUBSCRIPTION ORDER - GARTNER"
+  },
+  {
+   "award_id": "19AQMM22F0912",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GARTNER, INC.",
+   "status": "ended",
+   "title": "GARTNER FEDLINK SUBSCRIPTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 706684.0,
+  "2026": 860586.37,
+  "2027": 0.0
+ },
+ "obligated_usd": 1567270.37,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/other-qc-test-inspect-books-maps-and-other-publications/",
+ "sector": "OTHER QC/TEST/INSPECT- BOOKS, MAPS, AND OTHER PUBLICATIONS",
+ "window": "FY2025-FY2027"
+}

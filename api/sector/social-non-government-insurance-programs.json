@@ -1,0 +1,97 @@
+{
+ "awards": 30,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MX5326F0522",
+   "obligated_usd": 305452.24,
+   "origin": "State award",
+   "recipient": "AXA SEGUROS",
+   "status": "active",
+   "title": "HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19PM0725P0170",
+   "obligated_usd": 223321.34,
+   "origin": "State award",
+   "recipient": "ASEGURADORA ANCON, S.A.",
+   "status": "ended",
+   "title": "HELICOPTER INSURANCE"
+  },
+  {
+   "award_id": "19GG8026F0652",
+   "obligated_usd": 196449.21,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-LES HEALTH INSURANCE SEPT_NOV 2026 (90%EMB)"
+  },
+  {
+   "award_id": "19GG8025F0162",
+   "obligated_usd": 192435.65,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-EMBASSY LES HEALTH INSURANCE JAN-MARCH 2025(90%EMB)"
+  },
+  {
+   "award_id": "19GG8025F0293",
+   "obligated_usd": 127307.55,
+   "origin": "State award",
+   "recipient": "TBC INSURANCE JSC",
+   "status": "ended",
+   "title": "TO-EMBASSY LES HEALTH INSURANCE APRIL-MAY 2025(90%EMB)"
+  },
+  {
+   "award_id": "19RB1025F0040",
+   "obligated_usd": 110499.16,
+   "origin": "State award",
+   "recipient": "WIENER STADTISCHE OSIGURANJE ADO BEOGRAD",
+   "status": "ended",
+   "title": "STATE SUPPLEMENTAL HEALTH INSURANCE- NOV 6-FEB 5, 2025"
+  },
+  {
+   "award_id": "19GE5025F0290",
+   "obligated_usd": 96044.81,
+   "origin": "State award",
+   "recipient": "ASSURIA GENERAL (GY) INC.",
+   "status": "ended",
+   "title": "LOCALLY EMPLOYED STAFF HEALTH INSURANCE FOR US EMBASSY GEORGETOWN, GUYANA"
+  },
+  {
+   "award_id": "19CS8025P0076",
+   "obligated_usd": 92575.92,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12140709 INL AVIATION - THIRD PARTY LIABILITY INSURANCE HELO PROGRAM"
+  },
+  {
+   "award_id": "19GE5026F0143",
+   "obligated_usd": 79987.03,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  },
+  {
+   "award_id": "19GE5026F0058",
+   "obligated_usd": 75492.04,
+   "origin": "State award",
+   "recipient": "ASSURANCES GENERALES DU CAMEROUNE S.A",
+   "status": "ended",
+   "title": "HEALTH INSURANCE SERVICES FOR LES AT US MISSION CAR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1012535.37,
+  "2026": 731796.61,
+  "2027": 0.0
+ },
+ "obligated_usd": 1744331.98,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-non-government-insurance-programs/",
+ "sector": "SOCIAL- NON-GOVERNMENT INSURANCE PROGRAMS",
+ "window": "FY2025-FY2027"
+}

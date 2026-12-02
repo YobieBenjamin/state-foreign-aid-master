@@ -1,0 +1,97 @@
+{
+ "awards": 223,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26VC0238",
+   "obligated_usd": 50000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "active",
+   "title": "MEDICAL COUNTERMEASURE (MCM) DEVELOPMENT, INCLUDING PRE-CLINICAL LABORATORY STUDIES, MANUFACTURING FOR CLINICAL TRIALS, AND OUTBREAK CLINICAL TRIALS FOR EMERGING INFECTIOUS DISEASE"
+  },
+  {
+   "award_id": "SAQMMA26GR0005",
+   "obligated_usd": 39467189.0,
+   "origin": "State award",
+   "recipient": "CENTRO INTERNACIONAL DE MEJORAMIENTO DE MAIZ Y TRIGO INTERNACIONAL",
+   "status": "active",
+   "title": "TO STRENGTHEN U"
+  },
+  {
+   "award_id": "SLMAQM22GR0027",
+   "obligated_usd": 6412250.0,
+   "origin": "State award",
+   "recipient": "GENERAL SECRETARIAT OF THE ORGANIZATION OF AMERICAN STATES",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS GRANT IS PROMOTE AND PROTECT HUMAN RIGHTS THROUGHOUT THE WESTERN HEMISPHERE REGION"
+  },
+  {
+   "award_id": "SAQMMA26CA0236",
+   "obligated_usd": 493250.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ECONOMIC SOLUTIONS LLC",
+   "status": "active",
+   "title": "TO ENHANCE PALAU 'S CAPACITY TO DETECT, ASSESS, AND COUNTER MALIGN INFLUENCE AND TRANSNATIONAL CRIMINAL ACTIVITY HIDDEN WITHIN FOREIGN INVESTMENTS BY ESTABLISHING ADVANCED ANALYTIC"
+  },
+  {
+   "award_id": "SLMAQM21CA3402",
+   "obligated_usd": 493250.0,
+   "origin": "State award",
+   "recipient": "STICHTING T.M.C. ASSER INSTITUUT",
+   "status": "ended",
+   "title": "TO SUPPORT THE GLOBAL COUNTERTERRORISM FORUM (GCTF)"
+  },
+  {
+   "award_id": "SLMAQM20CA2279",
+   "obligated_usd": 394600.0,
+   "origin": "State award",
+   "recipient": "ASIA-PACIFIC ECONOMIC COOPERATION (APEC) SECRETARIAT",
+   "status": "active",
+   "title": "IMPROVING THE QUALITY OF APEC WORK BY PROVIDING PROFESSIONAL, TAILOR MADE RESEARCH, ANALYSIS, AND EVIDENCE BASED POLICY SUGGESTIONS"
+  },
+  {
+   "award_id": "SLMAQM21CA3368",
+   "obligated_usd": 98668.0,
+   "origin": "State award",
+   "recipient": "SEARCH FOR COMMON GROUND",
+   "status": "ended",
+   "title": "ADVANCE LOCALLY DESIGNED WPS INITIATIVES IN FIVE COUNTRIES"
+  },
+  {
+   "award_id": "19AQMA26F0279",
+   "obligated_usd": 59849.65,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM LAPTOPS"
+  },
+  {
+   "award_id": "19AQMA26F0300",
+   "obligated_usd": 53098.0,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM DESKTOP"
+  },
+  {
+   "award_id": "19AQMA26F0324",
+   "obligated_usd": 44750.0,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "GITM LAPTOP"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -20345.93,
+  "2026": 86318741.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 86298395.27,
+ "office": "ACQUISITIONS - AQM ARIBA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-ariba/",
+ "window": "FY2025-FY2027"
+}

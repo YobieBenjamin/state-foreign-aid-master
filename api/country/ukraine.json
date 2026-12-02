@@ -1,0 +1,99 @@
+{
+ "awards": 254,
+ "awards_covering_other_countries": 1,
+ "country": "Ukraine",
+ "currently_funded": 35,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -129194755.48,
+ "former_usaid": 128,
+ "largest_awards": [
+  {
+   "award_id": "7200EE22IO00002",
+   "obligated_usd": 3414695782.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "TO SUPPORT MACROECONOMIC ASSISTANCE FOR THE GOVERNMENT OF UKRAINE"
+  },
+  {
+   "award_id": "72012124C00003",
+   "obligated_usd": 856251058.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIAB"
+  },
+  {
+   "award_id": "SFEXFA26GR0004",
+   "obligated_usd": 725000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "19AQMM22F3911",
+   "obligated_usd": 113049801.64,
+   "origin": "State award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "OFFICE OF WEAPONS REMOVAL AND ABATEMENT HAS A HUMANITARIAN DEMINING REQUEST FOR INTERNATIONAL ASSISTANCE TO UKRAINE/CONVENTIONAL WEAPONS DESTRUCTION (CWD)"
+  },
+  {
+   "award_id": "72012120C00002",
+   "obligated_usd": 75000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "720BHA24GR00263",
+   "obligated_usd": 61500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO PROVIDE SHELTER & SETTLEMENTS, PROTECTION, ERMS AND WASH SUPPORT IN UKRAINE"
+  },
+  {
+   "award_id": "7200EE24IO00001",
+   "obligated_usd": 50000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ENERGY COMMUNITY SECRETARIAT",
+   "status": "active",
+   "title": "USAID'S $25,000,000 PROJECT CONTRIBUTION TO THE ENERGY COMMUNITY SECRETARIAT'S UKRAINE ENERGY SUPPORT FUND   WILL BE USED TO PROCURE EQUIPMENT AND SERVICES FOR UKRAINIAN ENERGY COM"
+  },
+  {
+   "award_id": "19AQMM25F0887",
+   "obligated_usd": 43537615.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "INL VEHICLE MULTIPLE-AWARD IDIQ ORDER: 135 TRAILERS, 900 PICK-UP TRUCKS, AND RELATED EQUIPMENT"
+  },
+  {
+   "award_id": "72012118C00003",
+   "obligated_usd": 42878942.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72012120CA00001",
+   "obligated_usd": 37500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OVERSEAS ASSISTANCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4182464124.05,
+  "2026": 1483764125.07,
+  "2027": -124.04
+ },
+ "obligated_usd": 5666228125.08,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ukraine/",
+ "window": "FY2025-FY2027"
+}

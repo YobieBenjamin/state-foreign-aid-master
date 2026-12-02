@@ -1,0 +1,97 @@
+{
+ "awards": 18,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19MY3025F0443",
+   "obligated_usd": 78313.8,
+   "origin": "State award",
+   "recipient": "GENERALI LIFE INSURANCE MALAYSIA BERHAD",
+   "status": "ended",
+   "title": "GENERALI - LIFE INSURANCE FOR LE STAFF, BASE YEAR FY25"
+  },
+  {
+   "award_id": "19MY3025P0594",
+   "obligated_usd": 36508.95,
+   "origin": "State award",
+   "recipient": "SHANGRI-LA HOTEL LIMITED",
+   "status": "ended",
+   "title": "EXBS - MEETING PACKAGE FOR 13TH SG JOINT INDUSTRY OUTREACH"
+  },
+  {
+   "award_id": "19MY3025P0099",
+   "obligated_usd": 21890.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL-LODING AND MEALS FOR ELA (8"
+  },
+  {
+   "award_id": "19MY3026P0218",
+   "obligated_usd": 19617.89,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EXBS - MEETING PACKAGE SINGAPORE TABLE TOP EXNFORECEMENT"
+  },
+  {
+   "award_id": "19MY3025P0288",
+   "obligated_usd": 18139.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL MEETING PACKAGE FOR ENGINEERING POLICY CONFERENCE IN KL"
+  },
+  {
+   "award_id": "19MY3025P0509",
+   "obligated_usd": 13593.14,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EXBS - AUDIO SYSTEM SERVICE PROVIDER FOR INDUSTRY OUTREACH"
+  },
+  {
+   "award_id": "19MY3025P0096",
+   "obligated_usd": 11394.1,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL- HOTEL PACKAGE FOR SEAVISION OPERATORS COURSE (FEB 2025)"
+  },
+  {
+   "award_id": "19MY3025P0023",
+   "obligated_usd": 10642.12,
+   "origin": "State award",
+   "recipient": "AM INTERPRETIV SDN. BHD.",
+   "status": "ended",
+   "title": "INL- INTERPRETATION FOR MST, AKMAL (NOV 3-14,2024)"
+  },
+  {
+   "award_id": "19MY3025P0055",
+   "obligated_usd": 10177.33,
+   "origin": "State award",
+   "recipient": "AM INTERPRETIV SDN. BHD.",
+   "status": "ended",
+   "title": "AM INTERPRETIV - INL SIMULTANEOUS INTERPRETATION FOR ELA, KOMTAS (JAN 2025)"
+  },
+  {
+   "award_id": "19MY3025P0112",
+   "obligated_usd": 549.49,
+   "origin": "State award",
+   "recipient": "AM INTERPRETIV SDN. BHD.",
+   "status": "ended",
+   "title": "INL-SIMULTANEOUS INTERPRETATION FOR SBO-1, AKMAL"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 158486.68,
+  "2026": -52435.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 106051.18,
+ "office": "U.S. EMBASSY KUALA LUMPUR",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kuala-lumpur/",
+ "window": "FY2025-FY2027"
+}

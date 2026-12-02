@@ -1,0 +1,97 @@
+{
+ "awards": 23,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SLE20026GR0008",
+   "obligated_usd": 436827.0,
+   "origin": "State award",
+   "recipient": "BEIT EL BARAKA",
+   "status": "active",
+   "title": "PRESERVING CHHIM'S ROMAN TEMPLE, BYZANTINE BASILICA AND ARCHAEOLOGICAL HERITAGE WHILE REVITALIZING ITS OLIVE OIL TRADITION TO DRIVE SUSTAINABLE RURAL ECONOMIC GROWTH AND SHOWCASE U"
+  },
+  {
+   "award_id": "19LE2026F0099",
+   "obligated_usd": 100371.12,
+   "origin": "State award",
+   "recipient": "MOBILE INTERIM COMPANY 1 S.A.L",
+   "status": "ended",
+   "title": "MOBILE TELECOMMUNICATION SERVICES - THREE MONTHS DECEMBER 9, 2025 - MARCH 8, 2026"
+  },
+  {
+   "award_id": "19LE2026F0544",
+   "obligated_usd": 50185.56,
+   "origin": "State award",
+   "recipient": "MOBILE INTERIM COMPANY 1 S.A.L",
+   "status": "ended",
+   "title": "MOBILE TELECOMMUNICATION SERVICES - THREE MONTHS JUNE 9, 2026 - SEPTEMBER 8,2026"
+  },
+  {
+   "award_id": "19LE2026F0335",
+   "obligated_usd": 50157.75,
+   "origin": "State award",
+   "recipient": "MOBILE INTERIM COMPANY 1 S.A.L",
+   "status": "ended",
+   "title": "MOBILE TELECOMMUNICATION SERVICES - THREE MONTHS MARCH 9, 2026 - JUNE 8, 2026"
+  },
+  {
+   "award_id": "19LE2025P0006",
+   "obligated_usd": 20991.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OPTION YEAR ONE - MICROWAVE INTERNET CONNECTION FOR USAID"
+  },
+  {
+   "award_id": "19LE2026F0550",
+   "obligated_usd": 18396.37,
+   "origin": "State award",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
+   "status": "ended",
+   "title": "GASOLINE"
+  },
+  {
+   "award_id": "19LE2025F0036",
+   "obligated_usd": 15484.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "OPTION YEAR TWO OF THE FLEET INSURANCE SERVICES CONTRACT"
+  },
+  {
+   "award_id": "19LE2025F0507",
+   "obligated_usd": 14764.38,
+   "origin": "State award",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
+   "status": "ended",
+   "title": "GASOLINE"
+  },
+  {
+   "award_id": "19LE2025F0627",
+   "obligated_usd": 13311.91,
+   "origin": "State award",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
+   "status": "ended",
+   "title": "GASOLINE"
+  },
+  {
+   "award_id": "19LE2025F0683",
+   "obligated_usd": 13291.95,
+   "origin": "State award",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
+   "status": "ended",
+   "title": "GASOLINE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 91345.24,
+  "2026": 672980.86,
+  "2027": 0.0
+ },
+ "obligated_usd": 764326.1,
+ "office": "U.S. EMBASSY BEIRUT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-beirut/",
+ "window": "FY2025-FY2027"
+}

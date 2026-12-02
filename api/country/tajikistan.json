@@ -1,0 +1,99 @@
+{
+ "awards": 63,
+ "awards_covering_other_countries": 1,
+ "country": "Tajikistan",
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -24103901.72,
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "SPMWRA26CA0013",
+   "obligated_usd": 2150000.0,
+   "origin": "State award",
+   "recipient": "ITF USTANOVA ZA KREPITEV CLOVEKOVE VARNOSTI",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,150,000 FOR CAPACITY BUILDING OF THE TAJIKISTAN NATIONAL MINE ACTION CENTER (TNMAC) AND DEMINING ACTIVITIES IN TAJIKISTAN FOR 24 MONTHS"
+  },
+  {
+   "award_id": "SAQMMA26GR0074",
+   "obligated_usd": 1993545.03,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "A NEW ACTIVITY WITH THE WORLD FOOD PROGRAM TO SUPPORT SOCIAL SAFETY NETS IN TAJIKISTAN WITH UKRAINE SUPPLEMENTAL FUNDS"
+  },
+  {
+   "award_id": "SPMWRA23GR0025",
+   "obligated_usd": 1750000.0,
+   "origin": "State award",
+   "recipient": "TAJIKISTAN NATIONAL MINE ACTION CENTER",
+   "status": "ended",
+   "title": "NEW AWARD OBLIGATING $1,810,000 IN NADR-CWD FUNDS FOR TAJIKISTAN"
+  },
+  {
+   "award_id": "SAQMMA26CA0275",
+   "obligated_usd": 1480019.0,
+   "origin": "State award",
+   "recipient": "GLOBAL CENTER ON COOPERATIVE SECURITY, INC.",
+   "status": "active",
+   "title": "COUNTER THE ABILITY OF TERRORIST ORGANIZATIONS, INCLUDING ISIS-K, TO EXPLOIT VULNERABILITIES IN TAJIKISTAN 'S ANTI-MONEY LAUNDERING AND FINANCING OF TERRORISM REGIME TO FINANCE EXT"
+  },
+  {
+   "award_id": "SAQMMA26CA0311",
+   "obligated_usd": 986679.0,
+   "origin": "State award",
+   "recipient": "SEARCH FOR COMMON GROUND",
+   "status": "active",
+   "title": "TO ADVANCE EARLY INVESTIGATIVE INTERVENTIONS IN THIS RECRUITMENT PIPELINE TO CLOSE PATHWAYS THAT TERRORISTS CAN USE TO MOVE PEOPLE, MONEY, AND OPERATIONAL GUIDANCE TOWARD TARGETS I"
+  },
+  {
+   "award_id": "SPMWRA23GR0014",
+   "obligated_usd": 800000.0,
+   "origin": "State award",
+   "recipient": "ORGANIZATION FOR SECURITY AND CO-OPERATION IN EUROPE",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $350,000 IN NADR-CWD TAJIKISTAN BILATERAL FUNDS"
+  },
+  {
+   "award_id": "SPMWRA24GR0021",
+   "obligated_usd": 300000.0,
+   "origin": "State award",
+   "recipient": "JAMES MADISON UNIVERSITY",
+   "status": "active",
+   "title": "THE OVERALL GOAL OF THE PROJECT IS TO PROVIDE MENTORSHIP AND TRAINING TO ADMINISTRATORS, STAFF, AND INSTRUCTORS AT THE REHTC IN DUSHANBE, TAJIKISTAN (UNDER THE MINISTRY OF DEFENSE,"
+  },
+  {
+   "award_id": "STI40026CA0032",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "NGO DURAKHSHI MARIFAT",
+   "status": "active",
+   "title": "SUPPORT ENGLISH LANGUAGE TEACHERS AND LEARNERS AT ALL LEVELS ACROSS TAJIKISTAN THROUGH THE ENGLISH WITHOUT BORDERS PROGRAM, WHICH INCLUDES PEER-TO PEER NETWORKING, DEVELOPMENT OF P"
+  },
+  {
+   "award_id": "STI40023CA0065",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "IMPLEMENTATION AND MANAGEMENT OF A NETWORK OF ALUMNI FROM U"
+  },
+  {
+   "award_id": "SFEXFA26GR0200",
+   "obligated_usd": 25256.0,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -18441436.15,
+  "2026": 4232418.46,
+  "2027": -37265.0
+ },
+ "obligated_usd": -14246282.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tajikistan/",
+ "window": "FY2025-FY2027"
+}

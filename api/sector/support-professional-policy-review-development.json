@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "72012125C00001",
+   "obligated_usd": 10615547.02,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "FURTHERING HEALTH REFORM AND RECOVERY NEW AWARD"
+  },
+  {
+   "award_id": "19AQMM19F0304",
+   "obligated_usd": 1255183.92,
+   "origin": "State award",
+   "recipient": "ATSG CORPORATION",
+   "status": "ended",
+   "title": "AWARDS THE COSTA RICA TASK ORDER UNDER THE NEW CARSI IDIQ"
+  },
+  {
+   "award_id": "19GG8027P0007",
+   "obligated_usd": 150000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "INL_GI-TOC TRANSNATIONAL CRIME AND CORRUPTION RESEARCH_9947"
+  },
+  {
+   "award_id": "7200AA22S00019",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC FOR C-TIP ADVISOR AND FUNDING OF THE BASE PERIOD"
+  },
+  {
+   "award_id": "72011924P00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TAJIKISTAN IS IN NEED OF HIRING CDCS CONSULTANT"
+  },
+  {
+   "award_id": "19AQMM21F3282",
+   "obligated_usd": -17548.0,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "SENIOR ADVISOR FOR PRISTINA, KOSOVO"
+  },
+  {
+   "award_id": "72038824P00003",
+   "obligated_usd": -26377.49,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MISSION-WIDE STAFF DEVELOPMENT SERVICE TO BE PROVIDED IN FOUR PHASES FROM NOVEMBER 2023 - MARCH 2024"
+  },
+  {
+   "award_id": "72061524F50004",
+   "obligated_usd": -45177.6,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FSN ALUMNI - PROVISION OF FINANCIAL MANAGEMENT SUPPORT"
+  },
+  {
+   "award_id": "AID641C1400001",
+   "obligated_usd": -152957.2,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "IGF::OT::IGF POLICY SUPPORT PROJECT CONTRACT UNDER THE GHANA FEED THE FUTURE POLICY PROJECT"
+  },
+  {
+   "award_id": "72011118C00001",
+   "obligated_usd": -197095.42,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "ARMENIA MARKET LIBERALIZATION AND ELECTRICITY TRADE (MLET) ACTIVITY IS TO IMPROVE THE ELECTRICITY MARKET AND SUPPORT ELECTRICITY TRADE WITH GEORGIA BY HELPING MINISTRY OF ENERGY IN"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11973155.37,
+  "2026": -2409315.38,
+  "2027": 150000.0
+ },
+ "obligated_usd": 9713839.99,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-policy-review-development/",
+ "sector": "SUPPORT- PROFESSIONAL: POLICY REVIEW/DEVELOPMENT",
+ "window": "FY2025-FY2027"
+}

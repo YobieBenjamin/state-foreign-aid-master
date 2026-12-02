@@ -1,0 +1,97 @@
+{
+ "awards": 60,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19SF7526C0001",
+   "obligated_usd": 808054.61,
+   "origin": "State award",
+   "recipient": "KEYSTONE TECH",
+   "status": "ended",
+   "title": "FAC - PRM USRAP MODULAR VILLAGE CONSTRUCTION - 100 TOTIUS"
+  },
+  {
+   "award_id": "19SF7526F0354",
+   "obligated_usd": 683466.02,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "active",
+   "title": "SERVICED AGENCY MOBILE PHONE CONTRACT OPTION YEAR ONE"
+  },
+  {
+   "award_id": "19SF7525F0261",
+   "obligated_usd": 376301.56,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "STATE PTA MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19SF7525F0252",
+   "obligated_usd": 118257.59,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "CONGEN JHB MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19SF7525F0250",
+   "obligated_usd": 104734.63,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "CONGEN CPT MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19SF7525P0736",
+   "obligated_usd": 64823.85,
+   "origin": "State award",
+   "recipient": "ERGONOMIX (PTY) LTD",
+   "status": "ended",
+   "title": "ANNUAL TAX CALCULATIONS AND IRP5 ISSUANCES FOR USTDA"
+  },
+  {
+   "award_id": "19SF7526P0893",
+   "obligated_usd": 61185.09,
+   "origin": "State award",
+   "recipient": "WESTERN CAPE RUBICON ELECTRICAL (PTY) LTD",
+   "status": "active",
+   "title": "FAC - PRM - SUPPLY AND INSTALL TESLA / SOLAR PV SYSTEM"
+  },
+  {
+   "award_id": "19SF7525F0249",
+   "obligated_usd": 53490.68,
+   "origin": "State award",
+   "recipient": "CELLUCITY (PTY) LTD",
+   "status": "ended",
+   "title": "STATE DBN MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19SF7526P0335",
+   "obligated_usd": 40361.03,
+   "origin": "State award",
+   "recipient": "CAMPERDOWN ENVIRONMENTAL SERVICES (PTY) LTD",
+   "status": "ended",
+   "title": "FAC ANNEX - MODULAR VILLAGE JANITORIAL SERVICES - 100 TOTIUS"
+  },
+  {
+   "award_id": "19SF7525K1009",
+   "obligated_usd": 24442.07,
+   "origin": "State award",
+   "recipient": "ZA ONLINE STORE (PTY) LTD",
+   "status": "ended",
+   "title": "FOREIGN ASSISTANCE IPHONES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 285462.94,
+  "2026": 1222522.5,
+  "2027": 0.0
+ },
+ "obligated_usd": 1507985.44,
+ "office": "U.S. EMBASSY PRETORIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-pretoria/",
+ "window": "FY2025-FY2027"
+}

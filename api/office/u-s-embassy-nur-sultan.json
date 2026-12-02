@@ -1,0 +1,97 @@
+{
+ "awards": 32,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SKZ10024CA0069",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "CULTURAL VISTAS, INC.",
+   "status": "active",
+   "title": "TO SUPPORT THE EDMUND S"
+  },
+  {
+   "award_id": "SKZ10026CA0005",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "MADENI QAZYNA QORY, OF",
+   "status": "active",
+   "title": "TO DIGITALLY PRESERVE ENDANGERED KAZAKH TRADITIONAL DANCES USING U"
+  },
+  {
+   "award_id": "SKZ10026CA0018",
+   "obligated_usd": 180000.0,
+   "origin": "State award",
+   "recipient": "ABAI REGIONAL UNIVERSAL LIBRARY DEVELOPMENT FUND OF THE ABAI REGION",
+   "status": "active",
+   "title": "CELEBRATION OF THE LEGACY OF THE 19TH-CENTURY AMERICAN EXPLORER AND JOURNALIST GEORGE KENNAN AT THE ABAI REGIONAL UNIVERSAL LIBRARY"
+  },
+  {
+   "award_id": "19KZ1025F0049",
+   "obligated_usd": 168582.86,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC"
+  },
+  {
+   "award_id": "19KZ1025F0488",
+   "obligated_usd": 97425.7,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC SERVICED AGENCIES"
+  },
+  {
+   "award_id": "19KZ1026F0035",
+   "obligated_usd": 51056.39,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC HEALTH INSURANCE"
+  },
+  {
+   "award_id": "19KZ1024P0542",
+   "obligated_usd": 249.0,
+   "origin": "State award",
+   "recipient": "PARAMONOVA IRINA",
+   "status": "ended",
+   "title": "PR12874509: INL: SIMULT/CONSECUTIVE INTERPRETATION SERVICES"
+  },
+  {
+   "award_id": "SKZ10021GR3020",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "ended",
+   "title": "TO FUND ENGLISH LANGUAGE FELLOW AND ENGLISH LANGUAGE SPECIALIST ACTIVITIES AT RELO AND POST DESIGNATED HOST INSTITUTIONS IN KAZAKHSTAN IN AY2022-2023"
+  },
+  {
+   "award_id": "SKZ10022GR0023",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GEORGETOWN UNIVERSITY",
+   "status": "active",
+   "title": "TO FUND AY23-24 TWO ENGLISH LANGUAGE FELLOWS TO BE BASED IN HOST INSTITUTIONS IN KAZAKHSTAN"
+  },
+  {
+   "award_id": "SKZ10024CA0051",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INSTITUTE OF INTERNATIONAL EDUCATION INC",
+   "status": "active",
+   "title": "IIE WILL SUPPORT 8 NEW ETAS FOR 2024-2025 AY TO STRENGTHEN ENGLISH INSTRUCTION, SHARE BEST PRACTICES IN TEACHING ENGLISH, AND PROMOTE MUTUAL UNDERSTANDING BETWEEN THE PEOPLE OF THE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 666119.08,
+  "2026": 264971.31,
+  "2027": 0.0
+ },
+ "obligated_usd": 931090.39,
+ "office": "U.S. EMBASSY NUR-SULTAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nur-sultan/",
+ "window": "FY2025-FY2027"
+}

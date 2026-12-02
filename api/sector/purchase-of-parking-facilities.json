@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA24C00012",
+   "obligated_usd": 1569649.65,
+   "origin": "Former USAID award",
+   "recipient": "WASHINGTON METROPOLITAN AREA TRANSIT AUTHORITY",
+   "status": "active",
+   "title": "TO INITIATE A NEW CONTRACT WITH WMATA"
+  },
+  {
+   "award_id": "7200AA25P00020",
+   "obligated_usd": 231464.0,
+   "origin": "Former USAID award",
+   "recipient": "ONE PARKING INC",
+   "status": "ended",
+   "title": "PARKING SERVICES"
+  },
+  {
+   "award_id": "7200AA25P00021",
+   "obligated_usd": 112951.2,
+   "origin": "Former USAID award",
+   "recipient": "ONE PARKING INC",
+   "status": "active",
+   "title": "3 RESERVED MONTHLY PARKING SPOTS AND 97 PARKING SPOTS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1992529.25,
+  "2026": -78464.4,
+  "2027": 0.0
+ },
+ "obligated_usd": 1914064.85,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/purchase-of-parking-facilities/",
+ "sector": "PURCHASE OF PARKING FACILITIES",
+ "window": "FY2025-FY2027"
+}

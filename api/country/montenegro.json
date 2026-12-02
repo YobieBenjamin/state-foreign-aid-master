@@ -1,0 +1,99 @@
+{
+ "awards": 43,
+ "awards_covering_other_countries": 0,
+ "country": "Montenegro",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1903666.72,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5025P0051",
+   "obligated_usd": 117896.5,
+   "origin": "State award",
+   "recipient": "NOOR AL WADAQ COMPANY",
+   "status": "ended",
+   "title": "ACQUISITION OF STORAGE FURNITURE S ON BEHALF OF U"
+  },
+  {
+   "award_id": "19MJ1925F0080",
+   "obligated_usd": 10582.87,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICES, 1 SEPTEMBER 2025-30 NOVEMBER2025"
+  },
+  {
+   "award_id": "19MJ1925F0063",
+   "obligated_usd": 10421.52,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICES, 1 JUNE 2025-31 AUGUST 2025"
+  },
+  {
+   "award_id": "19MJ1926F0008",
+   "obligated_usd": 10330.76,
+   "origin": "State award",
+   "recipient": "CRNOGORSKI TELEKOM A.D.",
+   "status": "ended",
+   "title": "MGT-DT/CELL PHONE SERVICE DEC1, 2025- FEB 28, 2026"
+  },
+  {
+   "award_id": "19GE5025P0015",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "DR - TRADE DOO",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  },
+  {
+   "award_id": "SMJ19022GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OPSTINA KOTOR",
+   "status": "active",
+   "title": "TO UNDERTAKE RESTORATION OF UNESCO PROTECTED CITY WALLS ABOVE THE SOUTHERN CITY GATE, ALONG WITH ONE OF ITS ARTILLERY POINTS, ST"
+  },
+  {
+   "award_id": "SMJ19023GR0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "NOVA - CENTAR ZA FEMINISTICKU KULTURU",
+   "status": "ended",
+   "title": "TO INFLUENCE ATTITUDES OF MONTENEGRIN HIGH SCHOOL GIRLS TOWARDS POLITICAL PARTICIPATION OF WOMEN THROUGH PEER EDUCATION AND SOCIAL MEDIA CAMPAIGN"
+  },
+  {
+   "award_id": "SMJ19023GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE ASSOCIATION OF WOMEN JUDGES OF MONTENEGRO",
+   "status": "ended",
+   "title": "TO ASSIST THE ESTABLISHMENT AND DEVELOPMENT OF THE FIRST ASSOCIATION OF WOMEN JUDGES IN MONTENEGRO, SO IT BECOMES A SELF-SUSTAINABLE ORGANIZATION"
+  },
+  {
+   "award_id": "SMJ19023GR0037",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CRNOGORSKA ASOCIJACIJA ZA UNAPREDJENJE ZDRAVLJA - CAUZ",
+   "status": "ended",
+   "title": "TO ADDRESS INCREASED PEER VIOLENCE IN THE GYMNASIUM SLOBODAN SKEROVIC THROUGH A SERIES OF ACTIVITIES INVOLVING HIGH SCHOOL STUDENTS AND THEIR TEACHERS"
+  },
+  {
+   "award_id": "SMJ19024CA0060",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "WORLD LEARNING INC.",
+   "status": "ended",
+   "title": "TO PROVIDE A SEMESTER-LONG, NON-DEGREE EXCHANGE EXPERIENCE AT DIVERSE U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -92201.73,
+  "2026": -1366601.77,
+  "2027": 0.0
+ },
+ "obligated_usd": -1458803.5,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/montenegro/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "72052419CA00001",
+   "obligated_usd": 196719.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE OBJECTIVE OF THIS PROGRAM IS TO SUPPORT THROUGH A COOPERATIVE AGREEMENT THE “CENTRO PARA LA EDUCACIÓN Y PREVENCIÓN DEL SIDA (CEPRESI),” IN THE IMPLEMENTATION OF THE PEPFAR ACTI"
+  },
+  {
+   "award_id": "72052425S00001",
+   "obligated_usd": 124232.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR RESIDENT HIRE USPSC PROGRAM MANAGEMENT ADVISOR"
+  },
+  {
+   "award_id": "72052422S00002",
+   "obligated_usd": 119382.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR USPSC SENIOR ADVISOR AND PROGRAM LIAISON IN COSTA RICA"
+  },
+  {
+   "award_id": "AID524TO1300001",
+   "obligated_usd": -11.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "TO ISSUE A REQUEST FOR TASK ORDER PROPOSAL UNDER THE FORECAST II IQC FOR THE IMPLEMENTATION  OF A CAPACITY BLDG FOR CIVIL SOCIETY ADVOCACY PROGRAM"
+  },
+  {
+   "award_id": "72052422S00001",
+   "obligated_usd": -360.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OVERSEAS CONTRACT"
+  },
+  {
+   "award_id": "72052419S00003",
+   "obligated_usd": -3607.56,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE A USPSC-LOCAL HIRE, DRG ADVISOR, FOR THE TECHNICAL OFFICE (TO) IN USAID/NICARAGUA"
+  },
+  {
+   "award_id": "72052421S00001",
+   "obligated_usd": -25644.79,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "RESIDENT HIRE USPSC SUPERVISORY MANAGEMENT SPECIALIST"
+  },
+  {
+   "award_id": "72052420S00002",
+   "obligated_usd": -39016.67,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO CONTRACT THE SERVICES OF A RESIDENT HIRE USPCS FOR THE DEVELOPMENT OUTREACH AND COMMUNICATION SPECIALIST"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 371703.98,
+  "2026": -11.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 371692.98,
+ "office": "USAID/NICARAGUA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-nicaragua/",
+ "window": "FY2025-FY2027"
+}

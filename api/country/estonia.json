@@ -1,0 +1,67 @@
+{
+ "awards": 6,
+ "awards_covering_other_countries": 0,
+ "country": "Estonia",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -480136.24,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE24C0007",
+   "obligated_usd": 731956.0,
+   "origin": "State award",
+   "recipient": "RAPISCAN SYSTEMS INC",
+   "status": "active",
+   "title": "M60 ZBX HIGH-ENERGY MOBILE CARGO INSPECTION SYSTEM"
+  },
+  {
+   "award_id": "19EN1026F0035",
+   "obligated_usd": 16960.11,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "USSS BCFT PROGRAM LODGING IN HILTON DEC 5-13, 2025"
+  },
+  {
+   "award_id": "SEN10023GR0028",
+   "obligated_usd": -60175.0,
+   "origin": "State award",
+   "recipient": "ESTONIAN NETWORK OF PEOPLE LIVING WITH HIV",
+   "status": "ended",
+   "title": "PROVIDE PSYCHOSOCIAL SUPPORT FOR UKRAINIAN REFUGEES IN ESTONIA WHO ARE LIVING WITH HIV, UNDER THE COMPLEMENTARY RESPONSE SMALL GRANTS PROGRAM TO SUPPORT UKRAINIAN REFUGEES"
+  },
+  {
+   "award_id": "SEN10023GR0037",
+   "obligated_usd": -82801.3,
+   "origin": "State award",
+   "recipient": "E-RIIGI AKADEEMIA SA",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES IN ESTONIA BY PROVIDING  TRAINING ON E-SERVICES AND DIGITAL SOLUTIONS TO REDUCE DIGITAL VULNERABILITIES AND PROMOTE THE SUCCESSFUL INTEGRATION OF UKRA"
+  },
+  {
+   "award_id": "SEN10022CA0047",
+   "obligated_usd": -131949.14,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF TARTU",
+   "status": "ended",
+   "title": "DEVELOP AN ADVANCED STUDY PROGRAM IN COMBATING DISINFORMATION TO IMPROVE DEMOCRATIC RESILIENCE UNDER THE DEVELOPMENT COOPERATION PARTNERSHIP"
+  },
+  {
+   "award_id": "SEN10023GR0046",
+   "obligated_usd": -203016.31,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUPPORT UKRAINIAN REFUGEES IN ESTONIA BY PROVIDING  TRAINING ON E-SERVICES AND DIGITAL SOLUTIONS TO REDUCE DIGITAL VULNERABILITIES AND PROMOTE THE SUCCESSFUL INTEGRATION OF UKRA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 315079.0,
+  "2026": -44104.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 270974.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/estonia/",
+ "window": "FY2025-FY2027"
+}

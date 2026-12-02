@@ -1,0 +1,97 @@
+{
+ "awards": 140,
+ "currently_funded": 38,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0022",
+   "obligated_usd": 850000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR THE UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA25AC0012",
+   "obligated_usd": 327002414.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR THE CY 2024 UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA26AC0054",
+   "obligated_usd": 218803713.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MISSION IN THE REPUBLIC OF SOUTH SUDAN (UNMISS)"
+  },
+  {
+   "award_id": "SBOIOA26AC0009",
+   "obligated_usd": 213996214.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS ORGANIZATION STABILIZATION MISSION IN THE DEMOCRATIC REPUBLIC OF THE CONGO (MONUSCO)"
+  },
+  {
+   "award_id": "SINTOA26VC0001",
+   "obligated_usd": 156055000.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "FY 2026 REGULAR IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS CHILDREN'S FUND UNICEF"
+  },
+  {
+   "award_id": "SBOIOA26AC0010",
+   "obligated_usd": 139620372.0,
+   "origin": "State award",
+   "recipient": "JPMORGAN CHASE BANK NA",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS INTERIM FORCE IN LEBANON (UNIFIL)"
+  },
+  {
+   "award_id": "SBOIOA26AC0021",
+   "obligated_usd": 125395489.52,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2025/2026 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA26AC0030",
+   "obligated_usd": 117088749.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR PARTS OF CY 2024 AND 2025 ASSESSMENTS FOOD AND AGRICULTURE ORGANIZATION (FAO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0014",
+   "obligated_usd": 116498120.77,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSESSED CONTRIBUTION FOR THE CY 2024/2025 INTERNATIONAL ATOMIC ENERGY AGENCY  REGULAR BUDGET"
+  },
+  {
+   "award_id": "SBOIOA26AC0012",
+   "obligated_usd": 113480208.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS MULTIDIMENSIONAL INTEGRATED STABILIZATION MISSION IN THE CENTRAL AFRICAN REPUBLIC (MINUSCA)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 854647128.18,
+  "2026": 3088416270.33,
+  "2027": 45965.0
+ },
+ "obligated_usd": 3943109363.51,
+ "office": "BUREAU OF INTERNATIONAL ORGANIZATIO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-international-organizatio/",
+ "window": "FY2025-FY2027"
+}

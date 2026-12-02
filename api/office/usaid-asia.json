@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "72038624CA00006",
+   "obligated_usd": 2698086.0,
+   "origin": "Former USAID award",
+   "recipient": "THE TIBET FUND",
+   "status": "active",
+   "title": "STRENGTHENING ECONOMIC, SOCIAL AND CULTURAL RESILIENCE OF TIBETAN COMMUNITIES IN SOUTH ASIA"
+  },
+  {
+   "award_id": "7200AA24GR00002",
+   "obligated_usd": 352032.0,
+   "origin": "Former USAID award",
+   "recipient": "GFI PMO LTD",
+   "status": "active",
+   "title": "TASKFORCE ON NATURE-RELATED FINANCIAL DISCLOSURES (TNFD) ACTIVITY"
+  },
+  {
+   "award_id": "72038624FA00006",
+   "obligated_usd": 201000.0,
+   "origin": "Former USAID award",
+   "recipient": "TIBETAN VOLUNTARY HEALTH ASSOCIATION (TVHA)",
+   "status": "ended",
+   "title": "CENTRAL TIBETAN AUTHORITY DEPARTMENT OF HEALTH EVERY MOTHER AND CHILD PROGRAM"
+  },
+  {
+   "award_id": "72038624FA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TIBETAN CHILDREN'S EDUCATIONAL AND WELFARE FUND",
+   "status": "ended",
+   "title": "EMPOWERED TIBET: BUILDING FUTURES THROUGH EDUCATION AND INNOVATION ACTIVITY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 352032.0,
+  "2026": 2899086.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 3251118.0,
+ "office": "USAID ASIA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-asia/",
+ "window": "FY2025-FY2027"
+}

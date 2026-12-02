@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0049",
+   "obligated_usd": 965380.22,
+   "origin": "State award",
+   "recipient": "TUNICA-BILOXI SERVICES, LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $965,380"
+  },
+  {
+   "award_id": "72MC1024N00014",
+   "obligated_usd": 687099.92,
+   "origin": "Former USAID award",
+   "recipient": "CCSI-3LINKS, LLC",
+   "status": "active",
+   "title": "HSPD-12 FOLLOW-ON AWARD"
+  },
+  {
+   "award_id": "72MC1019M00007",
+   "obligated_usd": -23920.23,
+   "origin": "Former USAID award",
+   "recipient": "3LINKS TECHNOLOGIES, INC.",
+   "status": "ended",
+   "title": "AWARD OF HSDP-12 SERVICES; FUNDING TO CLIN 001  LABOR IN THE AMOUNT OF $117,843"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1305206.31,
+  "2026": 323353.6,
+  "2027": 0.0
+ },
+ "obligated_usd": 1628559.91,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/badges-and-insignia/",
+ "sector": "BADGES AND INSIGNIA",
+ "window": "FY2025-FY2027"
+}

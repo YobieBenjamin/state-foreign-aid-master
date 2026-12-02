@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19BC4026P0099",
+   "obligated_usd": 13921.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ILEA GABORONE BRANDED BILLFOLD CASES - NOTEBOOKS (600 COUNT)"
+  },
+  {
+   "award_id": "72067424P00083",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "XPRESS GOV SUPPLY LLC",
+   "status": "ended",
+   "title": "STATIONERY - OFFICE SUPPLIES FOR 2025 CALENDAR YEAR"
+  },
+  {
+   "award_id": "72067424P00070",
+   "obligated_usd": -1127.62,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC - OFFICE STATIONERY - 2024"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1127.62,
+  "2026": 13921.8,
+  "2027": 0.0
+ },
+ "obligated_usd": 12794.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/stationery-and-record-forms/",
+ "sector": "STATIONERY AND RECORD FORMS",
+ "window": "FY2025-FY2027"
+}

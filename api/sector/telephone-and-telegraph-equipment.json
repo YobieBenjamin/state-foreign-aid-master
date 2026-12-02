@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19WZ6026P0197",
+   "obligated_usd": 85209260.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT MTN PACKAGE SERVICE FOR THE EMBASSY STAFF"
+  },
+  {
+   "award_id": "19GT5026P0655",
+   "obligated_usd": 38675.0,
+   "origin": "State award",
+   "recipient": "SAM LOGISTICS AND SUPPLIES INC",
+   "status": "ended",
+   "title": "INL-G - MRI VU - SIU - CELLPHONES"
+  },
+  {
+   "award_id": "19KE5025P0304",
+   "obligated_usd": 27810.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF CELL PHONES CASES, ADAPTER, ETC"
+  },
+  {
+   "award_id": "19GH1026P0324",
+   "obligated_usd": 22523.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IPHONES"
+  },
+  {
+   "award_id": "19CM8025F0037",
+   "obligated_usd": 22163.5,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS/PROG/DS/MSG/CONS-MOBILE PHONE BILL FOR JULY & AUGUST"
+  },
+  {
+   "award_id": "19CM8025F0023",
+   "obligated_usd": 21911.16,
+   "origin": "State award",
+   "recipient": "ORANGE CAMEROUN SA",
+   "status": "ended",
+   "title": "ICASS/PROG/DS/MSG/CONS - MOBILE PHONE BILL MAY  TO JUNE 2025"
+  },
+  {
+   "award_id": "19ES6025P0712",
+   "obligated_usd": 14389.44,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL- MOBILE PHONES FOR INL'S OFFICE- 19ES6025P0712"
+  },
+  {
+   "award_id": "72049724P00009",
+   "obligated_usd": 3183.76,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SECONDARY ISP"
+  },
+  {
+   "award_id": "72026324P00009",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "OTIS ELEVATORS COMPANY EGYPT",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALL OF INTERCOM DEVICES"
+  },
+  {
+   "award_id": "72001G20P00004",
+   "obligated_usd": -18159.0,
+   "origin": "Former USAID award",
+   "recipient": "APPLE INC",
+   "status": "ended",
+   "title": "APPLE PRODUCTS AND SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 71298.86,
+  "2026": 85270459.39,
+  "2027": 0.0
+ },
+ "obligated_usd": 85341758.25,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/telephone-and-telegraph-equipment/",
+ "sector": "TELEPHONE AND TELEGRAPH EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

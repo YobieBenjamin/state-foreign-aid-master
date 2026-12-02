@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0060",
+   "obligated_usd": 50630794.02,
+   "origin": "State award",
+   "recipient": "AT&T TECHNICAL SERVICES COMPANY, INC",
+   "status": "active",
+   "title": "PROCUREMENT AND INSTALLATION NEW TELEPHONE SYSTEMS, WI-FI, DISTRIBUTED ANTENNA, AND CABLING INFRASTRUCTURE INCLUDING HARDWARE, SOFTWARE, AND ASSOCIATED SERVICES AT EXISTING FOREIGN"
+  },
+  {
+   "award_id": "19AQMM21F0440",
+   "obligated_usd": 4375265.77,
+   "origin": "State award",
+   "recipient": "TSYMMETRY INC",
+   "status": "ended",
+   "title": "INL/A WORLDWIDE IT SUPPORT"
+  },
+  {
+   "award_id": "72001G22F00003",
+   "obligated_usd": 1536820.08,
+   "origin": "Former USAID award",
+   "recipient": "CLOUDSHAPE LLC",
+   "status": "active",
+   "title": "SUPPORT SERVICES FOR AN ON PREMISE, CITRIX BASED VDI, MANAGED, DAAS INFRASTRUCTURE THAT WILL ACCOMMODATE 400 VDI DESKTOPS"
+  },
+  {
+   "award_id": "19ES6023P1184",
+   "obligated_usd": 36255.84,
+   "origin": "State award",
+   "recipient": "SISTEMAS EFICIENTES SA DE CV",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19BH2026P0016",
+   "obligated_usd": 10993.83,
+   "origin": "State award",
+   "recipient": "BELIZE TELEMEDIA LIMITED",
+   "status": "ended",
+   "title": "U"
+  },
+  {
+   "award_id": "191NLE22F0049",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "INL GAPP/IT EQUIPMENT - DIRAN"
+  },
+  {
+   "award_id": "191NLE22F0051",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "46 GAPP COMPUTER EQUIPMENT - BOGOTA COLOMBIA"
+  },
+  {
+   "award_id": "72062024P00050",
+   "obligated_usd": -49039.33,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "OFFICE VSAT REPAIRS-OE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5001482.28,
+  "2026": 51539607.93,
+  "2027": 0.0
+ },
+ "obligated_usd": 56541090.21,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-support-services-labor/",
+ "sector": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)",
+ "window": "FY2025-FY2027"
+}

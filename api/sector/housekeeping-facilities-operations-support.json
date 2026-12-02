@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25C0048",
+   "obligated_usd": 581091.15,
+   "origin": "State award",
+   "recipient": "MAXIBODEGAS SA DE CV",
+   "status": "ended",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $381,043"
+  },
+  {
+   "award_id": "191NLE26C0016",
+   "obligated_usd": 183377.15,
+   "origin": "State award",
+   "recipient": "MAXIBODEGAS SA DE CV",
+   "status": "active",
+   "title": "CONTRACT IN THE AMOUNT OF $183,377"
+  },
+  {
+   "award_id": "19CG5025P0862",
+   "obligated_usd": 26325.0,
+   "origin": "State award",
+   "recipient": "MAMA NA BANA",
+   "status": "ended",
+   "title": "GSO/PROP : REPATRIATION DECOMMISSIONING - FURNITURE ASSETS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 407368.35,
+  "2026": 383424.95,
+  "2027": 0.0
+ },
+ "obligated_usd": 790793.3,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-facilities-operations-support/",
+ "sector": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+ "window": "FY2025-FY2027"
+}

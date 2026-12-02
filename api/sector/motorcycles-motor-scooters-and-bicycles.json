@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8025P0012",
+   "obligated_usd": 236000.0,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0208",
+   "obligated_usd": 195291.95,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19ES6025P0755",
+   "obligated_usd": 12507.36,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - JAPANESE MOTORCYCLE F / SIU- REPLACE PR15199972"
+  },
+  {
+   "award_id": "19PE5025P0835",
+   "obligated_usd": 10649.98,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL POLICE - MOTORCYCLES FOR TCIU (HSI)"
+  },
+  {
+   "award_id": "19BH2025P0078",
+   "obligated_usd": 10050.01,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL/BMP/CS/GANG INTERVENTION/PEACE/MOTORCYCLES"
+  },
+  {
+   "award_id": "19CS8024P1038",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8024K0696",
+   "obligated_usd": -285.0,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19ES6024P0788",
+   "obligated_usd": -4208.64,
+   "origin": "State award",
+   "recipient": "MST MARITIME MANAGEMENT LLC",
+   "status": "ended",
+   "title": "INL - BICYCLES FOR CAM (MUNICIPALITIES)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 457505.66,
+  "2026": 2500.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 460005.66,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/motorcycles-motor-scooters-and-bicycles/",
+ "sector": "MOTORCYCLES, MOTOR SCOOTERS, AND BICYCLES",
+ "window": "FY2025-FY2027"
+}

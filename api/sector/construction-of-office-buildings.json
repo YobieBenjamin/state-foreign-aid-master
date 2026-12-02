@@ -1,0 +1,97 @@
+{
+ "awards": 55,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0994",
+   "obligated_usd": 2294643.46,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "active",
+   "title": "CNP CAUCASIA ADMIN AND LODGING CONSTRUCTION"
+  },
+  {
+   "award_id": "19AQMM25C0087",
+   "obligated_usd": 1962190.24,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "ended",
+   "title": "RBPF POLICE TRAINING COLLEGE RENOVATIONS"
+  },
+  {
+   "award_id": "19AQMM26F0993",
+   "obligated_usd": 1516335.85,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "active",
+   "title": "CCOPI OFFICE CONSTRUCTION"
+  },
+  {
+   "award_id": "19AQMM24C0046",
+   "obligated_usd": 1439495.94,
+   "origin": "State award",
+   "recipient": "FRAMACO-BOZDEMIR JOINT VENTURE LLC",
+   "status": "active",
+   "title": "PANAMA COMMUNICATIONS NETWORK"
+  },
+  {
+   "award_id": "19SF7526C0001",
+   "obligated_usd": 808054.61,
+   "origin": "State award",
+   "recipient": "KEYSTONE TECH",
+   "status": "ended",
+   "title": "FAC - PRM USRAP MODULAR VILLAGE CONSTRUCTION - 100 TOTIUS"
+  },
+  {
+   "award_id": "19AQMM24C0147",
+   "obligated_usd": 497064.43,
+   "origin": "State award",
+   "recipient": "QUALITY LOGISTICS AND PROCUREMENT SERVICES LIMITED",
+   "status": "ended",
+   "title": "MARSH HARBOUR SECURITY UPGRADES"
+  },
+  {
+   "award_id": "19AQMM24C0036",
+   "obligated_usd": 338998.4,
+   "origin": "State award",
+   "recipient": "DIDAR ASIA GENERAL TRADING LLC",
+   "status": "ended",
+   "title": "SENEGAL MULTIFUNCTIONAL CLASSROOM BUILDING AND WAREHOUSE CONSTRUCTION PROJECT"
+  },
+  {
+   "award_id": "19GE5026C0111",
+   "obligated_usd": 299032.37,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "active",
+   "title": "CONSTRUCTION OF A CHEMICAL LABORATORY IN ECUADOR"
+  },
+  {
+   "award_id": "19AQMM25C0119",
+   "obligated_usd": 282906.61,
+   "origin": "State award",
+   "recipient": "ESTUDIOS EDIFICACIONES E INTERVENTORIAS EN INGENIERIA EEII S A S",
+   "status": "ended",
+   "title": "BELIZE FORENSIC LABORATORY"
+  },
+  {
+   "award_id": "19AQMM23F1720",
+   "obligated_usd": 271333.19,
+   "origin": "State award",
+   "recipient": "PROYECTOS CIVILES S Y M LIMITADA",
+   "status": "active",
+   "title": "MANSILLA KENNELS CONSTRUCTION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3970910.26,
+  "2026": 5455434.83,
+  "2027": -5326.78
+ },
+ "obligated_usd": 9421018.31,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-office-buildings/",
+ "sector": "CONSTRUCTION OF OFFICE BUILDINGS",
+ "window": "FY2025-FY2027"
+}

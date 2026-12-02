@@ -1,0 +1,99 @@
+{
+ "awards": 52,
+ "awards_covering_other_countries": 0,
+ "country": "Syria",
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -11714788.18,
+ "former_usaid": 29,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO25VC0053",
+   "obligated_usd": 13000000.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "active",
+   "title": "ADMINISTRATION, MANAGEMENT AND COORDINATION AT AL-HOL AND ROJ CAMPS IN NORTHEAST SYRIA"
+  },
+  {
+   "award_id": "SBOIOA26AC0013",
+   "obligated_usd": 8286035.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS DISENGAGEMENT OBSERVER FORCE (UNDOF)"
+  },
+  {
+   "award_id": "72027623CA00002",
+   "obligated_usd": 8000000.0,
+   "origin": "Former USAID award",
+   "recipient": "BEYAZ BARETLILER DERNEGI",
+   "status": "active",
+   "title": "STRENGTHEN COMMUNITY RESILIENCE IN NORTHWEST SYRIA ACTIVITY"
+  },
+  {
+   "award_id": "SPMWRA23GR0010",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $6,045,000"
+  },
+  {
+   "award_id": "SBOIOA26AC0048",
+   "obligated_usd": 7963504.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS DISENGAGEMENT OBSERVER FORCE (UNDOF)"
+  },
+  {
+   "award_id": "SPRMCO25VC0057",
+   "obligated_usd": 7174648.0,
+   "origin": "State award",
+   "recipient": "UNICEF",
+   "status": "active",
+   "title": "SUSTAIN LIFESAVING SERVICES, SUPPORT REINTEGRATION FOR DISPLACED POPULATIONS IN AL-HOL AND ROJ CAMPS AND FACILITATE THE REPATRIATION OF THIRD-COUNTRY NATIONALS"
+  },
+  {
+   "award_id": "720BHA24IO00244",
+   "obligated_usd": 7000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NEW AWARD FOR HEALTH, PROTECTION, MPCA, AND HCIMA IN SYRIA"
+  },
+  {
+   "award_id": "72027623C00002",
+   "obligated_usd": 5921406.25,
+   "origin": "Former USAID award",
+   "recipient": "GLOBAL COMMUNITIES, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE IS TO IMPROVE AGRICULTURAL VALUE CHAINS AND HOUSEHOLD RESILIENCE THROUGH MARKET-STRENGTHENING APPROACHES THAT ENHANCE FOOD SECURITY, CREATE SUSTAINABLE EMPLOYMENT OPPOR"
+  },
+  {
+   "award_id": "72027624M00001",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE PRAGMA CORPORATION",
+   "status": "ended",
+   "title": "THE OVERARCHING OBJECTIVE OF THIS ACTIVITY IS TO FOSTER MACRO-ECONOMIC RECOVERY AND GROWTH IN THE NON-REGIME HELD AREAS OF SYRIA"
+  },
+  {
+   "award_id": "AID278C1600002",
+   "obligated_usd": 3181052.87,
+   "origin": "Former USAID award",
+   "recipient": "BLUMONT ENGINEERING SOLUTIONS INC",
+   "status": "ended",
+   "title": "IGF::OT::IGF - SYRIA ESSENTIAL SERVICES II (SES II)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 65822011.58,
+  "2026": 7255679.68,
+  "2027": 3181052.87
+ },
+ "obligated_usd": 76258744.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/syria/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 77,
+ "awards_covering_other_countries": 0,
+ "country": "Uzbekistan",
+ "currently_funded": 6,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -3313946.3,
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "72012223C00001",
+   "obligated_usd": 2110000.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "TO ACHIEVE SUSTAINABLE AND INCLUSIVE ECONOMIC GROWTH, THE MARKET SYSTEMS TRANSFORMED ACTIVITY WILL FOCUS ON STRENGTHENING BUSINESSES AND THE BUSINESS-ENABLING ENVIRONMENT IN TARGET"
+  },
+  {
+   "award_id": "SAQMIP22GR0316",
+   "obligated_usd": 1973359.5,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "active",
+   "title": "TO IMPROVE THE BUSINESS ENVIRONMENT AND SUPPORT ECONOMIC SECURITY IN CENTRAL ASIA"
+  },
+  {
+   "award_id": "SAQMMA26CA0340",
+   "obligated_usd": 1350000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL NON-GOVERNMENTAL CHARITABLE FOUNDATION \"SOGLOM AVLOD UCHUN\"",
+   "status": "active",
+   "title": "STRENGTHENING TB PREVENTION, EARLY DETECTION, AND TREATMENT AMONG VULNERABLE POPULATIONS BY EXPANDING ACCESS TO TB SERVICES, IMPROVING COLLABORATION, AND INCREASING TREATMENT ADHER"
+  },
+  {
+   "award_id": "SINLEC26LA0081",
+   "obligated_usd": 1337837.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO ENHANCE DRUG CONTROL EFFORTS"
+  },
+  {
+   "award_id": "SAQMMA26CA0347",
+   "obligated_usd": 1150000.0,
+   "origin": "State award",
+   "recipient": "ISTIQBOLLI AVLOD REPUBLICAN SOCIAL INFORMATION CENTER",
+   "status": "active",
+   "title": "STRENGTHENING TB PREVENTION, EARLY DETECTION, AND TREATMENT AMONG VULNERABLE POPULATIONS BY EXPANDING ACCESS TO TB SERVICES, IMPROVING COLLABORATION BETWEEN HEALTHCARE FACILITIES, "
+  },
+  {
+   "award_id": "SINLEC25LA0054",
+   "obligated_usd": 850000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL DEVELOPMENT LAW ORGANIZATION",
+   "status": "ended",
+   "title": "TO ENHANCE THE PROMOTION OF GENDER EQUALITY AND ADDRESS THE ROOT CAUSES AND CONSEQUENCES OF GENDER-BASED VIOLENCE (GBV)"
+  },
+  {
+   "award_id": "19AQMM25F0549",
+   "obligated_usd": 509596.57,
+   "origin": "State award",
+   "recipient": "CAYUSE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "UZBEKISTAN TASK ORDER GPSS"
+  },
+  {
+   "award_id": "SINLEC25LA0074",
+   "obligated_usd": 500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO REDUCE REGIONAL AND COUNTRY THREATS BY ENHANCING THE CAPABILITY OF MEMBER STATES TO COMBAT PREDICATE OFFENCES, MONEY LAUNDERING AND THE FINANCING OF TERRORISM (ML/FT) THEREBY IM"
+  },
+  {
+   "award_id": "SUZ80023CA0075",
+   "obligated_usd": 375000.0,
+   "origin": "State award",
+   "recipient": "AMERICAN COUNCILS FOR INTERNATIONAL EDUCATION: ACTR/ACCELS, INC.",
+   "status": "active",
+   "title": "FACILITATE OPERATIONS AND ACTIVITIES AT THE EMBASSY'S NETWORK OF AMERICAN CORNERS TO SUSTAIN ENGAGEMENT WITH YOUTH AND CONTINUE TO PROMOTE AMERICAN LEADERSHIP IN UZBEKISTAN"
+  },
+  {
+   "award_id": "19UZ8025F0102",
+   "obligated_usd": 226262.8,
+   "origin": "State award",
+   "recipient": "SINOASIA B&R INSURANCE COMPANY JOINT STOCK COMPANY",
+   "status": "ended",
+   "title": "GMC MEDICAL INSURANCE PLAN FOR LE STAFF (DOS)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5365346.48,
+  "2026": 1993977.75,
+  "2027": 0.0
+ },
+ "obligated_usd": 7359324.23,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/uzbekistan/",
+ "window": "FY2025-FY2027"
+}

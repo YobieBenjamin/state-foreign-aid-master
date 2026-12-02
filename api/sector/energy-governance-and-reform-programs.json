@@ -1,0 +1,89 @@
+{
+ "awards": 9,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26CA0418",
+   "obligated_usd": 2610000.0,
+   "origin": "State award",
+   "recipient": "THE WASHINGTON CENTER FOR INTERNSHIPS AND ACADEMIC SEMINARS",
+   "status": "active",
+   "title": "FAIT FELLOWSHIP IS TO ATTRACT DEDICATED AND QUALIFIED CANDIDATES WITH EXPERIENCE AND INTEREST IN IT-RELATED FIELDS TO BUILD A CAREER IN THE FOREIGN SERVICE AND CARRY OUT THE MISSIO"
+  },
+  {
+   "award_id": "SAQMMA26CA0406",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "THE WASHINGTON CENTER FOR INTERNSHIPS AND ACADEMIC SEMINARS",
+   "status": "active",
+   "title": "ATTRACT AND RECRUIT HIGHLY TALENTED AND QUALIFIED CANDIDATES ACCORDING TO APPLICABLE LAW TO A FOREIGN SERVICE CAREER IN THE U"
+  },
+  {
+   "award_id": "SAQMIP22CA0288",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE NATIONAL ASSOCIATION OF STATE ENERGY OFFICIALS",
+   "status": "ended",
+   "title": "TO SUPPORT THE GOVERNMENT OF INDONESIA TO PROMOTE CLEAN ENERGY DEVELOPMENT AND DECARBONIZATION, AND ADDRESS WORKFORCE SECTOR NEEDS IN ACHIEVING A JUST CLEAN ENERGY TRANSITION"
+  },
+  {
+   "award_id": "SAQMIP23CA0261",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNITED STATES ENERGY ASSOCIATION INC",
+   "status": "ended",
+   "title": "TO INCREASE WOMEN'S LEADERSHIP IN THE CLEAN ENERGY WORKFORCE"
+  },
+  {
+   "award_id": "SAQMIP23CA0388",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "OULUN YLIOPISTO",
+   "status": "active",
+   "title": "SUPPORT TECHNICAL EXCHANGE FOR DELEGATIONS FROM SELECTED COUNTRIES TO SWEDEN AND FINLAND TO PROMOTE SOUND MINERAL RESOURCE SECTOR DEVELOPMENT AND OVERSIGHT"
+  },
+  {
+   "award_id": "SAQMIP24CA5371",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PAN AMERICAN DEVELOPMENT FOUNDATION, INC.",
+   "status": "ended",
+   "title": "TO ADVANCE WOMEN WORKING IN THE CLEAN ENERGY AND CRITICAL MINING SECTORS IN ARGENTINA, BRAZIL, COLOMBIA, ECUADOR, PERU, AND GUYANA"
+  },
+  {
+   "award_id": "SLMAQM20CA2433",
+   "obligated_usd": -70670.07,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF UTAH",
+   "status": "ended",
+   "title": "THE CA WILL FOCUS ON BUILDING CAPACITY IN GREENLAND TO OVERSEE GREENLAND GROWING MINERAL RESOURCE SECTOR AND BOLSTER DOMESTIC EXPERTISE"
+  },
+  {
+   "award_id": "SLMAQM20CA2447",
+   "obligated_usd": -101319.01,
+   "origin": "State award",
+   "recipient": "BOARD OF REGENTS OF NEVADA SYSTEM OF HIGHER EDUCATION",
+   "status": "ended",
+   "title": "TO ESTABLISH THE ERGI ACADEMY, A CENTER FOR CONVENING DELEGATES FROM AROUND THE WORLD TO EXPERIENCE HANDS-ON TRAINING IN MINERALS GOVERNANCE TOPICS "
+  },
+  {
+   "award_id": "SAQMIP22CA0286",
+   "obligated_usd": -126694.53,
+   "origin": "State award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "ended",
+   "title": "TO ADDRESS GENDER DISCREPANCIES IN THE ENERGY SECTOR LABOR FORCE IN HIGH EMITTING COUNTRIES WITH SIGNIFICANT GENDER GAPS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -298683.61,
+  "2026": 4110000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 3811316.39,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/energy-governance-and-reform-programs/",
+ "sector": "ENERGY GOVERNANCE AND REFORM PROGRAMS",
+ "window": "FY2025-FY2027"
+}

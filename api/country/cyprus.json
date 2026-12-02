@@ -1,0 +1,99 @@
+{
+ "awards": 10,
+ "awards_covering_other_countries": 0,
+ "country": "Cyprus",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1047291.44,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0014",
+   "obligated_usd": 5103959.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS PEACEKEEPING FORCE IN CYPRUS (UNFICYP)"
+  },
+  {
+   "award_id": "SBOIOA26AC0050",
+   "obligated_usd": 5074062.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "PEACEKEEPING ASSESSED CONTRIBUTION - UNITED NATIONS PEACEKEEPING FORCE IN CYPRUS (UNFICYP)"
+  },
+  {
+   "award_id": "19CY6026F0175",
+   "obligated_usd": 21039.81,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL  SEP-OCT 2026 - ESTIMATE"
+  },
+  {
+   "award_id": "19CY6025F0140",
+   "obligated_usd": 11211.65,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL - MAY 2025 - ESTIMATE"
+  },
+  {
+   "award_id": "19CY6025P0021",
+   "obligated_usd": 10344.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "M/POOL - INSURANCES FOR EMBASSY VEHICLES (SOUTH) FY 2025"
+  },
+  {
+   "award_id": "19CY6025P0027",
+   "obligated_usd": 9869.28,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "M/POOL-INSURANCE FOR EMBASSY VEHICLES NORTH F"
+  },
+  {
+   "award_id": "SCY60023GR0019",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CY.R.C. CYPRUS REFUGEE COUNCIL",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO OFFER SHORT-TERM PSYCHOLOGICAL SUPPORT, ENHANCE SELF CARE, AND FACILITATE ACCESS TO BASIC RIGHTS FOR VULNERABLE ASYLUM SEEKERS AND REFUGEES"
+  },
+  {
+   "award_id": "SCY60024GR0060",
+   "obligated_usd": -6000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EMPOWER REFUGEES IN CYPRUS BY ENHANCING THEIR EMPLOYABILITY AND SELF-SUFFICIENCY, THEREBY FOSTERING THEIR INTEGRATION INTO THE CYPRIOT LABOR MARKET, USING THREE ACTIVITIES, BARISTA"
+  },
+  {
+   "award_id": "19CY6024F0213",
+   "obligated_usd": -6045.14,
+   "origin": "State award",
+   "recipient": "PETROLINA (HOLDINGS) PUBLIC LTD",
+   "status": "ended",
+   "title": "M/POOL - VEHICLE FUEL - SEP & OCT 2024 - ESTIMATE"
+  },
+  {
+   "award_id": "SINLEC22GR0342",
+   "obligated_usd": -1032390.87,
+   "origin": "State award",
+   "recipient": "JOURNALISM DEVELOPMENT NETWORK INC",
+   "status": "ended",
+   "title": "GRANT TO THE ORGANIZED CRIME AND CORRUPTION REPORTING PROJECT (OCCRP) TO STRENGTHEN THE CAPACITY OF JOURNALISTS IN MALTA AND CYPRUS, EXPOSE CRIME AND CORRUPTION, AND ACCELERATE THE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 21810.27,
+  "2026": 9164240.22,
+  "2027": 0.0
+ },
+ "obligated_usd": 9186050.49,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/cyprus/",
+ "window": "FY2025-FY2027"
+}

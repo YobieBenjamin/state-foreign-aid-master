@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "SAGOOS26GR0205",
+   "obligated_usd": 3724695.36,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAGOOS26GR0206",
+   "obligated_usd": 1827088.41,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "HUMANITARIAN RESPONSE DEPOT NETWORK"
+  },
+  {
+   "award_id": "SAGOOS26GR0199",
+   "obligated_usd": 187955.0,
+   "origin": "Former USAID award",
+   "recipient": "INDIVIDUAL RECIPIENT",
+   "status": "ended",
+   "title": "DESCRIPTION MASKED FOR PII PURPOSES"
+  },
+  {
+   "award_id": "SAGOOS26GR0200",
+   "obligated_usd": 1.32,
+   "origin": "Former USAID award",
+   "recipient": "CNFA",
+   "status": "ended",
+   "title": "2024 NEW AWARD FOR CNFA OCEAN FREIGHT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 5739740.09,
+  "2027": 0.0
+ },
+ "obligated_usd": 5739740.09,
+ "office": "ACQUISITIONS - OVERSEAS SCHOOLS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-overseas-schools/",
+ "window": "FY2025-FY2027"
+}

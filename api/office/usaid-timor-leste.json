@@ -1,0 +1,97 @@
+{
+ "awards": 12,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 12,
+ "largest_awards": [
+  {
+   "award_id": "72047224F00001",
+   "obligated_usd": 3871299.7,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE ACCOUNTABILITY AND INTEGRITY ACTIVITY IS TO STRENGTHEN THE ACCOUNTABILITY ECOSYSTEM AND ADVANCE THE GOVERNMENT OF TIMOR-LESTES GOTL ANTI-CORRUPTION REFORMS, INCL"
+  },
+  {
+   "award_id": "72047225FA00002",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "HIAM HEALTH",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO SUPPORT LOCAL YOUTH IN VIQUEQUE TO HAVE PRODUCTIVE LIVES THROUGH   THEIR LEADERSHIP OF ADVANCING SUSTAINABLE SOLUTIONS TO SOCIO-ECONOMIC CHALLENG"
+  },
+  {
+   "award_id": "72047225P00002",
+   "obligated_usd": 22470.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS IS FOR ANNUAL SUBSCRIPTION FEE FOR THE DEDICATED INTERNET ACCESS (DIA) OF ISP (METROLINK) FOR WDIN WIFI AT 15 MBPS FOR THE PERIOD OF PERFORMANCE OF 11-05-2024 TO 11-04-2025"
+  },
+  {
+   "award_id": "72047224P00035",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "KLM MIDDLE EAST GENERAL TRADING L.L.C",
+   "status": "ended",
+   "title": "2024 TOYOTA LC -300 VX 3"
+  },
+  {
+   "award_id": "72047222P00036",
+   "obligated_usd": -0.01,
+   "origin": "Former USAID award",
+   "recipient": "TIMOR TELECOM, S.A.",
+   "status": "ended",
+   "title": "SUBSCRIPTION FEE FOR DEDICATED INTERNET ACCESS (DIA) OF THE CURRENT PRIMARY ISP (TIMOR-TELECOM) AT 20 MBPS FOR THE PERIOD OF 11/20/2022 TO 9/23/2023"
+  },
+  {
+   "award_id": "72047222P00048",
+   "obligated_usd": -888.77,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "TO PURCHASE 40 UNITS OF IPHONE 13 PRO MAX, SCREEN PROTECTOR AND CASE KIT FOR THE MISSION'S STAFF"
+  },
+  {
+   "award_id": "72047223P00014",
+   "obligated_usd": -1055.73,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO SUBSCRIBE AN ANNUAL FEE FOR DEDICATED INTERNET ACCESS FOR USAID/TIMOR LESTE'S WIRELESS DEDICATED INTERNET NETWORK (WDIN)"
+  },
+  {
+   "award_id": "72047223P00025",
+   "obligated_usd": -1518.13,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "TO PURCHASE A PLOTTER, INK CARTRIDGE, PRINTHEAD AND PAPER ROLL FOR THE MISSION AND WILL BE USED FOR GIS MAP PRINTING"
+  },
+  {
+   "award_id": "72047224P00051",
+   "obligated_usd": -2858.69,
+   "origin": "Former USAID award",
+   "recipient": "NICKOL GLOBAL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "ACTIVITY DESIGN SERVICES FOR PARTNERSHIP FOR DEMOCRATIC DEVELOPMENT INITIATIVE (PDD) IN TIMOR-LESTE, WITH PERIOD OF PERFORMANCE IS EXPECTED TO BE FROM OCTOBER 1, 2024 TO DECEMBER 3"
+  },
+  {
+   "award_id": "72047223S00004",
+   "obligated_usd": -7794.3,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO HIRE SENIOR DEVELOPMENT ADVISOR TO SERVE AS ACTING MISSION DIRECTOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 4787841.53,
+  "2026": 1602.04,
+  "2027": 0.0
+ },
+ "obligated_usd": 4789443.57,
+ "office": "USAID/TIMOR-LESTE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-timor-leste/",
+ "window": "FY2025-FY2027"
+}

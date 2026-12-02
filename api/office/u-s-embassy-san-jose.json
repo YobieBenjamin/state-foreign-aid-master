@@ -1,0 +1,97 @@
+{
+ "awards": 154,
+ "currently_funded": 14,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19CS8025F0189",
+   "obligated_usd": 325083.84,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P0766",
+   "obligated_usd": 237893.88,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0012",
+   "obligated_usd": 236000.0,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P1102",
+   "obligated_usd": 225000.0,
+   "origin": "State award",
+   "recipient": "S2 GLOBAL INC",
+   "status": "ended",
+   "title": "1930"
+  },
+  {
+   "award_id": "19CS8026P0956",
+   "obligated_usd": 209550.0,
+   "origin": "State award",
+   "recipient": "INDUSTRIAS BENDIG SA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0208",
+   "obligated_usd": 195291.95,
+   "origin": "State award",
+   "recipient": "MOTOS SUKI SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8027P0085",
+   "obligated_usd": 187200.0,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P0584",
+   "obligated_usd": 183975.0,
+   "origin": "State award",
+   "recipient": "PURDY MOTOR SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8026P0919",
+   "obligated_usd": 171234.57,
+   "origin": "State award",
+   "recipient": "VYOMARINO S.A.",
+   "status": "active",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "SCS80025GR0012",
+   "obligated_usd": 160000.0,
+   "origin": "State award",
+   "recipient": "ERNST & YOUNG SA",
+   "status": "active",
+   "title": "STRENGTHEN TRUSTED 5G IN COSTA RICA BY CLOSING THREE GAPS?CAPACITY, PROVEN USE-CASES, AND COORDINATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 3308201.97,
+  "2026": 2128795.98,
+  "2027": 202592.26
+ },
+ "obligated_usd": 5639590.21,
+ "office": "U.S. EMBASSY SAN JOSE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-san-jose/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19NU7025P0020",
+   "obligated_usd": 21236.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SERVICE E1: CLARO SUBSCRIPTIONS NOV 20,24 TO NOV 19,25 - DT"
+  },
+  {
+   "award_id": "19NU7025P0023",
+   "obligated_usd": 10800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SERVICE E1: TIGO SUBSCRIPTIONS NOV 20,24 TO NOV 19,25 - DT"
+  },
+  {
+   "award_id": "19NU7024P0024",
+   "obligated_usd": 480.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IGF: OT:: IGF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 32116.0,
+  "2026": 400.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 32516.0,
+ "office": "U.S. EMBASSY MANAGUA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-managua/",
+ "window": "FY2025-FY2027"
+}

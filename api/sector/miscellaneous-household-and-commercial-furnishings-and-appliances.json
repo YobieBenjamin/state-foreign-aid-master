@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0041",
+   "obligated_usd": 46099.42,
+   "origin": "State award",
+   "recipient": "FERRELECTRICOS MASAN S A S",
+   "status": "ended",
+   "title": "45/2330/LINENS FOR CONAT FACILITIES CAUCASIA & CUCUTA/0125"
+  },
+  {
+   "award_id": "19PM0725P0006",
+   "obligated_usd": 11461.76,
+   "origin": "State award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "INL - INSULATED CONTAINERS (COOLERS)"
+  },
+  {
+   "award_id": "19DR8625P0359",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MIL SERVE INTERNATIONAL INC",
+   "status": "ended",
+   "title": "INL - URGENT BUNK BEDS FOR NAVY"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 98728.78,
+  "2026": -41167.6,
+  "2027": 0.0
+ },
+ "obligated_usd": 57561.18,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/miscellaneous-household-and-commercial-furnishings-and-appliances/",
+ "sector": "MISCELLANEOUS HOUSEHOLD AND COMMERCIAL FURNISHINGS AND APPLIANCES",
+ "window": "FY2025-FY2027"
+}

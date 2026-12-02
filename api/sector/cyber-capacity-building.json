@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SEAPPD26CA0001",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "VELOS SOLUTIONS, LLC",
+   "status": "active",
+   "title": "THIS THREE YEAR PROGRAM PROVIDES ESSENTIAL CAPABILITIES TO INDONESIAN CYBER OFFICIALS TO BE ABLE TO 1"
+  },
+  {
+   "award_id": "SEAPPD25GR0002",
+   "obligated_usd": 4694722.95,
+   "origin": "State award",
+   "recipient": "CQR INC.",
+   "status": "active",
+   "title": "PAYING FOR CONTINUATION OF WORK OF AUS CYBERCX PROJECT WHERE CYBERSECURITY ADVISOR WILL BE ON SITE IN PALAU FOR AN ADDITIONAL 7 MONTHS"
+  },
+  {
+   "award_id": "SEAPRS26GR0002",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "CAMBRIDGE GLOBAL ADVISORS, LLC",
+   "status": "active",
+   "title": "ASSIST U"
+  },
+  {
+   "award_id": "SEAPPD26GR0002",
+   "obligated_usd": 1406933.97,
+   "origin": "State award",
+   "recipient": "CYBERLITE BOOKS PTE. LTD.",
+   "status": "active",
+   "title": "PROJECT WILL CREATE A MORE INFORMED CYBERSECURITY WORKFORCE TO REDUCE ALLIES AND PARTNERS VULNERABILITY TO CYBER-ATTACKS FROM THE GROUND UP AND WILL HIGHLIGHT PREVALENT CYBERSECURI"
+  },
+  {
+   "award_id": "SAQMIP24GR5237",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CYBERLITE BOOKS PTE. LTD.",
+   "status": "ended",
+   "title": "HAVE AN IMMEDIATE EFFECT LEADING TO LONG TERM IMPROVEMENTS IN INCREASING THE CYBERSECURITY CAPACITY OF FUTURE WORKFORCE OF THE EAST ASIA AND PACIFIC REGION BY INCREASING K THROUGH "
+  },
+  {
+   "award_id": "SAQMIP24GR5377",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CAMBRIDGE GLOBAL ADVISORS, LLC",
+   "status": "ended",
+   "title": "INCREASED FOCUS OF RESOURCES ON GENDER MAINSTREAMING AMONG THE EAST ASIA AND PACIFIC REGIONS CYBERSECURITY WORKFORCE WILL LIFT NATIONS OF THE EAST ASIA AND PACIFIC REGION TO HIGHER"
+  },
+  {
+   "award_id": "SLMAQM21GR3432",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "STICHTING GLOBAL FORUM ON CYBER EXPERTISE",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO PROVIDE PLATFORMS FOR CYBER POLICYMAKERS, PRACTITIONERS AND EXPERTS FROM DIFFERENT COUNTRIES AND REGIONS"
+  },
+  {
+   "award_id": "SINLEC22LA0146",
+   "obligated_usd": -40953.03,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "ended",
+   "title": "IS TO STRENGTHEN KAZAKHSTAN'S CAPACITIES TO INVESTIGATE CYBERCRIME AND PROSECUTE CYBERCRIMINALS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 296003.95,
+  "2026": 12198098.94,
+  "2027": 0.0
+ },
+ "obligated_usd": 12494102.89,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/cyber-capacity-building/",
+ "sector": "CYBER CAPACITY BUILDING",
+ "window": "FY2025-FY2027"
+}

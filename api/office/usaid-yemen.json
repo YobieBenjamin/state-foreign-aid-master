@@ -1,0 +1,97 @@
+{
+ "awards": 11,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 11,
+ "largest_awards": [
+  {
+   "award_id": "72027922CA00002",
+   "obligated_usd": 1800000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARK GROUP DMCC",
+   "status": "active",
+   "title": "THE YEMEN COMMUNITY RESILIENCE AWARD WILL STRENGTHEN THE RESILIENCE OF COMMUNITIES TO TRAFFICKING AND   RECRUITMENT—ESPECIALLY OF CHILDREN—INTO ARMED GROUPS AND WILL SUPPORT THE RE"
+  },
+  {
+   "award_id": "72027925F50001",
+   "obligated_usd": 139895.27,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "PUBLIC HEALTH TECHNICAL ADVISOR"
+  },
+  {
+   "award_id": "72027924P00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BENA CHARITY FOR HUMAN DEVELOPMENT",
+   "status": "ended",
+   "title": "LOCAL WORKS HYGIENE PROMOTION ACTIVITY"
+  },
+  {
+   "award_id": "72027924F00004",
+   "obligated_usd": -3.1,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "active",
+   "title": "PURCHASE OF MOBILE DEVICES FOR USAID/YEMEN"
+  },
+  {
+   "award_id": "72027924F00001",
+   "obligated_usd": -79.53,
+   "origin": "Former USAID award",
+   "recipient": "XL ASSOCIATES, INC.",
+   "status": "ended",
+   "title": "TRANSLATOR FOR USAID/YEMEN (XLA)"
+  },
+  {
+   "award_id": "72027923F50005",
+   "obligated_usd": -123.55,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "MEL SPECIALIST FOR USAID/YEMEN AND USAID/LIBYA"
+  },
+  {
+   "award_id": "AID279IO1700002",
+   "obligated_usd": -172.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "PUBLIC WORKS PROJECT (PWP) IN YEMEN"
+  },
+  {
+   "award_id": "72027918F00001",
+   "obligated_usd": -1109.39,
+   "origin": "Former USAID award",
+   "recipient": "XL ASSOCIATES, INC.",
+   "status": "ended",
+   "title": "THIS TASK ORDER IS TO PROVIDE FUNDING FOR DISCRETE ACTIVITIES FOR USAID/YEMEN THROUGH THREE INSTITUTIONAL CONTRACT POSITIONS UNDER MENA SERVICES IDIQ AID-263-I-16-00002"
+  },
+  {
+   "award_id": "AID279IO1600001",
+   "obligated_usd": -21342.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME (UNDP)",
+   "status": "ended",
+   "title": "YEMEN EMERGENCY CRISIS RESPONSE PROJECT"
+  },
+  {
+   "award_id": "AID279C1500001",
+   "obligated_usd": -29395.07,
+   "origin": "Former USAID award",
+   "recipient": "INTEGRATED BUSINESS & TECHNICAL CONSULTANTS, INC.",
+   "status": "ended",
+   "title": "IGF::OT::IGF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1858099.08,
+  "2026": -30504.45,
+  "2027": 0.0
+ },
+ "obligated_usd": 1827594.63,
+ "office": "USAID/YEMEN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-yemen/",
+ "window": "FY2025-FY2027"
+}

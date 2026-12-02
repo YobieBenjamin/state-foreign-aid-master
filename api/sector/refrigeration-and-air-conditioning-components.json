@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 1,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0156",
+   "obligated_usd": 37807.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "48/SIU GRACO /1 YEAR MAINTENANCE DATA SERVER/09250926"
+  },
+  {
+   "award_id": "19C01524P0348",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INGEAL S.A.",
+   "status": "ended",
+   "title": "48/SIU/MAINTENANCEAIRCONDITIONERS&SERVERS/JOFOC/09240325"
+  },
+  {
+   "award_id": "72067423P00184",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HVAC & AIR HANDLING PREVENTATIVE MAINTENANCE & REPAIRS"
+  },
+  {
+   "award_id": "19ES6023P0038",
+   "obligated_usd": -1356.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL - A/C 'S FOR FUERZA NAVAL (LA UNION)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 36451.33,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 36451.33,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/refrigeration-and-air-conditioning-components/",
+ "sector": "REFRIGERATION AND AIR CONDITIONING COMPONENTS",
+ "window": "FY2025-FY2027"
+}

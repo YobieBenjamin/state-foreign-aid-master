@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 10,
+ "largest_awards": [
+  {
+   "award_id": "72068024F00002",
+   "obligated_usd": 3050000.0,
+   "origin": "Former USAID award",
+   "recipient": "DEXIS INTERACTIVE LLC",
+   "status": "ended",
+   "title": "THE OVERALL OBJECTIVE OF THE NELY ACTIVITY IS TO IMPROVE COMMUNITY RESILIENCE TO VIOLENT EXTREMISM (VE) THROUGH MORE EQUITABLE AND DIVERSE ECONOMIC LIVELIHOODS ACCESS FOR YOUTH, WO"
+  },
+  {
+   "award_id": "72068024CA00003",
+   "obligated_usd": 2362933.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SCIENCES FOR HEALTH, INC.",
+   "status": "active",
+   "title": "BENIN HEALTH SYSTEMS AND SERVICES (HSSS) ACTIVITY"
+  },
+  {
+   "award_id": "72068024CA00004",
+   "obligated_usd": 2090858.0,
+   "origin": "Former USAID award",
+   "recipient": "ORGANISATION NON GOUVERNEMENT ALE POUR LE DEVELOPPEMENT DURA",
+   "status": "active",
+   "title": "COMMUNITY HEALTH OUTCOMES STRENGTHENING ACTIVITY TO INCREASE ACCESS TO AND UTILIZATION OF COMMUNITY HEALTH SERVICES IN SELECT COMMUNES IN BENIN AND IMPROVE THE HEALTH STATUS OF THE"
+  },
+  {
+   "award_id": "72068024CA00002",
+   "obligated_usd": 550000.0,
+   "origin": "Former USAID award",
+   "recipient": "POPULATION SERVICES INTERNATIONAL",
+   "status": "active",
+   "title": "BENIN HEALTH FACILITY SERVICES ACTIVITY"
+  },
+  {
+   "award_id": "72068024S00001",
+   "obligated_usd": 279386.9,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "THIS IS FOR THE HIRING OF AN OFFSHORE HIRE U"
+  },
+  {
+   "award_id": "72068022FA00001",
+   "obligated_usd": 213698.0,
+   "origin": "Former USAID award",
+   "recipient": "PROGRAMME D'INSERTION DES ENFANTS DESHERITES",
+   "status": "ended",
+   "title": "THE PURPOSE OF CONTINUOUS QUALITY IMPROVEMENT (CQI) MONITORING AS PART OF CONTINUOUS QUALITY IMPROVEMENT (CQI) IS TO IMPROVE THE QUALITY OF HIV SITE-LEVEL SERVICES AND CLIENT OUTCO"
+  },
+  {
+   "award_id": "72068021LA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "SUPPORT FOR ELECTIONS AND POLITICAL PROCESSES IN BENIN TO COUNTER DEMOCRATIC BACKSLIDING IN BENIN BY BUILDING THE CAPACITY AND RESILIENCY OF NON-GOVERNMENTAL ACTORS TO PROMOTE REPR"
+  },
+  {
+   "award_id": "72068023CA00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "PROMOTE PEACEFUL AND RESILIENT COMMUNITIES IN BENIN USING A PROGRAMMING APPROACH TAILORED TO THE UNIQUE CONFLICT DYNAMICS AND CONTEXT IN BENIN, NAMELY THE ENDEMIC CONFLICT MITIGATI"
+  },
+  {
+   "award_id": "72068024P00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "EXPANDING OPPORTUNITIES IN INTERNATIONAL DEVELOPMENT AND AFFAIRS CAREERS PROCUREMENT"
+  },
+  {
+   "award_id": "AID680A1400005",
+   "obligated_usd": -108752.0,
+   "origin": "Former USAID award",
+   "recipient": "SIA N'SON-ONG",
+   "status": "ended",
+   "title": "COMMUNITY PACKAGE OF HIGH IMPACT INTERVENTIONS: TCHAOUROU HEALTH ZONE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8474425.9,
+  "2026": -36302.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 8438123.9,
+ "office": "USAID/BENIN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-benin/",
+ "window": "FY2025-FY2027"
+}

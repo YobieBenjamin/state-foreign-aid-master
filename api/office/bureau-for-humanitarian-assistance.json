@@ -1,0 +1,97 @@
+{
+ "awards": 866,
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "former_usaid": 866,
+ "largest_awards": [
+  {
+   "award_id": "720BHA24IO00005",
+   "obligated_usd": 512107295.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "(ME20241038) PROVISION OF UNCONDITIONAL FOOD ASSISTANCE (INCLUDING THROUGH CBT AND IN-KIND MODALITIES) TO POOR AND FOOD INSECURE HOUSEHOLDS IN THE WB AND GAZA"
+  },
+  {
+   "award_id": "720BHA24IO00046",
+   "obligated_usd": 119000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FOOD AND NUTRITION ASSISTANCE FOR REFUGEES IN DJIBOUTI, RWANDA, AND TANZANIA"
+  },
+  {
+   "award_id": "720BHA24IO00007",
+   "obligated_usd": 110400000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE FOR SYRIAN REFUGEES AND VULNERABLE LEBANESE IN LEBANON"
+  },
+  {
+   "award_id": "720BHA24IO00021",
+   "obligated_usd": 99072500.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "PROVISION OF EMERGENCY FOOD AND NUTRITION ASSISTANCE AS WELL AS COMMON SERVICES TO THE MOST VULNERABLE AND FOOD INSECURE PEOPLE AND ORGANIZATIONS AFFECTED BY THE DIRE HUMANITARIAN "
+  },
+  {
+   "award_id": "720BHA24IO00142",
+   "obligated_usd": 65000000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FY24 FUNDING FOR EMERGENCY CASH-BASED FOOD ASSISTANCE, NUTRITION SUPPORT, AND COMMON LOGISTIC AND TRANSPORTATION SERVICES IN SOMALIA"
+  },
+  {
+   "award_id": "720BHA24GR00263",
+   "obligated_usd": 61500000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO PROVIDE SHELTER & SETTLEMENTS, PROTECTION, ERMS AND WASH SUPPORT IN UKRAINE"
+  },
+  {
+   "award_id": "720BHA23CA00003",
+   "obligated_usd": 55283020.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO PEOPLE FACING SEVERE ACUTE FOOD INSECURITY IN ETHIOPIA"
+  },
+  {
+   "award_id": "720BHA24IO00114",
+   "obligated_usd": 49400947.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "FY24 NEW IDA AWARD TO WFP FOR NUTRITION (CSP ACTIVITY 2 AND 3) SECTORS"
+  },
+  {
+   "award_id": "720BHA24IO00234",
+   "obligated_usd": 37500000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "WITH FUNDING, WFP WILL BE ABLE TO SUPPORT BENEFICIARIES ACROSS THE FOOD ASSISTANCE AND CBT ASSISTANCE MODALITIES"
+  },
+  {
+   "award_id": "720BHA23CA00026",
+   "obligated_usd": 35000000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROVIDE EMERGENCY HEALTH, PROTECTION, NUTRITION AND DRR SUPPORT IN GAZA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1274893667.96,
+  "2026": 516254561.19,
+  "2027": -0.04
+ },
+ "obligated_usd": 1791148229.11,
+ "office": "BUREAU FOR HUMANITARIAN ASSISTANCE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-for-humanitarian-assistance/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 15,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "191NLE25P0052",
+   "obligated_usd": 526678.62,
+   "origin": "State award",
+   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
+   "status": "ended",
+   "title": "INL-G MRI JSR FY-19 /FORENSIC LICENSES FOR DIFE"
+  },
+  {
+   "award_id": "191NLE25F0005",
+   "obligated_usd": 484581.18,
+   "origin": "State award",
+   "recipient": "ELIZAROV CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "THIS REQUIREMENT IS FOR IT APPLIANCES AND INSTALLATION SERVICES FOR TEGUCIGALPA, HONDURAS"
+  },
+  {
+   "award_id": "19GE5025P0006",
+   "obligated_usd": 439121.48,
+   "origin": "State award",
+   "recipient": "GREEN NETWORKS LLC",
+   "status": "ended",
+   "title": "CISCO HARDWARE FOR US EMBASSY KYIV"
+  },
+  {
+   "award_id": "19C01525P0104",
+   "obligated_usd": 70349.0,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "46/RSE/PNC TECHNICAL EQUIPMENT OPERATION ATALANTA/CEFOP/0725"
+  },
+  {
+   "award_id": "72001G26C00014",
+   "obligated_usd": 60135.89,
+   "origin": "Former USAID award",
+   "recipient": "AT&T ENTERPRISES, LLC",
+   "status": "active",
+   "title": "DATA CENTER MTIPS CIRCUIT"
+  },
+  {
+   "award_id": "19MX9025P0058",
+   "obligated_usd": 32118.51,
+   "origin": "State award",
+   "recipient": "RECYCLE TECH SA DE CV",
+   "status": "ended",
+   "title": "IN99MX05- LAPTOPS AND CELLPHONES FOR SIU"
+  },
+  {
+   "award_id": "19BH2025P0307",
+   "obligated_usd": 20546.09,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "ended",
+   "title": "AWARD-INLBMP: IRIS ID CAMERAS"
+  },
+  {
+   "award_id": "19BH2025P0301",
+   "obligated_usd": 16896.41,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19BH2025P0299",
+   "obligated_usd": 15809.12,
+   "origin": "State award",
+   "recipient": "NEW TECH SOLUTIONS, INC.",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "19MX9025P0012",
+   "obligated_usd": 10500.0,
+   "origin": "State award",
+   "recipient": "INTELLIGENT VAR TECHNOLOGY",
+   "status": "ended",
+   "title": "MEX-INL/SLE/FOR-IN41MX70-SOFTWARE LICENSES FOR TRNG LAPTOPS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1536867.52,
+  "2026": 57743.33,
+  "2027": 0.0
+ },
+ "obligated_usd": 1594610.85,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-data-center-products-hardware-and-perpetual-license-software/",
+ "sector": "IT AND TELECOM - DATA CENTER PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

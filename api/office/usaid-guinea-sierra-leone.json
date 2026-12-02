@@ -1,0 +1,97 @@
+{
+ "awards": 20,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 20,
+ "largest_awards": [
+  {
+   "award_id": "72067523LA00002",
+   "obligated_usd": 5282773.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSORTIUM FOR ELECTIONS & POLITICAL PROCESS STRENGTHENING",
+   "status": "ended",
+   "title": "STEP GUINEA WITH THE OVERALL GOAL OF RETURNING GUINEA TO DEMOCRATIC RULE AND SUPPORTING INCREASED STABILITY IN THE COUNTRY AND THE SUB-REGION,  WILL CONTRIBUTE TO TWO  SPECIFIC OBJ"
+  },
+  {
+   "award_id": "72067523CA00001",
+   "obligated_usd": 2499165.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "GUINEA LOCAL HEALTH SYSTEMS STRENGTHENING (GLHSS) ACTIVITY WILL CONTRIBUTE TO SELF-RELIANCE AND SUSTAINABILITY BY BUILDING THE CAPACITY AND COMMITMENT OF COMMUNITY HEALTH COMMITTEE"
+  },
+  {
+   "award_id": "72067525S00001",
+   "obligated_usd": 524685.34,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE AWARD CONTRACT FOR THE USPSC COUNTRY COORDINATOR FOR US STRATEGY TO PREVENT CONFLICT AND PROMOTE STABILITY IN GUINEA"
+  },
+  {
+   "award_id": "72067524S00001",
+   "obligated_usd": 268589.42,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE CONTRACT FOR THE USPSC GHSA ADVISOR IN GUINEA"
+  },
+  {
+   "award_id": "72067525S00003",
+   "obligated_usd": 94063.17,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "CONTRACT FOR THE SHORT-TERM TCN PSC SENIOR A&A SPECIALIST"
+  },
+  {
+   "award_id": "7200AA24S00007",
+   "obligated_usd": 40249.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "REGINALD HAWKINS INTERMITTENT USPSC"
+  },
+  {
+   "award_id": "72063622S00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "BASE AWARD FOR THE SL US-PSC GHSA ADVISOR"
+  },
+  {
+   "award_id": "72067518CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "RESEARCH TRIANGLE INSTITUTE",
+   "status": "ended",
+   "title": "GUINEA MALARIA BILATERAL AWARD"
+  },
+  {
+   "award_id": "72067521S00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "BASE AWARD AND FUNDING FOR THE BASE PERIOD FOR THE GUINEA TCN PSC DRG & CMM ADVISOR CONTRACT"
+  },
+  {
+   "award_id": "72067523CA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "THE WAKILI - FEMME ET ENGAGEMENT PROJECT WILL ADDRESS THE ROOT CAUSES OF SOCIO-POLITICAL INSTABILITY IN THE TARGET REGIONS BY FOSTERING CONSTRUCTIVE ENGAGEMENT AMONG KEY CONFLICT A"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 7401137.18,
+  "2026": -4048.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 7397089.18,
+ "office": "USAID/GUINEA/SIERRA LEONE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-guinea-sierra-leone/",
+ "window": "FY2025-FY2027"
+}

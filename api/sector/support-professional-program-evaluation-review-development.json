@@ -1,0 +1,97 @@
+{
+ "awards": 61,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 42,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM22C0171",
+   "obligated_usd": 3275000.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "active",
+   "title": "ACQUISITION OF EXPERTISE AND SUPPORT IN BUILDING NATIONAL AND REGIONAL CYBERSECURITY AND COUNTER-CYBERCRIME CAPACITIES WITH EASTERN EUROPEAN/EURASIAN PARTNERS AND ALLIES"
+  },
+  {
+   "award_id": "7200AA23M00020",
+   "obligated_usd": 3206415.53,
+   "origin": "Former USAID award",
+   "recipient": "NATIONAL OPINION RESEARCH CENTER",
+   "status": "ended",
+   "title": "BUILDING EVIDENCE FOR DECISION-MAKING (BE4D) CONTRACT"
+  },
+  {
+   "award_id": "19AQMM22F2269",
+   "obligated_usd": 2694915.02,
+   "origin": "State award",
+   "recipient": "GOLDBELT C6, LLC",
+   "status": "active",
+   "title": "SUPPORT SERVICES (ADMIN ASST, WEB, ANLST) STAFFING"
+  },
+  {
+   "award_id": "72052122F00001",
+   "obligated_usd": 2162701.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSITY RESEARCH CO., LLC",
+   "status": "ended",
+   "title": "SERVICES REQUESTED INCLUDE TECHNICAL EVALUATION, SURVEY AND STUDY SUPPORT, CAPACITY BUILDING AND LEARNING EVENTS, AND IN-COUNTRY THIRD PARTY MONITORING (TPM) OF SOME USAID ACTIVITI"
+  },
+  {
+   "award_id": "72051423F00001",
+   "obligated_usd": 1912264.0,
+   "origin": "Former USAID award",
+   "recipient": "PANAGORA GROUP INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE MONITORING, EVALUATION, AND LEARNING SHORT-TERM ACTIVITY MELSA IS TO PROVIDE USAIDCOLOMBIA WITH TECHNICAL AND ADVISORY SERVICES RELATED TO THE MONITORING, EVALUA"
+  },
+  {
+   "award_id": "72049224C00001",
+   "obligated_usd": 850000.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "BASE AWARD-  PHILIPPINES, PACIFIC ISLANDS, AND MONGOLIA MONITORING, EVALUATION, AND LEARNING ACTIVITY (PIMMELA)"
+  },
+  {
+   "award_id": "7200AA23M00009",
+   "obligated_usd": 808037.0,
+   "origin": "Former USAID award",
+   "recipient": "ENVIRONMENTAL INCENTIVES, INC.",
+   "status": "ended",
+   "title": "BUILDING EVIDENCE FOR DECISION-MAKING (BE4D) PROVIDES USAID AND ITS PARTNERS WITH MEL AND CLA SERVICES SO THAT EVIDENCE IS USED FOR DECISION-MAKING"
+  },
+  {
+   "award_id": "19AQMM22C0173",
+   "obligated_usd": 755832.0,
+   "origin": "State award",
+   "recipient": "THE MITRE CORPORATION",
+   "status": "active",
+   "title": "ACQUISITION OF EXPERTISE AND SUPPORT FOR GLOBAL CYBER CAPACITY BUILDING BUILDING"
+  },
+  {
+   "award_id": "191NLE25F0006",
+   "obligated_usd": 702388.19,
+   "origin": "State award",
+   "recipient": "NATIONAL OPINION RESEARCH CENTER",
+   "status": "active",
+   "title": "NEW TASK ORDER IN THE AMOUNT OF $992,505"
+  },
+  {
+   "award_id": "72027920C00001",
+   "obligated_usd": 623674.0,
+   "origin": "Former USAID award",
+   "recipient": "MANAGEMENT SYSTEMS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "YEMEN CONTINUOUS LEARNING AND EVALUATION PROGRAM (YCLE)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 15164387.4,
+  "2026": 3001370.63,
+  "2027": 0.0
+ },
+ "obligated_usd": 18165758.03,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-program-evaluation-review-development/",
+ "sector": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+ "window": "FY2025-FY2027"
+}

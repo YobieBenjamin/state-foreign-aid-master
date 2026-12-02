@@ -1,0 +1,99 @@
+{
+ "awards": 31,
+ "awards_covering_other_countries": 2,
+ "country": "Burundi",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -8864620.0,
+ "former_usaid": 22,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO26VC0053",
+   "obligated_usd": 8000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO PROVIDE LIFE-SAVING ASSISTANCE TO RETURNEES AND VULNERABLE HOST COMMUNITY MEMBERS THROUGH SHELTER, WATER SANITATION AND HYGIENE (WASH), AND NON-FOOD ITEMS (NFI) TO SUPPORT THE R"
+  },
+  {
+   "award_id": "72069523CA00002",
+   "obligated_usd": 4478436.0,
+   "origin": "Former USAID award",
+   "recipient": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+   "status": "active",
+   "title": "THIS ACTIVITY SEEKS TO ADDRESS REMAINING CHALLENGES AND CLOSE PERSISTENT GAPS TO ACHIEVE THE UNAIDS 95-95-95 GOALS AND THEREFORE REACH AND SUSTAIN HIV/AIDS EPIDEMIC CONTROL IN BURU"
+  },
+  {
+   "award_id": "SFEXFA26GR0013",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "GOVERNMENT OF REPUBLIC OF BURUNDI HUMANITARIAN AND MIGRATION-RELATED NEEDS TO BE USED FOR  \"ASSISTANCE TO OR ON BEHALF OF REFUGEES"
+  },
+  {
+   "award_id": "72069524LA00001",
+   "obligated_usd": 1680000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "active",
+   "title": "GIR'IJAMBO \"HAVE A SAY\" ACTIVITY SEEKS TO RE-ESTABLISH AND REBUILD A VIBRANT, RESILIENT AND RESPONSIVE CIVIL SOCIETY CAPABLE OF HOLDING THE GOVERNMENT OF BURUNDI (GOB) ACCOUNTABLE "
+  },
+  {
+   "award_id": "SAQMMA26CA0356",
+   "obligated_usd": 1422000.0,
+   "origin": "State award",
+   "recipient": "CONSEIL POUR L'EDUCATION ET LE DEVELOPPEMENT",
+   "status": "active",
+   "title": "THE GOAL OF THE WIYIZIRE EXTENSION ACTIVITY II (WEA II) IS TO SUPPORT BURUNDI IN DEVELOPING AND IMPLEMENTING HIGH-IMPACT, INTEGRATED COMMUNITY-BASED HEALTH PROGRAMS THAT ADDRESS MA"
+  },
+  {
+   "award_id": "72069524CA00001",
+   "obligated_usd": 1350000.0,
+   "origin": "Former USAID award",
+   "recipient": "SWAA BURUNDI",
+   "status": "active",
+   "title": "THE MAIN OBJECTIVE OF THE NEW GBV LOCAL ACTIVITY IS TO IMPROVE AND SUSTAIN THE INTEGRATION OF GBV   PREVENTION AND RESPONSE WITH HIV, MATERNAL, NEWBORN, AND CHILD HEALTH (MNCH), AN"
+  },
+  {
+   "award_id": "72069519IO00001",
+   "obligated_usd": 800000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "STRENGTHENING BURUNDI’S CAPACITY TO PREVENT TRAFFICKING, PROTECT VICTIMS, AND DEVELOP THE CAPACITY OF LOCAL NGOS (NON-GOVERNMENTAL ORGANIZATIONS) WORKING ON TRAFFICKING"
+  },
+  {
+   "award_id": "72069523CA00001",
+   "obligated_usd": 789718.0,
+   "origin": "Former USAID award",
+   "recipient": "CONSEIL POUR L'EDUCATION ET LE DEVELOPPEMENT",
+   "status": "ended",
+   "title": "THE COOPERATIVE AGREEMENT AIMS TO MITIGATE ORPHANS' AND VULNERABLE CHILDREN'S (OVC) HUMAN IMMUNODEFICIENCY VIRUS (HIV) RISK WHILE ENSURING THAT CHILDREN ARE HEALTHY, SAFE, SCHOOLED"
+  },
+  {
+   "award_id": "AID695A1700002",
+   "obligated_usd": 526000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "ended",
+   "title": "DUKIRE TUBANE (LET US BE HEALED AND LIVE TOGETHER)"
+  },
+  {
+   "award_id": "72069522CA00003",
+   "obligated_usd": 354391.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSOCIATION NATIONALE DE SOUTIEN AUX SEROPOSITIFS ET MALADES DU SIDA (ANSS)",
+   "status": "ended",
+   "title": "NGIRANK’ABANDI (ACT AS YOU DO FOR OTHERS) ACTIVITY WILL INCREASE ACCESS TO COMPREHENSIVE HIV PREVENTION, CARE, AND   TREATMENT SERVICES, AND STRENGTHEN SYSTEMS FOR PLANNING, MONITO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2521325.44,
+  "2026": 13556844.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 16078169.44,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/burundi/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 125,
+ "currently_funded": 17,
+ "data_date": "2026-12-02",
+ "former_usaid": 125,
+ "largest_awards": [
+  {
+   "award_id": "72MC1021N00005",
+   "obligated_usd": 8445042.3,
+   "origin": "Former USAID award",
+   "recipient": "AT&T ENTERPRISES, LLC",
+   "status": "active",
+   "title": "USAID ENTERPRISE AND NETWORK SERVICES DOMESTIC AND NON-DOMESTIC TASK ORDER UNDER ENTERPRISE INFRASTRUCTURE SOLUTIONS (EIS)"
+  },
+  {
+   "award_id": "72MC1025N00006",
+   "obligated_usd": 6056695.26,
+   "origin": "Former USAID award",
+   "recipient": "V3GATE, LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW AWARD FOR THE ORACLE ENTERPRISE UNLIMITED LICENSE AGREEMENT (ULA) BUNDLES AND SUPPORT"
+  },
+  {
+   "award_id": "72MC1022C00013",
+   "obligated_usd": 5013331.76,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG MANAGEMENT SOLUTIONS LLC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS MODIFICATION IS TO FUND NEW AWARD FOR THE SIEM EXPANSION PROJECT SUPPORT IN THE AMOUNT OF $1,473,530 APPLIED TO CLIN 001 AGAINST OPDEFCODE C"
+  },
+  {
+   "award_id": "72MC1022N00004",
+   "obligated_usd": 4502104.21,
+   "origin": "Former USAID award",
+   "recipient": "CDW GOVERNMENT LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW CONTRACT FOR THE CDWG MICROSOFT ELA FOLLOW-ON"
+  },
+  {
+   "award_id": "72MC1023C00001",
+   "obligated_usd": 4240840.21,
+   "origin": "Former USAID award",
+   "recipient": "WOLFTEK MISSION GROUP, LLC",
+   "status": "active",
+   "title": "CISCO SMARTNET RENEWAL"
+  },
+  {
+   "award_id": "72MC1024C00002",
+   "obligated_usd": 3770137.61,
+   "origin": "Former USAID award",
+   "recipient": "EXPLORE DIGITS INC",
+   "status": "ended",
+   "title": "REQ FOR XDR AS A REPLACEMENT FOR HX TO INCLUDE TESTING, DEPLOYING, AND TRANSITIONING TO O&M"
+  },
+  {
+   "award_id": "72MC1024C00005",
+   "obligated_usd": 3380656.34,
+   "origin": "Former USAID award",
+   "recipient": "KAIVA TECH, LLC",
+   "status": "active",
+   "title": "PALO ALTO EA SUBS SUPPORT HARDWARE THE PURPOSE OF THIS REQUEST IS TO ESTABLISH A NEW ENTERPRISE AGREEMENT AWARD FOR PALO ALTO OM ANNUAL SUBSCRIPTION SUPPORT LICENSES AND HARDWARE C"
+  },
+  {
+   "award_id": "72MC1022M00004",
+   "obligated_usd": 3273563.29,
+   "origin": "Former USAID award",
+   "recipient": "UNISON SOFTWARE INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS FOR THE GLAAS (PRISM) LICENSE RENEWAL (JAN 2022 - DEC 2026)"
+  },
+  {
+   "award_id": "72MC1023M00004",
+   "obligated_usd": 2961590.18,
+   "origin": "Former USAID award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "USAID ENTERPRISE INFORMATION ASSURANCE AND ASSOCIATED SERVICES (EIA-AS)"
+  },
+  {
+   "award_id": "72MC1020F50001",
+   "obligated_usd": 1925302.4,
+   "origin": "Former USAID award",
+   "recipient": "PN AUTOMATION INC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS MOD IS TO ADD $291,881"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 46800511.76,
+  "2026": 7380719.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 54181231.49,
+ "office": "USAID M/CIO",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-cio/",
+ "window": "FY2025-FY2027"
+}

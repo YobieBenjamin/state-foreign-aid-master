@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM20F7730",
+   "obligated_usd": 567787.1,
+   "origin": "State award",
+   "recipient": "CENTERPOINT LLC",
+   "status": "ended",
+   "title": "AWARD OF TASK ORDER FOR CYBERSECURITY"
+  },
+  {
+   "award_id": "7200AA19C00061",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "PM CONSULTING GROUP LLC",
+   "status": "ended",
+   "title": "TO HELP PROTECT CYBERSPACE AND COMMUNICATIONS NETWORK DOMAINS TO BLOCK THE SPREAD OF INSECURE COMMUNICATION NETWORK TECHNOLOGY AND HELP ADOPT SECURE ALTERNATIVES"
+  },
+  {
+   "award_id": "AIDCIOC1700006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CAPITAL GROUP, LLC",
+   "status": "ended",
+   "title": "IGF::CL::IGF AIDNET ISSO SERVICES"
+  },
+  {
+   "award_id": "7200AA19F50043",
+   "obligated_usd": -0.4,
+   "origin": "Former USAID award",
+   "recipient": "MINDPOINT GROUP LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQ IS TO PROCURE ISSO SERVICES VIA BLANKET PURCHASE AGREEMENT(BPA)"
+  },
+  {
+   "award_id": "19AQMM19S0133",
+   "obligated_usd": -2.5,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "DEPARTMENT OF STATE ILMS III BPA SAQMMA09A0173 TASK ORDER SOO FOR THE PRM TASK ORDER"
+  },
+  {
+   "award_id": "19AQMM18S1116",
+   "obligated_usd": -89598.06,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "THIS ACTION IS FOR TASK ORDER 54 ON THE ACCENTURE CONTRACT SAQMMA09A0173 REPLACING - SAQMMA16L1296"
+  },
+  {
+   "award_id": "19AQMM18S1112",
+   "obligated_usd": -159825.43,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "THIS ACTION IS FOR TASK ORDER 66 ON THE ACCENTURE CONTRACT SAQMMA09A0173 REPLACING - SAQMMA17L1380"
+  },
+  {
+   "award_id": "19AQMM18S1091",
+   "obligated_usd": -160196.06,
+   "origin": "State award",
+   "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+   "status": "ended",
+   "title": "THIS ACTION IS FOR TASK ORDER 52 ON THE ACCENTURE CONTRACT SAQMMA09A0173 REPLACING - SAQMMA16L1314"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -408270.63,
+  "2026": 566435.28,
+  "2027": 0.0
+ },
+ "obligated_usd": 158164.65,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-cyber-security-and-data-backup/",
+ "sector": "IT AND TELECOM- CYBER SECURITY AND DATA BACKUP",
+ "window": "FY2025-FY2027"
+}

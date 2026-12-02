@@ -1,0 +1,97 @@
+{
+ "awards": 58,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 19,
+ "largest_awards": [
+  {
+   "award_id": "19GE5025P0051",
+   "obligated_usd": 117896.5,
+   "origin": "State award",
+   "recipient": "NOOR AL WADAQ COMPANY",
+   "status": "ended",
+   "title": "ACQUISITION OF STORAGE FURNITURE S ON BEHALF OF U"
+  },
+  {
+   "award_id": "19GE5025P0012",
+   "obligated_usd": 81181.0,
+   "origin": "State award",
+   "recipient": "COMPUTER SERVICE LLC",
+   "status": "ended",
+   "title": "OFFICE FURNITURE FOR DONATION TO ARMENIAN GOVERNMENT"
+  },
+  {
+   "award_id": "19PE5025P0234",
+   "obligated_usd": 75462.56,
+   "origin": "State award",
+   "recipient": "OFI ESPACIOS SAC",
+   "status": "ended",
+   "title": "INL PORTS- FURNITURE AND AC SYSTEM FOR MIGRACIONES ACADEMY"
+  },
+  {
+   "award_id": "19PM0725F0266",
+   "obligated_usd": 34621.2,
+   "origin": "State award",
+   "recipient": "PIXAMETTIC SOLUTIONS LLC",
+   "status": "ended",
+   "title": "OFFICE OPERATIONAL CHAIR"
+  },
+  {
+   "award_id": "19CS8024P1052",
+   "obligated_usd": 32892.86,
+   "origin": "State award",
+   "recipient": "ARISTA DE COSTA RICA SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19CS8025P0246",
+   "obligated_usd": 25032.67,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19MX9026P0034",
+   "obligated_usd": 24490.4,
+   "origin": "State award",
+   "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
+   "status": "ended",
+   "title": "IN99MX05 - OFFICE FURNITURE FOR SIU_ AWARD"
+  },
+  {
+   "award_id": "19PM0725P0430",
+   "obligated_usd": 24342.0,
+   "origin": "State award",
+   "recipient": "SELLORO, S.A.",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  },
+  {
+   "award_id": "19PM0725P0429",
+   "obligated_usd": 23182.36,
+   "origin": "State award",
+   "recipient": "B2B PLUS, S.A.",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  },
+  {
+   "award_id": "19ES6025P0679",
+   "obligated_usd": 23100.0,
+   "origin": "State award",
+   "recipient": "LOGIX, S.A. DE C.V.",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 276737.36,
+  "2026": -30858.73,
+  "2027": 0.0
+ },
+ "obligated_usd": 245878.63,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/office-furniture/",
+ "sector": "OFFICE FURNITURE",
+ "window": "FY2025-FY2027"
+}

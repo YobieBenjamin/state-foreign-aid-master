@@ -1,0 +1,99 @@
+{
+ "awards": 19,
+ "awards_covering_other_countries": 0,
+ "country": "Congo Republic",
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5.13,
+ "former_usaid": 6,
+ "largest_awards": [
+  {
+   "award_id": "72060521C00001",
+   "obligated_usd": 2000000.0,
+   "origin": "Former USAID award",
+   "recipient": "ARD, INC.",
+   "status": "ended",
+   "title": "THE CEERC ACTIVITY WILL HELP TO STEER ECONOMIC DEVELOPMENT IN ROC ON A GREEN PATH AND TO DEVELOP ENTERPRISES THAT REDUCE THREATS TO BIODIVERSITY AND FORESTS"
+  },
+  {
+   "award_id": "SINLEC22GR0409",
+   "obligated_usd": 1750000.0,
+   "origin": "State award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "active",
+   "title": "COUNTER WILDLIFE TRAFFICKING IN DRC AND ROC"
+  },
+  {
+   "award_id": "72060520CA00004",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "WILDLIFE CONSERVATION SOCIETY",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS ACTIVITY IS TO DEVELOP ALTERNATIVES TO WILD-CAUGHT BUSHMEAT TO CONSERVE BIODIVERSITY IN PROTECTED AREAS IN NORTHERN CONGO IN SUPPORT OF USAID’S CARPE/ENVIRONMEN"
+  },
+  {
+   "award_id": "72060525S00001",
+   "obligated_usd": 250385.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "HIRING OF A USPSC REGIONAL GENERAL DEVELOPMENT ADVISOR (REPUBLIC OF CONGO) FOR THE PROGRAM OFFICE"
+  },
+  {
+   "award_id": "72066021CA00008",
+   "obligated_usd": 168336.0,
+   "origin": "Former USAID award",
+   "recipient": "EDUCATION DEVELOPMENT CENTER, INC.",
+   "status": "ended",
+   "title": "USAID FOUNDATIONAL LITERACY FOR IMPROVED EDUCATION RESILIENCE (FLIER)"
+  },
+  {
+   "award_id": "72066021CA00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "ended",
+   "title": "USAID'S WE'RE READING (SASA TUNASOMA!)"
+  },
+  {
+   "award_id": "720BHA22IO00027",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "18 MONTH TII FOOD SECURITY AND MAM SUPPORT TO VULNERABLE PEOPLE IN ROC"
+  },
+  {
+   "award_id": "SCF20023GR0024",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT IS AN AWARENESS CAMPAIGN TO COMBAT GENDERBASED VIOLENCE IN CONGOLESE URBAN HIGH SCHOOLS"
+  },
+  {
+   "award_id": "SCF20024GR0014",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE ACTIVITY WILL SUPPORT ECONOMIC LIVELIHOODS IN THE AREA, CONTRIBUTE TO ECONOMIC DIVERSIFICATION, AND REDUCE YOUTH UNEMPLOYMENT"
+  },
+  {
+   "award_id": "SCF20024GR0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT WILL BE IMPLEMENTED IN BRAZZAVILLE, POINTE-NOIRE, EWO, OWANDO, DOLISIE, KINKALA, MAKOUA AND GAMBOMA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5668721.0,
+  "2026": -5.13,
+  "2027": 0.0
+ },
+ "obligated_usd": 5668715.87,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/congo-republic/",
+ "window": "FY2025-FY2027"
+}

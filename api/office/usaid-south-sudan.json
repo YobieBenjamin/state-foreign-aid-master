@@ -1,0 +1,97 @@
+{
+ "awards": 89,
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "former_usaid": 89,
+ "largest_awards": [
+  {
+   "award_id": "72066820C00003",
+   "obligated_usd": 4950000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "FUND THE ACTIVITY BY $5,877,918"
+  },
+  {
+   "award_id": "72066821C00008",
+   "obligated_usd": 4155102.0,
+   "origin": "Former USAID award",
+   "recipient": "INTEGRITY GLOBAL INC.",
+   "status": "ended",
+   "title": "MONITORING, EVALUATION, AND LEARNING SUPPORT (MELS) ACTIVITY"
+  },
+  {
+   "award_id": "72066820C00004",
+   "obligated_usd": 1699794.0,
+   "origin": "Former USAID award",
+   "recipient": "RISK AND STRATEGIC MANAGEMENT, CORP",
+   "status": "ended",
+   "title": "THE OBJECTIVE OF THIS CONTRACT IS TO PROVIDE USAID/SOUTH SUDAN IPS AND THEIR SUB-PARTNERS RESOURCES AND OPPORTUNITIES TO REDUCE THEIR SECURITY RISK PROFILE WITH THE GOAL OF IMPROVI"
+  },
+  {
+   "award_id": "72066822LA00002",
+   "obligated_usd": 1050000.0,
+   "origin": "Former USAID award",
+   "recipient": "PACT, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS AGREEMENT IS TO IMPLEMENT ACTIVITIES TO IMPROVE ACCESS TO CREDIBLE, ACCURATE, AND RELIABLE INFORMATION FOR SOUTH SUDANESE CITIZENS BY PROMOTING THE SUSTAINABILI"
+  },
+  {
+   "award_id": "72066825P00016",
+   "obligated_usd": 564000.0,
+   "origin": "Former USAID award",
+   "recipient": "SAMATAR INVESTMENT LTD",
+   "status": "ended",
+   "title": "DIESEL FOR MISSION'S GENERATORS AT THE RESIDENTIAL COMPOUND, EMBASSY COMPOUND, SPEARHOUSE, CONTAINERIZED STORAGE FACILITY AND VEHICLES"
+  },
+  {
+   "award_id": "72066823P00012",
+   "obligated_usd": 561600.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "active",
+   "title": "RESIDENTIAL COMPOUND WIRELESS CONNECTIVITY - PROVIDE ROBUST AND DEDICATED FIBER-BASED HIGH QUALITY INTERNET SERVICE TO THE USG RESIDENTIAL COMPOUND"
+  },
+  {
+   "award_id": "72066825P00042",
+   "obligated_usd": 365000.0,
+   "origin": "Former USAID award",
+   "recipient": "AL DOBOWI FZE",
+   "status": "ended",
+   "title": "EMBASSY JUBA RC NEW KITCHEN EQUIPMENT"
+  },
+  {
+   "award_id": "72066823FA00001",
+   "obligated_usd": 350000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE RESCUE INITIATIVE - SOUTH SUDAN",
+   "status": "ended",
+   "title": "PEPFAR COMMUNITY HIV SERVICES MONITORING ACTIVITY"
+  },
+  {
+   "award_id": "72066822P00020",
+   "obligated_usd": 155475.0,
+   "origin": "Former USAID award",
+   "recipient": "4G TELECOM LTD",
+   "status": "active",
+   "title": "INTERNET SERVICE PROVIDER (ISP) INTERNET LINK (FIBER) TO THE USG EMBASSY"
+  },
+  {
+   "award_id": "72066823C00001",
+   "obligated_usd": 138461.0,
+   "origin": "Former USAID award",
+   "recipient": "INFO GAIN CONSULTING LLC",
+   "status": "ended",
+   "title": "RC CABLING"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14222985.14,
+  "2026": -53892.1,
+  "2027": -672.31
+ },
+ "obligated_usd": 14168420.73,
+ "office": "USAID/SOUTH SUDAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-south-sudan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 17,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19Z11526F0035",
+   "obligated_usd": 19400.0,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "CELL PHONE SERVICES"
+  },
+  {
+   "award_id": "19Z11526F0054",
+   "obligated_usd": 19400.0,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "HARARE DTO ECONET AUGUST 2026 - SEPTEMBER 2026"
+  },
+  {
+   "award_id": "19Z11525F0108",
+   "obligated_usd": 15430.19,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19Z11526F0002",
+   "obligated_usd": 12739.67,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "CELLPHONE BILLS"
+  },
+  {
+   "award_id": "19Z11525F0027",
+   "obligated_usd": 12337.28,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "DTO ECONET FEBRUARY 2025 - MARCH 2025 BILL"
+  },
+  {
+   "award_id": "19Z11526F0019",
+   "obligated_usd": 10966.37,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "HARARE DTO ECONET FEBRUARY 2026-MARCH 2026"
+  },
+  {
+   "award_id": "19Z11525F0074",
+   "obligated_usd": 9378.29,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "19Z11525F0059",
+   "obligated_usd": 8568.93,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "CELLPHONE SERVICES"
+  },
+  {
+   "award_id": "SZI15023GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "FY23 ECA AMBASSADOR'S FUND FOR CULTURAL PRESERVATION AFCP  PRESERVATION OF THE ANCIENT SAN-ROCK-ART IN THE MATOBO"
+  },
+  {
+   "award_id": "SZI15023GR0032",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "LEGAL RESOURCES FOUNDATION (LRF)",
+   "status": "ended",
+   "title": "THE PROJECT SEEKS TO AID THE ADVANCEMENT OF HUMAN RIGHTS AND GOOD GOVERNANCE IN ZIMBABWE THROUGH IMPROVED ACCESS TO JUSTICE, GOOD GOVERNANCE, AND ACTIVE AND INFORMED CITIZEN PARTIC"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 49184.5,
+  "2026": 59036.23,
+  "2027": 0.0
+ },
+ "obligated_usd": 108220.73,
+ "office": "U.S. EMBASSY HARARE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-harare/",
+ "window": "FY2025-FY2027"
+}

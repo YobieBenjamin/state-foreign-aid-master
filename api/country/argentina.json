@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 0,
+ "country": "Argentina",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -1870052.59,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SFEXFA26CA0103",
+   "obligated_usd": 10000000.0,
+   "origin": "State award",
+   "recipient": "THE NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN",
+   "status": "active",
+   "title": "NCMEC WILL BUILD THE CAPACITY OF THE GOVERNMENT OF ARGENTINA TO PREVENT CHILD SEX TRAFFICKING, PROTECT CHILD VICTIMS, AND PROSECUTE TRAFFICKERS IN A COORDINATED MANNER"
+  },
+  {
+   "award_id": "SINLEC26LA0118",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "THE CENTER WILL SUPPORT ARGENTINA AND SOUTHERN CONE COUNTRIES IN IDENTIFYING EMERGING SYNTHETIC DRUGS AND PRECURSOR CHEMICALS AND IN STRENGTHENING CRIMINAL JUSTICE RESPONSES TO DRU"
+  },
+  {
+   "award_id": "19AR2026P0785",
+   "obligated_usd": 67075.58,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT EQUIPMENT"
+  },
+  {
+   "award_id": "SOESCI26VC0035",
+   "obligated_usd": 66000.0,
+   "origin": "State award",
+   "recipient": "SECRETARIA DEL TRATADO ANTARTICO",
+   "status": "ended",
+   "title": "FY26 ATS VOLUNTARY CONTRIBUTION"
+  },
+  {
+   "award_id": "SOESCI25AC0014",
+   "obligated_usd": 60347.0,
+   "origin": "State award",
+   "recipient": "SECRETARIA DEL TRATADO ANTARTICO",
+   "status": "ended",
+   "title": "FY25 ATS (ANTARCTIC TREATY SECRETARIAT) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "19AR2026P0250",
+   "obligated_usd": 32997.44,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAC/INL - NEW WORKSTATIONS"
+  },
+  {
+   "award_id": "19AR2026P0862",
+   "obligated_usd": 25332.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT ITEMS"
+  },
+  {
+   "award_id": "19AQMM21F4617",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CULMEN INTERNATIONAL, LLC",
+   "status": "ended",
+   "title": "SENIOR ADVISOR IN ARGENTINA"
+  },
+  {
+   "award_id": "19AQMM23F2152",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
+   "status": "ended",
+   "title": "SENIOR ADVISOR IN ARGENTINA"
+  },
+  {
+   "award_id": "SAQMIP22CA0233",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "FOREST TRENDS ASSOCIATION",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS GRANT IS TO ENHANCE THE CREDIBLE INFORMATION DATA RESOURCES AND TOOLS THAT TRACK AND REINFORCE BEST PRACTICE IN INTERNATIONAL CARBON MARKETS WHICH IS ESSENTIAL "
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -1773076.98,
+  "2026": 11155411.67,
+  "2027": 0.0
+ },
+ "obligated_usd": 9382334.69,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/argentina/",
+ "window": "FY2025-FY2027"
+}

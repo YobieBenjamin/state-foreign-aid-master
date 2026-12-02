@@ -1,0 +1,97 @@
+{
+ "awards": 14,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 7,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1120",
+   "obligated_usd": 9764430.0,
+   "origin": "State award",
+   "recipient": "SENECA STRATEGIC PARTNERS, LLC",
+   "status": "active",
+   "title": "MULTIPLE AWARD DELIVERY ORDER CONTRACT (MADOC), INL FUNCTIONAL AREA 6 - GENERATORS, POWER STATIONS, AND TACTICAL LAPTOPS"
+  },
+  {
+   "award_id": "72052125P00004",
+   "obligated_usd": 1667815.2,
+   "origin": "Former USAID award",
+   "recipient": "UNITEDENGINEPARTS INC",
+   "status": "ended",
+   "title": "CARACOL INDUSTRIAL PARK INTERIM ENERGY SUPPORT PROGRAM, PURCHASE OF REMAINING SPARE PARTS FOR THE REPAIR OF THE DIESEL GENERATORS"
+  },
+  {
+   "award_id": "72066824P00026",
+   "obligated_usd": 70700.0,
+   "origin": "Former USAID award",
+   "recipient": "SUDAN ENGINEERING SOLUTION LTD",
+   "status": "ended",
+   "title": "PROCURE MISSION GENERATOR MAINTENANCE AND REPAIR SERVICE AT THE FOLLOWING LOCATIONS I"
+  },
+  {
+   "award_id": "191NLE18P0075",
+   "obligated_usd": 950.0,
+   "origin": "State award",
+   "recipient": "WAYPOINT LLC",
+   "status": "ended",
+   "title": "PURCHASE ORDER TO PROVIDE GENERATOR&AUTOMATIC TRANSFER SWITCH FOR BELIZE PRISON-TO-COURT VIDEO LINK PROJECT"
+  },
+  {
+   "award_id": "72052124P00009",
+   "obligated_usd": 453.6,
+   "origin": "Former USAID award",
+   "recipient": "DIESEL EXPERT QUEBEC INC.",
+   "status": "ended",
+   "title": "PURCHASE PARTS FOR INTERIM SUPPORT FOR REPAIRS, REHABILITATION, AND MAINTENANCE OF GENERATORS AND OTHER EQUIPMENT AT THE CARACOL POWER PLANT (CPP) TO ENSURE ITS CONTINUITY OF OPERA"
+  },
+  {
+   "award_id": "191NLE24C0017",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "BERING STRAITS PROFESSIONAL SERVICES, LLC",
+   "status": "ended",
+   "title": "INL KYIV: GENERATORS WITHIN EMERGENCY ASSISTANCE"
+  },
+  {
+   "award_id": "191NLE24P0127",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SERVICIOS ENERGIA CONSTRUCCION Y TELECOMUNICACIONES SA DE CV",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $32,888"
+  },
+  {
+   "award_id": "19AQMM23F0294",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
+   "status": "ended",
+   "title": "FA4 IDIQ_AES_KYIV GENERATORS: PURCHASE AND DELIVERY OF 77 GENERATORS"
+  },
+  {
+   "award_id": "19GE5024C0011",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "EAST COAST TECHNOLOGIES, LLC",
+   "status": "ended",
+   "title": "SUPPLY AND INSTALLATION OF GENERATORS"
+  },
+  {
+   "award_id": "19GE5024P0040",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "STANDBY GENERATOR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1739121.86,
+  "2026": 4873465.0,
+  "2027": 4882215.0
+ },
+ "obligated_usd": 11494801.86,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/generators-and-generator-sets-electrical/",
+ "sector": "GENERATORS AND GENERATOR SETS, ELECTRICAL",
+ "window": "FY2025-FY2027"
+}

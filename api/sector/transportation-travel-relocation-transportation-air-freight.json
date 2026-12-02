@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26F0025",
+   "obligated_usd": 2000000.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT GLOBAL LLC",
+   "status": "active",
+   "title": "INL HAITI FREIGHT FORWARDING"
+  },
+  {
+   "award_id": "191NLE26C0012",
+   "obligated_usd": 1750000.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT INTEGRATED LOGISTICS SERVICES, LLC",
+   "status": "ended",
+   "title": "HAITI FREIGHT FORWARDING BRIDGE CONTRACT"
+  },
+  {
+   "award_id": "191NLE26D0041",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "GOLDBELT GLOBAL LLC",
+   "status": "unknown",
+   "title": "INL HAITI FREIGHT FORWARDING"
+  },
+  {
+   "award_id": "72066824A00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SIS LOGISTICS LTD",
+   "status": "unknown",
+   "title": "BPA SETUP FOR THE PROVISION OF PACKING, SHIPPING, FORWARDING, CLEARANCE AND DELIVERY SERVICES TO THE UNITED SATES MISSION, SOUTH SUDAN, JUBA (MARCH 12, 2024, TO MAY 31, 2024)"
+  },
+  {
+   "award_id": "72068522P00041",
+   "obligated_usd": -10123.03,
+   "origin": "Former USAID award",
+   "recipient": "AIR FREIGHT PLUS, INC.",
+   "status": "ended",
+   "title": "SHIPMENT OF 120 LAPTOPS FOR SENEGAL"
+  },
+  {
+   "award_id": "72061523P00024",
+   "obligated_usd": -15907.0,
+   "origin": "Former USAID award",
+   "recipient": "AIR FREIGHT PLUS, INC.",
+   "status": "ended",
+   "title": "SHIPPING CONSIGNMENT"
+  },
+  {
+   "award_id": "72068724P00025",
+   "obligated_usd": -18554.87,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CHARTER FLIGHT TO SUPPORT DAA MIA BEER'S VISIT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -44584.9,
+  "2026": 3750000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 3705415.1,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-transportation-air-freight/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: AIR FREIGHT",
+ "window": "FY2025-FY2027"
+}

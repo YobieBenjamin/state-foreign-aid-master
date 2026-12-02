@@ -1,0 +1,99 @@
+{
+ "awards": 135,
+ "awards_covering_other_countries": 1,
+ "country": "Switzerland",
+ "currently_funded": 23,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -66835025.63,
+ "former_usaid": 28,
+ "largest_awards": [
+  {
+   "award_id": "SAQMR26VC0003",
+   "obligated_usd": 1827912155.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "CONTRIBUTION LETTER AGREEMENT BETWEEN THE UNITED STATES OF AMERICA ACTING THROUGH THE DEPARTMENT OF STATE AND THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA"
+  },
+  {
+   "award_id": "AIDGHIO1700003",
+   "obligated_usd": 1300000000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "GLOBAL FUNDS CONTRIBUTION"
+  },
+  {
+   "award_id": "SPRMCO25VC0008",
+   "obligated_usd": 769867333.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2025 VOLUNTARY CONTRIBUTION TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SGHSFA26VC0001",
+   "obligated_usd": 600000000.0,
+   "origin": "State award",
+   "recipient": "GAVI ALLIANCE",
+   "status": "active",
+   "title": "GAVI CONTRIBUTION LETTER"
+  },
+  {
+   "award_id": "SAQMMA26GR0022",
+   "obligated_usd": 467215370.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "LETTER AGREEMENT BETWEEN THE UNITED STATES OF AMERICA ACTING THROUGH THE DEPARTMENT OF STATE AND THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (\"GLOBAL FUND\") TO FUND THE"
+  },
+  {
+   "award_id": "SPRMCO24VC0298",
+   "obligated_usd": 286848587.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SAQMIP26GR0017",
+   "obligated_usd": 128339677.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "TO FUND THE PURCHASE OF LENACAPAVIR FOR PREP THROUGH WAMBO"
+  },
+  {
+   "award_id": "SPRMCO24VC0303",
+   "obligated_usd": 84730583.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "SUPPORT OF THE SAFE MOBILITY OFFICES (SMOS) IN GUATEMALA, COLOMBIA, COSTA RICA, AND ECUADOR"
+  },
+  {
+   "award_id": "7200GH21IO00005",
+   "obligated_usd": 58773412.0,
+   "origin": "Former USAID award",
+   "recipient": "WORLD HEALTH ORGANIZATION",
+   "status": "ended",
+   "title": "WHO"
+  },
+  {
+   "award_id": "SINTOA26VC0013",
+   "obligated_usd": 57577500.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS OCHA"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2740159546.7,
+  "2026": 3153861002.24,
+  "2027": -15000.0
+ },
+ "obligated_usd": 5894005548.94,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/switzerland/",
+ "window": "FY2025-FY2027"
+}

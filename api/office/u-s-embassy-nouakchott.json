@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SMR60024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO PROVIDE IMPROVEMENT TO THE DIFFICULTIES THE MIGRANTS, REFUGEES AND RETURNEES FACE IN SURVIVING IN NOUADHIBOU"
+  },
+  {
+   "award_id": "SMR60024GR0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROMOTE AND ENSURE THE PROVISION OF HUMAN RIGHT AND FAMILY PLANNING SERVICES VOLUNTARY SCREENING AND COUNSELING ON SEXUALLY TRANSMITTED INFECTIONS HIV AIDS"
+  },
+  {
+   "award_id": "SMR60024GR0010",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO PROMOTE THE ECONOMIC EMPOWERMENT OF REFUGEES AND MIGRANTS BY PROVIDING THEM WITH GARDENING SKILLS AND THE TRANSFORMATION OF PRODUCTS WITH A VIEW TO THEIR MARKETING GOAL"
+  },
+  {
+   "award_id": "SMR60024GR0016",
+   "obligated_usd": -5037.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CONTRIBUTE TO THE DEVELOPMENT OF WOMEN'S HUMAN CAPITAL POTENTIAL BY PROVIDING TECHNICAL AND FINANCIAL SUPPORT FOR WOMEN'S ENTREPRENEURSHIP AND PROMOTING THEIR ECONOMIC EMPOWERMENT"
+  },
+  {
+   "award_id": "SMR60024GR0020",
+   "obligated_usd": -8663.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROGRAM WILL ENABLE YOUNG PEOPLE TO BECOME SUCCESSFUL ENTREPRENEURS AND CONTRIBUTE TO THE ECONOMIC GROWTH OF THEIR COMMUNITIES"
+  },
+  {
+   "award_id": "SMR60024GR0014",
+   "obligated_usd": -10000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THE PROJECT AIMS TO IMPROVE PEOPLE'S HEALTH BY PROVIDING LOCAL MEDICAL ASSISTANCE TO UNDERPRIVILEGED POPULATIONS IN SEBKHA, DARNAIM, AND RIYAD"
+  },
+  {
+   "award_id": "SMR60024GR0018",
+   "obligated_usd": -10000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO ACHIEVE A SUSTAINABLE IMPROVEMENT IN POOR HOUSEHOLDS' ACCESS TO PRIMARY HEALTHCARE SERVICES, AND A LASTING CAPACITY TO MAINTAIN GOOD HEALTH"
+  },
+  {
+   "award_id": "SMR60024GR0019",
+   "obligated_usd": -10000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROPOSAL AIMS TO OUTLINE A COMPREHENSIVE FRAMEWORK FOR IMPLEMENTING SUSTAINABLE AGRICULTURE PRACTICES WITHIN RURAL COMMUNITIES IN GORGOL, WHICH WILL IMPROVE LOCAL ECONOMIES, G"
+  },
+  {
+   "award_id": "SMR60024GR0021",
+   "obligated_usd": -10000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT GOAL IS TO BRIDGE THE GAP OF LEADERSHIP AND ENTREPRENEURSHIP SKILLS BY PROVIDING CAPACITY-BUILDING FOR YOUNG PEOPLE"
+  },
+  {
+   "award_id": "SMR60024CA0006",
+   "obligated_usd": -130279.29,
+   "origin": "State award",
+   "recipient": "FINANCIAL SERVICES VOLUNTEER CORPS",
+   "status": "ended",
+   "title": "THE GOAL OF THE PROGRAM IS TO STRENGTHEN BUDGET TRANSPARENCY IN MAURITANIA THROUGH GRASSROOTS, CIVIL SOCIETY-LED INITIATIVES AND SUPPORT STRONG IMPLEMENTATION OF PUBLIC FINANCIAL M"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -183980.09,
+  "2027": 0.0
+ },
+ "obligated_usd": -183980.09,
+ "office": "U.S. EMBASSY NOUAKCHOTT",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-nouakchott/",
+ "window": "FY2025-FY2027"
+}

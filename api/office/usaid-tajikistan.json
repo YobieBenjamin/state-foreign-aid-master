@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72011923F50002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "25 MONITORS FOR USAID TAJIKISTAN"
+  },
+  {
+   "award_id": "72011924F00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SOCHA, LLC",
+   "status": "ended",
+   "title": "THE RECOMMENDED INSTRUMENT FOR THIS ASSESSMENT IS A TASK ORDER THAT WILL BE PROCURED UNDER THE CENTRAL ASIA REGIONAL PLATFORM FOR MONITORING, EVALUATION AND LEARNING (RP-MEL) INDEF"
+  },
+  {
+   "award_id": "72011924P00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TAJIKISTAN IS IN NEED OF HIRING CDCS CONSULTANT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 0.0,
+ "office": "USAID/TAJIKISTAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-tajikistan/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,51 @@
+{
+ "awards": 4,
+ "awards_covering_other_countries": 0,
+ "country": "Norway",
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -13013.64,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SOESCI26AC0014",
+   "obligated_usd": 135414.38,
+   "origin": "State award",
+   "recipient": "ARCTIC COUNCIL SECRETARIAT",
+   "status": "ended",
+   "title": "FY26 ARCTIC COUNCIL SECRETARIAT (ACS) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SOESCI25AC0016",
+   "obligated_usd": 103571.98,
+   "origin": "State award",
+   "recipient": "ARCTIC COUNCIL SECRETARIAT",
+   "status": "ended",
+   "title": "FY25 ARCTIC COUNCIL SECRETARIAT (ACS) ASSESSED CONTRIBUTION PAYMENT"
+  },
+  {
+   "award_id": "SOESCI26VC0028",
+   "obligated_usd": 28602.0,
+   "origin": "State award",
+   "recipient": "ARCTIC COUNCIL SECRETARIAT",
+   "status": "ended",
+   "title": "ARCTIC COUNCIL SECRETARIAT (ACS) VOLUNTARY CONTRIBUTION PAYMENT  FY26-EXTRA BUDGETARY FUNDS"
+  },
+  {
+   "award_id": "SAQMIP24GR5258",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "THE ALEUT INTERNATIONAL ASSOCIATION",
+   "status": "ended",
+   "title": "TO FACILITATE THE INVOLVEMENT OF THE ARCTIC'S INDIGENOUS COMMUNITIES IN THE ARCTIC COUNCIL, GENERATE SCIENTIFIC DATA BY THE ARCTIC COMMUNITIES, AND TO BUILD THE CAPACITY OF ALL FOU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 103571.98,
+  "2026": 164016.38,
+  "2027": 0.0
+ },
+ "obligated_usd": 267588.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/norway/",
+ "window": "FY2025-FY2027"
+}

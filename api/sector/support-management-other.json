@@ -1,0 +1,97 @@
+{
+ "awards": 65,
+ "currently_funded": 8,
+ "data_date": "2026-12-02",
+ "former_usaid": 31,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F0044",
+   "obligated_usd": 19998033.4,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "active",
+   "title": "AM:MFT FLIR FOR UKRAINIAN COUNTERPARTS"
+  },
+  {
+   "award_id": "19AQMM26C0204",
+   "obligated_usd": 17356815.2,
+   "origin": "State award",
+   "recipient": "RA INTERNATIONAL FZCO",
+   "status": "active",
+   "title": "PROVISION OF LIFE SUPPORT SERVICES TO USAID SOUTH SUDAN"
+  },
+  {
+   "award_id": "19AQMM26F0019",
+   "obligated_usd": 12936000.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "AM:MFT AMMUNITION FOR UKRAINIAN COUNTERPARTS"
+  },
+  {
+   "award_id": "191NLE25F7007",
+   "obligated_usd": 6498487.04,
+   "origin": "State award",
+   "recipient": "GUIDEHOUSE LLP",
+   "status": "active",
+   "title": "FOLLOW ON FOR IMAC CONTINUITY OF SERVICES"
+  },
+  {
+   "award_id": "72064122C00001",
+   "obligated_usd": 5145636.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE TECHNICAL ASSISTANCE AND OTHER SERVICES AS DESCRIBED IN THE PERFORMANCE WORK STATEMENT FOUND IN SECTION C FOR THE IMPLEMENTATION OF USAID"
+  },
+  {
+   "award_id": "72066820C00003",
+   "obligated_usd": 4950000.0,
+   "origin": "Former USAID award",
+   "recipient": "DT GLOBAL INC",
+   "status": "ended",
+   "title": "FUND THE ACTIVITY BY $5,877,918"
+  },
+  {
+   "award_id": "191NLE26F0001",
+   "obligated_usd": 1875906.16,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "INL HAITI RIGID SHELTERS"
+  },
+  {
+   "award_id": "19AQMM24C0050",
+   "obligated_usd": 1143554.15,
+   "origin": "State award",
+   "recipient": "MCCOLM & COMPANY LLC",
+   "status": "active",
+   "title": "CONTRACTOR TO SUPPORT - MANAGE NETWORK CONSULTANTS"
+  },
+  {
+   "award_id": "72052319C00001",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "FORTIS CONSULTORÍA SC",
+   "status": "ended",
+   "title": "CENTERED ON THE RIGHTS OF THE ACCUSED AND VICTIMS, JAVA WILL HELP LOCAL ACTORS TACKLE THE UNDERLYING FACTORS THAT INHIBIT INSTITUTIONS FROM MINIMIZING DUE PROCESS VIOLATIONS AND AR"
+  },
+  {
+   "award_id": "72052320C00001",
+   "obligated_usd": 750000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "NEW AWARD FOR IMPROVING EFFECTIVENESS OF STATE-LEVEL JUSTICE INSTITUTIONS IN MEXICO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 23350010.91,
+  "2026": 48883249.17,
+  "2027": 0.0
+ },
+ "obligated_usd": 72233260.08,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-other/",
+ "sector": "SUPPORT- MANAGEMENT: OTHER",
+ "window": "FY2025-FY2027"
+}

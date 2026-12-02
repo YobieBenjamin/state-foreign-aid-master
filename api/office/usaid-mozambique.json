@@ -1,0 +1,97 @@
+{
+ "awards": 68,
+ "currently_funded": 11,
+ "data_date": "2026-12-02",
+ "former_usaid": 68,
+ "largest_awards": [
+  {
+   "award_id": "72065621C00001",
+   "obligated_usd": 13966803.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICA GLOBAL LOGISTICS MOCAMBIQUE, S.A",
+   "status": "active",
+   "title": "THE AUTHORIZED AGENT IS REQUESTED TO ISSUE AN RFP TO PROCURE 4PL SERVICES FOR THE TRANSPORTATION OF COMMODITIES"
+  },
+  {
+   "award_id": "72065622CA00010",
+   "obligated_usd": 7917000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL DEVELOPMENT ENTERPRISES",
+   "status": "active",
+   "title": "USAID/MOZAMBIQUE INTENDS TO AWARD A $24"
+  },
+  {
+   "award_id": "72065619CA00004",
+   "obligated_usd": 6900000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "QUALITY HEALTH INITIATIVE"
+  },
+  {
+   "award_id": "72065622F00002",
+   "obligated_usd": 5674901.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "USAID LOCAL GOVERNANCE STRENGTHENING (USAID LOGOS)"
+  },
+  {
+   "award_id": "72065622CA00007",
+   "obligated_usd": 5101546.0,
+   "origin": "Former USAID award",
+   "recipient": "MEDICAL CARE DEVELOPMENT INC",
+   "status": "active",
+   "title": "USAID MALARIA CAPACITY STRENGTHENING (MCAPS) IN NAMPULA, ZAMBEZIA AND MANICA PROVINCES OF MOZAMBIQUE"
+  },
+  {
+   "award_id": "72065625CA00001",
+   "obligated_usd": 3325749.0,
+   "origin": "Former USAID award",
+   "recipient": "KUKUMBI - ORGANIZACAO DE DESENVOLVIMENTO RURAL",
+   "status": "active",
+   "title": "FORTIFYING OVC SERVICES, EMPOWERING ADOLESCENTS, AND YOUTH, AND LEVERAGING AND INCORPORATING COMMUNITY FEEDBACK IN ZAMBEZIA (FELIZ) ACTIVITY"
+  },
+  {
+   "award_id": "72065621CA00001",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSOCIACAO H2N",
+   "status": "active",
+   "title": "USAID COMMUNITY RADIOS ASSISTANCE FOR GREATER EMPOWERMENT OF MOZAMBICANS (USAID CORAGEM)"
+  },
+  {
+   "award_id": "72065621CA00004",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "COOPERATIVE LEAGUE OF THE UNITED STATES OF AMERICA (THE)",
+   "status": "active",
+   "title": "THE OVERARCHING GOAL OF THE EXPANDING PARTNERS TO SUPPORT GREATER SOCIO-ECONOMIC DEVELOPMENT IN CABO DELGADO ANNUAL PROGRAM STATEMENT (APS) IS TO SUPPORT GREATER SOCIO-ECONOMIC DEV"
+  },
+  {
+   "award_id": "72065622CA00008",
+   "obligated_usd": 1500000.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "IMPROVED LEARNING OUTCOMES IN PRIMARY EDUCATION (SABER) ACTIVITY"
+  },
+  {
+   "award_id": "72065623F00006",
+   "obligated_usd": 1300000.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "ended",
+   "title": "DESIGN & CONSTRUCTION OF THE MARINGANHA SECONDARY SCHOOL IN PEMBA CITY, CABO DELGADO PROVINCE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 41327000.8,
+  "2026": 12535681.69,
+  "2027": 0.0
+ },
+ "obligated_usd": 53862682.49,
+ "office": "USAID/MOZAMBIQUE",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mozambique/",
+ "window": "FY2025-FY2027"
+}

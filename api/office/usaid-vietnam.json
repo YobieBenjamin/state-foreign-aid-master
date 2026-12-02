@@ -1,0 +1,97 @@
+{
+ "awards": 28,
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "former_usaid": 28,
+ "largest_awards": [
+  {
+   "award_id": "72044023F00002",
+   "obligated_usd": 10106068.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH, INC.",
+   "status": "active",
+   "title": "ARCHITECT-ENGINEERING SERVICES II FOR DIOXIN REMEDIATION AT BIEN HOA AIRBASE AREA ACTIVITY (A&E II)"
+  },
+  {
+   "award_id": "72044020CA00004",
+   "obligated_usd": 7366375.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTER FOR CREATIVE INITIATIVES IN HEALTH AND POPULATION",
+   "status": "ended",
+   "title": "INCLUSION"
+  },
+  {
+   "award_id": "72044020F00003",
+   "obligated_usd": 6889189.0,
+   "origin": "Former USAID award",
+   "recipient": "DELOITTE CONSULTING LLP",
+   "status": "ended",
+   "title": "VIETNAM LOW EMISSION ENERGY PROGRAM II (V-LEEP II)"
+  },
+  {
+   "award_id": "72044020F00002",
+   "obligated_usd": 5933725.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "TASK ORDER UNDER THE STRENGTHENING TENURE AND RESOURCE RIGHTS (STARR) II IDIQ FOR USAID SUSTAINABLE FOREST MANAGEMENT"
+  },
+  {
+   "award_id": "72044020CA00002",
+   "obligated_usd": 4248000.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "USAID SUPPORT TO END TUBERCULOSIS"
+  },
+  {
+   "award_id": "72044023CA00005",
+   "obligated_usd": 3500000.0,
+   "origin": "Former USAID award",
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "status": "active",
+   "title": "TO IMPROVE THE QUALITY OF LIFE OF PERSONS WITH DISABILITIES IN TAY NINH, BINH PHUOC, AND DONG NAI"
+  },
+  {
+   "award_id": "72044024C00001",
+   "obligated_usd": 1985314.0,
+   "origin": "Former USAID award",
+   "recipient": "BANYAN GLOBAL INC.",
+   "status": "ended",
+   "title": "THE PROGRAM CYCLE SUPPORT ACTIVITY IS TO SUPPORT USAID/VIETNAM STAFF AND PARTNERS TO BECOME MORE EFFICIENT, EFFECTIVE, AND TRANSPARENT IN ACHIEVING PROGRAM RESULTS THROUGH THE USE "
+  },
+  {
+   "award_id": "72044023CA00001",
+   "obligated_usd": 1730994.0,
+   "origin": "Former USAID award",
+   "recipient": "HANDICAP INTERNATIONAL INC A/K/A HANDICAP INTERNATIONAL",
+   "status": "active",
+   "title": "INCLUSION IIB SUPPORTS TO IMPROVE THE QUALITY OF LIFE OF PERSONS WITH DISABILITIES IN PROVINCES HEAVILY SPRAYED WITH AGENT ORANGE - BINH DINH AND KON TUM PROVINCES IN VIETNAM"
+  },
+  {
+   "award_id": "72044023CA00007",
+   "obligated_usd": 376076.0,
+   "origin": "Former USAID award",
+   "recipient": "LIFE SOCIAL ENTERPRISE COMPANY LIMITED",
+   "status": "active",
+   "title": "\"USAID SUSTAINABLE COMMUNITY AIDS LEADERSHIP AND EMPOWERMENT - SCALE\" ACTIVITY"
+  },
+  {
+   "award_id": "72044024S00002",
+   "obligated_usd": 216898.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "GLAAS REQUEST FOR A USPSC - SR"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 35951894.62,
+  "2026": -1671619.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 34280275.62,
+ "office": "USAID/VIETNAM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-vietnam/",
+ "window": "FY2025-FY2027"
+}

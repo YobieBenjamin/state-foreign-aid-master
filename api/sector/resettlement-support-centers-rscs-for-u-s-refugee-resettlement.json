@@ -1,0 +1,97 @@
+{
+ "awards": 13,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SPRMCO24CA0308",
+   "obligated_usd": 112519042.0,
+   "origin": "State award",
+   "recipient": "CHURCH WORLD SERVICE, INC.",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE IN AFRICA FOR ALL US REFUGEE ADMISSIONS"
+  },
+  {
+   "award_id": "SPRMCO24CA0300",
+   "obligated_usd": 11905387.0,
+   "origin": "State award",
+   "recipient": "COMMISSION INTERNATIONALE CATHOLIQUE POUR LES MIGRATIONS CICM",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SPRMCO24CA0355",
+   "obligated_usd": 10213596.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SPRMCO24CA0354",
+   "obligated_usd": 4379733.0,
+   "origin": "State award",
+   "recipient": "HIAS INC",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR U"
+  },
+  {
+   "award_id": "SLH50024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "SVI RIBOLOGIJA",
+   "status": "ended",
+   "title": "TO PREVENT AND RESPOND TO SEXUAL AND GENDER-BASED VIOLENCE AMONG REFUGEES AND MIGRANTS AND TRAIN EXPERTS ASSISTING VICTIMS"
+  },
+  {
+   "award_id": "SPRMCO21CA3011",
+   "obligated_usd": -15000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "RESETTLEMENT OF REFUGEES FROM ASIA THROUGH THE USRAP"
+  },
+  {
+   "award_id": "SPRMCO21CA3013",
+   "obligated_usd": -78325.0,
+   "origin": "State award",
+   "recipient": "COMMISSION INTERNATIONALE CATHOLIQUE POUR LES MIGRATIONS CICM",
+   "status": "ended",
+   "title": "CONTINUED OPERATIONS OF RSC TUME"
+  },
+  {
+   "award_id": "SPRMCO22CA0007",
+   "obligated_usd": -211325.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL RESCUE COMMITTEE, INC.",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR ALL U"
+  },
+  {
+   "award_id": "SPRMCO21CA3015",
+   "obligated_usd": -268094.15,
+   "origin": "State award",
+   "recipient": "HIAS INC",
+   "status": "ended",
+   "title": "TO FUND THE RESETTLEMENT SUPPORT CENTER IN VIENNA, AUSTRIA FOR FISCAL YEAR 2021"
+  },
+  {
+   "award_id": "SPRMCO23CA0002",
+   "obligated_usd": -603952.67,
+   "origin": "State award",
+   "recipient": "HIAS INC",
+   "status": "ended",
+   "title": "PROVIDE REGIONAL REFUGEE PROCESSING SERVICE FOR U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 51843553.6,
+  "2026": 80002322.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 131845875.6,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/resettlement-support-centers-rscs-for-u-s-refugee-resettlement/",
+ "sector": "RESETTLEMENT SUPPORT CENTERS (RSCS) FOR U.S. REFUGEE RESETTLEMENT",
+ "window": "FY2025-FY2027"
+}

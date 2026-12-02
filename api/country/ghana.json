@@ -1,0 +1,99 @@
+{
+ "awards": 139,
+ "awards_covering_other_countries": 6,
+ "country": "Ghana",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -5898377.06,
+ "former_usaid": 101,
+ "largest_awards": [
+  {
+   "award_id": "72062423C00001",
+   "obligated_usd": 23896247.15,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "ended",
+   "title": "AWARD OF A COST PLUS FIXED FEE COMPLETION TYPE CONTRACT TITLED \"STRENGTHENING REGIONAL PEACE AND STABILITY (SRPS) IN WEST AFRICA PROGRAM\" TO DAI GLOBAL LLC"
+  },
+  {
+   "award_id": "72067424C00002",
+   "obligated_usd": 15125000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "active",
+   "title": "THE AWARD WILL CONTRIBUTE TO ADDRESSING THIS DEMAND BY ESTABLISHING A PARTNERSHIP MODEL BETWEEN POWER AFRICA COLLABORATORS AND WEST AFRICAN COUNTERPARTS"
+  },
+  {
+   "award_id": "AID624A1700004",
+   "obligated_usd": 13755665.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "ended",
+   "title": "ENDING AIDS IN WEST AFRICA (EAWA)"
+  },
+  {
+   "award_id": "72064124IO00005",
+   "obligated_usd": 7200000.0,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "ended",
+   "title": "THE PURPOSE OF USAID/GHANA SCHOOL FEEDING ACTIVITY IS TO PROVIDE SCHOOL MEALS TO STUDENTS IN LCPS PARTICIPATING IN THE APIL ACTIVITY IN NORTHERN GHANA"
+  },
+  {
+   "award_id": "7200AA20CA00017",
+   "obligated_usd": 6811065.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "ended",
+   "title": "THE PROVISION OF TARGETED TECHNICAL AND CAPACITY DEVELOPMENT ASSISTANCE TO USAID MISSIONS, PARTNER COUNTRIES, AND LOCAL ORGANIZATIONS TOWARDS ADDRESSING ENTRENCHED OBSTACLES CONTRI"
+  },
+  {
+   "award_id": "AIDOAAA1700017",
+   "obligated_usd": 5710000.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY",
+   "status": "ended",
+   "title": "BREAKTHROUGH ACTION"
+  },
+  {
+   "award_id": "72064122C00001",
+   "obligated_usd": 5145636.0,
+   "origin": "Former USAID award",
+   "recipient": "ACDI/VOCA",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE TECHNICAL ASSISTANCE AND OTHER SERVICES AS DESCRIBED IN THE PERFORMANCE WORK STATEMENT FOUND IN SECTION C FOR THE IMPLEMENTATION OF USAID"
+  },
+  {
+   "award_id": "72064122C00002",
+   "obligated_usd": 5063371.0,
+   "origin": "Former USAID award",
+   "recipient": "ABT GLOBAL LLC",
+   "status": "ended",
+   "title": "RESILIENCY IN NORTHERN GHANA RING II SYSTEM STRENGTHENING AWARD"
+  },
+  {
+   "award_id": "72062418IO00001",
+   "obligated_usd": 4500000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL FERTILIZER DEVELOPMENT CENTER",
+   "status": "ended",
+   "title": "USAID WEST AFRICA FERTILIZER PROGRAM"
+  },
+  {
+   "award_id": "72064121C00002",
+   "obligated_usd": 4438877.0,
+   "origin": "Former USAID award",
+   "recipient": "NATHAN ASSOCIATES LLC",
+   "status": "ended",
+   "title": "THE GOAL OF THE TRADE AND INVESTMENT ACTIVITY IS TO DIVERSIFY EXPORTS AND IMPROVE REVENUE COLLECTION TO BOOST NATIONAL GDP AND HOUSEHOLD INCOME FOR GHANANIAN CITIZENS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 106736742.37,
+  "2026": 2634216.8,
+  "2027": -814102.86
+ },
+ "obligated_usd": 108556856.31,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ghana/",
+ "window": "FY2025-FY2027"
+}

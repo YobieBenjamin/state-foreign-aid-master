@@ -1,0 +1,99 @@
+{
+ "awards": 13,
+ "awards_covering_other_countries": 0,
+ "country": "Solomon Islands",
+ "currently_funded": 4,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -298704.99,
+ "former_usaid": 4,
+ "largest_awards": [
+  {
+   "award_id": "SEAPRS26AC0001",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "active",
+   "title": "YEAR 3 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SOESCI25GR0027",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "ended",
+   "title": "YEAR 1 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SOESCI26GR0001",
+   "obligated_usd": 60000000.0,
+   "origin": "State award",
+   "recipient": "PACIFIC ISLANDS FORUM FISHERIES AGENCY",
+   "status": "ended",
+   "title": "YEAR 2 PAYMENT OF AGREEMENT FOR PACIFIC ISLANDS FORUM FISHERIES AGENCY (FFA) AND THE U"
+  },
+  {
+   "award_id": "SPMWRA26CA0011",
+   "obligated_usd": 6000000.0,
+   "origin": "State award",
+   "recipient": "THE HALO TRUST USA, INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $6,000,000 TO CONDUCT UXO SURVEY AND CLEARANCE IN THE SOLOMON ISLANDS"
+  },
+  {
+   "award_id": "SSJTIP25GR0008",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "IOM WILL STRENGTHEN SHELTER SERVICES AND ASSISTANCE FOR VICTIMS OF TRAFFICKING TO PROVIDE VICTIM CENTERED PROTECTION SERVICES THROUGH SHORT TERM SHELTER LONG TERM HOUSING COUNSELIN"
+  },
+  {
+   "award_id": "SFEXFA26GR0022",
+   "obligated_usd": 250000.0,
+   "origin": "State award",
+   "recipient": "WORLD VISION INC.",
+   "status": "ended",
+   "title": "TO REDUCE THE IMMEDIATE VULNERABILITY OF TC MAILA-AFFECTED COMMUNITIES IN WESTERN PROVINCE THROUGH THE RESTORATION OF SAFE WATER ACCESS, AND PROVISION OF HYGIENE SUPPORT TO WOMEN A"
+  },
+  {
+   "award_id": "72049221S00001",
+   "obligated_usd": 200731.08,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "UNFUNDED REQUISITION FOR SOLOMON ISLANDS' COUNTRY COORDINATOR USPSC"
+  },
+  {
+   "award_id": "SHNRA026GR0001",
+   "obligated_usd": 200000.0,
+   "origin": "State award",
+   "recipient": "SOLOMON ISLANDS WWII HERITAGE ASSOCIATION",
+   "status": "active",
+   "title": "IMPROVE LONG-TERM PRESERVATION, UNDERSTANDING, AND MANAGEMENT OF BATTLEFIELD FEATURES AT BLOODY RIDGE NATIONAL HISTORICAL PARK THROUGH STABILIZATION, DOCUMENTATION, VISITOR ACCESS "
+  },
+  {
+   "award_id": "72049223P00006",
+   "obligated_usd": 40265.56,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "LODGING FOR 4 MONTHS (DECEMBER 6, 2022 TO DECEMBER 5, 2023)"
+  },
+  {
+   "award_id": "SISNDF25GR0001",
+   "obligated_usd": 26321.0,
+   "origin": "State award",
+   "recipient": "PARLIAMENTARIANS FOR GLOBAL ACTION",
+   "status": "ended",
+   "title": "TO IMPROVE IMPLEMENTATION OF THE UN SECURITY COUNCIL RESOLUTION (UNSCR) 1540 (2004) IN THE INDO-PACIFIC REGION BY MOBILIZING PARLIAMENTARIANS FROM TARGETED COUNTRIES TO DEVELOP AND"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 62727190.09,
+  "2026": 126450000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 189177190.09,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/solomon-islands/",
+ "window": "FY2025-FY2027"
+}

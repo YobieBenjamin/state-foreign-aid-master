@@ -1,0 +1,97 @@
+{
+ "awards": 48,
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "former_usaid": 13,
+ "largest_awards": [
+  {
+   "award_id": "191NLE26P0034",
+   "obligated_usd": 698045.64,
+   "origin": "State award",
+   "recipient": "CYBERVANCE INC.",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $698,045"
+  },
+  {
+   "award_id": "191NLE26C0048",
+   "obligated_usd": 608500.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $608,140"
+  },
+  {
+   "award_id": "191NLE26P0044",
+   "obligated_usd": 437861.0,
+   "origin": "State award",
+   "recipient": "CELLEBRITE INC",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $437,861"
+  },
+  {
+   "award_id": "191NLE24F0063",
+   "obligated_usd": 121778.81,
+   "origin": "State award",
+   "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+   "status": "active",
+   "title": "NEW DELIVERY ORDER IN THE AMOUNT OF $153,835"
+  },
+  {
+   "award_id": "19BL4026P0359",
+   "obligated_usd": 117328.84,
+   "origin": "State award",
+   "recipient": "GOVCONNECTION INC",
+   "status": "ended",
+   "title": "COMPUTER"
+  },
+  {
+   "award_id": "19AQMM26F0309",
+   "obligated_usd": 83899.94,
+   "origin": "State award",
+   "recipient": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
+   "status": "active",
+   "title": "ATLASSIAN SOFTWARE RENEWAL IN SUPPORT OF THE PEPFAR PROGRAM"
+  },
+  {
+   "award_id": "19CS8026P0748",
+   "obligated_usd": 41051.93,
+   "origin": "State award",
+   "recipient": "COMPONENTES EL ORBE SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "19ES6027P0011",
+   "obligated_usd": 39950.0,
+   "origin": "State award",
+   "recipient": "SAM LOGISTICS AND SUPPLIES INC",
+   "status": "ended",
+   "title": "VIDEO CONFERENCE EQUIPMENT"
+  },
+  {
+   "award_id": "19CS8026P0730",
+   "obligated_usd": 34566.76,
+   "origin": "State award",
+   "recipient": "DISTRIBUIDORA COMERCIAL ADONAY",
+   "status": "ended",
+   "title": "INL 1930"
+  },
+  {
+   "award_id": "72066825P00036",
+   "obligated_usd": 30944.76,
+   "origin": "Former USAID award",
+   "recipient": "TRUEBELL MARKETING & TRADING. LLC.",
+   "status": "ended",
+   "title": "PURCHASE OF UNINTERRUPTIBLE POWER SUPPLY SYSTEM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 162129.9,
+  "2026": 2154028.23,
+  "2027": 39950.0
+ },
+ "obligated_usd": 2356108.13,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-high-performance-compute-hardware-and-perpetual-license-software/",
+ "sector": "IT AND TELECOM - HIGH PERFORMANCE COMPUTE (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,57 @@
+{
+ "awards": 5,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 5,
+ "largest_awards": [
+  {
+   "award_id": "72065623F00006",
+   "obligated_usd": 1300000.0,
+   "origin": "Former USAID award",
+   "recipient": "DFS CONSTRUCTION, LLC",
+   "status": "ended",
+   "title": "DESIGN & CONSTRUCTION OF THE MARINGANHA SECONDARY SCHOOL IN PEMBA CITY, CABO DELGADO PROVINCE"
+  },
+  {
+   "award_id": "72061223C00001",
+   "obligated_usd": 16278.7,
+   "origin": "Former USAID award",
+   "recipient": "BOZDEMIR INSAAT VE MUHENDISLIK LIMITED SIRKETI",
+   "status": "ended",
+   "title": "CONSTRUCTION OF COMMUNITY DAY SECONDARY SCHOOLS COMMUNITY DAY SECONDARY SCHOOLS (CDSSS) IN 12 DISTRICTS ACROSS MALAWI IDENTIFIED IN LOT A1 AND A2"
+  },
+  {
+   "award_id": "72061222C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "DIKA CONSTRUCTION COMPANY LIMITED",
+   "status": "ended",
+   "title": "SECONDARY EDUCATION EXPANSION FOR DEVELOPMENT (SEED) RURAL GROUP 1-LOT 1"
+  },
+  {
+   "award_id": "72061223C00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "H.E. JACKSON ENGINEERING LTD",
+   "status": "ended",
+   "title": "SECONDARY EDUCATION EXPANSION FOR DEVELOPMENT (SEED) RURAL GROUP 2 CONSTRUCTION SERVICES-LOT B1"
+  },
+  {
+   "award_id": "72061223C00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "EMMAC CONSTRUCTION LIMITED",
+   "status": "ended",
+   "title": "SECONDARY EDUCATION EXPANSION FOR DEVELOPMENT (SEED) RURAL GROUP 2 CONSTRUCTION SERVICES-LOT B2"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 1316278.7,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 1316278.7,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-schools/",
+ "sector": "CONSTRUCTION OF SCHOOLS",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,99 @@
+{
+ "awards": 29,
+ "awards_covering_other_countries": 0,
+ "country": "Mauritania",
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -2321829.03,
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72062423CA00007",
+   "obligated_usd": 8850000.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL PLANNED PARENTHOOD FEDERATION",
+   "status": "active",
+   "title": "TO BUILD OFF THE SUCCESSES OF THIS PREVIOUS INITIATIVE, USAID/WEST AFRICA INTENDS TO AWARD A $45,000,000"
+  },
+  {
+   "award_id": "72068522CA00002",
+   "obligated_usd": 390225.0,
+   "origin": "Former USAID award",
+   "recipient": "MERCY CORPS",
+   "status": "active",
+   "title": "USAID NAFOORE ACTIVITY SEEKS TO COUNTER VIOLENT EXTREMISM THROUGH THE PREVENTION OF RADICALIZATION OF YOUNG PEOPLE THROUGH POSITIVE YOUTH DEVELOPMENT (PYD)"
+  },
+  {
+   "award_id": "72068521S00003",
+   "obligated_usd": 207571.02,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "USPSC COUNTRY PROGRAM MANAGER, MAURITANIA, GS-14"
+  },
+  {
+   "award_id": "191NLE25F7005",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MAKWA GLOBAL SECURITY SOLUTIONS, LLC",
+   "status": "ended",
+   "title": "NEW BPA CALL IN THE AMOUNT OF $122,774"
+  },
+  {
+   "award_id": "SAQMIP23CA0367",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL LABOR ORGANIZATION",
+   "status": "ended",
+   "title": "PROMOTE THE REALIZATION OF FUNDAMENTAL PRINCIPLES AND RIGHTS AT WORK AND IN PARTICULAR THE ERADICATION OF FORCED LABOR THROUGH LABOR INSPECTION"
+  },
+  {
+   "award_id": "SINLEC23LA0154",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CONSEIL DE COOPERATION DOUANIERE - CUSTOMS CO-OPERATION COUNCIL",
+   "status": "ended",
+   "title": "PHASE II OF THIS IOM PROJECT WILL PROVIDE CASE MANAGEMENT IT EQUIPMENT AND TRAINING, REVIEW THE MAURITANIAN ANTI-TRAFFICKING NATIONAL ACTION PLAN, AND FACILITATE REGIONAL TOURS FOR"
+  },
+  {
+   "award_id": "SINLEC24LA5045",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "ended",
+   "title": "PHASE II OF THIS IOM PROJECT WILL PROVIDE CASE MANAGEMENT IT EQUIPMENT AND TRAINING, REVIEW THE MAURITANIAN ANTI-TRAFFICKING NATIONAL ACTION PLAN, AND FACILITATE REGIONAL TOURS FOR"
+  },
+  {
+   "award_id": "SLMAQM20GR2369",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "ORG. DU TRAITE DE L'ATLANTIQUE NORD - NOORDATLANTISCHE VERDRAGSORG.",
+   "status": "active",
+   "title": "CAPACITY BUILDING PROGRAM TO HELP BUILD  COUNTERTERRORISM CAPACITY IN NATO PARTNER COUNTRIES ALONG NATO'S SOUTHERN BORDER"
+  },
+  {
+   "award_id": "SMR60024GR0008",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "THIS PROJECT AIMS TO PROVIDE IMPROVEMENT TO THE DIFFICULTIES THE MIGRANTS, REFUGEES AND RETURNEES FACE IN SURVIVING IN NOUADHIBOU"
+  },
+  {
+   "award_id": "SMR60024GR0009",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROMOTE AND ENSURE THE PROVISION OF HUMAN RIGHT AND FAMILY PLANNING SERVICES VOLUNTARY SCREENING AND COUNSELING ON SEXUALLY TRANSMITTED INFECTIONS HIV AIDS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 9341397.38,
+  "2026": -2083776.81,
+  "2027": 0.0
+ },
+ "obligated_usd": 7257620.57,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/mauritania/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "AIDAFRIO1300001",
+   "obligated_usd": 500000.0,
+   "origin": "Former USAID award",
+   "recipient": "ORGANISATION FOR ECONOMIC COOPERATION AND DEVELOPMENT",
+   "status": "active",
+   "title": "OECD SAHEL AND WEST AFRICA CLUB"
+  },
+  {
+   "award_id": "720AFR22IO00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICAN MINISTERS' COUNCIL ON WATER",
+   "status": "ended",
+   "title": "THE PROJECT CONTRIBUTES TO A BROADER PROGRAMME AIMED AT PROMOTING AND FACILITATING INVESTMENT-ORIENTATED   TRANSBOUNDARY MANAGEMENT AND GOVERNANCE OF AFRICA’S WATER RESOURCES"
+  },
+  {
+   "award_id": "720AFR24IO00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AFRICAN DE DEVELOPPEMENT BANK GROUP SA",
+   "status": "ended",
+   "title": "PIO GRANT USING SUDAN 614(A) REPROGRAMMED FUNDS OBLIGATED INTO THE AFRICA BUREAU’S REGIONAL DEVELOPMENT OBJECTIVE AGREEMENT WITH THE AFRICAN DEVELOPMENT BANK (AFDB), AFR/SD WILL CO"
+  },
+  {
+   "award_id": "AIDAFRIO1400012",
+   "obligated_usd": -675.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "LIGHTING AFRICA"
+  },
+  {
+   "award_id": "720AFR24PC00038",
+   "obligated_usd": -14547.0,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN SERVICE INSTITUTE",
+   "status": "ended",
+   "title": "PURCHASE TRAINING FROM LANGUAGE TRAINERS FOR AFRICA BUREAU PERSONNEL"
+  },
+  {
+   "award_id": "720AFR19PC00022",
+   "obligated_usd": -19616.1,
+   "origin": "Former USAID award",
+   "recipient": "CLARION EVENTS USA, INC.",
+   "status": "ended",
+   "title": "PROGRAM FUNDED ($19,616"
+  },
+  {
+   "award_id": "720AFR24PC00044",
+   "obligated_usd": -25000.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TO PURCHASE TRAINING FOR BUREAU PERSONNEL AT FSI"
+  },
+  {
+   "award_id": "AIDAFRIO1100004",
+   "obligated_usd": -25061.0,
+   "origin": "Former USAID award",
+   "recipient": "INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT",
+   "status": "ended",
+   "title": "PPIAF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 415775.9,
+  "2026": -675.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 415100.9,
+ "office": "USAID AFRICA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-africa/",
+ "window": "FY2025-FY2027"
+}

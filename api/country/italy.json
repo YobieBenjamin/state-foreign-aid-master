@@ -1,0 +1,99 @@
+{
+ "awards": 27,
+ "awards_covering_other_countries": 0,
+ "country": "Italy",
+ "currently_funded": 7,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -24091218.31,
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "SBOIOA26AC0030",
+   "obligated_usd": 117088749.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR PARTS OF CY 2024 AND 2025 ASSESSMENTS FOOD AND AGRICULTURE ORGANIZATION (FAO)"
+  },
+  {
+   "award_id": "SBOIOA25AC0027",
+   "obligated_usd": 78245000.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "ended",
+   "title": "FY 2025 ASSESSED CONTRIBUTION FOR CY 2024 FOOD AND AGRICULTURE ORGANIZATION (FAO)"
+  },
+  {
+   "award_id": "7200GH22IO00005",
+   "obligated_usd": 11052398.0,
+   "origin": "Former USAID award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "active",
+   "title": "NEW FAO II PIO"
+  },
+  {
+   "award_id": "SAGOOS26GR0206",
+   "obligated_usd": 1827088.41,
+   "origin": "Former USAID award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "HUMANITARIAN RESPONSE DEPOT NETWORK"
+  },
+  {
+   "award_id": "SINTOA26VC0025",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE FOOD AND AGRICULTURE ORGANIZATION FAO JUNIOR PROFESSIONAL OFFICER PROGRAM (JPO)"
+  },
+  {
+   "award_id": "SINTOA26VC0026",
+   "obligated_usd": 900000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION TO WORLD FOOD PROGRAMME JUNIOR PROFESSIONAL OFFICER PROGRAM (JPO)"
+  },
+  {
+   "award_id": "SINTOA26VC0016",
+   "obligated_usd": 823000.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE FOOD AND AGRICULTURE ORGANIZATION FAO INTERNATIONAL PLANT TREATY IPT"
+  },
+  {
+   "award_id": "SINTOA26VC0015",
+   "obligated_usd": 549000.0,
+   "origin": "State award",
+   "recipient": "FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 IOP VOLUNTARY CONTRIBUTION FOR THE FOOD AND AGRICULTURE ORGANIZATION FAO FOREST AND FARM FACILITY FFF"
+  },
+  {
+   "award_id": "SAQMIP25CA0024",
+   "obligated_usd": 215000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS INTERREGIONAL CRIME AND JUSTICE RESEARCH INSTITUTE",
+   "status": "ended",
+   "title": "THIS PROJECT IS TO EQUIP PARTNER NATIONS WITH CAPABILITIES TO IDENTIFY AND COUNTERACT CBRN DISINFORMATION AND FOSTER A UNIFIED APPROACH TO CRAFT AND INTEGRATE STRATEGIES INTO PUBLI"
+  },
+  {
+   "award_id": "SIT70026CA0017",
+   "obligated_usd": 210000.0,
+   "origin": "State award",
+   "recipient": "ENTE MORALE MUSEO FILANGIERI PRINCIPE DI SATRIANO",
+   "status": "active",
+   "title": "THE PROJECT \"THE ROOTS OF FREEDOM\" AIMS TO PRESERVE AND DIGITALIZE THE DOCUMENTATION BETWEEN BEN FRANKLIN AND GAETANO FILANGIERI CORRESPONDENCE AS WELL THE HISTORICAL COLLECTION OF"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 67405267.69,
+  "2026": 120726317.41,
+  "2027": 0.0
+ },
+ "obligated_usd": 188131585.1,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/italy/",
+ "window": "FY2025-FY2027"
+}

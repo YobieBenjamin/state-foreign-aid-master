@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 8,
+ "largest_awards": [
+  {
+   "award_id": "72029424F00005",
+   "obligated_usd": 12984348.33,
+   "origin": "Former USAID award",
+   "recipient": "BLUMONT ENGINEERING SOLUTIONS INC",
+   "status": "ended",
+   "title": "BUILD 4 TOMORROW - JENIN WASTEWATER MANAGEMENT SYSTEM AND REUSE PROJECT"
+  },
+  {
+   "award_id": "72029424D00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "APCO ARCON LLC",
+   "status": "unknown",
+   "title": "BUILD 4 TOMORROW - CONSTRUCTION SERVICES IDIQ"
+  },
+  {
+   "award_id": "72029424D00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BLUMONT ENGINEERING SOLUTIONS INC",
+   "status": "unknown",
+   "title": "BUILD 4 TOMORROW - CONSTRUCTION SERVICES IDIQ"
+  },
+  {
+   "award_id": "72029424D00006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CDM CONSTRUCTORS INC.",
+   "status": "unknown",
+   "title": "BUILD 4 TOMORROW - CONSTRUCTION SERVICES IDIQ"
+  },
+  {
+   "award_id": "72029424D00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MORGANTI GROUP, INC. THE",
+   "status": "unknown",
+   "title": "BUILD 4 TOMORROW - CONSTRUCTION SERVICES IDIQ"
+  },
+  {
+   "award_id": "72029424F00006",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "MORGANTI GROUP, INC. THE",
+   "status": "ended",
+   "title": "BUILD 4 TOMORROW - JENIN & QALQILYA YOUTH DEVELOPMENT RESOURCE CENTERS PROJECT"
+  },
+  {
+   "award_id": "AID294TO1600005",
+   "obligated_usd": -90509.98,
+   "origin": "Former USAID award",
+   "recipient": "ARAB BROTHERS COMPANY",
+   "status": "ended",
+   "title": "WRI IGF::CL::IGF  LCP ARAB BROTHERS - JABA NUBA TRANSMISSION PHASE II TASK ORDER"
+  },
+  {
+   "award_id": "72066020C00001",
+   "obligated_usd": -112488.54,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "ACCELERATING PERI-URBAN WATER AND SANITATION SERVICES IN KASAI ORIENTAL AND LOMAMI PROVINCES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 12871859.79,
+  "2026": -90509.98,
+  "2027": 0.0
+ },
+ "obligated_usd": 12781349.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/construction-of-water-supply-facilities/",
+ "sector": "CONSTRUCTION OF WATER SUPPLY FACILITIES",
+ "window": "FY2025-FY2027"
+}

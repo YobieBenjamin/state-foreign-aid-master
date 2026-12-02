@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19GE5026P0149",
+   "obligated_usd": 538000.0,
+   "origin": "State award",
+   "recipient": "U.S. CIVILIAN RESEARCH AND DEVELOPMENT FOUNDATION",
+   "status": "active",
+   "title": "SPECIALIZED COUNTERNARCOTICS TRAINING, PORTABLE DETECTION EQUIPMENT, AND OPERATIONAL/SOP SUPPORT FOR THE PUBLIC SECURITY DIRECTORATE'S ANTI-NARCOTICS DEPARTMENT (AND) AT THE JABER "
+  },
+  {
+   "award_id": "7200AA20P00010",
+   "obligated_usd": -50.0,
+   "origin": "Former USAID award",
+   "recipient": "BETTER TOGETHER BEHAVIORAL HEALTH SERVICES, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO ISSUE A PO TO BETTER TOGETHER TO PROVIDE CLIENT SPECIFIC TRAINING SERVICES  FOR A M/CFO EMPLOYEE (MS"
+  },
+  {
+   "award_id": "AID391C1600001",
+   "obligated_usd": -10548.9,
+   "origin": "Former USAID award",
+   "recipient": "THE LOUIS BERGER GROUP, INC",
+   "status": "ended",
+   "title": "IGF::OT::IGF PUNJAB YOUTH WORKFORCE DEVELOPMENT PROJECT(PYWD)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -10548.9,
+  "2026": 537950.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 527401.1,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-vocational-technical/",
+ "sector": "EDUCATION/TRAINING- VOCATIONAL/TECHNICAL",
+ "window": "FY2025-FY2027"
+}

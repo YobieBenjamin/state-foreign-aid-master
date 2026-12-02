@@ -1,0 +1,97 @@
+{
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 9,
+ "largest_awards": [
+  {
+   "award_id": "72066025P00011",
+   "obligated_usd": 65090.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ACCOMMODATING CLAUDIA AND GREGORY WANG AT HILTON_04/15 TO 09/01 AND 04/10 TO 09/01, 2025"
+  },
+  {
+   "award_id": "72049223P00006",
+   "obligated_usd": 40265.56,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "LODGING FOR 4 MONTHS (DECEMBER 6, 2022 TO DECEMBER 5, 2023)"
+  },
+  {
+   "award_id": "72049224P00086",
+   "obligated_usd": 1916.89,
+   "origin": "Former USAID award",
+   "recipient": "SMPI MAKATI FLAGSHIP REALTY CORP.",
+   "status": "ended",
+   "title": "TEMPORARY ACCOMMODATIONS FOR A"
+  },
+  {
+   "award_id": "19NP4024F0477",
+   "obligated_usd": 624.08,
+   "origin": "State award",
+   "recipient": "ORIENT INTERNATIONAL FREIGHT FORWARDING",
+   "status": "ended",
+   "title": "SHIPPING AND PACKING"
+  },
+  {
+   "award_id": "72061225A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "THB TRAVEL (PTY) LTD",
+   "status": "unknown",
+   "title": "TRAVEL AGENCY SERVICES FOR USAID/MALAWI"
+  },
+  {
+   "award_id": "72061225A00002",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SATGURU TRAVEL & TOURS SERVICES LIMITED",
+   "status": "unknown",
+   "title": "BLANKET PURCHASE AGREEMENT (BPA) WITH TRAVEL MANAGEMENT CONTRACTOR FOR USAID/MALAWI PERIOD OF PERFORMANCE FROM FEBRUARY 1, 2025 THROUGH JANUARY 31, 2026"
+  },
+  {
+   "award_id": "72027824P00012",
+   "obligated_usd": -185.39,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "TO RENT ACCOMMODATION AT THE ST"
+  },
+  {
+   "award_id": "72049224P00077",
+   "obligated_usd": -994.54,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TEMPORARY ACCOMMODATION FOR INCOMING CONTROLLER"
+  },
+  {
+   "award_id": "72051424P00042",
+   "obligated_usd": -4125.81,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TRAVEL AND LODGING SERVICES FOR THE DEIA SUMMIT"
+  },
+  {
+   "award_id": "72049224P00092",
+   "obligated_usd": -20013.72,
+   "origin": "Former USAID award",
+   "recipient": "FOREIGN AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "TEMPORARY ACCOMMODATIONS FOR M"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 82577.07,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 82577.07,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/transportation-travel-relocation-travel-lodging-recruitment-air-passenger/",
+ "sector": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: AIR PASSENGER",
+ "window": "FY2025-FY2027"
+}

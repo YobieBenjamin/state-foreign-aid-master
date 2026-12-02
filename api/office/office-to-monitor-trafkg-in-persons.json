@@ -1,0 +1,97 @@
+{
+ "awards": 118,
+ "currently_funded": 39,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SSJTIP25GR0009",
+   "obligated_usd": 7000000.0,
+   "origin": "State award",
+   "recipient": "SEED",
+   "status": "active",
+   "title": "THIS PROGRAM WILL PROTECT VICTIMS OF TRAFFICKING AND THOSE AT RISK THROUGH STRENGTHENED IDENTIFICATION OF VICTIMS AND IMPROVED ACCESS TO JUSTICE AND SERVICES"
+  },
+  {
+   "award_id": "SSJTIP24CA0015",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "PROVIDE ON-DEMAND EMERGENCY ASSISTANCE TO VICTIMS OF HUMAN TRAFFICKING WORLDWIDE"
+  },
+  {
+   "award_id": "SSJTIP19CA0031",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "THE FREEDOM FUND",
+   "status": "active",
+   "title": "EVIDENCE-LED ACTIONS TO CHALLENGE SYSTEMS OF SLAVERY"
+  },
+  {
+   "award_id": "SSJTIP24CA0026",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "SUPPORT THE US-ROMANIA CPC PARTNERSHIP WITH SUSTAINABLE INTERVENTIONS AGAINST CHILD TRAFFICKING"
+  },
+  {
+   "award_id": "SSJTIP25GR0005",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "TO IMPLEMENT AWARENESS CAMPAIGNS THROUGH A COMMUNITY LED SURVIVOR INFORMED APPROACH TO PROMOTE SOCIAL BEHAVIORAL CHANGE ON CHILD MARRIAGE AND OR FORCED MARRIAGE THAT COULD LEAD TO "
+  },
+  {
+   "award_id": "SSJTIP25GR0006",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL JUSTICE MISSION",
+   "status": "active",
+   "title": "IJM WILL STRENGTHEN THE PUBLIC JUSTICE SYSTEM BY EQUIPPING GOVERNMENT AND NONGOVERNMENT ACTORS TO CONDUCT VICTIM SCREENING IDENTIFICATION AND REFERRAL AND TO PROVIDE PROTECTION SER"
+  },
+  {
+   "award_id": "SSJTIP25GR0007",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "IOM WILL IMPROVE THE CAPACITY OF SERVICE PROVIDERS SHELTERS AND LAW ENFORCEMENT TO SUPPORT A MORE ROBUST NATIONAL ANTI TRAFFICKING RESPONSE WHILE PROVIDING COMPREHENSIVE SUPPORT TO"
+  },
+  {
+   "award_id": "SSJTIP25GR0008",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL ORGANIZATION FOR MIGRATION",
+   "status": "active",
+   "title": "IOM WILL STRENGTHEN SHELTER SERVICES AND ASSISTANCE FOR VICTIMS OF TRAFFICKING TO PROVIDE VICTIM CENTERED PROTECTION SERVICES THROUGH SHORT TERM SHELTER LONG TERM HOUSING COUNSELIN"
+  },
+  {
+   "award_id": "SSJTIP25GR0010",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "WINROCK INTERNATIONAL INSTITUTE FOR AGRICULTURAL DEVELOPMENT",
+   "status": "active",
+   "title": "TO ERADICATE FORCED AND CHILD LABOR IN TURKMENISTANS COTTON SECTOR BY ALIGNING NATIONAL LAWS AND PRACTICES WITH INTERNATIONAL LABOR STANDARDS STRENGTHENING ENFORCEMENT AND PROSECUT"
+  },
+  {
+   "award_id": "SSJTIP25GR0011",
+   "obligated_usd": 2500000.0,
+   "origin": "State award",
+   "recipient": "SAVE THE CHILDREN FEDERATION, INC.",
+   "status": "active",
+   "title": "TO IMPLEMENT TIP PREVENTION CAMPAIGNS AIM TO SHIFT ATTITUDES TOWARDS TRAFFICKING SURVIVORS AND THEIR FAMILIES SUPPORTING PREVENTION EFFORTS BY REDUCING STIGMA AND PROMOTING THE USE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 53032758.0,
+  "2026": 8227861.9,
+  "2027": 0.0
+ },
+ "obligated_usd": 61260619.9,
+ "office": "OFFICE TO MONITOR TRAFKG IN PERSONS",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-to-monitor-trafkg-in-persons/",
+ "window": "FY2025-FY2027"
+}

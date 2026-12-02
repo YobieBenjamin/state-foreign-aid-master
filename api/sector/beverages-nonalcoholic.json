@@ -1,0 +1,49 @@
+{
+ "awards": 4,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "191D3225F0029",
+   "obligated_usd": 6749.15,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "N/A"
+  },
+  {
+   "award_id": "72026323P00015",
+   "obligated_usd": 5000.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "EXTENDING POP TO JANUARY,31,2023"
+  },
+  {
+   "award_id": "AID520C1700002",
+   "obligated_usd": -3688.77,
+   "origin": "Former USAID award",
+   "recipient": "INTERLAKEN SERVICIOS SA",
+   "status": "ended",
+   "title": "BOTTLE DRINKING WATER CONTRACT BASE YR W/4 OPTION YRS"
+  },
+  {
+   "award_id": "191D3223P3751",
+   "obligated_usd": -4705.62,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR12041934"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 14050.28,
+  "2026": -10695.52,
+  "2027": 0.0
+ },
+ "obligated_usd": 3354.76,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/beverages-nonalcoholic/",
+ "sector": "BEVERAGES, NONALCOHOLIC",
+ "window": "FY2025-FY2027"
+}

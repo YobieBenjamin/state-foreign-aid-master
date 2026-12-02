@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "7200AA22M00006",
+   "obligated_usd": 9006601.0,
+   "origin": "Former USAID award",
+   "recipient": "JEFFERSON SOLUTIONS GROUP, LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE GENDEV ISC IS TO ENGAGE SUBJECT MATTER EXPERTS AND TECHNICAL EXPERTISE TO SUPPORT EFFORTS RELATED TO GENDER INTEGRATION AND EQUALITY IN THE DESIGN, IMPLEMENTATIO"
+  },
+  {
+   "award_id": "7200AA20C00041",
+   "obligated_usd": 2195175.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "THE WATER AND ENERGY FOR FOOD (WE4F) S/SE ASIA REGIONAL INNOVATION HUB (HEREBY REFERRED TO AS THE RIH) IS AN ESSENTIAL COMPONENT OF WATER AND ENERGY FOR FOOD: A GRAND CHALLENGE FOR"
+  },
+  {
+   "award_id": "7200AA21C00063",
+   "obligated_usd": 440026.82,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS REQUISITION IS TO FUND THE BASE YEAR OF THE WE4F SOUTHERN AND CENTRAL AFRICA REGIONAL INNOVATION HUB"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11641802.82,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 11641802.82,
+ "office": "USAID M/OAA|BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-bureau-for-inclusive-growth-partnership-and-innovation/",
+ "window": "FY2025-FY2027"
+}

@@ -1,0 +1,97 @@
+{
+ "awards": 29,
+ "currently_funded": 9,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SISNEX26VC0002",
+   "obligated_usd": 74314716.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "NONPROLIFERATION, ANTI-TERRORISM, DEMINING, AND RELATED PROGRAMS (NADR) FUNDING PLEDGED AS THE 2025 U"
+  },
+  {
+   "award_id": "SISNEX26VC0011",
+   "obligated_usd": 51000000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "NADR VOLUNTARY CONTRIBUTION TO IAEA FOR CHORNOBYL PROJECT"
+  },
+  {
+   "award_id": "SISNEX26VC0005",
+   "obligated_usd": 14701000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SISNEX26VC0009",
+   "obligated_usd": 2900000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SPMECO25GR0003",
+   "obligated_usd": 2189656.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "TO BUILD CAPACITY TO IMPROVE RISK MANAGEMENT, SUPPLY CHAIN SECURITY, AND TRADE FACILITATION IN SEAPORTS, AIRPORTS, AND LAND BORDER CROSSINGS TO PREVENT THE CROSS-BORDER MOVEMENT OF"
+  },
+  {
+   "award_id": "SISNEX26VC0008",
+   "obligated_usd": 1500000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SPMECO23GR0008",
+   "obligated_usd": 1000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE ON DRUGS AND CRIME",
+   "status": "active",
+   "title": "BUILD PSC CAPACITY TO ENSURE COMPLIANCE WITH INTERNATIONAL MARITIME REGULATIONS AND STANDARDS FOR EFFECTIVE MARITIME BORDER MANAGEMENT"
+  },
+  {
+   "award_id": "SISNEX25AC0004",
+   "obligated_usd": 737986.5,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ISN/CATR'S PAYMENT OF THE INVOICE RECEIVED FOR THE U"
+  },
+  {
+   "award_id": "SISNEX26VC0007",
+   "obligated_usd": 610000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "U"
+  },
+  {
+   "award_id": "SISNEX25AC0003",
+   "obligated_usd": 396540.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR DISARMAMENT AFFAIRS",
+   "status": "ended",
+   "title": "U"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -8319857.68,
+  "2026": 144837226.54,
+  "2027": 0.0
+ },
+ "obligated_usd": 136517368.86,
+ "office": "BUREAU OF INTERNATIONAL SECURITY",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/bureau-of-international-security/",
+ "window": "FY2025-FY2027"
+}

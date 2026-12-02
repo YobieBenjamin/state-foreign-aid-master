@@ -1,0 +1,97 @@
+{
+ "awards": 49,
+ "currently_funded": 2,
+ "data_date": "2026-12-02",
+ "former_usaid": 49,
+ "largest_awards": [
+  {
+   "award_id": "72011520F00010",
+   "obligated_usd": 5900000.0,
+   "origin": "Former USAID award",
+   "recipient": "TETRA TECH ES, INC.",
+   "status": "ended",
+   "title": "TASK ORDER TO IMPLEMENT USAIDS POWER CENTRAL ASIA ACTIVITY PHASE I"
+  },
+  {
+   "award_id": "72011523F00005",
+   "obligated_usd": 2506174.0,
+   "origin": "Former USAID award",
+   "recipient": "PALLADIUM INTERNATIONAL LLC",
+   "status": "ended",
+   "title": "THE GOAL OF E4 IS TO INCREASE EMPLOYMENT AND JOBS THROUGH INCREASED PRIVATE PRODUCTIVITY AND COMPETITIVENESS"
+  },
+  {
+   "award_id": "72011524C00001",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "ended",
+   "title": "USAID/KYRGYZ REPUBLIC GREEN SOLUTIONS ACTIVITY IS REQUIRED TO PROMOTE ECONOMIC GROWTH WHILE BUILDING THE CAPACITY OF THE KYRGYZ REPUBLIC TO ADAPT TO AND MITIGATE THE EFFECTS OF CLI"
+  },
+  {
+   "award_id": "72011524CA00003",
+   "obligated_usd": 1000000.0,
+   "origin": "Former USAID award",
+   "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
+   "status": "active",
+   "title": "CURE TUBERCULOSIS PROJECT 2"
+  },
+  {
+   "award_id": "72011522CA00004",
+   "obligated_usd": 900000.0,
+   "origin": "Former USAID award",
+   "recipient": "L'ASSOCIATION INTERNATIONALE DES PERSONNES LESBIENNES, GAYS, BISEXUELLES, TRANS ET INTERSEXES DE LA REGION EUROPEENNE",
+   "status": "ended",
+   "title": "STRENGTHENING HUMAN RIGHTS AND EQUALITY IN CENTRAL ASIA"
+  },
+  {
+   "award_id": "72011524FA00001",
+   "obligated_usd": 120000.0,
+   "origin": "Former USAID award",
+   "recipient": "ASSOCIATION OF LEGAL ENTITIES \"CENTRAL ASIAN ASSOCIATION OF PEOPLE LIVING WITH HIV\"",
+   "status": "active",
+   "title": "USAID/CENTRAL ASIA'S ENSURING ACCESSIBILITY TO QUALITY HIV SERVICES \"SAPA\" ACTIVITY IN KAZAKHSTAN"
+  },
+  {
+   "award_id": "72011525S00001",
+   "obligated_usd": 108298.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "EXECUTIVE MANAGEMENT SPECIALIST, USAID/REGIONAL MISSION FOR CENTRAL ASIA, KAZAKHSTAN, ALMATY"
+  },
+  {
+   "award_id": "72011525P00016",
+   "obligated_usd": 36960.0,
+   "origin": "Former USAID award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CAREER CONSULTANCY SERVICES FOR 66 FSNS SERVING IN REGIONAL MISSION FOR CENTRAL ASIA INCLUDING AFGHANISTAN MISSION"
+  },
+  {
+   "award_id": "72011523S00002",
+   "obligated_usd": 30096.0,
+   "origin": "Former USAID award",
+   "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
+   "status": "ended",
+   "title": "SAL/BEN USPSC OFFSHORE-HIRE GLOBAL HEALTH SECURITY AGENDA ADVISOR, USAID/KYRGYZ REPUBLIC"
+  },
+  {
+   "award_id": "72011525P00019",
+   "obligated_usd": 29975.0,
+   "origin": "Former USAID award",
+   "recipient": "LEE HECHT HARRISON LLC",
+   "status": "ended",
+   "title": "OUTPLACEMENT SERVICES STATIONED IN RMCA, KR, AND TJ  THE SCOPE OF WORK IS OUTLINED AS: CAREER DOCUMENTS THREE (3) KEYWORD-OPTIMIZED RESUMES: TAILORED FOR DIFFERENT ROLES, EACH RESU"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 11241711.22,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 11241711.22,
+ "office": "USAID/CENTRAL ASIA/KAZAKHSTAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-central-asia-kazakhstan/",
+ "window": "FY2025-FY2027"
+}

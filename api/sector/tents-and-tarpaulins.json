@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19C01525P0118",
+   "obligated_usd": 88185.51,
+   "origin": "State award",
+   "recipient": "EQUIFLUID SAS",
+   "status": "ended",
+   "title": "43/ERAD/PECAT/HANGARS & INSTALLATION/0925"
+  },
+  {
+   "award_id": "19C01526P0046",
+   "obligated_usd": 27783.82,
+   "origin": "State award",
+   "recipient": "INGENIERIA Y SERVICIOS FG SAS",
+   "status": "ended",
+   "title": "ARINT/PECAT/HANGARS"
+  },
+  {
+   "award_id": "191NLE25P0054",
+   "obligated_usd": 25900.0,
+   "origin": "State award",
+   "recipient": "EQUIPOS DE REFRIGERACION M Y R SOCIEDAD ANONIMA",
+   "status": "ended",
+   "title": "SEMI-THERMIC AND AERODYNAMIC KENNEL (CUSTOM MADE) FOR TOYOTA HILUX PICK-UP TRUCK"
+  },
+  {
+   "award_id": "19AQMM19F4393",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "NIGER EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMM19F4419",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "ZAMBIA EQUIPMENT"
+  },
+  {
+   "award_id": "19AQMM19F4425",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "CHAD PEACEKEEPING PRE-FABRICATED LODGING"
+  },
+  {
+   "award_id": "19AQMM19F4433",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "HUMAN TECHNOLOGIES CORP",
+   "status": "ended",
+   "title": "TOGO TRAINING EQUIPMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 114085.51,
+  "2026": 27783.82,
+  "2027": 0.0
+ },
+ "obligated_usd": 141869.33,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/tents-and-tarpaulins/",
+ "sector": "TENTS AND TARPAULINS",
+ "window": "FY2025-FY2027"
+}

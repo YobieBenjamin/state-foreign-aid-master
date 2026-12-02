@@ -1,0 +1,81 @@
+{
+ "awards": 8,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMIP25CA0019",
+   "obligated_usd": 2466250.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "TO BUILD SOCIAL COHESION BETWEEN AT-RISK GROUPS IN NORTHERN GHANA AND NORTHERN COTE D?IVOIRE BY IMPROVING EQUITABLE ACCESS TO LIVELIHOODS IN COMMUNITIES HOSTING REFUGEES AND ASYLUM"
+  },
+  {
+   "award_id": "SAQMIP23CA0442",
+   "obligated_usd": 517912.0,
+   "origin": "State award",
+   "recipient": "FUNDACION INSTITUTO PARA LA CONSTRUCCION DE LA PAZ",
+   "status": "ended",
+   "title": "TO ENHANCE STATE PRESENCE AND PEACE ACCORD IMPLEMENTATION AT THE LOCAL LEVEL IN COLOMBIA"
+  },
+  {
+   "award_id": "SAQMIP23CA0375",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "KARUNA CENTER FOR PEACEBUILDING, INC",
+   "status": "ended",
+   "title": "TO ESTABLISH COMMUNITY-BASED SYSTEMS TO BRING HERDERS, FARMERS,  WOMEN, YOUTH, AND GOVERNMENT AND SECURITY ACTORS TOGETHER TO ANTICIPATE CLIMATE-RELATED  CONFLICT DRIVERS AND PROAC"
+  },
+  {
+   "award_id": "SAQMIP23GR0443",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "PUBLIC INTERNATIONAL LAW & POLICY GROUP",
+   "status": "ended",
+   "title": "TO SUPPORT A PROGRAM TO WORK WITH THE PEACE AND SECURITY DIRECTORATE OF THE KENYAN MINISTRY OF FOREIGN AFFAIRS TO PROVIDE EXPERT TRAINING AND ADVICE ON SETTING UP A MEDIATION/NEGOT"
+  },
+  {
+   "award_id": "SAQMIP24CA0034",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "UNIVERSITY OF NOTRE DAME DU LAC",
+   "status": "ended",
+   "title": "TO PROMOTE A PEACEFUL POLITICAL TRANSITION IN MINDANAO IN 2025"
+  },
+  {
+   "award_id": "SAQMIP24CA5404",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR INTERNATIONAL PRIVATE ENTERPRISE, INC.",
+   "status": "active",
+   "title": "TO BUILD ECONOMIC RESILIENCE AMONG PACIFIC PARTNERS BY UTILIZING TTXS TO IDENTIFY GAPS AND CREATE ACTION PLANS TO ADDRESS"
+  },
+  {
+   "award_id": "SLMAQM20CA2409",
+   "obligated_usd": -21897.0,
+   "origin": "State award",
+   "recipient": "SECRETARIADO NACIONAL DE PASTORAL SOCIAL-CARITAS COLOMBIANA",
+   "status": "ended",
+   "title": "TO MAXIMIZE IMPLEMENTATION OF THE 2016 PEACE ACCORD BY ENHANCING STATE PRESENCE AND STRENGTHENING CAPACITY AND CONNECT LOCAL GOVERNMENTS"
+  },
+  {
+   "award_id": "SAQMIP24CA5406",
+   "obligated_usd": -2466250.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+   "status": "ended",
+   "title": "TO BUILD SOCIAL COHESION BETWEEN AT-RISK GROUPS IN NORTHERN GHANA AND NORTHERN COTE D'IVOIRE BY IMPROVING EQUITABLE ACCESS TO LIVELIHOODS IN COMMUNITIES HOSTING REFUGEES AND ASYLUM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 496015.0,
+  "2026": 0.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 496015.0,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/conflict-and-stabilization-operations/",
+ "sector": "CONFLICT AND STABILIZATION OPERATIONS",
+ "window": "FY2025-FY2027"
+}

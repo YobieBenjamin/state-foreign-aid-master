@@ -1,0 +1,97 @@
+{
+ "agency": "Department of State",
+ "awards": 8911,
+ "currently_funded": 1182,
+ "data_date": "2026-12-02",
+ "former_usaid": 95,
+ "largest_awards": [
+  {
+   "award_id": "SAQMR26VC0003",
+   "obligated_usd": 1827912155.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "CONTRIBUTION LETTER AGREEMENT BETWEEN THE UNITED STATES OF AMERICA ACTING THROUGH THE DEPARTMENT OF STATE AND THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA"
+  },
+  {
+   "award_id": "SBOIOA26AC0022",
+   "obligated_usd": 850000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS",
+   "status": "active",
+   "title": "FY 2026 ASSESSED CONTRIBUTION FOR THE UN REGULAR BUDGET"
+  },
+  {
+   "award_id": "SPRMCO25VC0008",
+   "obligated_usd": 769867333.0,
+   "origin": "State award",
+   "recipient": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS",
+   "status": "ended",
+   "title": "2025 VOLUNTARY CONTRIBUTION TO UNHCR AS OUTLINED IN THE AWARD DOCUMENT"
+  },
+  {
+   "award_id": "SFEXFA26GR0002",
+   "obligated_usd": 750000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED  AND INCORPORATED IN THIS AGREE"
+  },
+  {
+   "award_id": "SFEXFA26GR0004",
+   "obligated_usd": 725000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THRU UN-OCHA"
+  },
+  {
+   "award_id": "SFEXFA26CA0105",
+   "obligated_usd": 723073000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
+   "status": "active",
+   "title": "DELIVERY OF LIFE-SAVING FOOD AND NUTRITION ASSISTANCE WHILE IMPROVING COORDINATION, REDUCING FUNDING FRAGMENTATION, AND STRENGTHENING ACCOUNTABILITY AND PERFORMANCE OVERSIGHT"
+  },
+  {
+   "award_id": "SGHSFA26VC0001",
+   "obligated_usd": 600000000.0,
+   "origin": "State award",
+   "recipient": "GAVI ALLIANCE",
+   "status": "active",
+   "title": "GAVI CONTRIBUTION LETTER"
+  },
+  {
+   "award_id": "19AQMM23F0766",
+   "obligated_usd": 526387828.23,
+   "origin": "State award",
+   "recipient": "XATOR LLC",
+   "status": "ended",
+   "title": "CARE LOGISTICAL SUPPORT SERVICES - CLSS"
+  },
+  {
+   "award_id": "SAQMMA26GR0022",
+   "obligated_usd": 467215370.0,
+   "origin": "State award",
+   "recipient": "THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (THE GLOBAL FUND)",
+   "status": "active",
+   "title": "LETTER AGREEMENT BETWEEN THE UNITED STATES OF AMERICA ACTING THROUGH THE DEPARTMENT OF STATE AND THE GLOBAL FUND TO FIGHT AIDS, TUBERCULOSIS AND MALARIA (\"GLOBAL FUND\") TO FUND THE"
+  },
+  {
+   "award_id": "SFEXFA26GR0034",
+   "obligated_usd": 435000000.0,
+   "origin": "State award",
+   "recipient": "UNITED NATIONS OFFICE FOR THE COORDINATION OF HUMANITARIAN AFFAIRS",
+   "status": "active",
+   "title": "TO PROVIDE A RAPID RESPONSE OF URGENTLY NEEDED LIFE-SAVING ASSISTANCE THROUGH THE FOLLOWING POOLED FUNDS, AS DESCRIBED IN OCHA 'S PROPOSALS ATTACHED AS ANNEXES 1-4 AND INCORPORATED"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5874730207.56,
+  "2026": 17555032967.72,
+  "2027": 9282983.25
+ },
+ "obligated_usd": 23439046158.53,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state/",
+ "window": "FY2025-FY2027"
+}

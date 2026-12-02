@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 3,
+ "data_date": "2026-12-02",
+ "former_usaid": 2,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26C0204",
+   "obligated_usd": 17356815.2,
+   "origin": "State award",
+   "recipient": "RA INTERNATIONAL FZCO",
+   "status": "active",
+   "title": "PROVISION OF LIFE SUPPORT SERVICES TO USAID SOUTH SUDAN"
+  },
+  {
+   "award_id": "72066823C00002",
+   "obligated_usd": 212956.0,
+   "origin": "Former USAID award",
+   "recipient": "UNIVERSAL FOR GENERAL CONSTRUCTION AND TRADING CO. LTD",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE COMPLETION OF THE ALREADY EXISTING 90% ENGINEERING DESIGNS, PERFORM VALUE ENGINEERING, AND PROVIDE CONSTRUCTION SERVICES AS DESCRIBED IN "
+  },
+  {
+   "award_id": "72066825P00022",
+   "obligated_usd": 126488.42,
+   "origin": "Former USAID award",
+   "recipient": "EMAHA GENERAL CONSTRUCTION AND TRADING CO.LTD",
+   "status": "active",
+   "title": "PROCURE RENOVATION FOR LGF BATHROOM"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 8042077.42,
+  "2026": 9654182.2,
+  "2027": 0.0
+ },
+ "obligated_usd": 17696259.62,
+ "office": "ACQUISITIONS - AQM MOMENTUM|USAID/SOUTH SUDAN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-south-sudan/",
+ "window": "FY2025-FY2027"
+}

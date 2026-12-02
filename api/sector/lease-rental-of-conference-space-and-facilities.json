@@ -1,0 +1,97 @@
+{
+ "awards": 63,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 41,
+ "largest_awards": [
+  {
+   "award_id": "19AQMM26F1178",
+   "obligated_usd": 743020.0,
+   "origin": "State award",
+   "recipient": "SAXMAN ONE, LLC",
+   "status": "active",
+   "title": "EVENT SUPPORT"
+  },
+  {
+   "award_id": "19RP3825P0430",
+   "obligated_usd": 58532.41,
+   "origin": "State award",
+   "recipient": "SYNERJE GLOBAL SOLUTIONS LLC",
+   "status": "ended",
+   "title": "SOUTHEAST ASIA TRAINING TEAM - TRAINING EVENT DAVAO (HOTEL)"
+  },
+  {
+   "award_id": "19EC7525P0031",
+   "obligated_usd": 41483.75,
+   "origin": "State award",
+   "recipient": "NEWLAND USA CORPORATION",
+   "status": "ended",
+   "title": "VENUE AND ACCOMODATION"
+  },
+  {
+   "award_id": "19MZ5026P0142",
+   "obligated_usd": 38766.86,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "FAO//CONFERENCE ROOM - STAKEHOLDERS MEETING FEB 09-13, 2026"
+  },
+  {
+   "award_id": "19MY3025P0594",
+   "obligated_usd": 36508.95,
+   "origin": "State award",
+   "recipient": "SHANGRI-LA HOTEL LIMITED",
+   "status": "ended",
+   "title": "EXBS - MEETING PACKAGE FOR 13TH SG JOINT INDUSTRY OUTREACH"
+  },
+  {
+   "award_id": "7200AA25P00002",
+   "obligated_usd": 28815.57,
+   "origin": "Former USAID award",
+   "recipient": "MARRIOTT INTERNATIONAL INC",
+   "status": "ended",
+   "title": "TO COORDINATE THE SCHEDULING AND CONFERENCE RENTAL SPACE FOR THE WW EXO CONFERENCE AT THE MARRIOTT FROM DECEMBER 9 - 13, 2024"
+  },
+  {
+   "award_id": "19M16026P0929",
+   "obligated_usd": 27458.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HIPPO VIEW LODGE CONFERENCE SPACE RESERVATION-PEPFAR"
+  },
+  {
+   "award_id": "19TH2026P0502",
+   "obligated_usd": 22462.39,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "031623P2404 26Q0013 DEA REGIONAL IDEC CONFERENCE (FOR P"
+  },
+  {
+   "award_id": "19DR8625P1020",
+   "obligated_usd": 21885.33,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "INL CONF"
+  },
+  {
+   "award_id": "19MY3026P0218",
+   "obligated_usd": 19617.89,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "EXBS - MEETING PACKAGE SINGAPORE TABLE TOP EXNFORECEMENT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 121103.73,
+  "2026": 870355.39,
+  "2027": 0.0
+ },
+ "obligated_usd": 991459.12,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/lease-rental-of-conference-space-and-facilities/",
+ "sector": "LEASE/RENTAL OF CONFERENCE SPACE AND FACILITIES",
+ "window": "FY2025-FY2027"
+}

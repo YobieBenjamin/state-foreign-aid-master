@@ -1,0 +1,99 @@
+{
+ "awards": 20,
+ "awards_covering_other_countries": 0,
+ "country": "Trinidad and Tobago",
+ "currently_funded": 5,
+ "data_date": "2026-12-02",
+ "deobligated_single_country_usd": -384670.24,
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SAQMMA26GR0287",
+   "obligated_usd": 4933399.0,
+   "origin": "State award",
+   "recipient": "CARIBBEAN COMMUNITY IMPLEMENTATION AGENCY FOR CRIME AND SECURITY",
+   "status": "active",
+   "title": "THIS PROJECT WILL HELP CARIBBEAN NATIONS CLOSE THESE GAPS BY: 1) PROVIDING LEGAL AND REGULATORY FRAMEWORKS TO COUNTER IUU FISHING, SUCH AS FRAMEWORKS FOCUSING ON MEANS OF DETECTION"
+  },
+  {
+   "award_id": "SPMWRA24CA0007",
+   "obligated_usd": 4000000.0,
+   "origin": "State award",
+   "recipient": "MAG AMERICA INC",
+   "status": "active",
+   "title": "NEW AWARD OBLIGATING $2,000,000 IN THE CARIBBEAN"
+  },
+  {
+   "award_id": "191NLE26P0034",
+   "obligated_usd": 698045.64,
+   "origin": "State award",
+   "recipient": "CYBERVANCE INC.",
+   "status": "active",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $698,045"
+  },
+  {
+   "award_id": "19TD5526F0159",
+   "obligated_usd": 120975.22,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ALL AGENCIES MOBILE PHONE SERVICES-07/01/2026 TO 06/30/2029"
+  },
+  {
+   "award_id": "STD55024GR0033",
+   "obligated_usd": 100000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "TO STRENGTHEN TRINIDAD AND TOBAGO'S CAPACITY FOR COORDINATED AND EFFECTIVE DISASTER RESPONSE BY ENHANCING THE EXISTING MECHANISMS AND CAPABILITIES OF KEY STAKEHOLDERS INCLUDING THE"
+  },
+  {
+   "award_id": "SINLEC26LA0153",
+   "obligated_usd": 80996.94,
+   "origin": "State award",
+   "recipient": "CARIBBEAN COMMUNITY IMPLEMENTATION AGENCY FOR CRIME AND SECURITY",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS AWARD IS TO STRENGTHEN THE CARICOM CRIME GUN AND GANG INTELLIGENCE UNIT 'S CAPACITY TO COLLECT, ANALYZE, AND DISSEMINATE ACTIONABLE INTELLIGENCE ON ORGANIZED CR"
+  },
+  {
+   "award_id": "19TD5526P0060",
+   "obligated_usd": 60107.9,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 01/01/2026 TO 06/30/2026"
+  },
+  {
+   "award_id": "19TD5525P0396",
+   "obligated_usd": 40054.13,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 9/1/2025 TO 12/31/2025"
+  },
+  {
+   "award_id": "19TD5525P0018",
+   "obligated_usd": 39491.66,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST TRUSTEE FEE YEAR ENDING MARCH 31, 2024"
+  },
+  {
+   "award_id": "STD55025GR0007",
+   "obligated_usd": 15000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DETER AT-RISK YOUTH FROM CRIMINAL INFLUENCES THROUGH CULTURAL INNOVATION AND COMMUNITY COLLABORATION, FOSTERING PERSONAL GROWTH AND DRIVING POSITIVE SOCIAL CHANGE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 2226991.29,
+  "2026": 7512699.15,
+  "2027": 0.0
+ },
+ "obligated_usd": 9739690.44,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/trinidad-and-tobago/",
+ "window": "FY2025-FY2027"
+}

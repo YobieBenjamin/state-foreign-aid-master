@@ -1,0 +1,73 @@
+{
+ "awards": 7,
+ "currently_funded": 1,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SBB21026GR0015",
+   "obligated_usd": 245000.0,
+   "origin": "State award",
+   "recipient": "NEVIS HISTORICAL AND CONSERVATION SOCIETY",
+   "status": "active",
+   "title": "CONSERVES AND STABILIZES THE MUSEUM OF NEVIS HISTORY, CREATES A 3D DIGITAL TWIN, MODERNIZES EXHIBITS ON HAMILTON'S CARIBBEAN ORIGINS, AND ADDS A DEDICATED EXHIBIT HONORING AMERICAN"
+  },
+  {
+   "award_id": "19BB2126P0619",
+   "obligated_usd": 39857.0,
+   "origin": "State award",
+   "recipient": "GEM SUPPLIES LLC",
+   "status": "ended",
+   "title": "VENDOR TO PROVIDE AND INSTALL OFFICE IT EQUIPMENT"
+  },
+  {
+   "award_id": "19BB2126P0125",
+   "obligated_usd": 19815.9,
+   "origin": "State award",
+   "recipient": "NATIONAL BUSINESS FURNITURE, LLC",
+   "status": "ended",
+   "title": "OFFICE FURNITURE"
+  },
+  {
+   "award_id": "19BB2126P0168",
+   "obligated_usd": 15394.0,
+   "origin": "State award",
+   "recipient": "NISHVI GROUP LLC",
+   "status": "ended",
+   "title": "LAPTOPS AND SERVER"
+  },
+  {
+   "award_id": "SBB21024GR0037",
+   "obligated_usd": -650.0,
+   "origin": "State award",
+   "recipient": "THE ASHLEY LASHLEY FOUNDATION",
+   "status": "ended",
+   "title": "THIS PROJECT WILL SUPPORT CARIBBEAN SMALL ISLAND DEVELOPING STATES EFFORTS TO REACH  CLIMATE RESILIENCE"
+  },
+  {
+   "award_id": "SBB21024GR0038",
+   "obligated_usd": -199970.0,
+   "origin": "State award",
+   "recipient": "CARIBBEAN COMMUNITY CLIMATE CHANGE CENTRE",
+   "status": "ended",
+   "title": "THIS PROJECT WILL SUPPORT CARIBBEAN SMALL ISLAND DEVELOPING STATES EFFORTS TO REACH ENERGY SECURITY"
+  },
+  {
+   "award_id": "SBB21024GR0024",
+   "obligated_usd": -471862.28,
+   "origin": "State award",
+   "recipient": "INTERNATIONAL CENTER FOR JOURNALISTS INC",
+   "status": "ended",
+   "title": "EMBASSY BRIDGETOWN SEEKS TO PROVIDE FINANCIAL AND TECHNICAL ASSISTANCE TO SMALL AND MEDIUM-SIZED MEDIA OUTLETS TO STRENGTHEN THEIR ABILITY TO SAFELY PRODUCE AND DISSEMINATE ACCURAT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -352415.38,
+  "2027": 0.0
+ },
+ "obligated_usd": -352415.38,
+ "office": "AMERICAN EMBASSY BRIDGETOWN",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-bridgetown/",
+ "window": "FY2025-FY2027"
+}

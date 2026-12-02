@@ -1,0 +1,97 @@
+{
+ "awards": 26,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 26,
+ "largest_awards": [
+  {
+   "award_id": "720DD122GR00013",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "THE DALTON FAMILY FOUNDATION",
+   "status": "ended",
+   "title": "COMMODITIES PROJECT OF $468,138"
+  },
+  {
+   "award_id": "72ASHA18CA00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN UNIVERSITY OF BEIRUT",
+   "status": "ended",
+   "title": "CONSTRUCTION AND COMMODITIES AWARD IN THE AMOUNT OF $1,200,000"
+  },
+  {
+   "award_id": "72ASHA18CA00019",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "HUGHES SCHOOLS",
+   "status": "ended",
+   "title": "2018 ASHA COOPERATIVE AGREEMENTS CONSTRUCTION PROJECT AND COMMODITIES"
+  },
+  {
+   "award_id": "72ASHA19CA00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "THE JOHNS HOPKINS UNIVERSITY",
+   "status": "ended",
+   "title": "$1,100,000 TO CONSTRUCT 4 FLOORS OF THE FIRST WING ON THE MAKERERE UNIVERSITY SCHOOL OF PUBLIC HEALTH (MAKSPH) BUILDING TO ACCOMMODATE THE  MAKSPH CENTER OF EXCELLENCE IN GLOBAL HE"
+  },
+  {
+   "award_id": "72ASHA19CA00016",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "HUGHES SCHOOLS",
+   "status": "ended",
+   "title": "$302,500"
+  },
+  {
+   "award_id": "72ASHA19GR00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHRISTIAN BROTHERS MAJOR SUPERIORS",
+   "status": "ended",
+   "title": "$969,170"
+  },
+  {
+   "award_id": "72ASHA20CA00003",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "CHRISTIAN BROTHERS MAJOR SUPERIORS",
+   "status": "ended",
+   "title": "2020 ASHA COOPERATIVE AGREEMENT CONSTRUCTION PROJECT"
+  },
+  {
+   "award_id": "72ASHA20CA00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "SAMARITAN MEDICAL OUTREACH MINISTRIES, INC.",
+   "status": "ended",
+   "title": "2020 ASHA COOPERATIVE AGREEMENT CONSTRUCTION PROJECT"
+  },
+  {
+   "award_id": "72ASHA20CA00010",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "USA MIDWEST PROVINCE OF THE SOCIETY OF JESUS INC",
+   "status": "ended",
+   "title": "2020 ASHA COOPERATIVE AGREEMENT CONSTRUCTION PROJECT"
+  },
+  {
+   "award_id": "72ASHA20GR00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "LIFENET INTERNATIONAL",
+   "status": "ended",
+   "title": "2020 ASHA GRANT COMMODITIES PROJECT"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -718023.0,
+  "2026": -200.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -718223.0,
+ "office": "USAID DCHA/ASHA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-dcha-asha/",
+ "window": "FY2025-FY2027"
+}

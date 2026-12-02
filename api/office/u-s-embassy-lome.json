@@ -1,0 +1,97 @@
+{
+ "awards": 65,
+ "currently_funded": 0,
+ "data_date": "2026-12-02",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19T04026F0011",
+   "obligated_usd": 17772.97,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT-TASK ORDER-CELLPHONE SERVICES PROVISION-JAN - MARCH 26"
+  },
+  {
+   "award_id": "19T04025F0263",
+   "obligated_usd": 17290.91,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "DT-TASK ORDER-CELLPHONE SERVICES PROVISION-SEPT-OCT 2025"
+  },
+  {
+   "award_id": "STO40022GR0025",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "SUPPLY DRINKING WATER TO THE SCHOOL"
+  },
+  {
+   "award_id": "STO40022GR0027",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF A TRICYCLE AND FARMING EQUIPMENT TO IMPROVE CROP PRODUCTION AND ANIMAL HUSBANDRY"
+  },
+  {
+   "award_id": "STO40022GR0028",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSISTANCE REQUESTED FOR THE PURCHASE OF A TRICYCLE AND TRASH REMOVAL MATERIAL TO PROMOTE CLEAN ENVIRONMENT FOR THE COMMUNITY"
+  },
+  {
+   "award_id": "STO40022GR0029",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF AN ELECTRICITY-POWERED TORREFACTOR TO PROMOTE SOYABEAN PROCESSING INTO OIL AND BYPRODUCTS"
+  },
+  {
+   "award_id": "STO40022GR0030",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF AN ELECTRICAL CEREAL MILL MACHINE AND CONSTRUCTION OF A SHED TO ALLEVIATE FOOD PROCESSING BURDEN FOR WOMEN"
+  },
+  {
+   "award_id": "STO40022GR0031",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PURCHASE OF A CEREAL MILL MACHINE AND CONSTRUCTION OF A SHED TO ALLEVIATE FOOD PROCESSING BURDEN FOR WOMEN"
+  },
+  {
+   "award_id": "STO40022GR0032",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "REHABILITATE A COMMUNITY BOREHOLE TO SUPPLY DRINKING WATER TO THE COMMUNITY"
+  },
+  {
+   "award_id": "STO40022GR0033",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "ASSISTANCE REQUESTED TO PURCHASE A GRINDER AND A TOREFACTOR TO IMPROVE SHEA BUTTER PRODUCTION FOR INCOME GENERATION"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": -192855.51,
+  "2026": 22612.28,
+  "2027": 0.0
+ },
+ "obligated_usd": -170243.23,
+ "office": "U.S. EMBASSY LOME",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lome/",
+ "window": "FY2025-FY2027"
+}
