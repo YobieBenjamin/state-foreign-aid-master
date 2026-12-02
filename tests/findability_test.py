@@ -39,12 +39,12 @@ def FIXTURE(res):
                      ["Department of State", "Agency for International Development"][i % 4 == 0],
                      ["BUREAU OF GLOBAL HEALTH SECURITY", "USAID/KENYA", "BUREAU OF POPULATION, REFUGEES, AND MIGRATION"][i % 3],
                      ["Health", "Humanitarian Assistance", "Democracy, Human Rights, and Governance"][i % 3],
-                     1e6 * (i + 1), 4e5 * (i + 1), 6e5 * (i + 1)))
+                     1e6 * (i + 1), 4e5 * (i + 1), 6e5 * (i + 1), -5e4 * (i % 4 == 1)))
     con = duckdb.connect()
     con.execute("""CREATE TABLE t (award_key VARCHAR, award_id VARCHAR, title VARCHAR, recipient VARCHAR, countries VARCHAR, n_countries INT,
                    origin VARCHAR, status VARCHAR, currently_funded BOOLEAN, administered_by VARCHAR, awarding_office VARCHAR, sector VARCHAR,
-                   obligated_since_fy_from_usd DOUBLE, obligated_fy2025_usd DOUBLE, obligated_fy2026_usd DOUBLE)""")
-    con.executemany("INSERT INTO t VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", rows)
+                   obligated_since_fy_from_usd DOUBLE, obligated_fy2025_usd DOUBLE, obligated_fy2026_usd DOUBLE, deobligated_usd DOUBLE)""")
+    con.executemany("INSERT INTO t VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", rows)
     con.execute(f"COPY t TO '{res / 'state_awards.parquet'}' (FORMAT parquet)")
     (res / "stats.json").write_text(json.dumps({"built_utc": "2026-12-01 09:00", "window": "FY2025-FY2026 (transactions from 2024-10-01)",
                                                 "awards": 40, "currently_funded_awards": 26, "former_usaid_awards": 20, "obligated_in_window_usd": 8.2e8, "countries": 4}))
@@ -142,6 +142,27 @@ for f in sorted((tmp / "api" / "country").glob("*.json")):
     if abs(sum(cd_["obligated_by_fy_usd"].values()) - (cd_["obligated_usd"] or 0)) > 1:
         bad.append(f"{f.name}: {cd_['obligated_usd']} vs {sum(cd_['obligated_by_fy_usd'].values())}")
 ok("country pages: amount = sum of its yearly rows", not bad, bad[:5])
+# deobligations named in the sentence; awards covering other countries listed but not in the total
+bad, seen = [], 0
+for f in sorted((tmp / "api" / "country").glob("*.json")):
+    cd_ = json.loads(f.read_text())
+    html = (tmp / cd_["page"][len(base):] / "index.html").read_text()
+    d = cd_["deobligated_single_country_usd"]
+    if d and f"net of {F.money(-d)} in deobligations" not in html:
+        bad.append(f"{f.name}: deobligations not stated")
+    if cd_["awards_covering_other_countries"]:
+        seen += 1
+        if "Largest awards that also cover other countries (not in the total above)" not in html:
+            bad.append(f"{f.name}: multi-country awards not listed")
+ok(f"country pages: deobligations stated, multi-country awards listed ({seen} pages with them)", not bad and seen, bad[:5])
+hub = (tmp / "aid" / "index.html").read_text()
+st_ = json.loads((tmp / "results" / "stats.json").read_text())
+ok("hub title gives the award count; both country numbers are labelled",
+   f"{F.count(st_['awards'])} foreign-aid awards since FY" in hub and "Countries and territories with awards" in hub
+   and "Countries with pages (three or more awards)" in hub)
+txt = " ".join(re.sub(r"<[^>]+>", " ", (tmp / f).read_text()) for f in pages)
+plur = sorted(set(re.findall(r"(?<![\d.,$])\b1 (?:are|awards|countries|years|agencies|offices|areas)\b", txt)))
+ok("number agreement: no '1 are' / '1 awards'", not plur, plur)
 # before the first data build is published: hub and methodology only, and the checks still pass
 empty = Path(tempfile.mkdtemp(prefix="findability_empty_"))
 for f in ("index.html", "site.config.json"):
