@@ -19,6 +19,9 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 
 - Amounts are obligations in nominal U.S. dollars from USAspending.gov, in the window shown.
 - Country totals add only awards for that country alone; awards that cover several countries are listed and counted on each country page but are not in its total.
+- Page-load count: each page loads one image from hits.sh (open source) that counts page loads (not people;
+  bots included) and shows the site total; the image request sends hits.sh the visitor's IP address. The site sets
+  no cookies. Per-day counts: https://hits.sh/yobiebenjamin.github.io/state-foreign-aid-master/
 
 ## Pages and JSON (static, no JavaScript needed)
 
