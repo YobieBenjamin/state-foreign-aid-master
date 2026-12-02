@@ -279,6 +279,9 @@ Cite USAspending.gov as the underlying source (see {base}aid/methodology/).
 
 - Amounts are obligations in nominal U.S. dollars from USAspending.gov, in the window shown.
 - Country totals add only awards for that country alone; awards that cover several countries are listed and counted on each country page but are not in its total.
+- Page-load count: each page loads one image from hits.sh (open source) that counts page loads (not people;
+  bots included) and shows the site total; the image request sends hits.sh the visitor's IP address. The site sets
+  no cookies. Per-day counts: https://hits.sh/yobiebenjamin.github.io/state-foreign-aid-master/
 
 ## Pages and JSON (static, no JavaScript needed)
 
@@ -309,6 +312,7 @@ def main():
                                 "Free, open, searchable database of the foreign-aid awards the U.S. Department of State funds and administers, "
                                 "including the former USAID awards, linked to the USAID project database.",
                                 {**hub, "path": "", "dataset": hub.get("dataset") or {"temporalCoverage": "2025/..", "keywords": ["Department of State", "foreign aid"]}}))
+    F.update_hits(root / "index.html", site)     # the page-load counter image at the bottom of the footer
     sums = F.write_site(root, site, pages, head, full)
     kinds = {}
     for p in pages:

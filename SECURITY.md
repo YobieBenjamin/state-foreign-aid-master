@@ -35,8 +35,10 @@ The State Foreign Aid Explorer always loads its data from its own `results/` fol
   without the owner's review and approval.
 - Main branch and release tags protected against force-push and deletion.
 - Automated builds may only use GitHub's own actions; their write access is limited to publishing results.
-- The website sends no data anywhere and loads nothing from other sites except the open-source database engine's
-  extension fallback; a Content-Security-Policy blocks injected scripts and outside data.
+- The website sends no search data anywhere and loads nothing from other sites except the open-source database engine's
+  extension fallback and one page-load counter image per page from `https://hits.sh` (open source; it receives the
+  visitor's IP address and browser details, as any image request does, and no referrer; see README, “Page-load
+  count”); a Content-Security-Policy blocks injected scripts and outside data.
 - Downloaded source spreadsheets are parsed with protection against malicious XML.
 
 ## Generated pages for search engines
@@ -44,7 +46,7 @@ The State Foreign Aid Explorer always loads its data from its own `results/` fol
 The static pages under `aid/`, the JSON under `api/`, the sitemaps, `robots.txt` and `llms.txt` are generated
 from `results/` by a workflow. `findability-manifest.txt` lists the SHA-256 of every generated file and carries a
 build-provenance attestation (`gh attestation verify findability-manifest.txt --repo YobieBenjamin/state-foreign-aid-master`,
-then `sha256sum -c findability-manifest.txt`). The pages contain no script and a strict Content-Security-Policy.
+then `sha256sum -c findability-manifest.txt`). The pages contain no script and a strict Content-Security-Policy (images from the site itself and `https://hits.sh` only).
 The IndexNow key and the Google and Bing verification tokens in `site.config.json` are public by design.
 
 ## Reporting a problem

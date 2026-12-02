@@ -139,6 +139,16 @@ From the latest build ([`results/REPORT.md`](results/REPORT.md); numbers change 
 U.S. Government records are public domain. The health-agreement table is compiled by **KFF**; it is reproduced for
 research with attribution — check [KFF's terms](https://www.kff.org/terms-of-use/) before reusing it elsewhere.
 
+### Page-load count
+
+Each page, the app and every static page, loads one small image from [hits.sh](https://hits.sh/), an open-source hit
+counter ([github.com/silentsoft/hits](https://github.com/silentsoft/hits)), at the very bottom of the page. Each
+load of the image adds one to this site's count, and the image shows the site's running total. It counts page loads,
+not people, and bots are included; it loads with the page, so every page load is counted. Like any image request, it sends hits.sh the visitor's IP address and browser details; the image is
+requested without a referrer. The site sets no cookies and runs no analytics script. The per-day counts are public
+at https://hits.sh/yobiebenjamin.github.io/state-foreign-aid-master/. The counter is set in `site.config.json`
+(`hits`); an empty value removes the image and `https://hits.sh` from the Content-Security-Policy.
+
 ## 8. Known problems, limitations and risks
 
 ### 8.1 Defects in the current build
