@@ -1,9 +1,9 @@
 {
  "agency": "Department of State (USAID record)",
- "awards": 5933,
- "currently_funded": 597,
- "data_date": "2026-12-02",
- "former_usaid": 5933,
+ "awards": 5934,
+ "currently_funded": 596,
+ "data_date": "2026-12-07",
+ "former_usaid": 5934,
  "largest_awards": [
   {
    "award_id": "7200EE22IO00002",
@@ -87,11 +87,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 12365336735.42,
+  "2025": 12366686735.42,
   "2026": 1332121716.73,
   "2027": 3317155.62
  },
- "obligated_usd": 13700775607.77,
+ "obligated_usd": 13702125607.77,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state-usaid-record/",
  "window": "FY2025-FY2027"
 }

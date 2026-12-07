@@ -1,7 +1,7 @@
 {
  "awards": 42,
- "currently_funded": 6,
- "data_date": "2026-12-02",
+ "currently_funded": 5,
+ "data_date": "2026-12-07",
  "former_usaid": 42,
  "largest_awards": [
   {
@@ -73,7 +73,7 @@
    "obligated_usd": 600000.0,
    "origin": "Former USAID award",
    "recipient": "ARD, INC.",
-   "status": "active",
+   "status": "ended",
    "title": "THE PURPOSE OF THE FOREST-PLUS 3"
   },
   {

@@ -1,6 +1,6 @@
 {
  "base_url": "https://yobiebenjamin.github.io/state-foreign-aid-master/",
- "data_date": "2026-12-02",
+ "data_date": "2026-12-07",
  "data_published": true,
  "patterns": {
   "agency": "aid/agency/<agency>/  ·  api/agency/<agency>.json",
@@ -10,19 +10,19 @@
   "program area": "aid/sector/<sector>/  ·  api/sector/<sector>.json"
  },
  "stats": {
-  "active_awards": 2187,
+  "active_awards": 2177,
   "awards": 14844,
   "awards_linked_to_usaid_projects": 3217,
-  "built_utc": "2026-12-02 03:11",
+  "built_utc": "2026-12-07 22:59",
   "countries": 190,
-  "currently_funded_awards": 1779,
-  "ended_early_signals": 1972,
+  "currently_funded_awards": 1769,
+  "ended_early_signals": 1973,
   "foreign_aid_accounts": 31,
   "former_usaid_awards": 6028,
-  "former_usaid_awards_active": 822,
+  "former_usaid_awards_active": 821,
   "funding_notices": 0,
   "health_compact_rows": 36,
-  "obligated_currently_funded_usd": 23670121557.36,
+  "obligated_currently_funded_usd": 23640318464.56,
   "obligated_fy2025_usd": 18240066942.98,
   "obligated_fy2026_usd": 18887154684.45,
   "obligated_fy2027_usd": 12600138.87,
@@ -30,7 +30,7 @@
   "obligated_since_transfer_usd": 22609454129.72,
   "sources_missing_this_run": "none",
   "state_awards": 8816,
-  "state_awards_with_inferred_usaid_predecessor": 801,
+  "state_awards_with_inferred_usaid_predecessor": 791,
   "window": "FY2025-FY2027 (transactions from 2024-10-01)"
  }
 }

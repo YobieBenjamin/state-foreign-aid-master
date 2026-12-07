@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-07",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "SGH10024GR0038",
+   "obligated_usd": -800.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "COMPLETION OF CHPS CENTER AT KWAMETTA"
+  },
+  {
+   "award_id": "SGH10024GR0039",
+   "obligated_usd": -1000.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PROVISION OF SCHOOL FURNITURE AND REPAIR OF WOODEN WINDOWS IN MAMPONG AKWAPEM"
+  },
+  {
+   "award_id": "SGH10024GR0042",
+   "obligated_usd": -2200.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "COMPLETION OF NURSES QUARTERS IN AHUDA BOSO"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": -4000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": -4000.0,
+ "office": "U.S. EMBASSY BERLIN|U.S. EMBASSY ACCRA",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin-u-s-embassy-accra/",
+ "window": "FY2025-FY2027"
+}

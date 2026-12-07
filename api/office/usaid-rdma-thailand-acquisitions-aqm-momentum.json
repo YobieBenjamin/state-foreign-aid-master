@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 1,
+ "data_date": "2026-12-07",
+ "former_usaid": 3,
+ "largest_awards": [
+  {
+   "award_id": "72048624M00001",
+   "obligated_usd": 4000000.0,
+   "origin": "Former USAID award",
+   "recipient": "DAI GLOBAL LLC",
+   "status": "active",
+   "title": "ASEAN USAID PARTNERSHIP PROGRAM"
+  },
+  {
+   "award_id": "72044023C00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "NELSON ENVIRONMENTAL REMEDIATION USA LTD",
+   "status": "active",
+   "title": "THE USAID_VIETNAM TREATMENT FOR DIOXIN REMEDIATION AT THE BIEN HOA AIRBASE AREA PHASE I (TREATMENT-PHASE I) ACTIVITY"
+  },
+  {
+   "award_id": "72048623F00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "ME&A, INC.",
+   "status": "active",
+   "title": "USAID/RDMA MEL FOR PROGRAM CYCLE MANAGEMENT SUPPORT (MEL4PCM)"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 0.0,
+  "2026": 4000000.0,
+  "2027": 0.0
+ },
+ "obligated_usd": 4000000.0,
+ "office": "USAID/RDMA/THAILAND|ACQUISITIONS - AQM MOMENTUM",
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rdma-thailand-acquisitions-aqm-momentum/",
+ "window": "FY2025-FY2027"
+}

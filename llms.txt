@@ -2,17 +2,17 @@
 
 > Free, open database of the foreign-aid awards funded or administered by the U.S. Department of State, including
 > the former USAID awards State took over, built from the USAspending.gov award archive and linked to the USAID
-> Project Master Database. Data of 2026-12-02.
+> Project Master Database. Data of 2026-12-07.
 
 ## Key figures (generated from the data)
 
-- Awards: 14,844; currently funded: 1,779; former USAID awards: 6,028
+- Awards: 14,844; currently funded: 1,769; former USAID awards: 6,028
 - Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
-- Pages: 164 countries, 2 agencies, 265 awarding offices, 265 program areas
+- Pages: 164 countries, 2 agencies, 267 awarding offices, 265 program areas
 
 ## How to cite
 
-Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-02), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
+Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-07), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
 Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/).
 
 ## Read before quoting a number

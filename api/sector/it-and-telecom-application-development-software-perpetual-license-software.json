@@ -1,7 +1,7 @@
 {
  "awards": 100,
- "currently_funded": 20,
- "data_date": "2026-12-02",
+ "currently_funded": 19,
+ "data_date": "2026-12-07",
  "former_usaid": 77,
  "largest_awards": [
   {
@@ -41,7 +41,7 @@
    "obligated_usd": 3599307.61,
    "origin": "State award",
    "recipient": "CGI FEDERAL INC.",
-   "status": "active",
+   "status": "ended",
    "title": "MS DYNAMIC DEVELOPMENT IMAC: PROCURING PROFESSIONAL SERVICES FOR IMPLEMENTING THE FOLLOWING INTEGRATED PRODUCT TEAMS (IPTS) SOLUTIONS: INTERAGENCY AGREEMENTS (IAA) LETTERS OF AGREE"
   },
   {

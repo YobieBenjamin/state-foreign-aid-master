@@ -2,8 +2,8 @@
  "awards": 9,
  "awards_covering_other_countries": 0,
  "country": "Cuba",
- "currently_funded": 6,
- "data_date": "2026-12-02",
+ "currently_funded": 5,
+ "data_date": "2026-12-07",
  "deobligated_single_country_usd": -541410.5,
  "former_usaid": 3,
  "largest_awards": [
@@ -28,7 +28,7 @@
    "obligated_usd": 9000000.0,
    "origin": "State award",
    "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
-   "status": "active",
+   "status": "ended",
    "title": "HURRICANE-AFFECTED HOUSEHOLDS IN EASTERN CUBA MEET THEIR IMMEDIATE BASIC NEEDS WITH DIGNITY"
   },
   {

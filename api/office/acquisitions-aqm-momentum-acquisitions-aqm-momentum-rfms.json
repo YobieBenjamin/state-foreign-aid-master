@@ -1,7 +1,7 @@
 {
- "awards": 6,
- "currently_funded": 2,
- "data_date": "2026-12-02",
+ "awards": 5,
+ "currently_funded": 1,
+ "data_date": "2026-12-07",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -13,12 +13,12 @@
    "title": "P25 TELECOMMUNICATIONS TRAINING AND WORKSHOP REPAIR TOOLS AS A DONATION TO THE GOVERNMENT OF MEXICO"
   },
   {
-   "award_id": "19AQMR24C5005",
-   "obligated_usd": 685054.85,
+   "award_id": "19AQMR25F5002",
+   "obligated_usd": 584671.42,
    "origin": "State award",
-   "recipient": "ASSOCIATION OF CERTIFIED ANTI-MONEY LAUNDERING SPECIALISTS, LLC",
-   "status": "active",
-   "title": "CERTIFIED ANTI-MONEY LAUNDERING SPECIALIST (CAMS) BOOTCAMP TRAINING AND CERTIFICATION IN MEXICO"
+   "recipient": "ALUTIIQ CAREER VENTURES LLC",
+   "status": "ended",
+   "title": "DELIVERY OF INVESTIGATIONS AND ANALYSIS TRAINING TO GOV OF MEXICO OFFICIALS BY QUALIFIED INSTRUCTORS"
   },
   {
    "award_id": "19AQMR24F5009",
@@ -43,22 +43,14 @@
    "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
    "status": "ended",
    "title": "JUSTICE OPERATORS KEY PERFORMANCE INDICATORS (JOKPI) SOLUTION"
-  },
-  {
-   "award_id": "19AQMR23F5012",
-   "obligated_usd": -71347.22,
-   "origin": "State award",
-   "recipient": "ALUTIIQ ESSENTIAL SERVICES LLC",
-   "status": "ended",
-   "title": "IT EQUIPMENT FOR GENETICS DATABASE (CODIS) PROJECT - MEXICO CITY, MEXICO"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 688293.47,
-  "2026": 3807712.66,
+  "2025": 872505.01,
+  "2026": 3594464.91,
   "2027": 0.0
  },
- "obligated_usd": 4496006.13,
+ "obligated_usd": 4466969.92,
  "office": "ACQUISITIONS - AQM MOMENTUM|ACQUISITIONS – AQM MOMENTUM RFMS",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-acquisitions-aqm-momentum-rfms/",
  "window": "FY2025-FY2027"

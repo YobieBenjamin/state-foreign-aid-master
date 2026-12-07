@@ -1,25 +1,9 @@
 {
- "awards": 15,
- "currently_funded": 6,
- "data_date": "2026-12-02",
- "former_usaid": 15,
+ "awards": 11,
+ "currently_funded": 4,
+ "data_date": "2026-12-07",
+ "former_usaid": 11,
  "largest_awards": [
-  {
-   "award_id": "7200AA24N00001",
-   "obligated_usd": 43928778.38,
-   "origin": "Former USAID award",
-   "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-   "status": "active",
-   "title": "THE TASK ORDER IS AWARDED FOR THE IMPLEMENTATION OF THE USAID/BHA PROGRAM ENTITLED BUREAU FOR HUMANITARIAN ASSISTANCE SUPPORT CONTRACT (BHASC)"
-  },
-  {
-   "award_id": "7200AA24F00004",
-   "obligated_usd": 31277080.21,
-   "origin": "Former USAID award",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
-   "status": "active",
-   "title": "REFS/CEIC/INFRASTRUCTURE (I):  NEW TASK ORDER (TO) CALLED \"PARTNERSHIP FOR GLOBAL INFRASTRUCTURE AND INVESTMENT (PGI) FUND TASK ORDER\""
-  },
   {
    "award_id": "7200AA24F00007",
    "obligated_usd": 11315745.0,
@@ -27,6 +11,14 @@
    "recipient": "CHEMONICS INTERNATIONAL, INC.",
    "status": "active",
    "title": "THIS REQ IS TO ESTABLISH A NEW TO UNDER THE OASIS IDIQ FOR THE FEWS NET 8 KNOWLEDGE BASE"
+  },
+  {
+   "award_id": "7200AA24C00095",
+   "obligated_usd": 9456610.0,
+   "origin": "Former USAID award",
+   "recipient": "FAMILY HEALTH INTERNATIONAL",
+   "status": "active",
+   "title": "QUALIFYING, TESTING, ISSUING PROJECT (QTI)"
   },
   {
    "award_id": "7200AA22M00009",
@@ -53,12 +45,12 @@
    "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN DUBAI, UAE"
   },
   {
-   "award_id": "7200AA25F00004",
-   "obligated_usd": 500000.0,
+   "award_id": "7200AA22C00045",
+   "obligated_usd": 491500.0,
    "origin": "Former USAID award",
-   "recipient": "BLUMONT GLOBAL DEVELOPMENT, INC.",
-   "status": "active",
-   "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE SERVICES FOR USAID/OTI TO SUPPORT U"
+   "recipient": "CEVA AIR & OCEAN USA INC",
+   "status": "ended",
+   "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
   },
   {
    "award_id": "7200AA22C00047",
@@ -69,28 +61,36 @@
    "title": "THE PURPOSE OF THE USAID INVESTMENTS IN DEVELOPING ENERGY ASSETS (IDEA) ACTIVITY IS TO IMPROVE REGIONAL ENERGY SUPPLY SECURITY, RELIABILITY AND EFFICIENCY THROUGH SUPPORTING INVEST"
   },
   {
-   "award_id": "7200AA19D00028",
+   "award_id": "7200AA21M00005",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
-   "recipient": "RESEARCH TRIANGLE INSTITUTE",
-   "status": "unknown",
-   "title": "ENERGY IDIQ"
+   "recipient": "ENCOMPASS LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THE GLOBAL WATERS COMMUNICATION AND KNOWLEDGE MANAGEMENT II TASK ORDER IS TO PROVIDE USAID WITH COMMUNICATION AND KNOWLEDGE MANAGEMENT SERVICES TO SUPPORT THE US GLO"
   },
   {
-   "award_id": "7200AA21D00008",
+   "award_id": "7200AA23A00003",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "recipient": "SPARTAN RELIEF SUPPLIES LIMITED",
    "status": "unknown",
-   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
+   "title": "SPARTAN RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS, KITCHEN SETS, AQUATABS"
+  },
+  {
+   "award_id": "7200AA23A00007",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "VISHAL METAL INDUSTRIES",
+   "status": "unknown",
+   "title": "VISHAL- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 72043012.66,
-  "2026": 21222359.83,
+  "2025": 25117344.28,
+  "2026": 2390279.62,
   "2027": 0.0
  },
- "obligated_usd": 93265372.49,
+ "obligated_usd": 27507623.9,
  "office": "USAID M/OAA|ACQUISITIONS - AQM MOMENTUM",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/",
  "window": "FY2025-FY2027"

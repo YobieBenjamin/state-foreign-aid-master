@@ -1,7 +1,7 @@
 {
  "awards": 21,
- "currently_funded": 2,
- "data_date": "2026-12-02",
+ "currently_funded": 1,
+ "data_date": "2026-12-07",
  "former_usaid": 5,
  "largest_awards": [
   {
@@ -73,7 +73,7 @@
    "obligated_usd": 12909.24,
    "origin": "State award",
    "recipient": "J.PEREZ ENTERPRISES, INC.",
-   "status": "active",
+   "status": "ended",
    "title": "INL-G MRI I VU - JANITORIAL SERVICES - VU BLDG AT ICE VU"
   },
   {
