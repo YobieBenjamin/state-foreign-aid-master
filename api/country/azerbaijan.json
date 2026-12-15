@@ -1,15 +1,23 @@
 {
- "awards": 47,
+ "awards": 48,
  "awards_covering_other_countries": 0,
  "country": "Azerbaijan",
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -450989.85,
  "former_usaid": 3,
  "largest_awards": [
   {
    "award_id": "19GE5026F0005",
    "obligated_usd": 348067.55,
+   "origin": "State award",
+   "recipient": "MEQA SIGORTA ASC",
+   "status": "ended",
+   "title": "LES HEALTH INSURANCE BAKU"
+  },
+  {
+   "award_id": "19GE5026F0451",
+   "obligated_usd": 124107.37,
    "origin": "State award",
    "recipient": "MEQA SIGORTA ASC",
    "status": "ended",
@@ -78,22 +86,14 @@
    "recipient": "INDIVIDUAL RECIPIENT",
    "status": "active",
    "title": "DESCRIPTION MASKED FOR PII PURPOSES"
-  },
-  {
-   "award_id": "19GE5025F0239",
-   "obligated_usd": 324.87,
-   "origin": "State award",
-   "recipient": "MEQA SIGORTA ASC",
-   "status": "ended",
-   "title": "HEALTH INSURANCE BAKU"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 471650.24,
-  "2026": -16167.01,
-  "2027": 0.0
+  "2026": 107731.18,
+  "2027": 209.18
  },
- "obligated_usd": 455483.23,
+ "obligated_usd": 579590.6,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/azerbaijan/",
  "window": "FY2025-FY2027"
 }

@@ -1,7 +1,7 @@
 {
- "awards": 39,
+ "awards": 40,
  "currently_funded": 10,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 6,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 10152953.63,
-  "2026": 86507424.41,
+  "2026": 86525992.21,
   "2027": 125184.0
  },
- "obligated_usd": 96785562.04,
+ "obligated_usd": 96804129.84,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-software-as-a-servic/",
  "sector": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
  "window": "FY2025-FY2027"

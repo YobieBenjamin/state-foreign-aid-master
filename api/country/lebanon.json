@@ -1,10 +1,10 @@
 {
- "awards": 164,
+ "awards": 173,
  "awards_covering_other_countries": 2,
  "country": "Lebanon",
  "currently_funded": 29,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -61410178.41,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -61419862.85,
  "former_usaid": 44,
  "largest_awards": [
   {
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 293764413.64,
-  "2026": 438458023.43,
-  "2027": -2500000.0
+  "2026": 438843399.24,
+  "2027": -2507574.6
  },
- "obligated_usd": 729722437.07,
+ "obligated_usd": 730100238.28,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/lebanon/",
  "window": "FY2025-FY2027"
 }

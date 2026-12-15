@@ -1,7 +1,7 @@
 {
- "awards": 100,
+ "awards": 106,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 12,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 229481.25,
-  "2026": 656869.0,
-  "2027": 0.0
+  "2026": 705460.15,
+  "2027": 3000.0
  },
- "obligated_usd": 886350.25,
+ "obligated_usd": 937941.4,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-end-user-help-desk-tier-1-2-workspace-print-output-productivity-t-x/",
  "sector": "IT AND TELECOM - END USER: HELP DESK;TIER 1-2,WORKSPACE,PRINT,OUTPUT,PRODUCTIVITY TOOLS (HW/PERP SW)",
  "window": "FY2025-FY2027"

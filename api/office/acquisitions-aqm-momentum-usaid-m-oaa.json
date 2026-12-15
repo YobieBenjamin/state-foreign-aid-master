@@ -1,8 +1,8 @@
 {
- "awards": 13,
- "currently_funded": 4,
- "data_date": "2026-12-07",
- "former_usaid": 13,
+ "awards": 14,
+ "currently_funded": 6,
+ "data_date": "2026-12-15",
+ "former_usaid": 14,
  "largest_awards": [
   {
    "award_id": "7200AA24F00008",
@@ -29,12 +29,28 @@
    "title": "REFS/CEIC/INFRASTRUCTURE (I):  NEW TASK ORDER (TO) CALLED \"PARTNERSHIP FOR GLOBAL INFRASTRUCTURE AND INVESTMENT (PGI) FUND TASK ORDER\""
   },
   {
+   "award_id": "7200AA24F00007",
+   "obligated_usd": 11315745.0,
+   "origin": "Former USAID award",
+   "recipient": "CHEMONICS INTERNATIONAL, INC.",
+   "status": "active",
+   "title": "THIS REQ IS TO ESTABLISH A NEW TO UNDER THE OASIS IDIQ FOR THE FEWS NET 8 KNOWLEDGE BASE"
+  },
+  {
    "award_id": "7200AA25F00004",
    "obligated_usd": 500000.0,
    "origin": "Former USAID award",
    "recipient": "BLUMONT GLOBAL DEVELOPMENT, INC.",
    "status": "active",
    "title": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE SERVICES FOR USAID/OTI TO SUPPORT U"
+  },
+  {
+   "award_id": "7200AA22C00047",
+   "obligated_usd": 200000.0,
+   "origin": "Former USAID award",
+   "recipient": "BLACK & VEATCH SPECIAL PROJECTS CORP.",
+   "status": "active",
+   "title": "THE PURPOSE OF THE USAID INVESTMENTS IN DEVELOPING ENERGY ASSETS (IDEA) ACTIVITY IS TO IMPROVE REGIONAL ENERGY SUPPLY SECURITY, RELIABILITY AND EFFICIENCY THROUGH SUPPORTING INVEST"
   },
   {
    "award_id": "7200AA19D00028",
@@ -67,30 +83,14 @@
    "recipient": "PRIYANKA INDIA PVT LTD",
    "status": "unknown",
    "title": "PRIYANKA- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
-  },
-  {
-   "award_id": "7200AA23A00004",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
-   "status": "unknown",
-   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
-  },
-  {
-   "award_id": "7200AA23A00005",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "BUSINESS CONNECT L3C",
-   "status": "unknown",
-   "title": "BUSINESS CONNECT- BLANKET PURCHASE AGREEMENT FOR AQUATABS"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 90904248.38,
+  "2025": 102419993.38,
   "2026": 29234809.21,
   "2027": 0.0
  },
- "obligated_usd": 120139057.59,
+ "obligated_usd": 131654802.59,
  "office": "ACQUISITIONS - AQM MOMENTUM|USAID M/OAA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-m-oaa/",
  "window": "FY2025-FY2027"

@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 3,
+ "data_date": "2026-12-15",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19GE5025P0152",
+   "obligated_usd": 4016777.88,
+   "origin": "State award",
+   "recipient": "EDUARDONO S.A.S",
+   "status": "active",
+   "title": "INTERCEPTORS, INL"
+  },
+  {
+   "award_id": "191NLE24C0021",
+   "obligated_usd": 2234086.88,
+   "origin": "State award",
+   "recipient": "SAFE BOATS INTERNATIONAL LLC",
+   "status": "active",
+   "title": "NEW CONTRACT IN THE AMOUNT OF $6,679,766"
+  },
+  {
+   "award_id": "191NLE26C0055",
+   "obligated_usd": 49509.6,
+   "origin": "State award",
+   "recipient": "SAFE BOATS INTERNATIONAL LLC",
+   "status": "active",
+   "title": "INL COLOMBIA SAFEBOAT ASSESSMENTS AND REPAIRS"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 5070776.79,
+  "2026": 1229597.57,
+  "2027": 0.0
+ },
+ "obligated_usd": 6300374.36,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/small-craft/",
+ "sector": "SMALL CRAFT",
+ "window": "FY2025-FY2027"
+}

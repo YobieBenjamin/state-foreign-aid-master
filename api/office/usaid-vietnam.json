@@ -1,7 +1,7 @@
 {
  "awards": 28,
- "currently_funded": 4,
- "data_date": "2026-12-07",
+ "currently_funded": 3,
+ "data_date": "2026-12-15",
  "former_usaid": 28,
  "largest_awards": [
   {
@@ -73,7 +73,7 @@
    "obligated_usd": 376076.0,
    "origin": "Former USAID award",
    "recipient": "LIFE SOCIAL ENTERPRISE COMPANY LIMITED",
-   "status": "active",
+   "status": "ended",
    "title": "\"USAID SUSTAINABLE COMMUNITY AIDS LEADERSHIP AND EMPOWERMENT - SCALE\" ACTIVITY"
   },
   {

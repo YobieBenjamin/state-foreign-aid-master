@@ -1,9 +1,9 @@
 {
- "awards": 63,
+ "awards": 64,
  "awards_covering_other_countries": 0,
  "country": "Burkina Faso",
- "currently_funded": 4,
- "data_date": "2026-12-07",
+ "currently_funded": 5,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -1516833.81,
  "former_usaid": 21,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 39878809.52,
-  "2026": 88332762.31,
+  "2026": 88486244.57,
   "2027": -41733.34
  },
- "obligated_usd": 128169838.49,
+ "obligated_usd": 128323320.75,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/burkina-faso/",
  "window": "FY2025-FY2027"
 }

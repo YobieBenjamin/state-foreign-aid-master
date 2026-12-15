@@ -1,7 +1,7 @@
 {
- "awards": 20,
- "currently_funded": 5,
- "data_date": "2026-12-07",
+ "awards": 19,
+ "currently_funded": 4,
+ "data_date": "2026-12-15",
  "former_usaid": 5,
  "largest_awards": [
   {
@@ -45,14 +45,6 @@
    "title": "PRM SUPPORT SERVICES"
   },
   {
-   "award_id": "19AQMM26F7278",
-   "obligated_usd": 912799.0,
-   "origin": "State award",
-   "recipient": "GUIDEHOUSE LLP",
-   "status": "active",
-   "title": "VIPER MODERNIZATION"
-  },
-  {
    "award_id": "191NLE26P0032",
    "obligated_usd": 424340.65,
    "origin": "State award",
@@ -83,14 +75,22 @@
    "recipient": "TSYMMETRY INC",
    "status": "ended",
    "title": "COP CNP - 2024 FOR INL BOGOTA COLUMBIA"
+  },
+  {
+   "award_id": "19ES6023P0445",
+   "obligated_usd": 19950.0,
+   "origin": "State award",
+   "recipient": "TECH CITY S.A. DE C.V.",
+   "status": "ended",
+   "title": "IT MAINTENANCE SUPPORT"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 58851972.75,
-  "2026": 60259095.68,
+  "2026": 59346296.68,
   "2027": 0.0
  },
- "obligated_usd": 119111068.43,
+ "obligated_usd": 118198269.43,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-business-application-application-development-support-services-lab/",
  "sector": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
  "window": "FY2025-FY2027"

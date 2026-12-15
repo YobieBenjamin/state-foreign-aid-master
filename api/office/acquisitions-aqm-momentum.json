@@ -1,7 +1,7 @@
 {
- "awards": 1077,
- "currently_funded": 168,
- "data_date": "2026-12-07",
+ "awards": 1091,
+ "currently_funded": 173,
+ "data_date": "2026-12-15",
  "former_usaid": 1,
  "largest_awards": [
   {
@@ -86,11 +86,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 1644626749.24,
-  "2026": 1131256931.33,
-  "2027": -3555143.64
+  "2025": 1653626749.24,
+  "2026": 1242614699.77,
+  "2027": -1675143.64
  },
- "obligated_usd": 2772328536.93,
+ "obligated_usd": 2894566305.37,
  "office": "ACQUISITIONS - AQM MOMENTUM",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum/",
  "window": "FY2025-FY2027"

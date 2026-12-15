@@ -1,7 +1,7 @@
 {
- "awards": 6,
+ "awards": 7,
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -19,6 +19,14 @@
    "recipient": "ARYA OMNITALK RADIO TRUNKING SERVICES PRIVATE LIMITED",
    "status": "active",
    "title": "E&E TRUNKED DIGITAL RADIO SERVICES"
+  },
+  {
+   "award_id": "191N6526F1338",
+   "obligated_usd": 16225.49,
+   "origin": "State award",
+   "recipient": "BAJAJ ALLIANZ GENERAL INSURANCE COMPANY LIMITED",
+   "status": "ended",
+   "title": "GLOBAL MEDICAL COVERAGE"
   },
   {
    "award_id": "SIN65022GR0066",
@@ -55,10 +63,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 0.0,
-  "2026": -74339.12,
+  "2026": -58113.63,
   "2027": 0.0
  },
- "obligated_usd": -74339.12,
+ "obligated_usd": -58113.63,
  "office": "U.S.  EMBASSY NEW DELHI",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-new-delhi/",
  "window": "FY2025-FY2027"

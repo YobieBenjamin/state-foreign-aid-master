@@ -1,7 +1,7 @@
 {
- "awards": 19,
+ "awards": 23,
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -21,6 +21,14 @@
    "title": "CONSERVATION OF THE ROMAN IMPERIAL (2ND-CENTURY A"
   },
   {
+   "award_id": "19J01026P1555",
+   "obligated_usd": 80820.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HOUSEKEEPING SERVICES FOR ATA FACILITIES AT JIPTC AND SBTC"
+  },
+  {
    "award_id": "19J01025P1096",
    "obligated_usd": 47810.73,
    "origin": "State award",
@@ -37,6 +45,30 @@
    "title": "IPHONES"
   },
   {
+   "award_id": "19J01026P1651",
+   "obligated_usd": 29889.27,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "POST AMMAN - FY26 MISSION-WIDE GRATUITIES ORDER"
+  },
+  {
+   "award_id": "19J01026P1610",
+   "obligated_usd": 18567.8,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "IT SERVICES"
+  },
+  {
+   "award_id": "19J01026P1482",
+   "obligated_usd": 18000.0,
+   "origin": "State award",
+   "recipient": "JORDAN MOBILE TELEPHONE SERVICES",
+   "status": "ended",
+   "title": "MICROWAVE INTERNET SERVICE"
+  },
+  {
    "award_id": "19J01025F0300",
    "obligated_usd": 16907.34,
    "origin": "State award",
@@ -51,46 +83,14 @@
    "recipient": "DONE BY NATIVE LLC",
    "status": "ended",
    "title": "ARABIC LANGUAGE SESSIONS - PROG, CONS, RSO, RSU & ICASS"
-  },
-  {
-   "award_id": "19J01025F0027",
-   "obligated_usd": 14634.75,
-   "origin": "State award",
-   "recipient": "AL-NISR AL-ARABI INSURANCE",
-   "status": "ended",
-   "title": "LIFE INSURANCE/ STATE- PP25-26-1-2"
-  },
-  {
-   "award_id": "19J01025F0009",
-   "obligated_usd": 11132.58,
-   "origin": "State award",
-   "recipient": "AL-NISR AL-ARABI INSURANCE",
-   "status": "ended",
-   "title": "LIFE INSURANCE / STATE - PP22, 23 AND 24"
-  },
-  {
-   "award_id": "19J01025F0129",
-   "obligated_usd": 1548.02,
-   "origin": "State award",
-   "recipient": "JORDAN MODERN OIL & FUEL SERVICES LTD. CO.",
-   "status": "ended",
-   "title": "SUPPLY HIGH GRADE OIL (DIESEL) FOR EMBASSY PRM RES-MAY2025"
-  },
-  {
-   "award_id": "19J01025F0050",
-   "obligated_usd": 1536.02,
-   "origin": "State award",
-   "recipient": "JORDAN MODERN OIL & FUEL SERVICES LTD. CO.",
-   "status": "ended",
-   "title": "SUPPLING HIGH GRADE OIL (DIESEL) FOR PRM RESIDENTS -MAR 2025"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 1672817.74,
-  "2026": 274129.05,
+  "2026": 421406.12,
   "2027": 0.0
  },
- "obligated_usd": 1946946.79,
+ "obligated_usd": 2094223.86,
  "office": "U.S. EMBASSY AMMAN",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-amman/",
  "window": "FY2025-FY2027"

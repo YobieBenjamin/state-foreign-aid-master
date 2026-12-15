@@ -1,9 +1,17 @@
 {
- "awards": 79,
- "currently_funded": 4,
- "data_date": "2026-12-07",
+ "awards": 80,
+ "currently_funded": 5,
+ "data_date": "2026-12-15",
  "former_usaid": 31,
  "largest_awards": [
+  {
+   "award_id": "19AQMM26F1566",
+   "obligated_usd": 36226325.0,
+   "origin": "State award",
+   "recipient": "MAKWA GLOBAL SECURITY SOLUTIONS, LLC",
+   "status": "active",
+   "title": "ATA STAFFING OVERSEAS"
+  },
   {
    "award_id": "19AQMM22F3916",
    "obligated_usd": 22826713.42,
@@ -75,22 +83,14 @@
    "recipient": "SINCERUS GLOBAL SOLUTIONS INC.",
    "status": "ended",
    "title": "GPOI CAPACITY BUILDING ASSISTANCE IN CHAD"
-  },
-  {
-   "award_id": "19AQMM23F2864",
-   "obligated_usd": 698921.0,
-   "origin": "State award",
-   "recipient": "PAE GOVERNMENT SERVICES, INC.",
-   "status": "ended",
-   "title": "BENIN FAB FOUNDATIONAL"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 86486878.89,
-  "2026": -36264389.43,
+  "2026": -38064.43,
   "2027": -1125282.86
  },
- "obligated_usd": 49097206.6,
+ "obligated_usd": 85323531.6,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-other/",
  "sector": "EDUCATION/TRAINING- OTHER",
  "window": "FY2025-FY2027"

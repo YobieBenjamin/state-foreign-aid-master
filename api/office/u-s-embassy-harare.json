@@ -1,7 +1,7 @@
 {
- "awards": 17,
+ "awards": 18,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -19,6 +19,14 @@
    "recipient": "ECONET WIRELESS PVT LTD",
    "status": "ended",
    "title": "HARARE DTO ECONET AUGUST 2026 - SEPTEMBER 2026"
+  },
+  {
+   "award_id": "19Z11526F0061",
+   "obligated_usd": 19400.0,
+   "origin": "State award",
+   "recipient": "ECONET WIRELESS PVT LTD",
+   "status": "ended",
+   "title": "HARARE DTO ECONET OCTOBER 2026 - NOVEMBER 2026"
   },
   {
    "award_id": "19Z11525F0108",
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "active",
    "title": "FY23 ECA AMBASSADOR'S FUND FOR CULTURAL PRESERVATION AFCP  PRESERVATION OF THE ANCIENT SAN-ROCK-ART IN THE MATOBO"
-  },
-  {
-   "award_id": "SZI15023GR0032",
-   "obligated_usd": 0.0,
-   "origin": "State award",
-   "recipient": "LEGAL RESOURCES FOUNDATION (LRF)",
-   "status": "ended",
-   "title": "THE PROJECT SEEKS TO AID THE ADVANCEMENT OF HUMAN RIGHTS AND GOOD GOVERNANCE IN ZIMBABWE THROUGH IMPROVED ACCESS TO JUSTICE, GOOD GOVERNANCE, AND ACTIVE AND INFORMED CITIZEN PARTIC"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 49184.5,
-  "2026": 59036.23,
+  "2026": 78436.23,
   "2027": 0.0
  },
- "obligated_usd": 108220.73,
+ "obligated_usd": 127620.73,
  "office": "U.S. EMBASSY HARARE",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-harare/",
  "window": "FY2025-FY2027"

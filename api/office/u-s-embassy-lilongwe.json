@@ -1,9 +1,17 @@
 {
- "awards": 43,
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "awards": 45,
+ "currently_funded": 1,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
+  {
+   "award_id": "19M16026F0040",
+   "obligated_usd": 213633.34,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "LES MEDICAL INSURANCE FOR STATE DEC 1 2026 - MAY 31 30 2027"
+  },
   {
    "award_id": "19M16025F0026",
    "obligated_usd": 108056.2,
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "ALPHA CHAPENDAMA PACK-OUT TO LUSAKA, ZAMBIA"
-  },
-  {
-   "award_id": "19M16025P0109",
-   "obligated_usd": 23483.5,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "ended",
-   "title": "VXP-949 MOTOROLA RADIOS - USAID"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 488368.69,
-  "2026": -2988.18,
+  "2026": 226761.55,
   "2027": 0.0
  },
- "obligated_usd": 485380.51,
+ "obligated_usd": 715130.24,
  "office": "U.S. EMBASSY LILONGWE",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-lilongwe/",
  "window": "FY2025-FY2027"

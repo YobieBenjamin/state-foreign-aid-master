@@ -1,9 +1,17 @@
 {
- "awards": 12,
+ "awards": 13,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
+  {
+   "award_id": "19BG3026P1221",
+   "obligated_usd": 48301.58,
+   "origin": "State award",
+   "recipient": "GRAMEENPHONE LTD",
+   "status": "ended",
+   "title": "DT: GP CELLPHONE SERVICES CONT"
+  },
   {
    "award_id": "19BG3026P0122",
    "obligated_usd": 36226.19,
@@ -75,22 +83,14 @@
    "recipient": "AMERICAN LIFE INSURANCE COMPANY",
    "status": "ended",
    "title": "LIFE INSURANCE SERVICE"
-  },
-  {
-   "award_id": "19BG3025F0029",
-   "obligated_usd": 14074.28,
-   "origin": "State award",
-   "recipient": "AMERICAN LIFE INSURANCE COMPANY",
-   "status": "ended",
-   "title": "LES GROUP LIFE INSURANCE SERVICE"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 48449.57,
-  "2026": 108678.57,
+  "2026": 156980.15,
   "2027": 0.0
  },
- "obligated_usd": 157128.14,
+ "obligated_usd": 205429.72,
  "office": "U.S. EMBASSY DHAKA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dhaka/",
  "window": "FY2025-FY2027"

@@ -1,7 +1,7 @@
 {
- "awards": 22,
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "awards": 24,
+ "currently_funded": 1,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -77,20 +77,20 @@
    "title": "ICASS - MAME NDELLA DECOMMISSIONING OF THE CENTRAL AC"
   },
   {
-   "award_id": "19SG2025F0484",
-   "obligated_usd": 24510.64,
+   "award_id": "19SG2026F0473",
+   "obligated_usd": 26514.33,
    "origin": "State award",
-   "recipient": "CAPTOURS SARL",
-   "status": "ended",
-   "title": "MULTIPLE TASK ORDER FOR SCHOOL BUS 2025-2026 FOR CONS MCC ICASS CDC PRM"
+   "recipient": "SONATEL SA",
+   "status": "active",
+   "title": "USFA-ORANGE TASK ORDER MOBILE PHONE SERV SEPT26- FEB 2027"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 290247.61,
-  "2026": 336779.65,
+  "2026": 379176.94,
   "2027": 0.0
  },
- "obligated_usd": 627027.26,
+ "obligated_usd": 669424.55,
  "office": "U.S. EMBASSY DAKAR",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-dakar/",
  "window": "FY2025-FY2027"

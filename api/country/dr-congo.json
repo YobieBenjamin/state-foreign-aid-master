@@ -1,9 +1,9 @@
 {
- "awards": 169,
+ "awards": 170,
  "awards_covering_other_countries": 2,
  "country": "DR Congo",
  "currently_funded": 35,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -35385478.15,
  "former_usaid": 97,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 84684169.9,
-  "2026": 2307274929.25,
+  "2026": 2307290759.25,
   "2027": 0.0
  },
- "obligated_usd": 2391959099.15,
+ "obligated_usd": 2391974929.15,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/dr-congo/",
  "window": "FY2025-FY2027"
 }

@@ -1,7 +1,7 @@
 {
  "awards": 209,
  "currently_funded": 28,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 1630789287.36,
-  "2026": 713032969.27,
+  "2026": 712131784.27,
   "2027": -2500000.0
  },
- "obligated_usd": 2341322256.63,
+ "obligated_usd": 2340421071.63,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/contributions-to-international-organizations-for-overseas-assistance/",
  "sector": "CONTRIBUTIONS TO INTERNATIONAL ORGANIZATIONS FOR OVERSEAS ASSISTANCE",
  "window": "FY2025-FY2027"

@@ -1,7 +1,7 @@
 {
- "awards": 13,
+ "awards": 14,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -27,6 +27,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 01/01/2026 TO 06/30/2026"
+  },
+  {
+   "award_id": "19TD5526P0038",
+   "obligated_usd": 40204.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST - TRUSTEE FEE YEAR ENDING MARCH 31, 2025"
   },
   {
    "award_id": "19TD5525P0396",
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "ACTUARIAL FEES (TATIL) - HR"
-  },
-  {
-   "award_id": "19TD5521P0066",
-   "obligated_usd": 0.0,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "active",
-   "title": "CELL PHONE SERVICES FOR ALL AGENCIES"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 226991.29,
-  "2026": 181083.12,
+  "2026": 221287.61,
   "2027": 0.0
  },
- "obligated_usd": 408074.41,
+ "obligated_usd": 448278.9,
  "office": "U.S. EMBASSY PORT OF SPAIN",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-port-of-spain/",
  "window": "FY2025-FY2027"

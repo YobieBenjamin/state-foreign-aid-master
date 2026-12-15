@@ -1,7 +1,7 @@
 {
- "awards": 30,
+ "awards": 31,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 3418933.07,
-  "2026": 1499701.7,
+  "2026": 1515531.7,
   "2027": 0.0
  },
- "obligated_usd": 4918634.77,
+ "obligated_usd": 4934464.77,
  "office": "U.S.EMBASSY KINSHASA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kinshasa/",
  "window": "FY2025-FY2027"

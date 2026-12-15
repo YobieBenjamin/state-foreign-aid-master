@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19ES6025P0705",
+   "obligated_usd": 26098.71,
+   "origin": "State award",
+   "recipient": "TECHNOLOGY AND SERVICES SOLUTIONS S.A. DE C.V.",
+   "status": "ended",
+   "title": "FIRE ALARM REPAIRS"
+  },
+  {
+   "award_id": "19EC7525P0167",
+   "obligated_usd": 10837.6,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR14902966: BODY CAMS FOR JUDICIAL SECURITY | ECUADOR"
+  },
+  {
+   "award_id": "19GE5021P0148",
+   "obligated_usd": -12050.5,
+   "origin": "State award",
+   "recipient": "PREMIER MARKETING & DISTRIBUTION LIMITED",
+   "status": "ended",
+   "title": "SIMFOX PRO STUDENT SOFTWARE LICENSES AND ADDITIONAL MACHINES COMPATIBILITIES, AND MAINTENANCE PACKAGE"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 34058.45,
+  "2026": -9172.64,
+  "2027": 0.0
+ },
+ "obligated_usd": 24885.81,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/inspection-alarm-signal-and-security-detection-systems/",
+ "sector": "INSPECTION- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+ "window": "FY2025-FY2027"
+}

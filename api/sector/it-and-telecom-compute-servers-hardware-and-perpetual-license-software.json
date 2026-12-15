@@ -1,7 +1,7 @@
 {
- "awards": 47,
+ "awards": 51,
  "currently_funded": 3,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 8,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 4455806.04,
-  "2026": 5685689.98,
+  "2026": 5785529.03,
   "2027": 52713.41
  },
- "obligated_usd": 10194209.43,
+ "obligated_usd": 10294048.48,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-servers-hardware-and-perpetual-license-software/",
  "sector": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

@@ -1,9 +1,9 @@
 {
- "awards": 8,
+ "awards": 9,
  "awards_covering_other_countries": 0,
  "country": "Suriname",
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "currently_funded": 1,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -1177374.0,
  "former_usaid": 1,
  "largest_awards": [
@@ -22,6 +22,14 @@
    "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
    "status": "ended",
    "title": "FIRST OPTION YEAR HEALTH INSURANCE FOR LE STAFF AT U"
+  },
+  {
+   "award_id": "19GE5026F0498",
+   "obligated_usd": 182442.52,
+   "origin": "State award",
+   "recipient": "NV SURINAAMSE ASSURANTIE MAATSCHAPPIJ SELF RELIANCE",
+   "status": "active",
+   "title": "OPTION YEAR HEALTH INSURANCE FOR LE STAFF AT U"
   },
   {
    "award_id": "191NLE25F0023",
@@ -74,10 +82,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 696649.23,
-  "2026": -1164747.34,
+  "2026": -982304.82,
   "2027": 0.0
  },
- "obligated_usd": -468098.11,
+ "obligated_usd": -285655.59,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/suriname/",
  "window": "FY2025-FY2027"
 }

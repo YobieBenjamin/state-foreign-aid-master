@@ -1,9 +1,9 @@
 {
  "awards": 89,
- "awards_covering_other_countries": 3,
+ "awards_covering_other_countries": 4,
  "country": "Morocco",
  "currently_funded": 8,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -2765171.55,
  "former_usaid": 22,
  "largest_awards": [
@@ -89,11 +89,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 28323437.31,
+  "2025": 28199437.31,
   "2026": 881154.15,
   "2027": 0.0
  },
- "obligated_usd": 29204591.46,
+ "obligated_usd": 29080591.46,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/morocco/",
  "window": "FY2025-FY2027"
 }

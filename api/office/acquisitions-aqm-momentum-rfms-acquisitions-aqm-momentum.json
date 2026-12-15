@@ -1,7 +1,7 @@
 {
- "awards": 3,
+ "awards": 4,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -11,6 +11,14 @@
    "recipient": "ASSOCIATION OF CERTIFIED ANTI-MONEY LAUNDERING SPECIALISTS, LLC",
    "status": "active",
    "title": "CERTIFIED ANTI-MONEY LAUNDERING SPECIALIST (CAMS) BOOTCAMP TRAINING AND CERTIFICATION IN MEXICO"
+  },
+  {
+   "award_id": "19AQMR24F5009",
+   "obligated_usd": 113053.17,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "ended",
+   "title": "CONSTRUCTION MATERIALS FOR SEMAR"
   },
   {
    "award_id": "19AQMR22D5001",
@@ -30,11 +38,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 613707.63,
+  "2025": 726760.8,
   "2026": 0.0,
   "2027": 0.0
  },
- "obligated_usd": 613707.63,
+ "obligated_usd": 726760.8,
  "office": "ACQUISITIONS – AQM MOMENTUM RFMS|ACQUISITIONS - AQM MOMENTUM",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-rfms-acquisitions-aqm-momentum/",
  "window": "FY2025-FY2027"

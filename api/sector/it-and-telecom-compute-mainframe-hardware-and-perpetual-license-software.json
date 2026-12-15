@@ -1,7 +1,7 @@
 {
- "awards": 49,
+ "awards": 50,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 13,
  "largest_awards": [
   {
@@ -27,6 +27,14 @@
    "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
    "status": "ended",
    "title": "37/ESAND/IT EQUIPMENT FOR ANTIDRUG PROSPECTIVE/0926"
+  },
+  {
+   "award_id": "19GT5026P0776",
+   "obligated_usd": 202723.92,
+   "origin": "State award",
+   "recipient": "KAY KAY LLC",
+   "status": "ended",
+   "title": "INL-G BORDER SECURITY REGULAR PASSPORT READERS"
   },
   {
    "award_id": "19GT5026C0012",
@@ -75,22 +83,14 @@
    "recipient": "PROJECT SERVICES INTERNATIONAL CORPORATION, INC",
    "status": "ended",
    "title": "IN23MX66- IT EQUIPMENT FOR OAXACA FGE"
-  },
-  {
-   "award_id": "19C01525P0126",
-   "obligated_usd": 80992.97,
-   "origin": "State award",
-   "recipient": "INTELLIGENT SYSTEMS DIVISION SAS",
-   "status": "ended",
-   "title": "48/ COMPUTERS, TABLETS AND SCANNERS DIRAN SIU/0925"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 656706.2,
-  "2026": 1443414.96,
+  "2026": 1646138.88,
   "2027": 0.0
  },
- "obligated_usd": 2100121.16,
+ "obligated_usd": 2302845.08,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-compute-mainframe-hardware-and-perpetual-license-software/",
  "sector": "IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

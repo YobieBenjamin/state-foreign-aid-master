@@ -1,8 +1,8 @@
 {
- "awards": 50,
+ "awards": 49,
  "currently_funded": 14,
- "data_date": "2026-12-07",
- "former_usaid": 50,
+ "data_date": "2026-12-15",
+ "former_usaid": 49,
  "largest_awards": [
   {
    "award_id": "72069625F00002",
@@ -86,11 +86,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 94401275.3,
+  "2025": 93093144.3,
   "2026": 25444521.0,
   "2027": 0.0
  },
- "obligated_usd": 119845796.3,
+ "obligated_usd": 118537665.3,
  "office": "USAID/RWANDA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-rwanda/",
  "window": "FY2025-FY2027"

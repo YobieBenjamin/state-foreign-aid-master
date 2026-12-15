@@ -1,9 +1,17 @@
 {
- "awards": 78,
- "currently_funded": 6,
- "data_date": "2026-12-07",
+ "awards": 83,
+ "currently_funded": 9,
+ "data_date": "2026-12-15",
  "former_usaid": 1,
  "largest_awards": [
+  {
+   "award_id": "19GE5026F0449",
+   "obligated_usd": 5934649.28,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "active",
+   "title": "1ST OPTION YEAR - STATE, LES  HEALTH IN"
+  },
   {
    "award_id": "19GE5026F0431",
    "obligated_usd": 2015518.5,
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "HEALTH INSURANCE SERVICES"
-  },
-  {
-   "award_id": "19C02025F0746",
-   "obligated_usd": 420307.46,
-   "origin": "State award",
-   "recipient": "PAN AMERICAN LIFE DE COLOMBIA COMPANIA DE SEGUROS S A",
-   "status": "ended",
-   "title": "INL HEALTH INSURANCE 04/20/2025-03/28/2026"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 8558143.73,
-  "2026": 7448196.05,
-  "2027": 0.0
+  "2026": 13919044.87,
+  "2027": 209.18
  },
- "obligated_usd": 16006339.78,
+ "obligated_usd": 22477397.78,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-health-insurance-programs/",
  "sector": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
  "window": "FY2025-FY2027"

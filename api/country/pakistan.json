@@ -1,9 +1,9 @@
 {
- "awards": 111,
+ "awards": 113,
  "awards_covering_other_countries": 0,
  "country": "Pakistan",
- "currently_funded": 14,
- "data_date": "2026-12-07",
+ "currently_funded": 15,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -6493609.01,
  "former_usaid": 50,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 60107457.18,
-  "2026": 23822879.39,
+  "2026": 24349986.59,
   "2027": 0.0
  },
- "obligated_usd": 83930336.57,
+ "obligated_usd": 84457443.77,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/pakistan/",
  "window": "FY2025-FY2027"
 }

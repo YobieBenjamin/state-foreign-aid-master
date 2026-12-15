@@ -1,7 +1,7 @@
 {
  "awards": 35,
- "currently_funded": 1,
- "data_date": "2026-12-07",
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
  "former_usaid": 21,
  "largest_awards": [
   {
@@ -65,7 +65,7 @@
    "obligated_usd": 25810.0,
    "origin": "State award",
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "active",
+   "status": "ended",
    "title": "INL 1930"
   },
   {

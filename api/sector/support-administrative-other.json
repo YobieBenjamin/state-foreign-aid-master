@@ -1,7 +1,7 @@
 {
- "awards": 106,
- "currently_funded": 9,
- "data_date": "2026-12-07",
+ "awards": 105,
+ "currently_funded": 8,
+ "data_date": "2026-12-15",
  "former_usaid": 53,
  "largest_awards": [
   {
@@ -61,14 +61,6 @@
    "title": "REQUIREMENT FOR PROGRAM SUPPORT SERVICES AT THE ILEA FACILITY IN ROSWELL, NM"
   },
   {
-   "award_id": "19AQMM26F0862",
-   "obligated_usd": 1967535.0,
-   "origin": "State award",
-   "recipient": "DELOITTE CONSULTING LLP",
-   "status": "active",
-   "title": "ADVANCED MANAGEMENT, ANALYTICS, AND MODERNIZATION SUPPORT"
-  },
-  {
    "award_id": "191NLE26F7025",
    "obligated_usd": 365726.38,
    "origin": "State award",
@@ -83,14 +75,22 @@
    "recipient": "THE MIL CORPORATION",
    "status": "ended",
    "title": "CONTRACTOR SUPPORT STAFF FOR PRM IOM TRAVEL LOAN PROGRAM"
+  },
+  {
+   "award_id": "19EC7525P0906",
+   "obligated_usd": 120000.0,
+   "origin": "State award",
+   "recipient": "AVP. SISTEMAS S.A.",
+   "status": "ended",
+   "title": "RENEWAL OF INSEYETS ONLINE PRO UFED PA FOR C4I2 ENP"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 48238693.85,
-  "2026": 49002442.51,
+  "2026": 47034907.51,
   "2027": 261.5
  },
- "obligated_usd": 97241397.86,
+ "obligated_usd": 95273862.86,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-other/",
  "sector": "SUPPORT- ADMINISTRATIVE: OTHER",
  "window": "FY2025-FY2027"

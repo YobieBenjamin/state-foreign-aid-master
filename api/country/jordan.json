@@ -1,11 +1,11 @@
 {
- "awards": 170,
+ "awards": 176,
  "awards_covering_other_countries": 3,
  "country": "Jordan",
  "currently_funded": 22,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -22480265.63,
- "former_usaid": 88,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -22500377.63,
+ "former_usaid": 89,
  "largest_awards": [
   {
    "award_id": "SPRMCO24VC0133",
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 153894883.83,
-  "2026": 75792302.21,
+  "2026": 75919467.28,
   "2027": 0.0
  },
- "obligated_usd": 229687186.04,
+ "obligated_usd": 229814351.11,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/jordan/",
  "window": "FY2025-FY2027"
 }

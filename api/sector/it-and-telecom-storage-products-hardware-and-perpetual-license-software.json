@@ -1,17 +1,9 @@
 {
- "awards": 13,
- "currently_funded": 2,
- "data_date": "2026-12-07",
+ "awards": 10,
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
  "former_usaid": 5,
  "largest_awards": [
-  {
-   "award_id": "19AQMM26F1055",
-   "obligated_usd": 475635.56,
-   "origin": "State award",
-   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
-   "status": "active",
-   "title": "OKTA RENEWAL FY 2026"
-  },
   {
    "award_id": "19C01525P0013",
    "obligated_usd": 78137.16,
@@ -27,22 +19,6 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "03162526002  HARDWARE & SERVER SIU PROGRAM"
-  },
-  {
-   "award_id": "19AQMM26F1388",
-   "obligated_usd": 54719.46,
-   "origin": "State award",
-   "recipient": "ALVAREZ LLC",
-   "status": "active",
-   "title": "DTCXFEE BARRACUDA RENEWAL (FY 2026)"
-  },
-  {
-   "award_id": "19AQMM26F1561",
-   "obligated_usd": 22310.0,
-   "origin": "State award",
-   "recipient": "FCN, INC.",
-   "status": "ended",
-   "title": "---------- COMMENTS:   DIVISION/BUREAU: F/FAO O LOCATION/POST NAME: WASHDC/HST O OFFICE SYMBOL:  F/FAO/MEA/FACTS O ORG CODE:  011940 O ADMIN POC:  MAYA SMITH O TECHNICAL POC:  MAYA"
   },
   {
    "award_id": "19ES6024P0923",
@@ -83,14 +59,38 @@
    "recipient": "COUNTERTRADE PRODUCTS, INC.",
    "status": "ended",
    "title": "NEW MONITORS PER QUOTE#: B-513086 DETAILS MANUFACTURER MFG# DESCRIPTION QUANTITY PRICE TOTAL DELL210-BBCL DELL P2725H 27IN MONITOR [47QTCA18D008H] USAIDSTANDARD CONFIGURATION 20 $3"
+  },
+  {
+   "award_id": "72061324P00027",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "PURCHASE OF IT EQUIPMENT - USAID/ZIMBABWE"
+  },
+  {
+   "award_id": "72049224P00107",
+   "obligated_usd": -3000.37,
+   "origin": "Former USAID award",
+   "recipient": "COUNTERTRADE PRODUCTS, INC.",
+   "status": "ended",
+   "title": "EOFY 2024: APC SMART UPS 3000VA (120V) SMX3000RML2U"
+  },
+  {
+   "award_id": "72011524P00018",
+   "obligated_usd": -10136.0,
+   "origin": "Former USAID award",
+   "recipient": "INTELLECTECHS INC",
+   "status": "ended",
+   "title": "TO UPGRADE MEMORIES FOR DELL LAPTOPS MISSION WIDE"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 65829.83,
-  "2026": 608622.79,
+  "2026": 55957.77,
   "2027": 0.0
  },
- "obligated_usd": 674452.62,
+ "obligated_usd": 121787.6,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-storage-products-hardware-and-perpetual-license-software/",
  "sector": "IT AND TELECOM - STORAGE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

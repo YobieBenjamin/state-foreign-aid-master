@@ -1,7 +1,7 @@
 {
- "awards": 103,
+ "awards": 104,
  "currently_funded": 4,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 1044541.66,
-  "2026": 55854207.65,
+  "2026": 55834095.65,
   "2027": 0.0
  },
- "obligated_usd": 56898749.31,
+ "obligated_usd": 56878637.31,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/overseas-refugee-assistance-program-for-middle-east-and-north-africa-program/",
  "sector": "OVERSEAS REFUGEE ASSISTANCE PROGRAM FOR MIDDLE EAST AND NORTH AFRICA PROGRAM",
  "window": "FY2025-FY2027"

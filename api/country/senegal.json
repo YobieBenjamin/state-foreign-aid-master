@@ -1,9 +1,9 @@
 {
- "awards": 108,
+ "awards": 110,
  "awards_covering_other_countries": 1,
  "country": "Senegal",
- "currently_funded": 6,
- "data_date": "2026-12-07",
+ "currently_funded": 7,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -4211190.97,
  "former_usaid": 62,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 22503064.09,
-  "2026": 1643418.18,
+  "2026": 1685815.47,
   "2027": 243753.6
  },
- "obligated_usd": 24390235.87,
+ "obligated_usd": 24432633.16,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/senegal/",
  "window": "FY2025-FY2027"
 }

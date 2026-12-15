@@ -1,10 +1,10 @@
 {
- "awards": 103,
+ "awards": 106,
  "awards_covering_other_countries": 2,
  "country": "Panama",
  "currently_funded": 13,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -16426611.04,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -16430497.13,
  "former_usaid": 2,
  "largest_awards": [
   {
@@ -89,11 +89,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 1601386.44,
-  "2026": 13079743.78,
+  "2025": 1615114.44,
+  "2026": 13141283.03,
   "2027": 0.0
  },
- "obligated_usd": 14681130.22,
+ "obligated_usd": 14756397.47,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/panama/",
  "window": "FY2025-FY2027"
 }

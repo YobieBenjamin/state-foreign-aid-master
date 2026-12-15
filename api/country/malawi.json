@@ -1,9 +1,9 @@
 {
- "awards": 170,
+ "awards": 172,
  "awards_covering_other_countries": 1,
  "country": "Malawi",
- "currently_funded": 16,
- "data_date": "2026-12-07",
+ "currently_funded": 17,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -9076941.94,
  "former_usaid": 115,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 75953439.14,
-  "2026": 33552785.82,
+  "2026": 33782535.55,
   "2027": 0.0
  },
- "obligated_usd": 109506224.96,
+ "obligated_usd": 109735974.69,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/malawi/",
  "window": "FY2025-FY2027"
 }

@@ -1,9 +1,9 @@
 {
- "awards": 131,
- "awards_covering_other_countries": 3,
+ "awards": 135,
+ "awards_covering_other_countries": 4,
  "country": "Philippines",
- "currently_funded": 15,
- "data_date": "2026-12-07",
+ "currently_funded": 16,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -19499543.27,
  "former_usaid": 78,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 32499280.15,
-  "2026": 39268756.49,
+  "2026": 40093990.79,
   "2027": 0.0
  },
- "obligated_usd": 71768036.64,
+ "obligated_usd": 72593270.94,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/philippines/",
  "window": "FY2025-FY2027"
 }

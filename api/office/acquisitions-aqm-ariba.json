@@ -1,7 +1,7 @@
 {
- "awards": 223,
+ "awards": 234,
  "currently_funded": 5,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": -20345.93,
-  "2026": 86318741.2,
+  "2026": 86442338.12,
   "2027": 0.0
  },
- "obligated_usd": 86298395.27,
+ "obligated_usd": 86421992.19,
  "office": "ACQUISITIONS - AQM ARIBA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-ariba/",
  "window": "FY2025-FY2027"

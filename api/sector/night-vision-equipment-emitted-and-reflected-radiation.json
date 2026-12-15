@@ -1,7 +1,7 @@
 {
- "awards": 5,
+ "awards": 6,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -35,6 +35,14 @@
    "recipient": "ATLANTIC DIVING SUPPLY, INC.",
    "status": "ended",
    "title": "CONTRACT TO PROVIDE NIGHT VISION SPARE PARTS OF COLOMBIA"
+  },
+  {
+   "award_id": "191NLE21P0042",
+   "obligated_usd": 0.0,
+   "origin": "State award",
+   "recipient": "TAC2 GLOBAL LLC",
+   "status": "ended",
+   "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $194,983"
   },
   {
    "award_id": "191NLE20P0041",

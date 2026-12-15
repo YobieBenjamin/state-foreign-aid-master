@@ -1,12 +1,12 @@
 {
  "awards": 6,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 4,
  "largest_awards": [
   {
    "award_id": "SAQMMA17F1780",
-   "obligated_usd": 11889901.56,
+   "obligated_usd": 11888229.43,
    "origin": "State award",
    "recipient": "TSYMMETRY INC",
    "status": "ended",
@@ -55,10 +55,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 4626651.92,
-  "2026": 7257849.95,
+  "2026": 7256177.82,
   "2027": 0.0
  },
- "obligated_usd": 11884501.87,
+ "obligated_usd": 11882829.74,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-facility-operation-and-maintenance/",
  "sector": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
  "window": "FY2025-FY2027"

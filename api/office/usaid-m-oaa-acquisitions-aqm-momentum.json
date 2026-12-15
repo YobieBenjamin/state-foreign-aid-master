@@ -1,17 +1,9 @@
 {
- "awards": 11,
- "currently_funded": 4,
- "data_date": "2026-12-07",
- "former_usaid": 11,
+ "awards": 10,
+ "currently_funded": 2,
+ "data_date": "2026-12-15",
+ "former_usaid": 10,
  "largest_awards": [
-  {
-   "award_id": "7200AA24F00007",
-   "obligated_usd": 11315745.0,
-   "origin": "Former USAID award",
-   "recipient": "CHEMONICS INTERNATIONAL, INC.",
-   "status": "active",
-   "title": "THIS REQ IS TO ESTABLISH A NEW TO UNDER THE OASIS IDIQ FOR THE FEWS NET 8 KNOWLEDGE BASE"
-  },
   {
    "award_id": "7200AA24C00095",
    "obligated_usd": 9456610.0,
@@ -53,14 +45,6 @@
    "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
   },
   {
-   "award_id": "7200AA22C00047",
-   "obligated_usd": 200000.0,
-   "origin": "Former USAID award",
-   "recipient": "BLACK & VEATCH SPECIAL PROJECTS CORP.",
-   "status": "active",
-   "title": "THE PURPOSE OF THE USAID INVESTMENTS IN DEVELOPING ENERGY ASSETS (IDEA) ACTIVITY IS TO IMPROVE REGIONAL ENERGY SUPPLY SECURITY, RELIABILITY AND EFFICIENCY THROUGH SUPPORTING INVEST"
-  },
-  {
    "award_id": "7200AA21M00005",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
@@ -77,20 +61,36 @@
    "title": "SPARTAN RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS, KITCHEN SETS, AQUATABS"
   },
   {
+   "award_id": "7200AA23A00005",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "BUSINESS CONNECT L3C",
+   "status": "unknown",
+   "title": "BUSINESS CONNECT- BLANKET PURCHASE AGREEMENT FOR AQUATABS"
+  },
+  {
    "award_id": "7200AA23A00007",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
    "recipient": "VISHAL METAL INDUSTRIES",
    "status": "unknown",
    "title": "VISHAL- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
+  },
+  {
+   "award_id": "7200AA23F00015",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
+   "status": "active",
+   "title": "NEW FEWS NET HUB TASK ORDER WITH AIR"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 25117344.28,
+  "2025": 13601599.28,
   "2026": 2390279.62,
   "2027": 0.0
  },
- "obligated_usd": 27507623.9,
+ "obligated_usd": 15991878.9,
  "office": "USAID M/OAA|ACQUISITIONS - AQM MOMENTUM",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/",
  "window": "FY2025-FY2027"

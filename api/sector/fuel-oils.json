@@ -1,7 +1,7 @@
 {
- "awards": 41,
+ "awards": 49,
  "currently_funded": 0,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 1,
  "largest_awards": [
   {
@@ -61,24 +61,24 @@
    "title": "INL-HNP DIESEL FUEL DELIVERY TO HNP SCHOOL 10K"
   },
   {
-   "award_id": "19UG5026P0096",
-   "obligated_usd": 25575.39,
+   "award_id": "19LE2026F0822",
+   "obligated_usd": 26150.75,
    "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
    "status": "ended",
-   "title": "DIESEL FUEL FOR RESIDENTIAL GENERATOR TOP UP"
+   "title": "GASOLINE"
   },
   {
-   "award_id": "19ML2025P0380",
-   "obligated_usd": 19092.63,
+   "award_id": "19LE2026F0824",
+   "obligated_usd": 26150.75,
    "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
    "status": "ended",
-   "title": "ICASS GASOLINE FOR OFFICIAL VEHICLES"
+   "title": "GASOLINE"
   },
   {
-   "award_id": "19LE2026F0550",
-   "obligated_usd": 18396.37,
+   "award_id": "19LE2026F0825",
+   "obligated_usd": 26150.75,
    "origin": "State award",
    "recipient": "MEDITERRANEAN OIL SHIPPING & TRANSPORT COMPANY (MEDCO) S.A.L.",
    "status": "ended",
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 895075.52,
-  "2026": 33150.57,
-  "2027": 77250.0
+  "2026": 235530.62,
+  "2027": 69675.4
  },
- "obligated_usd": 1005476.09,
+ "obligated_usd": 1200281.54,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/fuel-oils/",
  "sector": "FUEL OILS",
  "window": "FY2025-FY2027"

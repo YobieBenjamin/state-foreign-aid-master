@@ -1,7 +1,7 @@
 {
  "awards": 18,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 13,
  "largest_awards": [
   {
@@ -13,12 +13,12 @@
    "title": "THIS IS A DELIVERY ORDER FOR SOFTWARE SUBSCRIPTION"
   },
   {
-   "award_id": "19AQMM26F1403",
-   "obligated_usd": 18883.24,
+   "award_id": "19AQMM26F1764",
+   "obligated_usd": 18398.96,
    "origin": "State award",
-   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "recipient": "FLYWHEEL DATA LLC",
    "status": "active",
-   "title": "TENABLE SECURITY CENTER SUBSCRIPTION RENEWAL FOR PM/DDTC"
+   "title": "PURCHASE CISCO VTC HARDWARE"
   },
   {
    "award_id": "72061523P00077",
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 82911.22,
-  "2026": 18883.24,
+  "2026": 18398.96,
   "2027": 0.0
  },
- "obligated_usd": 101794.46,
+ "obligated_usd": 101310.18,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-digital-network-products-hardware-and-perpetual-license-s/",
  "sector": "IT AND TELECOM - NETWORK: DIGITAL NETWORK PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

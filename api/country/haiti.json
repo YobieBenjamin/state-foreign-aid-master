@@ -1,9 +1,9 @@
 {
- "awards": 193,
+ "awards": 194,
  "awards_covering_other_countries": 3,
  "country": "Haiti",
  "currently_funded": 44,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -18016100.24,
  "former_usaid": 78,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 124158545.54,
-  "2026": 336326596.67,
+  "2026": 336532312.67,
   "2027": 5846634.69
  },
- "obligated_usd": 466331776.9,
+ "obligated_usd": 466537492.9,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/haiti/",
  "window": "FY2025-FY2027"
 }

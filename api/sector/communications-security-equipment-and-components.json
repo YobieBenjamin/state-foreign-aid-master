@@ -1,7 +1,7 @@
 {
- "awards": 26,
+ "awards": 28,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 4,
  "largest_awards": [
   {
@@ -35,6 +35,14 @@
    "recipient": "GLOBAL SATELLITE ENGINEERING, LLC",
    "status": "ended",
    "title": "48/SIU/GSE TRACKING DEVICES AND PLATFORM/09250926"
+  },
+  {
+   "award_id": "19PM0726F0174",
+   "obligated_usd": 46566.14,
+   "origin": "State award",
+   "recipient": "SOFTWARE INFORMATION RESOURCE CORP.",
+   "status": "ended",
+   "title": "SURVEILLANCE CAMERAS AND MONITORING EQUIPMENT"
   },
   {
    "award_id": "19CM8026F0022",
@@ -75,22 +83,14 @@
    "recipient": "CELLEBRITE INC",
    "status": "ended",
    "title": "PURCHASE ORDER TO PROVIDE READERS AND EXTRACTORS OF FORENSIC INFORMATION FOR MOBILE DEVICES IN SUPPORT OF HONDURAS NATIONAL POLICE"
-  },
-  {
-   "award_id": "191NLE18P0097",
-   "obligated_usd": 0.0,
-   "origin": "State award",
-   "recipient": "CELLEBRITE INC",
-   "status": "ended",
-   "title": "PURCHASE ORDER TO UPGRADE UFED SYSTEMS"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 511513.36,
-  "2026": 189819.69,
+  "2026": 236384.83,
   "2027": 0.0
  },
- "obligated_usd": 701333.05,
+ "obligated_usd": 747898.19,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/communications-security-equipment-and-components/",
  "sector": "COMMUNICATIONS SECURITY EQUIPMENT AND COMPONENTS",
  "window": "FY2025-FY2027"

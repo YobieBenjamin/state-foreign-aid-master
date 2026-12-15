@@ -1,9 +1,9 @@
 {
- "awards": 245,
+ "awards": 247,
  "awards_covering_other_countries": 1,
  "country": "Guatemala",
  "currently_funded": 29,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -24602134.77,
  "former_usaid": 73,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 79668384.02,
-  "2026": 66566428.11,
+  "2026": 66966466.51,
   "2027": 79411.89
  },
- "obligated_usd": 146314224.02,
+ "obligated_usd": 146714262.42,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/guatemala/",
  "window": "FY2025-FY2027"
 }

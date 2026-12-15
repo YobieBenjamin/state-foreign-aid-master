@@ -1,9 +1,9 @@
 {
- "awards": 106,
+ "awards": 107,
  "awards_covering_other_countries": 1,
  "country": "Bangladesh",
  "currently_funded": 9,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -14966904.42,
  "former_usaid": 54,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 80189655.71,
-  "2026": 276680214.1,
+  "2026": 276728515.68,
   "2027": 0.0
  },
- "obligated_usd": 356869869.81,
+ "obligated_usd": 356918171.39,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/bangladesh/",
  "window": "FY2025-FY2027"
 }

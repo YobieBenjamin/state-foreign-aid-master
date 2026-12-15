@@ -1,7 +1,7 @@
 {
- "awards": 1095,
- "currently_funded": 200,
- "data_date": "2026-12-07",
+ "awards": 1105,
+ "currently_funded": 205,
+ "data_date": "2026-12-15",
  "former_usaid": 464,
  "largest_awards": [
   {
@@ -86,11 +86,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 1268088991.9,
-  "2026": 920168725.91,
-  "2027": -2460171.7
+  "2025": 1277088991.9,
+  "2026": 982462098.88,
+  "2027": -580171.7
  },
- "obligated_usd": 2185797546.11,
+ "obligated_usd": 2258970919.08,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-program-management-support/",
  "sector": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
  "window": "FY2025-FY2027"

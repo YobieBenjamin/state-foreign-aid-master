@@ -1,7 +1,7 @@
 {
- "awards": 33,
+ "awards": 34,
  "currently_funded": 3,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 1179753.78,
-  "2026": 730482.14,
+  "2026": 729629.06,
   "2027": 1.36
  },
- "obligated_usd": 1910237.28,
+ "obligated_usd": 1909384.2,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-life-insurance-programs/",
  "sector": "SOCIAL- GOVERNMENT LIFE INSURANCE PROGRAMS",
  "window": "FY2025-FY2027"

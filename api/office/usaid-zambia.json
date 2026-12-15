@@ -1,8 +1,8 @@
 {
- "awards": 33,
+ "awards": 34,
  "currently_funded": 10,
- "data_date": "2026-12-07",
- "former_usaid": 33,
+ "data_date": "2026-12-15",
+ "former_usaid": 34,
  "largest_awards": [
   {
    "award_id": "72061123C00003",
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 49098274.21,
-  "2026": 24622094.54,
+  "2026": 24631437.54,
   "2027": -0.18
  },
- "obligated_usd": 73720368.57,
+ "obligated_usd": 73729711.57,
  "office": "USAID/ZAMBIA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-zambia/",
  "window": "FY2025-FY2027"

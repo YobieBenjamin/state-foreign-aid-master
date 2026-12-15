@@ -1,7 +1,7 @@
 {
- "awards": 21,
- "currently_funded": 1,
- "data_date": "2026-12-07",
+ "awards": 22,
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
  "former_usaid": 5,
  "largest_awards": [
   {
@@ -21,6 +21,14 @@
    "title": "PR15582370: TASKORDER JANITORIAL CONTRACT19C02025D0003 SEPT1/2"
   },
   {
+   "award_id": "19J01026P1555",
+   "obligated_usd": 80820.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "HOUSEKEEPING SERVICES FOR ATA FACILITIES AT JIPTC AND SBTC"
+  },
+  {
    "award_id": "19SF7526P0335",
    "obligated_usd": 40361.03,
    "origin": "State award",
@@ -33,7 +41,7 @@
    "obligated_usd": 38881.32,
    "origin": "State award",
    "recipient": "J.PEREZ ENTERPRISES, INC.",
-   "status": "active",
+   "status": "ended",
    "title": "INL-G MRI VU TAG - TASK ORDER JANITORIAL SERVICES"
   },
   {
@@ -75,22 +83,14 @@
    "recipient": "J.PEREZ ENTERPRISES, INC.",
    "status": "ended",
    "title": "INL-G MRI I VU - JANITORIAL SERVICES - VU BLDG AT ICE VU"
-  },
-  {
-   "award_id": "19GT5025F0121",
-   "obligated_usd": 12458.43,
-   "origin": "State award",
-   "recipient": "J.PEREZ ENTERPRISES, INC.",
-   "status": "ended",
-   "title": "INL-G MRI VU I- TASK ORDER JANITORIAL SERVICES VU BLDG"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 304372.11,
-  "2026": 430634.1,
+  "2026": 511454.1,
   "2027": 0.0
  },
- "obligated_usd": 735006.21,
+ "obligated_usd": 815826.21,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-custodial-janitorial/",
  "sector": "HOUSEKEEPING- CUSTODIAL JANITORIAL",
  "window": "FY2025-FY2027"

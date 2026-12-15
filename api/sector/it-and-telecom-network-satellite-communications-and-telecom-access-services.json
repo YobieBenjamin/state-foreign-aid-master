@@ -1,7 +1,7 @@
 {
- "awards": 89,
+ "awards": 95,
  "currently_funded": 4,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 10,
  "largest_awards": [
   {
@@ -27,6 +27,14 @@
    "recipient": "CELLUCITY (PTY) LTD",
    "status": "ended",
    "title": "STATE PTA MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
+  },
+  {
+   "award_id": "19LE2026F0767",
+   "obligated_usd": 182995.76,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "MOBILE TELECOMMUNICATION SERVICES CONTRACT FOR ONE YEAR 2026-2027"
   },
   {
    "award_id": "19TD5526F0159",
@@ -75,22 +83,14 @@
    "recipient": "TURK TELEKOMUNIKASYON ANONIM SIRKETI",
    "status": "ended",
    "title": "CELLPHONE SERVICES ISTANBUL ALL"
-  },
-  {
-   "award_id": "19SF7525F0249",
-   "obligated_usd": 53490.68,
-   "origin": "State award",
-   "recipient": "CELLUCITY (PTY) LTD",
-   "status": "ended",
-   "title": "STATE DBN MOBILE PHONE CONTRACT BASE YEAR 1 MARCH 25 TO 28 FEB 2026"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 1815795.21,
-  "2026": 1094375.88,
+  "2026": 1397642.42,
   "2027": 0.0
  },
- "obligated_usd": 2910171.09,
+ "obligated_usd": 3213437.63,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-network-satellite-communications-and-telecom-access-services/",
  "sector": "IT AND TELECOM - NETWORK: SATELLITE COMMUNICATIONS AND TELECOM ACCESS SERVICES",
  "window": "FY2025-FY2027"

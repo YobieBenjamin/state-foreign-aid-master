@@ -1,7 +1,7 @@
 {
- "awards": 24,
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "awards": 27,
+ "currently_funded": 3,
+ "data_date": "2026-12-15",
  "former_usaid": 8,
  "largest_awards": [
   {
@@ -11,6 +11,14 @@
    "recipient": "ONE FEDERAL SOLUTION CORPORATION",
    "status": "ended",
    "title": "AWARD OF CONTRACTOR SUPPORT FOR VETTING AND POLYGRAPHING TO STRENGTHEN HAITIAN NATIONAL POLICE (HNP)"
+  },
+  {
+   "award_id": "19AQMM26F1704",
+   "obligated_usd": 813229.56,
+   "origin": "State award",
+   "recipient": "ICOR TECHNOLOGY INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA  T5 EOD ROBOT AND ACCESSORIES"
   },
   {
    "award_id": "19AQMM25F1917",
@@ -69,28 +77,20 @@
    "title": "EQUIPMENT FOR ANTITERRORISM TRAINING  ATA TN24SUSTAINMENTEO01 TUNISIA EO  THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
   },
   {
-   "award_id": "19AQMM25F1800",
-   "obligated_usd": 33508.89,
+   "award_id": "19AQMM26F1559",
+   "obligated_usd": 50813.9,
    "origin": "State award",
-   "recipient": "KATMAI INTEGRATED SOLUTIONS, LLC",
-   "status": "ended",
-   "title": "EQUIPMENT FOR ANTI-TERRORISM TRAINING  ATA PH24TACMED01 PHILIPPINES TACMED  THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
-  },
-  {
-   "award_id": "19C01527P0019",
-   "obligated_usd": 24102.52,
-   "origin": "State award",
-   "recipient": "CUKOLICE LLC",
-   "status": "ended",
-   "title": "45/SILHOUETTE TARGETS FOR JUNGLA OPERATIONAL TRAINING/1026"
+   "recipient": "ICOR TECHNOLOGY INC",
+   "status": "active",
+   "title": "THE PURPOSE OF THIS PR IS TO ORDER LAW ENFORCEMENT TRAINING AIDS FOR DS/ATA"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 2701990.53,
-  "2026": 171876.49,
+  "2026": 1049274.87,
   "2027": 24102.52
  },
- "obligated_usd": 2897969.54,
+ "obligated_usd": 3775367.92,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/training-aids/",
  "sector": "TRAINING AIDS",
  "window": "FY2025-FY2027"

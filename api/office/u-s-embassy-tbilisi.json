@@ -1,7 +1,7 @@
 {
- "awards": 130,
- "currently_funded": 2,
- "data_date": "2026-12-07",
+ "awards": 132,
+ "currently_funded": 4,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -45,6 +45,22 @@
    "title": "TO-EMBASSY LES HEALTH INSURANCE APRIL-MAY 2025(90%EMB)"
   },
   {
+   "award_id": "19GG8026P0479",
+   "obligated_usd": 99650.0,
+   "origin": "State award",
+   "recipient": "POLICY AND MANAGEMENT CONSULTING GROUP LLC",
+   "status": "active",
+   "title": "PD-EVALUATION OF ENGLISH LANGUAGE PROGRAMS IN GEORGIA"
+  },
+  {
+   "award_id": "19GG8026P0470",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR MEDIA, INFORMATION AND SOCIAL RESEARCH",
+   "status": "active",
+   "title": "PDS-FREEDOM OF EXPRESSION NEEDS ASSESSMENT"
+  },
+  {
    "award_id": "19GG8025F0145",
    "obligated_usd": 26685.26,
    "origin": "State award",
@@ -67,30 +83,14 @@
    "recipient": "MAGTICOM, LLC",
    "status": "ended",
    "title": "TASK ORDER FOR CELLULAR PHONE SERVICES FOR MAY- JULY 2026"
-  },
-  {
-   "award_id": "19GG8025F0436",
-   "obligated_usd": 21671.27,
-   "origin": "State award",
-   "recipient": "TBC INSURANCE JSC",
-   "status": "ended",
-   "title": "TO-USAID LES HEALTH INSURANCE JUNE-AUG 15, 2025"
-  },
-  {
-   "award_id": "SGG80025GR0006",
-   "obligated_usd": 20546.52,
-   "origin": "State award",
-   "recipient": "RULE OF LAW CENTER",
-   "status": "ended",
-   "title": "TO INFORM PUBLIC ABOUT THE ACTIVITIES OF LAW ENFORCEMENT BODIES DURING THE ELECTION PERIOD THROUGH MONITORING AND ASSESSING THEIR ACTIONS IN PRE-ELECTION PERIOD , ON THE ELECTION D"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": -1026189.81,
-  "2026": -1214394.76,
+  "2026": -1064744.76,
   "2027": 150000.0
  },
- "obligated_usd": -2090584.57,
+ "obligated_usd": -1940934.57,
  "office": "U.S. EMBASSY TBILISI",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-tbilisi/",
  "window": "FY2025-FY2027"

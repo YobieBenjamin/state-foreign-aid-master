@@ -1,7 +1,7 @@
 {
- "awards": 70,
+ "awards": 71,
  "currently_funded": 6,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 35,
  "largest_awards": [
   {
@@ -35,6 +35,14 @@
    "recipient": "ZEMITEK LLC",
    "status": "active",
    "title": "LPA INSTITUTIONAL SUPPORT SERVICES (LPAISS)"
+  },
+  {
+   "award_id": "19HA7026P0836",
+   "obligated_usd": 205716.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PAP DT CELLPHONES BILLS FROM JULY TO DECEMBER 2026"
   },
   {
    "award_id": "72038323S00001",
@@ -75,22 +83,14 @@
    "recipient": "VODACOM MOCAMBIQUE, S.A.",
    "status": "active",
    "title": "MISSION CELLPHONE SERVICES JAN1-DEC 31 2026 OPTION YEAR 1"
-  },
-  {
-   "award_id": "19HA7026P0215",
-   "obligated_usd": 106769.7,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "active",
-   "title": "DT-CELL PHONE BILLS FOR THE MONTHS OF JANUARY/FEBRUARY/MARCH"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 4891093.04,
-  "2026": 1075930.1,
+  "2026": 1281646.1,
   "2027": 0.0
  },
- "obligated_usd": 5967023.14,
+ "obligated_usd": 6172739.14,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-communications/",
  "sector": "SUPPORT- PROFESSIONAL: COMMUNICATIONS",
  "window": "FY2025-FY2027"

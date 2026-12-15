@@ -1,9 +1,17 @@
 {
- "awards": 10,
+ "awards": 11,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
+  {
+   "award_id": "19UP3026P0823",
+   "obligated_usd": 86128.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR16151831: INL: MOBILE DEVICES UNDER TECHNICAL ASSISTANCE PROJECT"
+  },
   {
    "award_id": "19UP3026P0104",
    "obligated_usd": 38831.36,
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "PR12558926: PEPFAR: PEPFAR: TRANSLATION AND PUBLISHING OF THE BOOK"
-  },
-  {
-   "award_id": "19UP3024F0271",
-   "obligated_usd": -16451.13,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "ended",
-   "title": "INDIVIDUAL LANGUAGE CLASSES (STANDARD): 09/01-10-31/2024"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 51892.62,
-  "2026": 62686.48,
+  "2026": 148814.85,
   "2027": 0.0
  },
- "obligated_usd": 114579.1,
+ "obligated_usd": 200707.47,
  "office": "U.S. EMBASSY KYIV",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-kyiv/",
  "window": "FY2025-FY2027"

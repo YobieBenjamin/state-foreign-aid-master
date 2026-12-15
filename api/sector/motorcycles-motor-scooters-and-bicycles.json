@@ -1,9 +1,17 @@
 {
- "awards": 8,
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "awards": 9,
+ "currently_funded": 1,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
+  {
+   "award_id": "191NLE26P0022",
+   "obligated_usd": 3495790.0,
+   "origin": "State award",
+   "recipient": "BERING SUPPLY SOLUTIONS, LLC",
+   "status": "active",
+   "title": "INL KYIV OFF ROAD VEHICLES"
+  },
   {
    "award_id": "19CS8025P0012",
    "obligated_usd": 236000.0,
@@ -71,10 +79,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 457505.66,
-  "2026": 2500.0,
+  "2026": 3498290.0,
   "2027": 0.0
  },
- "obligated_usd": 460005.66,
+ "obligated_usd": 3955795.66,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/motorcycles-motor-scooters-and-bicycles/",
  "sector": "MOTORCYCLES, MOTOR SCOOTERS, AND BICYCLES",
  "window": "FY2025-FY2027"

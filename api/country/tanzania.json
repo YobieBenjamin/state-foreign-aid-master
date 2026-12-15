@@ -1,10 +1,10 @@
 {
- "awards": 147,
+ "awards": 149,
  "awards_covering_other_countries": 0,
  "country": "Tanzania",
  "currently_funded": 29,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -12699507.29,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -12708207.29,
  "former_usaid": 93,
  "largest_awards": [
   {
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 172138297.86,
-  "2026": 207771090.73,
+  "2026": 207867790.73,
   "2027": 0.0
  },
- "obligated_usd": 379909388.59,
+ "obligated_usd": 380006088.59,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/tanzania/",
  "window": "FY2025-FY2027"
 }

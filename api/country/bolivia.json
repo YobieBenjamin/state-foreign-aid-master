@@ -2,8 +2,8 @@
  "awards": 17,
  "awards_covering_other_countries": 0,
  "country": "Bolivia",
- "currently_funded": 7,
- "data_date": "2026-12-07",
+ "currently_funded": 6,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -702235.51,
  "former_usaid": 3,
  "largest_awards": [
@@ -36,7 +36,7 @@
    "obligated_usd": 3177850.49,
    "origin": "State award",
    "recipient": "US21 INC",
-   "status": "active",
+   "status": "ended",
    "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $2,880,288"
   },
   {

@@ -1,10 +1,10 @@
 {
- "awards": 92,
+ "awards": 93,
  "awards_covering_other_countries": 1,
  "country": "Kazakhstan",
  "currently_funded": 5,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -5369884.98,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -5389065.73,
  "former_usaid": 32,
  "largest_awards": [
   {
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 15089581.82,
-  "2026": -3031971.82,
+  "2026": -3051152.57,
   "2027": 0.0
  },
- "obligated_usd": 12057610.0,
+ "obligated_usd": 12038429.25,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/kazakhstan/",
  "window": "FY2025-FY2027"
 }

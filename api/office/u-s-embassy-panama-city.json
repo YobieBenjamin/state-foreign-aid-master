@@ -1,7 +1,7 @@
 {
- "awards": 73,
+ "awards": 76,
  "currently_funded": 3,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -86,11 +86,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 700642.17,
-  "2026": 1337007.72,
+  "2025": 714370.17,
+  "2026": 1398546.97,
   "2027": 0.0
  },
- "obligated_usd": 2037649.89,
+ "obligated_usd": 2112917.14,
  "office": "U.S. EMBASSY PANAMA CITY",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-panama-city/",
  "window": "FY2025-FY2027"

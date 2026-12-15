@@ -1,9 +1,9 @@
 {
- "awards": 97,
+ "awards": 98,
  "awards_covering_other_countries": 1,
  "country": "India",
  "currently_funded": 15,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -10447068.44,
  "former_usaid": 58,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 30280249.35,
-  "2026": -278606.5,
+  "2026": -262381.01,
   "2027": 0.0
  },
- "obligated_usd": 30001642.85,
+ "obligated_usd": 30017868.34,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/india/",
  "window": "FY2025-FY2027"
 }

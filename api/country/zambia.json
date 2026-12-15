@@ -1,11 +1,11 @@
 {
- "awards": 98,
+ "awards": 99,
  "awards_covering_other_countries": 0,
  "country": "Zambia",
  "currently_funded": 14,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -11864614.72,
- "former_usaid": 37,
+ "former_usaid": 38,
  "largest_awards": [
   {
    "award_id": "SAQMMA26CA0296",
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 60884284.35,
-  "2026": 95206770.61,
+  "2026": 95216113.61,
   "2027": -0.18
  },
- "obligated_usd": 156091054.78,
+ "obligated_usd": 156100397.78,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zambia/",
  "window": "FY2025-FY2027"
 }

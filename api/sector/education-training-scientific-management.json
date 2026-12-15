@@ -1,7 +1,7 @@
 {
- "awards": 7,
+ "awards": 8,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 1,
  "largest_awards": [
   {
@@ -59,14 +59,22 @@
    "recipient": "ARRAY INFORMATION TECHNOLOGY INC",
    "status": "ended",
    "title": "ANDRE W MITCHELL~2026475514"
+  },
+  {
+   "award_id": "19AQMM21P1625",
+   "obligated_usd": -93751.14,
+   "origin": "State award",
+   "recipient": "PRESIDENT AND FELLOWS OF MIDDLEBURY COLLEGE",
+   "status": "ended",
+   "title": "---------- COMMENTS: FOR: ISN/PC  PLEASE ASSIGN TO CONTRACTING OFFICER PETE JONES  IT REQUEST STATUS: FALSE"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 3817878.28,
-  "2026": 869978.53,
+  "2026": 776227.39,
   "2027": 0.0
  },
- "obligated_usd": 4687856.81,
+ "obligated_usd": 4594105.67,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/education-training-scientific-management/",
  "sector": "EDUCATION/TRAINING- SCIENTIFIC/MANAGEMENT",
  "window": "FY2025-FY2027"

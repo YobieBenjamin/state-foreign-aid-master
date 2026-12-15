@@ -1,8 +1,8 @@
 {
- "awards": 68,
- "currently_funded": 11,
- "data_date": "2026-12-07",
- "former_usaid": 68,
+ "awards": 69,
+ "currently_funded": 12,
+ "data_date": "2026-12-15",
+ "former_usaid": 69,
  "largest_awards": [
   {
    "award_id": "72065621C00001",
@@ -53,6 +53,14 @@
    "title": "FORTIFYING OVC SERVICES, EMPOWERING ADOLESCENTS, AND YOUTH, AND LEVERAGING AND INCORPORATING COMMUNITY FEEDBACK IN ZAMBEZIA (FELIZ) ACTIVITY"
   },
   {
+   "award_id": "72065622CA00012",
+   "obligated_usd": 2338076.0,
+   "origin": "Former USAID award",
+   "recipient": "CENTRO INTERNACIONAL PARA SAUDE REPRODUTIVA",
+   "status": "active",
+   "title": "USAID HIV KEY & POPULATIONS (KPP) ACTIVITY"
+  },
+  {
    "award_id": "72065621CA00001",
    "obligated_usd": 1500000.0,
    "origin": "Former USAID award",
@@ -75,22 +83,14 @@
    "recipient": "JSI RESEARCH & TRAINING INSTITUTE INC",
    "status": "active",
    "title": "IMPROVED LEARNING OUTCOMES IN PRIMARY EDUCATION (SABER) ACTIVITY"
-  },
-  {
-   "award_id": "72065623F00006",
-   "obligated_usd": 1300000.0,
-   "origin": "Former USAID award",
-   "recipient": "DFS CONSTRUCTION, LLC",
-   "status": "ended",
-   "title": "DESIGN & CONSTRUCTION OF THE MARINGANHA SECONDARY SCHOOL IN PEMBA CITY, CABO DELGADO PROVINCE"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 41327000.8,
-  "2026": 12535681.69,
+  "2026": 14873757.69,
   "2027": 0.0
  },
- "obligated_usd": 53862682.49,
+ "obligated_usd": 56200758.49,
  "office": "USAID/MOZAMBIQUE",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-mozambique/",
  "window": "FY2025-FY2027"

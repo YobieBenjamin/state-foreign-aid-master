@@ -1,9 +1,17 @@
 {
- "awards": 39,
+ "awards": 40,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
+  {
+   "award_id": "19HA7026P0836",
+   "obligated_usd": 205716.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PAP DT CELLPHONES BILLS FROM JULY TO DECEMBER 2026"
+  },
   {
    "award_id": "19HA7026P0203",
    "obligated_usd": 163113.28,
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "CELL PHONE BILLS FOR THE MONTH OF DECEMBER 2025"
-  },
-  {
-   "award_id": "19HA7025F0249",
-   "obligated_usd": 46050.0,
-   "origin": "State award",
-   "recipient": "DISTRIBUTEURS NATIONAUX S.A.",
-   "status": "ended",
-   "title": "INL-HNP DIESEL FUEL DELIVERY FOR BLTS PAP OFFICE 15K"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 220073.17,
-  "2026": 512880.46,
+  "2026": 718596.46,
   "2027": 77250.0
  },
- "obligated_usd": 810203.63,
+ "obligated_usd": 1015919.63,
  "office": "AMERICAN EMBASSY PORT-AU-PRINCE",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/american-embassy-port-au-prince/",
  "window": "FY2025-FY2027"

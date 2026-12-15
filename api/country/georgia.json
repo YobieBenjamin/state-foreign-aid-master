@@ -1,9 +1,9 @@
 {
- "awards": 191,
+ "awards": 193,
  "awards_covering_other_countries": 0,
  "country": "Georgia",
- "currently_funded": 12,
- "data_date": "2026-12-07",
+ "currently_funded": 14,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -17856307.97,
  "former_usaid": 45,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 60910953.96,
-  "2026": -1437005.31,
+  "2026": -1287355.31,
   "2027": 399998.57
  },
- "obligated_usd": 59873947.22,
+ "obligated_usd": 60023597.22,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/georgia/",
  "window": "FY2025-FY2027"
 }

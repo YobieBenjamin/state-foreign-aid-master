@@ -2,17 +2,17 @@
 
 > Free, open database of the foreign-aid awards funded or administered by the U.S. Department of State, including
 > the former USAID awards State took over, built from the USAspending.gov award archive and linked to the USAID
-> Project Master Database. Data of 2026-12-07.
+> Project Master Database. Data of 2026-12-15.
 
 ## Key figures (generated from the data)
 
-- Awards: 14,844; currently funded: 1,769; former USAID awards: 6,028
-- Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.1B
-- Pages: 164 countries, 2 agencies, 267 awarding offices, 265 program areas
+- Awards: 14,927; currently funded: 1,779; former USAID awards: 6,032
+- Obligated (FY2025-FY2027 (transactions from 2024-10-01)): $37.3B
+- Pages: 164 countries, 2 agencies, 266 awarding offices, 270 program areas
 
 ## How to cite
 
-Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-07), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
+Yobie Benjamin, State Foreign Aid Explorer (data of 2026-12-15), https://yobiebenjamin.github.io/state-foreign-aid-master/. Each page carries its own citation line.
 Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/).
 
 ## Read before quoting a number
@@ -252,6 +252,7 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office DEPT OF STATE, GSO OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/dept-of-state-gso-office/
 - Foreign-aid awards of the office F EXECUTIVE OFFICE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/f-executive-office/
 - Foreign-aid awards of the office GLOBAL ACQUISITIONS FA MGMT FA OPS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/global-acquisitions-fa-mgmt-fa-ops/
+- Foreign-aid awards of the office OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION|GLOBAL ACQUISITIONS FA MGMT FA OPS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division-global-acquisi/
 - Foreign-aid awards of the office OFFICE OF ACQUISITIONS MANAGEMENT, INTERNATIONAL PROGRAMS DIVISION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-acquisitions-management-international-programs-division/
 - Foreign-aid awards of the office Office of the Nonproliferation and Disarmament Fund: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-of-the-nonproliferation-and-disarmament-fund/
 - Foreign-aid awards of the office OFFICE TO MONITOR TRAFKG IN PERSONS: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/office-to-monitor-trafkg-in-persons/
@@ -272,7 +273,6 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office U.S. EMBASSY BEIRUT: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-beirut/
 - Foreign-aid awards of the office U.S.  EMBASSY BELGRADE: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belgrade/
 - Foreign-aid awards of the office U.S.EMBASSY BELMOPAN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-belmopan/
-- Foreign-aid awards of the office U.S. EMBASSY BERLIN|U.S. EMBASSY ACCRA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin-u-s-embassy-accra/
 - Foreign-aid awards of the office U.S. EMBASSY BERLIN: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-berlin/
 - Foreign-aid awards of the office U.S. EMBASSY BISHKEK: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bishkek/
 - Foreign-aid awards of the office U.S. EMBASSY BOGOTA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-bogota/
@@ -428,7 +428,6 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - Foreign-aid awards of the office USAID M/OAA|ACQUISITIONS - AQM MOMENTUM: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/
 - Foreign-aid awards of the office USAID M/OAA|BUREAU FOR INCLUSIVE GROWTH, PARTNERSHIP, AND INNOVATION: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-bureau-for-inclusive-growth-partnership-and-innovation/
 - Foreign-aid awards of the office USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa/
-- Foreign-aid awards of the office USAID M|USAID M/CIO: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-cio/
 - Foreign-aid awards of the office USAID M|USAID M/OAA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-oaa/
 - Foreign-aid awards of the office USAID M: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m/
 - Foreign-aid awards of the office USAID/MACEDONIA: https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-macedonia/
@@ -559,6 +558,7 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - State Department foreign aid: HARDWARE, COMMERCIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hardware-commercial/
 - State Department foreign aid: HAZARD-DETECTING INSTRUMENTS AND APPARATUS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazard-detecting-instruments-and-apparatus/
 - State Department foreign aid: HAZARDOUS MATERIAL SPILL CONTAINMENT AND CLEAN-UP EQUIPMENT AND MATERIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/hazardous-material-spill-containment-and-clean-up-equipment-and-material/
+- State Department foreign aid: HEALTH R&D SERVICES; HEALTH CARE - OTHER; BASIC RESEARCH (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/health-r-and-d-services-health-care-other-basic-research/
 - State Department foreign aid: HEALTH R&D SERVICES; HEALTH CARE SERVICES; BASIC RESEARCH (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/health-r-and-d-services-health-care-services-basic-research/
 - State Department foreign aid: HOUSEHOLD FURNITURE (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/household-furniture/
 - State Department foreign aid: HOUSEKEEPING- CUSTODIAL JANITORIAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/housekeeping-custodial-janitorial/
@@ -572,6 +572,8 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - State Department foreign aid: IMAGING EQUIPMENT AND SUPPLIES: MEDICAL, DENTAL, VETERINARY (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/imaging-equipment-and-supplies-medical-dental-veterinary/
 - State Department foreign aid: IN VITRO DIAGNOSTIC SUBSTANCES, REAGENTS, TEST KITS AND SETS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/in-vitro-diagnostic-substances-reagents-test-kits-and-sets/
 - State Department foreign aid: INDIVIDUAL EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/individual-equipment/
+- State Department foreign aid: INSPECTION- ADP EQUIPMENT/SOFTWARE/SUPPLIES/SUPPORT EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/inspection-adp-equipment-software-supplies-support-equipment/
+- State Department foreign aid: INSPECTION- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/inspection-alarm-signal-and-security-detection-systems/
 - State Department foreign aid: INSTALLATION OF EQUIPMENT- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-alarm-signal-and-security-detection-systems/
 - State Department foreign aid: INSTALLATION OF EQUIPMENT- ELECTRIC WIRE AND POWER DISTRIBUTION EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electric-wire-and-power-distribution-equipment/
 - State Department foreign aid: INSTALLATION OF EQUIPMENT- ELECTRICAL AND ELECTRONIC EQUIPMENT COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/installation-of-equipment-electrical-and-electronic-equipment-components/
@@ -677,6 +679,7 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - State Department foreign aid: RESETTLEMENT SUPPORT CENTERS (RSCS) FOR U.S. REFUGEE RESETTLEMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/resettlement-support-centers-rscs-for-u-s-refugee-resettlement/
 - State Department foreign aid: SAFETY AND RESCUE EQUIPMENT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/safety-and-rescue-equipment/
 - State Department foreign aid: SHIP AND BOAT PROPULSION COMPONENTS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/ship-and-boat-propulsion-components/
+- State Department foreign aid: SMALL CRAFT (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/small-craft/
 - State Department foreign aid: SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-health-insurance-programs/
 - State Department foreign aid: SOCIAL- GOVERNMENT INSURANCE PROGRAMS: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-insurance-programs-other/
 - State Department foreign aid: SOCIAL- GOVERNMENT LIFE INSURANCE PROGRAMS (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/social-government-life-insurance-programs/
@@ -695,6 +698,7 @@ Cite USAspending.gov as the underlying source (see https://yobiebenjamin.github.
 - State Department foreign aid: SUPPORT- ADMINISTRATIVE: INFORMATION RETRIEVAL (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-information-retrieval/
 - State Department foreign aid: SUPPORT- ADMINISTRATIVE: OTHER (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-other/
 - State Department foreign aid: SUPPORT - ADMINISTRATIVE: PHYSICAL RECORDS MANAGEMENT SERVICES (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-physical-records-management-services/
+- State Department foreign aid: SUPPORT- ADMINISTRATIVE: TRANSCRIPTION (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-transcription/
 - State Department foreign aid: SUPPORT- ADMINISTRATIVE: TRANSLATION AND INTERPRETING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-administrative-translation-and-interpreting/
 - State Department foreign aid: SUPPORT- MANAGEMENT: ACCOUNTING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-accounting/
 - State Department foreign aid: SUPPORT- MANAGEMENT: AUDITING (USAspending category): https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-management-auditing/

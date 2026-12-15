@@ -1,9 +1,9 @@
 {
- "awards": 71,
+ "awards": 72,
  "awards_covering_other_countries": 2,
  "country": "Zimbabwe",
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -807711.2,
  "former_usaid": 49,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 8210106.5,
-  "2026": 240386.31,
+  "2026": 259786.31,
   "2027": 0.0
  },
- "obligated_usd": 8450492.81,
+ "obligated_usd": 8469892.81,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/zimbabwe/",
  "window": "FY2025-FY2027"
 }

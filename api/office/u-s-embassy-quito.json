@@ -1,7 +1,7 @@
 {
- "awards": 56,
+ "awards": 58,
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 2040190.98,
-  "2026": 463926.25,
+  "2026": 499932.53,
   "2027": 94261.5
  },
- "obligated_usd": 2598378.73,
+ "obligated_usd": 2634385.01,
  "office": "U.S. EMBASSY QUITO",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-quito/",
  "window": "FY2025-FY2027"

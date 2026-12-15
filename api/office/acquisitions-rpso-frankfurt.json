@@ -1,7 +1,7 @@
 {
- "awards": 265,
- "currently_funded": 34,
- "data_date": "2026-12-07",
+ "awards": 273,
+ "currently_funded": 39,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -45,6 +45,14 @@
    "title": "JET FUEL"
   },
   {
+   "award_id": "19GE5026F0449",
+   "obligated_usd": 5934649.28,
+   "origin": "State award",
+   "recipient": "BUPA ACIBADEM SIGORTA ANONIM SIRKETI\"",
+   "status": "active",
+   "title": "1ST OPTION YEAR - STATE, LES  HEALTH IN"
+  },
+  {
    "award_id": "19GE5026F7025",
    "obligated_usd": 4205651.58,
    "origin": "State award",
@@ -75,22 +83,14 @@
    "recipient": "METLIFE LIFE INSURANCE COMPANY",
    "status": "ended",
    "title": "HEALTH AND LIFE INSURANCE"
-  },
-  {
-   "award_id": "19GE5026F0050",
-   "obligated_usd": 2865600.0,
-   "origin": "State award",
-   "recipient": "PRIME SOURCE TECHNOLOGIES, LLC",
-   "status": "ended",
-   "title": "IT AUTOMATION"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 34100094.24,
-  "2026": 92972052.95,
-  "2027": 2208667.8
+  "2026": 99706009.35,
+  "2027": 2208876.98
  },
- "obligated_usd": 129280814.99,
+ "obligated_usd": 136014980.57,
  "office": "ACQUISITIONS - RPSO FRANKFURT",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-rpso-frankfurt/",
  "window": "FY2025-FY2027"

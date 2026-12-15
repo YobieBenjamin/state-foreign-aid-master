@@ -1,7 +1,7 @@
 {
  "awards": 51,
  "currently_funded": 1,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 22,
  "largest_awards": [
   {
@@ -27,6 +27,14 @@
    "recipient": "DATA EXPERT (THAILAND) COMPANY LIMITED",
    "status": "ended",
    "title": "03160125454 INL-40 LAPTOPS FOR COMPLEX INVESTIGATION TRAINING"
+  },
+  {
+   "award_id": "19UP3026P0823",
+   "obligated_usd": 86128.37,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "PR16151831: INL: MOBILE DEVICES UNDER TECHNICAL ASSISTANCE PROJECT"
   },
   {
    "award_id": "19J01025P1952",
@@ -75,22 +83,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "MGT/DT/TEL: TO-MOBILE PHONE QUARTERLY SERVICES AUG26 - OCT26"
-  },
-  {
-   "award_id": "19ES6026P0074",
-   "obligated_usd": 28032.0,
-   "origin": "State award",
-   "recipient": "IDS DE CENTROAMERICA SA DE CV",
-   "status": "ended",
-   "title": "INL - (6) TOUGHBOOK LAPTOP F/ SIU"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 439017.71,
-  "2026": 391919.7,
+  "2026": 462941.47,
   "2027": 31815.67
  },
- "obligated_usd": 862753.08,
+ "obligated_usd": 933774.85,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-products-hardware-and-perpetual-license-software/",
  "sector": "IT AND TELECOM - MOBILE DEVICE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

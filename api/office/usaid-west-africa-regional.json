@@ -1,7 +1,7 @@
 {
  "awards": 103,
- "currently_funded": 15,
- "data_date": "2026-12-07",
+ "currently_funded": 16,
+ "data_date": "2026-12-15",
  "former_usaid": 103,
  "largest_awards": [
   {
@@ -81,7 +81,7 @@
    "obligated_usd": 3800000.0,
    "origin": "Former USAID award",
    "recipient": "POPULATION SERVICES INTERNATIONAL",
-   "status": "ended",
+   "status": "active",
    "title": "USAID CÔTE D'IVOIRE BILATERAL MALARIA ACTIVITY ALSO KNOWN AS \"STOP DJEKOIDJO\" IS A 5 YEAR COOPERATIVE AGREEMENT WITH A TOTAL ESTIMATED AMOUNT OF $19,399,396"
   }
  ],

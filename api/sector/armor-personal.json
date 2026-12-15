@@ -1,7 +1,7 @@
 {
  "awards": 21,
- "currently_funded": 1,
- "data_date": "2026-12-07",
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -41,7 +41,7 @@
    "obligated_usd": 3177850.49,
    "origin": "State award",
    "recipient": "US21 INC",
-   "status": "active",
+   "status": "ended",
    "title": "NEW PURCHASE ORDER IN THE AMOUNT OF $2,880,288"
   },
   {

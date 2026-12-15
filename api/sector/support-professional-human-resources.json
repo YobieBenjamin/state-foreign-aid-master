@@ -1,7 +1,7 @@
 {
- "awards": 19,
+ "awards": 20,
  "currently_funded": 2,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "former_usaid": 13,
  "largest_awards": [
   {
@@ -61,6 +61,14 @@
    "title": "GLOBAL EMPLOYEE ASSISTANCE PROGRAM (EAP) SERVICES"
   },
   {
+   "award_id": "19TD5526P0038",
+   "obligated_usd": 40204.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST - TRUSTEE FEE YEAR ENDING MARCH 31, 2025"
+  },
+  {
    "award_id": "19TD5525P0018",
    "obligated_usd": 39491.66,
    "origin": "State award",
@@ -75,22 +83,14 @@
    "recipient": "SEGUROS ATLANTIDA SEGURATLANTIDA S.A.",
    "status": "ended",
    "title": "INL RETIREES HEALTH PREMIUMS (OPTION YEAR 1)"
-  },
-  {
-   "award_id": "191V1025P0540",
-   "obligated_usd": 20731.71,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "ended",
-   "title": "OUTPLACEMENT SERVICES FOR USAID STAFF"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 16891751.86,
-  "2026": 2962188.08,
+  "2026": 3002392.57,
   "2027": 0.0
  },
- "obligated_usd": 19853939.94,
+ "obligated_usd": 19894144.43,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-human-resources/",
  "sector": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
  "window": "FY2025-FY2027"

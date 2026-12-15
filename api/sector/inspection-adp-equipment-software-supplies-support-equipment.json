@@ -1,0 +1,41 @@
+{
+ "awards": 3,
+ "currently_funded": 0,
+ "data_date": "2026-12-15",
+ "former_usaid": 0,
+ "largest_awards": [
+  {
+   "award_id": "19TH2027P0149",
+   "obligated_usd": 95300.81,
+   "origin": "State award",
+   "recipient": "CARAHSOFT TECHNOLOGY CORP",
+   "status": "ended",
+   "title": "03162526015&03162226021_RENEWAL OF CELLEBRITE_SIU/DEA"
+  },
+  {
+   "award_id": "19PM0726P0421",
+   "obligated_usd": 18068.0,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "COPIER MAINTENANCE SERVICES"
+  },
+  {
+   "award_id": "19PM0725P0465",
+   "obligated_usd": 9961.91,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "COPIER MAINTENANCE SERVICES"
+  }
+ ],
+ "obligated_by_fy_usd": {
+  "2025": 13728.0,
+  "2026": 14301.91,
+  "2027": 95300.81
+ },
+ "obligated_usd": 123330.72,
+ "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/inspection-adp-equipment-software-supplies-support-equipment/",
+ "sector": "INSPECTION- ADP EQUIPMENT/SOFTWARE/SUPPLIES/SUPPORT EQUIPMENT",
+ "window": "FY2025-FY2027"
+}

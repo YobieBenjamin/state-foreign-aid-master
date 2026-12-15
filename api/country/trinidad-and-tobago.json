@@ -1,9 +1,9 @@
 {
- "awards": 20,
+ "awards": 21,
  "awards_covering_other_countries": 0,
  "country": "Trinidad and Tobago",
  "currently_funded": 5,
- "data_date": "2026-12-07",
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -384670.24,
  "former_usaid": 0,
  "largest_awards": [
@@ -64,6 +64,14 @@
    "title": "CELLPHONE MOBILE SERVICES FOR ALL AGENCIES FOR THE PERIOD: 01/01/2026 TO 06/30/2026"
   },
   {
+   "award_id": "19TD5526P0038",
+   "obligated_usd": 40204.49,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "ended",
+   "title": "RBC TRUST - TRUSTEE FEE YEAR ENDING MARCH 31, 2025"
+  },
+  {
    "award_id": "19TD5525P0396",
    "obligated_usd": 40054.13,
    "origin": "State award",
@@ -78,22 +86,14 @@
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "RBC TRUST TRUSTEE FEE YEAR ENDING MARCH 31, 2024"
-  },
-  {
-   "award_id": "STD55025GR0007",
-   "obligated_usd": 15000.0,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "ended",
-   "title": "DETER AT-RISK YOUTH FROM CRIMINAL INFLUENCES THROUGH CULTURAL INNOVATION AND COMMUNITY COLLABORATION, FOSTERING PERSONAL GROWTH AND DRIVING POSITIVE SOCIAL CHANGE"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 2226991.29,
-  "2026": 7512699.15,
+  "2026": 7552903.64,
   "2027": 0.0
  },
- "obligated_usd": 9739690.44,
+ "obligated_usd": 9779894.93,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/trinidad-and-tobago/",
  "window": "FY2025-FY2027"
 }

@@ -1,9 +1,9 @@
 {
- "awards": 518,
+ "awards": 519,
  "awards_covering_other_countries": 3,
  "country": "Colombia",
- "currently_funded": 52,
- "data_date": "2026-12-07",
+ "currently_funded": 53,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -47046844.66,
  "former_usaid": 78,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 179095553.34,
-  "2026": 115488047.03,
+  "2026": 115537556.63,
   "2027": 1727402.75
  },
- "obligated_usd": 296311003.12,
+ "obligated_usd": 296360512.72,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/colombia/",
  "window": "FY2025-FY2027"
 }

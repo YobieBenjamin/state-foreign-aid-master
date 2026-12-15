@@ -2,9 +2,9 @@
  "awards": 65,
  "awards_covering_other_countries": 1,
  "country": "Côte d'Ivoire",
- "currently_funded": 11,
- "data_date": "2026-12-07",
- "deobligated_single_country_usd": -5521384.96,
+ "currently_funded": 12,
+ "data_date": "2026-12-15",
+ "deobligated_single_country_usd": -6422569.96,
  "former_usaid": 24,
  "largest_awards": [
   {
@@ -44,7 +44,7 @@
    "obligated_usd": 3800000.0,
    "origin": "Former USAID award",
    "recipient": "POPULATION SERVICES INTERNATIONAL",
-   "status": "ended",
+   "status": "active",
    "title": "USAID CÔTE D'IVOIRE BILATERAL MALARIA ACTIVITY ALSO KNOWN AS \"STOP DJEKOIDJO\" IS A 5 YEAR COOPERATIVE AGREEMENT WITH A TOTAL ESTIMATED AMOUNT OF $19,399,396"
   },
   {
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 33332492.4,
-  "2026": 152287440.89,
+  "2026": 151386255.89,
   "2027": 0.0
  },
- "obligated_usd": 185619933.29,
+ "obligated_usd": 184718748.29,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/c-te-d-ivoire/",
  "window": "FY2025-FY2027"
 }

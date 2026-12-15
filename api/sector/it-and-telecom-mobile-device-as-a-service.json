@@ -1,7 +1,7 @@
 {
- "awards": 100,
- "currently_funded": 8,
- "data_date": "2026-12-07",
+ "awards": 104,
+ "currently_funded": 11,
+ "data_date": "2026-12-15",
  "former_usaid": 4,
  "largest_awards": [
   {
@@ -61,36 +61,36 @@
    "title": "CELLPHONE SERVICES"
   },
   {
+   "award_id": "19GE5026F0510",
+   "obligated_usd": 153482.26,
+   "origin": "State award",
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "status": "active",
+   "title": "CELLULAR TELEPHONE SERVICES FOR U"
+  },
+  {
+   "award_id": "19GE5026F0456",
+   "obligated_usd": 140117.98,
+   "origin": "State award",
+   "recipient": "DIGICEL (FIJI) PTE LIMITED",
+   "status": "active",
+   "title": "CELL PHONE SERVICES BASE YEAR, U"
+  },
+  {
    "award_id": "19UV7025P0323",
    "obligated_usd": 138932.03,
    "origin": "State award",
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "status": "ended",
    "title": "CELLULAR TELEPHONE SERVICES"
-  },
-  {
-   "award_id": "19M05525F0171",
-   "obligated_usd": 138859.61,
-   "origin": "State award",
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "status": "ended",
-   "title": "CELLPHONE SERVICES FOR RABAT, AUG 1, 2025-JUL 31, 2026"
-  },
-  {
-   "award_id": "19GE5025F0456",
-   "obligated_usd": 132301.33,
-   "origin": "State award",
-   "recipient": "DIGICEL (FIJI) PTE LIMITED",
-   "status": "ended",
-   "title": "CELL PHONE SERVICES BASE YEAR, U"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 2860012.88,
-  "2026": 2555962.57,
+  "2026": 2895584.83,
   "2027": 114.64
  },
- "obligated_usd": 5416090.09,
+ "obligated_usd": 5755712.35,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-mobile-device-as-a-service/",
  "sector": "IT AND TELECOM - MOBILE DEVICE AS A SERVICE",
  "window": "FY2025-FY2027"

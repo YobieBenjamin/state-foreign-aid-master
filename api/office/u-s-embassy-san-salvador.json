@@ -1,7 +1,7 @@
 {
  "awards": 99,
- "currently_funded": 8,
- "data_date": "2026-12-07",
+ "currently_funded": 7,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -33,7 +33,7 @@
    "obligated_usd": 160419.58,
    "origin": "State award",
    "recipient": "TECH CITY S.A. DE C.V.",
-   "status": "active",
+   "status": "ended",
    "title": "BUILDING MAINTENANCE"
   },
   {

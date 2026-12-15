@@ -1,9 +1,9 @@
 {
  "agency": "Department of State",
- "awards": 8910,
- "currently_funded": 1173,
- "data_date": "2026-12-07",
- "former_usaid": 94,
+ "awards": 8990,
+ "currently_funded": 1185,
+ "data_date": "2026-12-15",
+ "former_usaid": 95,
  "largest_awards": [
   {
    "award_id": "SAQMR26VC0003",
@@ -87,11 +87,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 5873380207.56,
-  "2026": 17555032967.72,
-  "2027": 9282983.25
+  "2025": 5883743935.56,
+  "2026": 17678419591.56,
+  "2027": 11158617.83
  },
- "obligated_usd": 23437696158.53,
+ "obligated_usd": 23573322144.95,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/agency/department-of-state/",
  "window": "FY2025-FY2027"
 }

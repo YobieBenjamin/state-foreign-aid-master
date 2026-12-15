@@ -1,7 +1,7 @@
 {
- "awards": 5,
- "currently_funded": 0,
- "data_date": "2026-12-07",
+ "awards": 6,
+ "currently_funded": 1,
+ "data_date": "2026-12-15",
  "former_usaid": 3,
  "largest_awards": [
   {
@@ -11,6 +11,14 @@
    "recipient": "ENCOMPASS LLC",
    "status": "ended",
    "title": "EPIC IDEAS"
+  },
+  {
+   "award_id": "19GG8026P0470",
+   "obligated_usd": 50000.0,
+   "origin": "State award",
+   "recipient": "CENTER FOR MEDIA, INFORMATION AND SOCIAL RESEARCH",
+   "status": "active",
+   "title": "PDS-FREEDOM OF EXPRESSION NEEDS ASSESSMENT"
   },
   {
    "award_id": "19EC7525P0106",
@@ -47,10 +55,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 2269249.82,
-  "2026": 0.0,
+  "2026": 50000.0,
   "2027": 0.0
  },
- "obligated_usd": 2269249.82,
+ "obligated_usd": 2319249.82,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/support-professional-operations-research-quantitative-analysis/",
  "sector": "SUPPORT- PROFESSIONAL: OPERATIONS RESEARCH/QUANTITATIVE ANALYSIS",
  "window": "FY2025-FY2027"

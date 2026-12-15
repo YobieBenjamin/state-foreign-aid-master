@@ -1,7 +1,7 @@
 {
- "awards": 44,
- "currently_funded": 6,
- "data_date": "2026-12-07",
+ "awards": 43,
+ "currently_funded": 5,
+ "data_date": "2026-12-15",
  "former_usaid": 25,
  "largest_awards": [
   {
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 2860411.65,
-  "2026": 668948.14,
+  "2026": 650953.54,
   "2027": 0.0
  },
- "obligated_usd": 3529359.79,
+ "obligated_usd": 3511365.19,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/it-and-telecom-it-management-tools-products-hardware-and-perpetual-license-softw/",
  "sector": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
  "window": "FY2025-FY2027"

@@ -1,8 +1,8 @@
 {
- "awards": 1599,
- "currently_funded": 399,
- "data_date": "2026-12-07",
- "former_usaid": 1599,
+ "awards": 1601,
+ "currently_funded": 400,
+ "data_date": "2026-12-15",
+ "former_usaid": 1601,
  "largest_awards": [
   {
    "award_id": "7200EE22IO00002",
@@ -87,10 +87,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 8157182730.0,
-  "2026": 741760881.54,
+  "2026": 744108300.54,
   "2027": 0.0
  },
- "obligated_usd": 8898943611.54,
+ "obligated_usd": 8901291030.54,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/sector/usaid-foreign-assistance-for-programs-overseas/",
  "sector": "USAID FOREIGN ASSISTANCE FOR PROGRAMS OVERSEAS",
  "window": "FY2025-FY2027"

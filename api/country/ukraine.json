@@ -1,9 +1,9 @@
 {
- "awards": 254,
+ "awards": 256,
  "awards_covering_other_countries": 1,
  "country": "Ukraine",
- "currently_funded": 35,
- "data_date": "2026-12-07",
+ "currently_funded": 36,
+ "data_date": "2026-12-15",
  "deobligated_single_country_usd": -129194755.48,
  "former_usaid": 128,
  "largest_awards": [
@@ -90,10 +90,10 @@
  ],
  "obligated_by_fy_usd": {
   "2025": 4182464124.05,
-  "2026": 1483764125.07,
+  "2026": 1487346043.44,
   "2027": -124.04
  },
- "obligated_usd": 5666228125.08,
+ "obligated_usd": 5669810043.45,
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/country/ukraine/",
  "window": "FY2025-FY2027"
 }

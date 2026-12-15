@@ -1,7 +1,7 @@
 {
- "awards": 118,
- "currently_funded": 3,
- "data_date": "2026-12-07",
+ "awards": 119,
+ "currently_funded": 2,
+ "data_date": "2026-12-15",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -11,6 +11,14 @@
    "recipient": "TORRES IN SITU SOCIEDAD ANONIMA",
    "status": "ended",
    "title": "GUATEMALA - INL-G MRI IBI CHAHAL ALTA VERAPAZ CHECKPOINT"
+  },
+  {
+   "award_id": "19GT5026P0776",
+   "obligated_usd": 202723.92,
+   "origin": "State award",
+   "recipient": "KAY KAY LLC",
+   "status": "ended",
+   "title": "INL-G BORDER SECURITY REGULAR PASSPORT READERS"
   },
   {
    "award_id": "19GT5026C0012",
@@ -75,22 +83,14 @@
    "recipient": "CELLEBRITE INC",
    "status": "ended",
    "title": "INL-G MRI JSR UFED 04 GETAC LICENSE RENEWAL -CICANG"
-  },
-  {
-   "award_id": "19GT5026C0005",
-   "obligated_usd": 95157.0,
-   "origin": "State award",
-   "recipient": "COMERCIALIZADORA BGO, SOCIEDAD ANONIMA",
-   "status": "ended",
-   "title": "GUATEMALA INL-G MRI-RMLI SERVER FOR GIO EXCHANGE TOOL"
   }
  ],
  "obligated_by_fy_usd": {
   "2025": 974641.38,
-  "2026": 2266064.97,
+  "2026": 2468788.89,
   "2027": 111227.56
  },
- "obligated_usd": 3351933.91,
+ "obligated_usd": 3554657.83,
  "office": "U.S.EMBASSY GUATEMALA CITY",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/u-s-embassy-guatemala-city/",
  "window": "FY2025-FY2027"
