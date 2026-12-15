@@ -1,0 +1,94 @@
+[06:48:03] usaspending: state agency id 21 (Department of State)
+[06:48:03] usaspending: usaid agency id 65 (Agency for International Development)
+[06:48:06] usaspending: state FY2025 contracts: FY2025_019_Contracts_Full_20261206.zip 19.9 MB
+[06:48:11] usaspending: state FY2025 assistance: FY2025_019_Assistance_Full_20261206.zip 3.4 MB
+[06:48:17] usaspending: state FY2026 contracts: FY2026_019_Contracts_Full_20261206.zip 15.2 MB
+[06:48:21] usaspending: state FY2026 assistance: FY2026_019_Assistance_Full_20261206.zip 1.5 MB
+[06:48:24] usaspending: state FY2027 contracts: no file published yet
+[06:48:25] usaspending: state FY2027 assistance: no file published yet
+[06:48:26] usaspending: usaid FY2025 contracts: FY2025_072_Contracts_Full_20261206.zip 2.5 MB
+[06:48:29] usaspending: usaid FY2025 assistance: FY2025_072_Assistance_Full_20261206.zip 0.7 MB
+[06:48:33] usaspending: usaid FY2026 contracts: FY2026_072_Contracts_Full_20261206.zip 0.3 MB
+[06:48:37] usaspending: usaid FY2026 assistance: FY2026_072_Assistance_Full_20261206.zip 0.1 MB
+[06:48:40] usaspending: usaid FY2027 contracts: no file published yet
+[06:48:41] usaspending: usaid FY2027 assistance: no file published yet
+[06:48:43] accounts: 019 FY2027 p1 failed (400 Client Error: Bad Request for url: https://api.usaspending.gov/api/v2/agency/019/federal_account/?fiscal_year=2027&limit=100
+[06:48:44] accounts: 072 FY2027 p1 failed (400 Client Error: Bad Request for url: https://api.usaspending.gov/api/v2/agency/072/federal_account/?fiscal_year=2027&limit=100
+[06:48:44] accounts: 74 federal accounts
+[06:48:45] usaid: project master 10.1 MB
+[06:48:45] mous: KFF MOU table downloaded
+[06:48:45] grants: 76 of 76 notices listed
+[06:48:45] grants: 0 State notices since 2025-01-01
+[06:48:48] awards: 68,283 contracts awards with FY2025+ transactions
+[06:48:49] awards: 14,258 assistance awards with FY2025+ transactions
+[06:48:51] awards: 14,927 foreign-aid awards kept (6,032 former USAID, 8,895 State)
+[06:48:52] usaid: 135,556 USAID projects, 107,859 award numbers indexed
+[06:48:54] links: 3,220 awards carry a USAID project's award number; 797 State awards have inferred USAID predecessors
+[06:48:54] mous: 36 rows
+[06:48:54] grants: 0 notices
+# State Department foreign-aid master database — build report
+Generated 2026-12-15 06:48 UTC
+
+## Totals
+| metric | value |
+|---|---|
+| window | FY2025-FY2027 (transactions from 2024-10-01) |
+| sources missing this run | none |
+| awards | 14,927 |
+| currently funded awards | 1,779 |
+| active awards | 2,186 |
+| former usaid awards | 6,032 |
+| former usaid awards active | 818 |
+| state awards | 8,895 |
+| awards linked to usaid projects | 3,220 |
+| state awards with inferred usaid predecessor | 797 |
+| ended early signals | 1,979 |
+| obligated in window usd | $37.28B |
+| obligated since transfer usd | $22.74B |
+| obligated currently funded usd | $23.77B |
+| countries | 190 |
+| health compact rows | 36 |
+| funding notices | 0 |
+| foreign aid accounts | 31 |
+| obligated fy2025 usd | $18.25B |
+| obligated fy2026 usd | $19.01B |
+| obligated fy2027 usd | $14.5M |
+
+## How awards were counted as foreign aid
+| basis | awards |
+|---|---:|
+| foreign-aid account | 7,412 |
+| USAID record or award | 6,095 |
+| bureau/office | 749 |
+| assistance listing | 671 |
+
+## Top countries by obligations (single-country awards)
+| country | awards | currently funded | former USAID | obligated |
+|---|---:|---:|---:|---:|
+| United States | 2,995 | 388 | 1,426 | $8.21B |
+| Switzerland | 135 | 23 | 28 | $5.89B |
+| Ukraine | 256 | 36 | 128 | $5.67B |
+| DR Congo | 170 | 35 | 97 | $2.39B |
+| Ethiopia | 227 | 24 | 156 | $1.36B |
+| Palestine | 122 | 16 | 74 | $941.9M |
+| Sudan | 77 | 6 | 55 | $905.4M |
+| Lebanon | 173 | 29 | 44 | $730.1M |
+| Kenya | 322 | 46 | 211 | $687.8M |
+| Qatar | 18 | 4 | 0 | $584.6M |
+| South Sudan | 153 | 16 | 108 | $534.9M |
+| Austria | 68 | 23 | 0 | $510.2M |
+| Haiti | 194 | 44 | 78 | $466.5M |
+| Tanzania | 149 | 29 | 93 | $380.0M |
+| Bangladesh | 107 | 9 | 54 | $356.9M |
+
+## Validation
+- [x] at least 1,000 awards
+- [x] both former-USAID and State awards present
+- [x] some awards currently funded
+- [x] obligations are positive overall
+- [x] former USAID awards link to the USAID database
+- [x] awards cover many countries
+- [x] foreign-aid accounts identified
+
+PASSED
+
