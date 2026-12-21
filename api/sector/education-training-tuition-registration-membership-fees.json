@@ -1,7 +1,7 @@
 {
  "awards": 16,
- "currently_funded": 1,
- "data_date": "2026-12-15",
+ "currently_funded": 0,
+ "data_date": "2026-12-21",
  "former_usaid": 14,
  "largest_awards": [
   {
@@ -25,7 +25,7 @@
    "obligated_usd": 19700.0,
    "origin": "Former USAID award",
    "recipient": "AMERICAN UNIVERSITY",
-   "status": "active",
+   "status": "ended",
    "title": "AMERICAN UNIVERSITY TRAININGS (SELP-2601, EL, EML)"
   },
   {

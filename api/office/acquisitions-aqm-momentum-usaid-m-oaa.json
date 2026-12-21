@@ -1,7 +1,7 @@
 {
  "awards": 14,
  "currently_funded": 6,
- "data_date": "2026-12-15",
+ "data_date": "2026-12-21",
  "former_usaid": 14,
  "largest_awards": [
   {
@@ -61,14 +61,6 @@
    "title": "ENERGY IDIQ"
   },
   {
-   "award_id": "7200AA21D00008",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
-   "status": "unknown",
-   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
-  },
-  {
    "award_id": "7200AA23A00001",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
@@ -83,6 +75,14 @@
    "recipient": "PRIYANKA INDIA PVT LTD",
    "status": "unknown",
    "title": "PRIYANKA- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
+  },
+  {
+   "award_id": "7200AA23A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
+   "status": "unknown",
+   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
   }
  ],
  "obligated_by_fy_usd": {

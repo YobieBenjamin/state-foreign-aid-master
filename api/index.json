@@ -1,6 +1,6 @@
 {
  "base_url": "https://yobiebenjamin.github.io/state-foreign-aid-master/",
- "data_date": "2026-12-15",
+ "data_date": "2026-12-21",
  "data_published": true,
  "patterns": {
   "agency": "aid/agency/<agency>/  ·  api/agency/<agency>.json",
@@ -10,19 +10,19 @@
   "program area": "aid/sector/<sector>/  ·  api/sector/<sector>.json"
  },
  "stats": {
-  "active_awards": 2186,
+  "active_awards": 2173,
   "awards": 14927,
   "awards_linked_to_usaid_projects": 3220,
-  "built_utc": "2026-12-15 06:48",
+  "built_utc": "2026-12-21 19:10",
   "countries": 190,
-  "currently_funded_awards": 1779,
-  "ended_early_signals": 1979,
+  "currently_funded_awards": 1767,
+  "ended_early_signals": 1980,
   "foreign_aid_accounts": 31,
   "former_usaid_awards": 6032,
-  "former_usaid_awards_active": 818,
+  "former_usaid_awards_active": 814,
   "funding_notices": 0,
   "health_compact_rows": 36,
-  "obligated_currently_funded_usd": 23770808799.45,
+  "obligated_currently_funded_usd": 23760082732.43,
   "obligated_fy2025_usd": 18249080670.98,
   "obligated_fy2026_usd": 19012888727.29,
   "obligated_fy2027_usd": 14475773.45,

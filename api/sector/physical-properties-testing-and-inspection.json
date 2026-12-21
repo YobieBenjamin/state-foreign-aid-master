@@ -1,7 +1,7 @@
 {
  "awards": 9,
- "currently_funded": 2,
- "data_date": "2026-12-15",
+ "currently_funded": 1,
+ "data_date": "2026-12-21",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -9,7 +9,7 @@
    "obligated_usd": 3087755.0,
    "origin": "State award",
    "recipient": "VIKEN DETECTION CORPORATION",
-   "status": "active",
+   "status": "ended",
    "title": "NEW CONTRACT IN THE AMOUNT OF $2,019,100"
   },
   {

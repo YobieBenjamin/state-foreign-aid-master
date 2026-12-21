@@ -1,7 +1,7 @@
 {
  "awards": 10,
  "currently_funded": 2,
- "data_date": "2026-12-15",
+ "data_date": "2026-12-21",
  "former_usaid": 10,
  "largest_awards": [
   {
@@ -45,6 +45,14 @@
    "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
   },
   {
+   "award_id": "7200AA21D00008",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
+   "status": "unknown",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
+  },
+  {
    "award_id": "7200AA21M00005",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
@@ -59,14 +67,6 @@
    "recipient": "SPARTAN RELIEF SUPPLIES LIMITED",
    "status": "unknown",
    "title": "SPARTAN RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS, KITCHEN SETS, AQUATABS"
-  },
-  {
-   "award_id": "7200AA23A00005",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "BUSINESS CONNECT L3C",
-   "status": "unknown",
-   "title": "BUSINESS CONNECT- BLANKET PURCHASE AGREEMENT FOR AQUATABS"
   },
   {
    "award_id": "7200AA23A00007",

@@ -1,7 +1,7 @@
 {
  "awards": 6,
- "currently_funded": 1,
- "data_date": "2026-12-15",
+ "currently_funded": 0,
+ "data_date": "2026-12-21",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -9,7 +9,7 @@
    "obligated_usd": 46731.94,
    "origin": "State award",
    "recipient": "DISTRIBUIDORA COMERCIAL ADONAY",
-   "status": "active",
+   "status": "ended",
    "title": "INL 1930"
   },
   {

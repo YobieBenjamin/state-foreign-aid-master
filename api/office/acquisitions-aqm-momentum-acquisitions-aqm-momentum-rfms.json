@@ -1,7 +1,7 @@
 {
- "awards": 4,
+ "awards": 5,
  "currently_funded": 1,
- "data_date": "2026-12-15",
+ "data_date": "2026-12-21",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -21,6 +21,14 @@
    "title": "DELIVERY OF INVESTIGATIONS AND ANALYSIS TRAINING TO GOV OF MEXICO OFFICIALS BY QUALIFIED INSTRUCTORS"
   },
   {
+   "award_id": "19AQMR24F5009",
+   "obligated_usd": 113053.17,
+   "origin": "State award",
+   "recipient": "OLGOONIK LOGISTICS, LLC",
+   "status": "ended",
+   "title": "CONSTRUCTION MATERIALS FOR SEMAR"
+  },
+  {
    "award_id": "19AQMR25D5001",
    "obligated_usd": 0.0,
    "origin": "State award",
@@ -38,11 +46,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 759451.84,
+  "2025": 872505.01,
   "2026": 3594464.91,
   "2027": 0.0
  },
- "obligated_usd": 4353916.75,
+ "obligated_usd": 4466969.92,
  "office": "ACQUISITIONS - AQM MOMENTUM|ACQUISITIONS – AQM MOMENTUM RFMS",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-acquisitions-aqm-momentum-rfms/",
  "window": "FY2025-FY2027"

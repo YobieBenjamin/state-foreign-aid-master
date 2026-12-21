@@ -1,5 +1,5 @@
 # State Department foreign-aid master database — build report
-Generated 2026-12-15 06:48 UTC
+Generated 2026-12-21 19:10 UTC
 
 ## Totals
 | metric | value |
@@ -7,17 +7,17 @@ Generated 2026-12-15 06:48 UTC
 | window | FY2025-FY2027 (transactions from 2024-10-01) |
 | sources missing this run | none |
 | awards | 14,927 |
-| currently funded awards | 1,779 |
-| active awards | 2,186 |
+| currently funded awards | 1,767 |
+| active awards | 2,173 |
 | former usaid awards | 6,032 |
-| former usaid awards active | 818 |
+| former usaid awards active | 814 |
 | state awards | 8,895 |
 | awards linked to usaid projects | 3,220 |
 | state awards with inferred usaid predecessor | 797 |
-| ended early signals | 1,979 |
+| ended early signals | 1,980 |
 | obligated in window usd | $37.28B |
 | obligated since transfer usd | $22.74B |
-| obligated currently funded usd | $23.77B |
+| obligated currently funded usd | $23.76B |
 | countries | 190 |
 | health compact rows | 36 |
 | funding notices | 0 |
@@ -37,9 +37,9 @@ Generated 2026-12-15 06:48 UTC
 ## Top countries by obligations (single-country awards)
 | country | awards | currently funded | former USAID | obligated |
 |---|---:|---:|---:|---:|
-| United States | 2,995 | 388 | 1,426 | $8.21B |
+| United States | 2,995 | 384 | 1,426 | $8.21B |
 | Switzerland | 135 | 23 | 28 | $5.89B |
-| Ukraine | 256 | 36 | 128 | $5.67B |
+| Ukraine | 256 | 35 | 128 | $5.67B |
 | DR Congo | 170 | 35 | 97 | $2.39B |
 | Ethiopia | 227 | 24 | 156 | $1.36B |
 | Palestine | 122 | 16 | 74 | $941.9M |

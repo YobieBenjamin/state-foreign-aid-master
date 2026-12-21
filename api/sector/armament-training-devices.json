@@ -1,7 +1,7 @@
 {
  "awards": 8,
- "currently_funded": 3,
- "data_date": "2026-12-15",
+ "currently_funded": 2,
+ "data_date": "2026-12-21",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -25,7 +25,7 @@
    "obligated_usd": 176702.0,
    "origin": "State award",
    "recipient": "BRAVO, INC.",
-   "status": "active",
+   "status": "ended",
    "title": "CONTRACT AWARD AWARD FOR THE PURCHASE OF A TRAINING SIMULATOR IN THE AMOUNT OF $948,615 IN ADDITION TO TWO (02) OPTION YEAR RENEWALS SUPPORTING THE US EMBASSY IN COSTA RICA"
   },
   {

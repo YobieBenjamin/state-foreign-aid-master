@@ -2,8 +2,8 @@
  "awards": 193,
  "awards_covering_other_countries": 2,
  "country": "Costa Rica",
- "currently_funded": 24,
- "data_date": "2026-12-15",
+ "currently_funded": 20,
+ "data_date": "2026-12-21",
  "deobligated_single_country_usd": -25751572.53,
  "former_usaid": 11,
  "largest_awards": [
@@ -60,7 +60,7 @@
    "obligated_usd": 3087755.0,
    "origin": "State award",
    "recipient": "VIKEN DETECTION CORPORATION",
-   "status": "active",
+   "status": "ended",
    "title": "NEW CONTRACT IN THE AMOUNT OF $2,019,100"
   },
   {
