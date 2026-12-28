@@ -2,8 +2,8 @@
  "awards": 35,
  "awards_covering_other_countries": 2,
  "country": "Venezuela",
- "currently_funded": 18,
- "data_date": "2026-12-21",
+ "currently_funded": 17,
+ "data_date": "2026-12-28",
  "deobligated_single_country_usd": -1322458.16,
  "former_usaid": 11,
  "largest_awards": [
@@ -36,7 +36,7 @@
    "obligated_usd": 15000000.0,
    "origin": "State award",
    "recipient": "SAMARITANS PURSE",
-   "status": "active",
+   "status": "ended",
    "title": "TO PROVIDE EMERGENCY HUMANITARIAN ASSISTANCE TO MEET CRITICAL SHELTER, NON-FOOD ITEM (NFI), WATER, SANITATION AND HYGIENE (WASH), AND HEALTH/MEDICAL NEEDS OF THOSE AFFECTED BY THE "
   },
   {

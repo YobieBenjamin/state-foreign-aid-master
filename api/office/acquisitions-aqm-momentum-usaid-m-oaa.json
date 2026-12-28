@@ -1,8 +1,8 @@
 {
- "awards": 14,
+ "awards": 13,
  "currently_funded": 6,
- "data_date": "2026-12-21",
- "former_usaid": 14,
+ "data_date": "2026-12-28",
+ "former_usaid": 13,
  "largest_awards": [
   {
    "award_id": "7200AA24F00008",
@@ -37,6 +37,14 @@
    "title": "THIS REQ IS TO ESTABLISH A NEW TO UNDER THE OASIS IDIQ FOR THE FEWS NET 8 KNOWLEDGE BASE"
   },
   {
+   "award_id": "7200AA25C00002",
+   "obligated_usd": 1350000.0,
+   "origin": "Former USAID award",
+   "recipient": "VENTURE LOGISTICS LLC",
+   "status": "ended",
+   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN MIAMI USA"
+  },
+  {
    "award_id": "7200AA25F00004",
    "obligated_usd": 500000.0,
    "origin": "Former USAID award",
@@ -61,12 +69,12 @@
    "title": "ENERGY IDIQ"
   },
   {
-   "award_id": "7200AA23A00001",
+   "award_id": "7200AA21D00008",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
-   "recipient": "NRS RELIEF FZCO",
+   "recipient": "AECOM TECHNICAL SERVICES, INC.",
    "status": "unknown",
-   "title": "NRS- BLANKET PURCHASE AGREEMENT FOR BUCKETS"
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
   },
   {
    "award_id": "7200AA23A00002",
@@ -75,22 +83,14 @@
    "recipient": "PRIYANKA INDIA PVT LTD",
    "status": "unknown",
    "title": "PRIYANKA- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
-  },
-  {
-   "award_id": "7200AA23A00004",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
-   "status": "unknown",
-   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 102419993.38,
+  "2025": 103769993.38,
   "2026": 29234809.21,
   "2027": 0.0
  },
- "obligated_usd": 131654802.59,
+ "obligated_usd": 133004802.59,
  "office": "ACQUISITIONS - AQM MOMENTUM|USAID M/OAA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/acquisitions-aqm-momentum-usaid-m-oaa/",
  "window": "FY2025-FY2027"

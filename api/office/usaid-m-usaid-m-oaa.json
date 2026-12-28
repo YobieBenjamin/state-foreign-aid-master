@@ -1,8 +1,8 @@
 {
- "awards": 3,
+ "awards": 4,
  "currently_funded": 2,
- "data_date": "2026-12-21",
- "former_usaid": 3,
+ "data_date": "2026-12-28",
+ "former_usaid": 4,
  "largest_awards": [
   {
    "award_id": "7200AA24N00002",
@@ -21,6 +21,14 @@
    "title": "THE CONTRACTOR SHALL PROVIDE HUMAN RESOURCES DELIVERY AND TRANSFORMATION (HRDT) SERVICES TO THE   OFFICE OF HUMAN CAPITAL AND TALENT MANAGEMENT (HCTM)"
   },
   {
+   "award_id": "7200AA25C00007",
+   "obligated_usd": 2083567.5,
+   "origin": "Former USAID award",
+   "recipient": "KONIAG EMERGING TECHNOLOGIES LLC",
+   "status": "ended",
+   "title": "THE PURPOSE OF THIS CONTRACT IS TO IMPLEMENT THE USAID EMPLOYEE ASSISTANCE PROGRAM AND OTHER CRITICAL PSYCHO-SOCIAL SUPPORT SERVICES PROGRAM"
+  },
+  {
    "award_id": "7200AA21C00078",
    "obligated_usd": 126536.0,
    "origin": "Former USAID award",
@@ -30,11 +38,11 @@
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 58786428.79,
+  "2025": 60869996.29,
   "2026": 26471706.0,
   "2027": 0.0
  },
- "obligated_usd": 85258134.79,
+ "obligated_usd": 87341702.29,
  "office": "USAID M|USAID M/OAA",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-usaid-m-oaa/",
  "window": "FY2025-FY2027"

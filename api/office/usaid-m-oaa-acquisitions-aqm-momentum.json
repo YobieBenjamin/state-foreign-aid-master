@@ -1,8 +1,8 @@
 {
- "awards": 10,
+ "awards": 11,
  "currently_funded": 2,
- "data_date": "2026-12-21",
- "former_usaid": 10,
+ "data_date": "2026-12-28",
+ "former_usaid": 11,
  "largest_awards": [
   {
    "award_id": "7200AA24C00095",
@@ -21,14 +21,6 @@
    "title": "REGIONAL DISASTER ASSISTANCE PROGRAM RECOMPETE"
   },
   {
-   "award_id": "7200AA25C00002",
-   "obligated_usd": 1350000.0,
-   "origin": "Former USAID award",
-   "recipient": "VENTURE LOGISTICS LLC",
-   "status": "ended",
-   "title": "USAID/BHA WAREHOUSING & LOGISTICS SERVICES CONTRACT IN MIAMI USA"
-  },
-  {
    "award_id": "7200AA24C00006",
    "obligated_usd": 1000000.0,
    "origin": "Former USAID award",
@@ -45,20 +37,20 @@
    "title": "USAID BHA TITLE II DOMESTIC PREPOSITION FOOD AID WAREHOUSE & LOGISTICS SERVICES"
   },
   {
-   "award_id": "7200AA21D00008",
-   "obligated_usd": 0.0,
-   "origin": "Former USAID award",
-   "recipient": "AECOM TECHNICAL SERVICES, INC.",
-   "status": "unknown",
-   "title": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE SERVICES THAT FALL WITHIN THE SCOPE OF WORK (SOW) SPECIFIED IN SECTION C FOR INFRASTRUCTURE SERVICES, INCLUDING INFRASTRUCTURE PLANNING, "
-  },
-  {
    "award_id": "7200AA21M00005",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
    "recipient": "ENCOMPASS LLC",
    "status": "ended",
    "title": "THE PURPOSE OF THE GLOBAL WATERS COMMUNICATION AND KNOWLEDGE MANAGEMENT II TASK ORDER IS TO PROVIDE USAID WITH COMMUNICATION AND KNOWLEDGE MANAGEMENT SERVICES TO SUPPORT THE US GLO"
+  },
+  {
+   "award_id": "7200AA23A00001",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "NRS RELIEF FZCO",
+   "status": "unknown",
+   "title": "NRS- BLANKET PURCHASE AGREEMENT FOR BUCKETS"
   },
   {
    "award_id": "7200AA23A00003",
@@ -69,6 +61,14 @@
    "title": "SPARTAN RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS, KITCHEN SETS, AQUATABS"
   },
   {
+   "award_id": "7200AA23A00004",
+   "obligated_usd": 0.0,
+   "origin": "Former USAID award",
+   "recipient": "TECHNO RELIEF OVERSEAS (INDIA) PRIVATE LIMITED",
+   "status": "unknown",
+   "title": "TECHNO RELIEF- BLANKET PURCHASE AGREEMENT FOR BUCKETS (CHINA/KENYA ONLY), KITCHEN SETS, AQUATABS"
+  },
+  {
    "award_id": "7200AA23A00007",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
@@ -77,20 +77,20 @@
    "title": "VISHAL- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
   },
   {
-   "award_id": "7200AA23F00015",
+   "award_id": "7200AA23A00008",
    "obligated_usd": 0.0,
    "origin": "Former USAID award",
-   "recipient": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
-   "status": "active",
-   "title": "NEW FEWS NET HUB TASK ORDER WITH AIR"
+   "recipient": "RELIEF SUPPLIER",
+   "status": "unknown",
+   "title": "RELIEF SUPPLIER- BLANKET PURCHASE AGREEMENT FOR KITCHEN SETS"
   }
  ],
  "obligated_by_fy_usd": {
-  "2025": 13601599.28,
+  "2025": 12251599.28,
   "2026": 2390279.62,
   "2027": 0.0
  },
- "obligated_usd": 15991878.9,
+ "obligated_usd": 14641878.9,
  "office": "USAID M/OAA|ACQUISITIONS - AQM MOMENTUM",
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/office/usaid-m-oaa-acquisitions-aqm-momentum/",
  "window": "FY2025-FY2027"

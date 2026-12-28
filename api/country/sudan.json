@@ -2,8 +2,8 @@
  "awards": 77,
  "awards_covering_other_countries": 2,
  "country": "Sudan",
- "currently_funded": 6,
- "data_date": "2026-12-21",
+ "currently_funded": 5,
+ "data_date": "2026-12-28",
  "deobligated_single_country_usd": -15722729.05,
  "former_usaid": 55,
  "largest_awards": [
@@ -36,7 +36,7 @@
    "obligated_usd": 30545283.0,
    "origin": "Former USAID award",
    "recipient": "UNITED NATIONS WORLD FOOD PROGRAMME",
-   "status": "active",
+   "status": "ended",
    "title": "NEW AWARD FOR PROVISION OF EMERGENCY FOOD ASSISTANCE IN SUDAN"
   },
   {

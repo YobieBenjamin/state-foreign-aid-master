@@ -1,7 +1,7 @@
 {
  "awards": 104,
- "currently_funded": 4,
- "data_date": "2026-12-21",
+ "currently_funded": 3,
+ "data_date": "2026-12-28",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -49,7 +49,7 @@
    "obligated_usd": 3000000.0,
    "origin": "State award",
    "recipient": "MEDAIR",
-   "status": "active",
+   "status": "ended",
    "title": "CONFLICT AFFECTED POPULATIONS IN LEBANON HAVE EQUITABLE ACCESS TO TIMELY  LIFE SAVING AND PROTECTION SENSITIVE HUMANITARIAN ASSISTANCE THAT REDUCES IMMEDIATE RISKS MEETS BASIC NEED"
   },
   {

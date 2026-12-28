@@ -1,5 +1,5 @@
 # State Department foreign-aid master database — build report
-Generated 2026-12-21 19:10 UTC
+Generated 2026-12-28 20:09 UTC
 
 ## Totals
 | metric | value |
@@ -7,8 +7,8 @@ Generated 2026-12-21 19:10 UTC
 | window | FY2025-FY2027 (transactions from 2024-10-01) |
 | sources missing this run | none |
 | awards | 14,927 |
-| currently funded awards | 1,767 |
-| active awards | 2,173 |
+| currently funded awards | 1,762 |
+| active awards | 2,168 |
 | former usaid awards | 6,032 |
 | former usaid awards active | 814 |
 | state awards | 8,895 |
@@ -17,7 +17,7 @@ Generated 2026-12-21 19:10 UTC
 | ended early signals | 1,980 |
 | obligated in window usd | $37.28B |
 | obligated since transfer usd | $22.74B |
-| obligated currently funded usd | $23.76B |
+| obligated currently funded usd | $23.71B |
 | countries | 190 |
 | health compact rows | 36 |
 | funding notices | 0 |
@@ -37,14 +37,14 @@ Generated 2026-12-21 19:10 UTC
 ## Top countries by obligations (single-country awards)
 | country | awards | currently funded | former USAID | obligated |
 |---|---:|---:|---:|---:|
-| United States | 2,995 | 384 | 1,426 | $8.21B |
+| United States | 2,995 | 383 | 1,426 | $8.21B |
 | Switzerland | 135 | 23 | 28 | $5.89B |
 | Ukraine | 256 | 35 | 128 | $5.67B |
 | DR Congo | 170 | 35 | 97 | $2.39B |
 | Ethiopia | 227 | 24 | 156 | $1.36B |
 | Palestine | 122 | 16 | 74 | $941.9M |
-| Sudan | 77 | 6 | 55 | $905.4M |
-| Lebanon | 173 | 29 | 44 | $730.1M |
+| Sudan | 77 | 5 | 55 | $905.4M |
+| Lebanon | 173 | 28 | 44 | $730.1M |
 | Kenya | 322 | 46 | 211 | $687.8M |
 | Qatar | 18 | 4 | 0 | $584.6M |
 | South Sudan | 153 | 16 | 108 | $534.9M |

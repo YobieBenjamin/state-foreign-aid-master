@@ -1,7 +1,7 @@
 {
  "awards": 43,
- "currently_funded": 1,
- "data_date": "2026-12-21",
+ "currently_funded": 0,
+ "data_date": "2026-12-28",
  "former_usaid": 0,
  "largest_awards": [
   {
@@ -17,7 +17,7 @@
    "obligated_usd": 795645.11,
    "origin": "State award",
    "recipient": "JUBILEE HEALTH INSURANCE COMPANY OF UGANDA LIMITED",
-   "status": "active",
+   "status": "ended",
    "title": "LES HEALTH INSURANCE SERVICES-BASE YEAR"
   },
   {

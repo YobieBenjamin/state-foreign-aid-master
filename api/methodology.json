@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-21",
+ "data_date": "2026-12-28",
  "locations_without_a_page": {
   "no_obligations": [
    "Palau"
@@ -8,19 +8,19 @@
  },
  "page": "https://yobiebenjamin.github.io/state-foreign-aid-master/aid/methodology/",
  "stats": {
-  "active_awards": 2173,
+  "active_awards": 2168,
   "awards": 14927,
   "awards_linked_to_usaid_projects": 3220,
-  "built_utc": "2026-12-21 19:10",
+  "built_utc": "2026-12-28 20:09",
   "countries": 190,
-  "currently_funded_awards": 1767,
+  "currently_funded_awards": 1762,
   "ended_early_signals": 1980,
   "foreign_aid_accounts": 31,
   "former_usaid_awards": 6032,
   "former_usaid_awards_active": 814,
   "funding_notices": 0,
   "health_compact_rows": 36,
-  "obligated_currently_funded_usd": 23760082732.43,
+  "obligated_currently_funded_usd": 23710525796.19,
   "obligated_fy2025_usd": 18249080670.98,
   "obligated_fy2026_usd": 19012888727.29,
   "obligated_fy2027_usd": 14475773.45,
